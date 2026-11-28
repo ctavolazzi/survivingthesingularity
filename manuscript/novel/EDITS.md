@@ -5231,6 +5231,21 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      twice. His next speech ("Nobody designed it. It grew.") is unchanged: his thing is that he won't stop talking
      about it, not that he wants it knocked down. Flagged to CT.
 
+414. **Chapter 17: "I don't hate the theory of capital, I hate billionaires."** CT, 28 Nov, after edit 413: "Have
+     someone ask about it / Curtis, you hate capitalism. Why are you defending it? / Common misconception! I don't hate
+     the theory of capital, I hate billionaires. / Elijah would naturally snap to the two billinaires stil saved in his
+     phone. This can set up a payoff where he chooses later, yet again, not to reach out / don't we have something like
+     that in the sorry already?" On the drive home, after Curtis's "You don't knock out a wall till you know what it's
+     holding up." (the paragraph is split there): "Curtis, you hate capitalism. Why are you defending it?" / "Common
+     misconception! I don't hate the theory of capital, I hate billionaires." / Elijah's mind snapped to the two
+     billionaires still saved in his phone, and he kept his mouth shut. / Curtis adjusted himself in the seat. "So go
+     on. What's your solution, then, bud?" The two spoken lines are his, word for word; Elijah asks, since only the two of
+     them are in the truck. Mine: the wording of the phone line and "he kept his mouth shut".
+     The page behind it: ruby and Gus are the two (Ch 11, "Two billionaires, two phone numbers"); he calls neither in
+     the Stockton lot (Ch 12) or in the truck (Ch 13); Grace asks "do you personally know a billionaire?" and he
+     skips off (Ch 26); he renames ruby to "Don't" (Ch 37) and chooses not to call it (Ch 39). So the payoff CT
+     asks about is already there, and this line plants it on the farm.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

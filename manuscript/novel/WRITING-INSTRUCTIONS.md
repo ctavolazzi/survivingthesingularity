@@ -359,7 +359,7 @@ Everything here is from a line CT dictated or approved, or is in the book.
   him." [108] He reaches for an odd big phrase: "Our specific constellation has some unique advantages." [191] He is
   wrong sometimes ("I mean, is it?" "Does she?"). His bare "man"s are gone: Chapters 26 and 30 say "my
   man", and Chapter 35 has none (checked after edit 223; the plan, 12.1, row 16).
-- **Marta.** Calls him "spreadsheet". The blow, then the praise: "You're a good engineer. I mean it." [124] She
+- **Marta.** Calls him "spreadsheet" ("Mr. Spreadsheet" the first time, Ch 16; CT, 28 Nov, edit 388). The blow, then the praise: "You're a good engineer. I mean it." [124] She
   finishes the thought [117]. Her warning about Grace is "treat my baby girl right or else we'll have problems"
   [189]. CT, 26 Nov: "Marta talks really straightforward, and I do like that, but it's a little bit too direct ... I
   see Marta as like an older lesbian ... there's an opportunity to add a little bit of, I don't know, almost double

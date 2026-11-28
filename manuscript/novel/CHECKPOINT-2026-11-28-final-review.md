@@ -3,7 +3,7 @@
 The chat that ran `FINAL-REVIEW-PROMPT.md`. It ruled on everything open, built V9 at edit 365, and then logged CT's
 fixes as he read the V9 PDF on his phone (pages 11 to 266, Chapter 0 into Chapter 15).
 
-**Where it stands:** edits 1 to 386 logged (386 came after the close: Ch 15, CT's words about the video call; Drive's edit list and sheets stop at 385); and 387 (Ch 15's last line); **next edit 388**. make_v6.py on the v5 read (revision
+**Where it stands:** edits 1 to 386 logged (386 came after the close: Ch 15, CT's words about the video call; Drive's edit list and sheets stop at 385); and 387 (Ch 15's last line); and 388 (Ch 16, "Mr. Spreadsheet"); **next edit 389**. make_v6.py on the v5 read (revision
 AHj4eMResiURoAJEhT0nN-6E...): 878 replacements, all 386 check rows pass. `final_check.py gate`: READY. The scene sheet
 matches the book (129 scenes); every story check reruns clean. 109,122 words in the chapters (`story_report.py`).
 Neither Google Doc was changed: edits 224 to 385 are in GitHub only.

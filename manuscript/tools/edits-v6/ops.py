@@ -1949,6 +1949,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (386, 'and nobody was performing for anybody.\nHe liked them. That was most of it.', "and nobody was performing for anybody.\nThere was a certain sense of familiarity right away. If you'd asked Elijah to explain it, he couldn't. But something about that call warmed a corner of the stove in his heart that hadn't been lit in a hot minute.\nHe liked them. That was most of it."),
 # 387, Ch 15: his thought in italics, and "know a good mechanic" (CT, 28 Nov, reading V9)
 (387, 'Figures, he thought. I hope they have a good mechanic.', '*Figures*, he thought. *I hope they know a good mechanic.*'),
+# 388, Ch 16: "Mr. Spreadsheet" the first time (CT, 28 Nov, reading V9)
+(388, "That's not a limitation, spreadsheet.", "That's not a limitation, Mr. Spreadsheet."),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

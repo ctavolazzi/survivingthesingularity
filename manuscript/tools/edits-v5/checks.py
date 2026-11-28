@@ -421,4 +421,5 @@ C=[
 (385, 'Ch 15', ['The phone buzzed on the dash. He turned it over. Chipotle wanted him to know he had enough points for free guac.\nBehind the notification, her email was still open.\nElijah took a breath and read the email again'], ['where it had been since Tuesday']),
 (386, 'Ch 15', ["There was a certain sense of familiarity right away. If you'd asked Elijah to explain it, he couldn't. But something about that call warmed a corner of the stove in his heart that hadn't been lit in a hot minute.\nHe liked them."], []),
 (387, 'Ch 15', ["Figures, he thought. I hope they know a good mechanic."], ["I hope they have a good mechanic"]),
+(388, 'Ch 16', ["That's not a limitation, Mr. Spreadsheet. That's the load-b"], ["not a limitation, spreadsheet."]),
 ]

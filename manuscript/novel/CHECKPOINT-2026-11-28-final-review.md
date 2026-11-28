@@ -92,3 +92,17 @@ CT, at the close: "prepare to make v10 of the manuscript." Nothing is built; the
   line untouched.
 - A scripted clean-up of `checks.py` removed the comma after the last row; the next appended row broke the file. Append
   rows with their comma.
+
+## The spine of the book, in CT's words (28 Nov, while reading V9 at Chapter 19)
+
+"He hides things, yes. He hides things because he doesn't want to cause problems. But hiding is what causes a lot of
+the problems. If he was just honest and transparent about his shortcomings, instead of trying to be everything all at
+once to everyone, which he isn't consciously doing, but that is what he's doing, then things would work out a lot
+better for him and for everyone around him. But instead, he takes on responsibility for things that he really
+shouldn't. And by the end of it, he learns his lesson by, the argument that he has with Grace, where she still
+believes that you have to choose for everyone because of her relationship with her father. And he finally learns that
+you have to let people choose for themselves, because he was making the same mistake."
+
+Where the page carries it: the bonfire fight in Chapter 36 ("it's not our responsibility to choose for them"; "That's
+not a principle, Elijah. That's your mother."; "That was what choosing for people looked like."), and Grace at the
+last Thanksgiving, who "wanted the thing to quit asking and choose for everybody" (Chapter 38).

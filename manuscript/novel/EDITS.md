@@ -5369,6 +5369,11 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      parking structure, Ch 6; the seventeen-dollar shower where he "took stock", Ch 12; Marta's coffee in his mug,
      this scene). Nothing invented. He stands; the page has him in the doorway, so he does not sit.
 
+422. **Chapter 18: the note on the soup jar.** CT, 28 Nov, reading V9 (page 335): "The blessings G line feels out of place
+     for her character." Offered "No pressure. G."; CT: "I agree with your fixes." The note Marta reads off the jar,
+     "'No pressure. Blessings, G.'", is now "'No pressure. G.'". The words were old draft text. Grace's reply in
+     Chapter 15 still signs off "Blessings, / Grace" (his edits 83 and 84); not changed, asked.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

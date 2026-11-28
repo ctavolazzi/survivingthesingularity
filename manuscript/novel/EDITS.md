@@ -5483,6 +5483,33 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      turning on the curb to face him), the finger pointed at the truck and then at Elijah (his "pointed at Elijah"), "Elijah
      felt his face go hot. He looked at his shoes." (his "Elijah will feel that"), and the recall line in the truck.
 
+433. **Chapters 17 and 19: the order is Curtis's doing, and why hardware.** CT, 28 Nov, reading V9 (page 338): "The first
+     equipment order came through. Let's say Curtis had been working on it. We may want to foreshadow it, or we may
+     just want to drop it heavy-handed like this. Like it was Curtis' pet project, and he'd been working on it with
+     Tyler or something. Marta maybe had charged them with finding new sources of income for the farm, something like
+     that." Then: "let's say it had become a trend online to vibe code not only software but hardware as well." Shown
+     a plan (the trend, Curtis's project, Priya's friend kept as the lead, one sentence of foreshadow in Chapter 17),
+     he said: "And yes, write that at the top of 19." Two changes.
+     (a) Chapter 19. The first paragraph stays ("Earlier that April the order had come, through a friend of a friend
+     of Priya's ..."). A new second paragraph: It was Curtis who had landed it. Back in the winter Marta had charged
+     him with finding new sources of income for the farm, and he had made it his pet project. It had become a trend
+     online to vibe code not only software but hardware as well: people typed what they wanted into a machine, got
+     back a parts list and a drawing, and sold what came out. Curtis read about it in his forums most nights and
+     didn't trust a word of it. But he knew how to price work, and he could see there was money in a
+     small box that did one job. He ran down Priya's lead himself. And in the next paragraph "Grace hugged Priya, and
+     then Lou, and then Priya again." is now "... and then Curtis, and then Priya again."
+     (b) Chapter 17, the kitchen pass: Grace's answer about money (edit 418) now ends "... at least some income coming
+     in. And Marta's got Curtis out hunting for something new we can sell."
+     His: Curtis's pet project, Marta charging him with finding new sources of income, and the trend sentence ("It had
+     become a trend online to vibe code not only software but hardware as well"). Mine: the rest of the wording; what
+     the trend looks like (typed in, a parts list and a drawing back); Curtis not trusting it (he wants an EMP in
+     Ch 26); "he knew how to price work", from his twenty-one years of quotes (Ch 17; not said again here, it is already on
+     the page twice).
+     TYLER IS LEFT OUT, flagged to CT: later in this chapter Tyler asks Elijah what the screw terminals are for and
+     brings forty cases "Nobody had asked him to", the passage CT praised today. If Tyler had worked the order with
+     Curtis he would know. The order stays the chapter's first sentence, so the scene sheet's opening words, check
+     row 167 and the calendar note that quotes it are unchanged.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

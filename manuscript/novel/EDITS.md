@@ -5510,6 +5510,19 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Curtis he would know. The order stays the chapter's first sentence, so the scene sheet's opening words, check
      row 167 and the calendar note that quotes it are unchanged.
 
+434. **Chapter 15: the thought in the truck, shown.** CT, 28 Nov, on edit 432(b): "No, oh man, I really am only hurting
+     myself, aren't I? Was a metaphor for what he's thinking. It's not literally the words, because that's a little
+     too much. He should wonder. He should question. Like, he's questioning his own intentions, his own motives. Like,
+     I'm trying to just do X, Y, and Z, but he's frustrated with himself. He's frustrated with the world. Like, how
+     can we show and not tell?" The italic thought is out. In its place, after "Including itself, the old man had
+     said, and pointed at him.": Never take a handout. That was his father's rule, and Elijah had kept it for months
+     in this truck. Now there was a food bank bag on the seat and a stranger's twenty in his fist. Who had he been
+     keeping it for? His father was ten years gone. Nobody had asked him to. He hit the wheel with his free hand, once,
+     hard. It hurt, and that didn't help either. Words mine. Every piece is on the page: "Never take
+     a handout" is his father's line (Ch 0); "His father was ten years gone" (Ch 13); the bag and the twenty are in
+     this scene. The question is his wondering; the hand on the wheel is the frustration; no feeling is named.
+     SLIP: Claude put CT's description of a thought on the page as the thought. Lesson added to WRITING-INSTRUCTIONS.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

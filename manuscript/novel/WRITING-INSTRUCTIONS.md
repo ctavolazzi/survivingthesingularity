@@ -576,6 +576,14 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
 
 ## 15h. Learned 28 November (the final review: Lou's goodbye, Ch 37)
 
+- **When CT describes what a character is thinking, that is the direction, not the line** (edit 434, Ch 15). He said
+  Elijah "starts to realize, oh man, I am really only hurting myself here, aren't I?" and Claude set those words on the
+  page as an italic thought. CT: "Was a metaphor for what he's thinking. It's not literally the words, because that's a
+  little too much. He should wonder. He should question ... how can we show and not tell?" Fix: a rule the page
+  already gave him (his father's "Never take a handout"), the two things in the truck that break it, one question, and
+  his hand on the wheel. His quoted dialogue goes in word for word; his account of an inner state gets shown with
+  things already on the page. If it is not clear which he is giving, ask.
+
 - **Trace the connection for the reader** (CT, 28 Nov, reading V9 page 344, on "The cases came from Tyler, the kid at
   the register who had sent him out to Praether's", edit 396). His words: "that's good continuity tracing for the
   readers. When stuff like this happens and we haven't mentioned the connection in a while, it could be a good idea to

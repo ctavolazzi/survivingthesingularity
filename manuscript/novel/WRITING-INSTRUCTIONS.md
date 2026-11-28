@@ -624,6 +624,9 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   serves the mood." Leave it whole. The test for the pass **[C]**: a run that builds like a list or a refrain, where
   each repeat adds an entry and the repeating is the feeling, stays; a run that is only a string of steps ("He did X.
   He did Y.") gets varied.
+- **No crypto anywhere in the book (CT, 28 Nov, edit 379):** "Take out mention of crypto. Anywhere in the book. NO
+  CRYPTO." A scam or a hustle that needs naming is "a gambling thing". Tyler's "cryptography" (Ch 27) is about codes
+  and stays unless he says otherwise.
 - A table row for section 16: Claude wrote "Lou noticed." and a run of "He" openers | "Of course Lou noticed. It just
   happened." "You're still repeating the he pattern" | the noticing cut; openers counted before showing.
 

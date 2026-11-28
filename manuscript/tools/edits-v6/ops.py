@@ -1928,6 +1928,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (377, "It wasn't enough money, and he'd seen what two of those could do. Somewhere there was a place", "It wasn't enough money, and he'd seen what two of those could do. Back at the cannery he had called them his insurance policy, something to stand on if the floor went out. Well, the floor was out. Somewhere there was a place"),
 # 378, Ch 15: "He never told anybody that part." out (CT, 28 Nov, reading V9)
 (378, "He still made videos, too. He never told anybody that part. The app paid him", "He still made videos, too. The app paid him"),
+# 379, Ch 15: no crypto; a gambling thing (CT, 28 Nov, reading V9)
+(379, "A supplement company wrote to him, and a crypto thing, and a man", "A supplement company wrote to him, and a gambling thing, and a man"),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

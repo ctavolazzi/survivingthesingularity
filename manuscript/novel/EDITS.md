@@ -4841,6 +4841,14 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      anybody that part'". "He still made videos, too. He never told anybody that part. The app paid him ..." becomes "He
      still made videos, too. The app paid him ...". 6 words out. Logged only.
 
+379. **Chapter 15: no crypto.** CT, 28 Nov, reading V9 (page 240): "Take out mention of crypto. Anywhere in the book. NO
+     CRYPTO. substitute a gambling thing". The book had one mention: "A supplement company wrote to him, and a crypto
+     thing, and a man who sold buckets of freeze-dried food." It becomes "... and a gambling thing, and a man ...".
+     Searched the whole built book (crypto, bitcoin, blockchain, coin, token, NFT, web3): nothing else. Left, and told to
+     him: Tyler's "does it like break cryptography?" at the Riemann dinner (Ch 27, CT's scene, edit 229), which is about
+     codes and bank accounts, and "the coin slot" of Chapter 2, a coin-operated machine. Rule for the book from here:
+     no crypto. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

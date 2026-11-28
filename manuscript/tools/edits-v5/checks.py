@@ -408,4 +408,5 @@ C=[
 (376, 'Ch 15', ["It really wasn't that scary out there on the street. Folks had always warned him, but honestly, it was kind of… peaceful.", "Besides the occasional whacked-out wingnut, most of what Elijah saw out there were critters and contrast.", "the utterly ungovernable raccoons that live in the sewers beneath them.\nAt night, in the cab, he applied"], []),
 (377, 'Ch 15', ["Back at the cannery he had called them his insurance policy, something to stand on if the floor went out. Well, the floor was out. Somewhere there was a place"], []),
 (378, 'Ch 15', ["He still made videos, too. The app paid him less than a dollar"], ["He never told anybody that part."]),
+(379, 'Ch 15', ["A supplement company wrote to him, and a gambling thing, and a man who sold buckets of freeze-dried food."], ["a crypto thing"]),
 ]

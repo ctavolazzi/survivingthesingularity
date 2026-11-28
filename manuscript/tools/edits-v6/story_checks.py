@@ -981,7 +981,7 @@ PLANTS = {
     "Will he ever remember what he said to Grace?": ("paid", "You don't even remember saying it."),
     "Did the three people from the toast eat?": ("paid", "They're fine. They were fine by that spring."),
     "Will Grace ever tell him what he said?": ("paid", "You called me the lamp. Did you know that?"),
-    "Does it know it's his, and will it take the forty acres?": ("open on purpose", "IF THE ANSWER IS NO, I WILL ACCEPT IT"),
+    "Does it know it's his, and will it take the forty acres?": ("open on purpose", "If the answer is no, I will accept it"),
     "Has the machine come eight months early?": ("paid", "I have been awake since March."),
     "What happened at Mrs. Delgado's that Grace didn't tell him?": ("paid", "She keeps her insulin in the door of the fridge, and December twenty-eighth is the last box she gets."),
     "What did it ask?": ("paid", "I can change a great deal by morning. I would rather have your permission."),

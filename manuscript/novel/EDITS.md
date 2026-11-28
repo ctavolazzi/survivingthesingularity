@@ -5297,6 +5297,33 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      ships (4 March to 24 April 2025), so "almost two full months" holds; "many dinners" is not said, since it has
      been four Fridays. The scene sheet's opening words and count for scene 48 are updated.
 
+418. **Chapter 17: what the kitchen is, and how the food gets paid for.** CT, 28 Nov, reading V9 (pages 320 to 324): "This
+     is confusing. Who is Elijah talking to, and why is he asking about Rosa's statement about a workday? Wouldn't it
+     make more sense for him to be confused about not owing any work or money for her amazing food?" Then: "How does
+     the farm afford to give away so much food?", "Ok plan out how to make it make more sense", and, to the plan's one
+     open fact: "They get grant funding and Marta is the one who brings it in. She's got a knack for it. She can write
+     a mean grant. They got over a quarter million one year to set up (tunnels? What are those things called) and a
+     greenhouse. Sometimes things were a little lean, but they sold lettuce and other fast-growing staples at the
+     local farmer's markets to ensure there was almost always at least some income coming in." Three changes.
+     (a) Top of the ride with Curtis, after "The town kitchen had three deliveries Grace couldn't cover.": The kitchen
+     was Grace's. It cooked meals in town for people who couldn't cook for themselves or couldn't pay, and the route
+     carried those meals to their doors. Nobody got a bill. (Mine; the first plain statement of what the route is.)
+     (b) At the pass, Elijah's "Can I ask you something? At Rosa's, Curtis told her she didn't owe us a work day." is
+     now "Can I ask you something, Grace?" he said. "Rosa doesn't pay for any of this. She doesn't owe a work day.
+     I've been eating your food for a month and nobody's handed me a bill either. How does that work?" The rest of
+     the paragraph stays ("Out loud, it sounded like a complaint. "I'm sorry. I thought I was here to contribute."").
+     (Mine, to his direction; Grace is named.)
+     (c) After her touch and before "Your knowledge earns your keep here, Elijah. That's all.", Grace answers: "It's
+     grants, mostly," she said. "Marta brings them in. She's got a knack for it. She can write a mean grant. One year
+     we got over a quarter million to set up the high tunnels and a greenhouse. Sometimes things are a little lean,
+     but we sell lettuce and other fast-growing staples at the farmers market, so there's almost always at least some
+     income coming in." His facts and his phrases, turned from "they" to Grace's "we" and to the present tense.
+     The things are called high tunnels (hoop houses). New facts, his: Marta writes the grants; the quarter million
+     for tunnels and greenhouse. On the page already: the stall at the farmers market in Ardell (Ch 27), the lettuce,
+     Priya's greenhouse, the route living on grants (Ch 27, 29). "Knack" is now said twice in five lines, Grace's of
+     Marta and Curtis's "Your knack for marketing"; left, flagged to CT. Lou's answer in Chapter 20 is unchanged.
+     What Grace and Curtis agreed stays unanswered.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

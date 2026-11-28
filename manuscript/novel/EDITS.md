@@ -5778,6 +5778,20 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      From "Dad would've told you to sit down" on, the chapter is untouched. Chapter 39 is in the lightest-touch
      zone; this is on his word.
 
+446. **Chapter 39: "the least I can do is give 'em a seat."** CT, 28 Nov, on edit 445, asked whether he wanted one hard
+     line about the funeral back: "adding the thing like you couldn't come down for 1 hour to bury him might be a
+     little too much confrontation for that ... And David's like, I'm just glad to see you alive. And be like, am I
+     pissed at you a little bit for missing such an important event? Yeah, I am. But if there's anything I've learned
+     from all this, and he looks at the seat that his dad used to sit in, and he'll say, it's not to hold grudges.
+     And make a face at Elijah. And if a familiar face walks back into my bar, the least I can do is give them a
+     seat. Give them a seat. Give EM a seat." After "I should have been there," Elijah said. and before David's
+     shrug ("Look, we all make choices."), one paragraph: "I'm just glad to see you alive," David said. "Am I pissed
+     at you a little bit for missing such an important event? Yeah, I am. But if there's anything I've learned from
+     all this..." He looked at the stool where his dad used to sit. "It's not to hold grudges." He made a face at
+     Elijah. "And if a familiar face walks back into my bar, the least I can do is give 'em a seat." His, word for
+     word; he restated the last words and "give 'em a seat" is the line. Mine: "the stool where his dad used to sit"
+     for "the seat". It sets up "Dad would've told you to sit down," a page later.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

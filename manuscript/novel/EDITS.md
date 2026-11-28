@@ -5400,6 +5400,11 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      pot on the stove" is now "she turned back to the pot". Words mine. Lesson for WRITING-INSTRUCTIONS: put an
      object in the room before a character uses it.
 
+426. **Chapter 19: "Including you, Mr. Spreadsheet."** CT, 28 Nov, reading V9 (page 340): "including you, Mr.
+     Spreadsheet. Let's bring back another reference." Marta's "Including you, spreadsheet." at the whiteboard is now
+     "Including you, Mr. Spreadsheet." It is the second "Mr. Spreadsheet" in the book; the first is her opening line
+     in Chapter 16 (edit 388). One word in.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

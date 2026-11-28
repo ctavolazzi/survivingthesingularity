@@ -393,7 +393,8 @@ C=[
 (352, 'Ch 14', ['It got dark. The cold came up through the floor. He ran the heater until his fingers loosened up, then shut the truck off again to save the gas. He lay across the bench seat', 'The engine ticked as it cooled.'], ['It got dark. He lay across']),
 (353, 'Ch 15', ['Every twenty he took out would have come off the far end of her room.'], ['Every twenty he took out came off']),
 (354, 'Ch 17', ['Elijah turned. "Excuse me?"'], ['Elijah turned and raised an eyebrow.']),
-(355, 'Ch 19', ["the mainstream devices we're starting to see come out.\"", 'Including you, spreadsheet."'], ['see come out, spreadsheet.']),
+# edit 426 made it "Mr. Spreadsheet"; the row follows it
+(355, 'Ch 19', ["the mainstream devices we're starting to see come out.\"", 'Including you, Mr. Spreadsheet."'], ['see come out, spreadsheet.']),
 (356, 'Ch 23', ['with Dale on speakerphone, and Dale was not wrong by his own lights.', "I'm in Phoenix."], ['on speakerphone from Phoenix']),
 (357, 'Ch 26', ['Nine people with their arms in biting water turned to her', 'their arms in cold water up to the elbow'], ['their arms in cold water turned to her']),
 (358, 'Ch 28', ['Grace had fed half the county road by then, out of the back of it, under the one light for miles, and she handed him a bowl'], ['out of the back of the trailer, under the one light on the road']),
@@ -469,4 +470,5 @@ C=[
 # edit 425 changed "turned to the pot on the stove" to "turned back to the pot"; the row follows it
 (424, 'Ch 18', ['"I think the way you\'re doing it is just right," Elijah said.\nShe looked up from the jars for the first time. Then she turned back to the pot, filled one of them again, and held it out to him with both hands.\n"Bring it back when it\'s empty," she said.\nOut by the pond, the birds were chirping magnificently.'], []),
 (425, 'Ch 18', ['He found Grace at the kitchen trailer that week, at the stove with a pot of soup going, and gave her back three clean jars.\n"The soup was good," he said.', 'Then she turned back to the pot, filled one of them again'], ['turned to the pot on the stove']),
+(426, 'Ch 19', ['when it fails during frost week. Including you, Mr. Spreadsheet."'], ['Including you, spreadsheet']),
 ]

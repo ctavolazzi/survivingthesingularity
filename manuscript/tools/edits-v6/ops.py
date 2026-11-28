@@ -2008,6 +2008,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (424, '"I think the way you\'re doing it is just right," Elijah said.\nOut by the pond', '"I think the way you\'re doing it is just right," Elijah said.\nShe looked up from the jars for the first time. Then she turned to the pot on the stove, filled one of them again, and held it out to him with both hands.\n"Bring it back when it\'s empty," she said.\nOut by the pond'),
 (425, 'He found Grace at the kitchen trailer that week and gave her back three clean jars.', 'He found Grace at the kitchen trailer that week, at the stove with a pot of soup going, and gave her back three clean jars.'),
 (425, 'Then she turned to the pot on the stove, filled one of them again', 'Then she turned back to the pot, filled one of them again'),
+(426, 'Including you, spreadsheet."', 'Including you, Mr. Spreadsheet."'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

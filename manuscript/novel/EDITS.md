@@ -5144,6 +5144,27 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      horses? We did.\"" Put in Denny's answer, after he puts both hands on the table and before "We're the ones who
      just built the flying car." His words; the place is mine. Six words in.
 
+405. **Chapter 17: "The real fight" out; Grace's aside about Curtis.** CT, 28 Nov, reading V9 (page 306): "this part is
+     confusing. Real fight? Where? Maybe there's just tension in the room? We could see it? Grace might have an aside
+     to Elijah where she leans in and he feels his face get a little warm. \"he really means well, he does, but he's
+     just...\" Grace watched Curtis (do something offputting but subtle), \"He's just...in a world of his own. We
+     appreciate him.\" She looked back at Elijah and delivered the next sentence with well-meaning empathy, but it
+     just felt to Elijah like another condescension. (You can write the way it sounds in more subtle subtextual
+     language \"We appreciate all sorts of unusual people around here.' Unusual people. So that's what they thought
+     of him."
+     (a) "The real fight started over something small. / The man with the gray ponytail was Curtis Cudworth." is now
+     "The man with the gray ponytail had kept his glass on the table. His name was Curtis Cudworth." (mine: the glass
+     he doesn't raise to Denny's toast is the tension, seen).
+     (b) After "After that night it was a rule." and before Elijah's "reasonable middle": Grace leans in close and he
+     feels his face get a little warm; "He really means well, he does, but he's just…" She watches Curtis lift one
+     corner of his phone, look under it, and lay it back down. "He's just… in a world of his own. We appreciate him."
+     / She looked back at Elijah, and the voice she'd used for Curtis didn't change. / "We appreciate all sorts of
+     unusual people around here." / *Unusual people.* / So that's what they thought of him.
+     Grace's three lines, "Unusual people." and "So that's what they thought of him." are his. Mine: Curtis peeking
+     under the phone Grace just had him put face down (his "offputting but subtle"), and "the voice she'd used for
+     Curtis didn't change" for the condescension he asked to have shown, not named. "Unusual people." is a thought,
+     so italic (rule of edit 387). Grace is in the next chair (the page says so at the forearm, later in the scene).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

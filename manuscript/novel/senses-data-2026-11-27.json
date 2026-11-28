@@ -1541,6 +1541,28 @@
   "food_or_drink_not_tasted": []
  },
  {
+  "scene": 131,
+  "sound": [
+   "Everybody groaned.",
+   "The table cheered."
+  ],
+  "touch": [
+   "The latches were cold.",
+   "Then he lifted it out of the case and hugged it."
+  ],
+  "smell": [],
+  "taste": [],
+  "sight": [
+   "a sunburst one, its maple neck worn pale at the first few frets"
+  ],
+  "physics": [
+   "Wren walked beside her with both hands cupped around the flames"
+  ],
+  "food_or_drink_not_tasted": [
+   "a cake, the candles going"
+  ]
+ },
+ {
   "scene": 76,
   "sound": [],
   "touch": [

@@ -112,62 +112,63 @@ WHEN = """
 73|2025-12-09|December 2025, the evening before Grace leaves for the winter: Lou and the cider|worked
 74|2025-12-10|The next morning: Grace leaves|worked
 75|2026-03|Spring 2026: the beds|stated
-76|2026-05|May 2026: the rover|stated
-77|2026-05|Two nights later|stated
-78|2026-05-22|A Friday in May 2026, before dinner: Miles Renner on the big screen|worked
-79|2026-06-12|Friday 12 June to 30 June 2026: the models go dark|stated
-80|2025-11-28|The Friday after Thanksgiving 2025 to July 2026: the pay|stated
-81|2026-08|August to October 2026: the pits|stated
-82|2026-10|October 2026: the laser weeder; Marta|stated
-83|2026-10|The night after: the amp at the pond|stated
-84|2026-10|October 2026: the first fire video; a week later|worked
-85|2026-10|The same morning, and that Friday|stated
-86|2026-10|To Friday 6 November 2026, after the midterms|stated
-87|2026-11-10|October to November 2026: the weeks after the pond; the morning in his T-shirt|stated
-88|2026-11-10|That afternoon, in the shop: Marta's look|stated
-89|2026-11-20|Friday 20 November 2026; Thanksgiving is the 26th|stated
-90|2026-12-05|Saturday 5 December 2026: the well|stated
-91|2026-12-15|December 2026: the storm|stated
-92|2027-01|January 2027: the grange kitchen|stated
-93|2027-01|January 2027: the annual meeting|worked
-94|2027-01|A few nights after|stated
-95|2027-02|The night before the county meeting|stated
-96|2027-02|The county meeting|worked
-97|2027-02|The third week of the apprenticeship|stated
-98|2027-02-12|February 2027, a Friday: the plan|stated
-99|2027-02-15|The Monday after, and two days later|stated
-100|2027-02-16|That week|stated
-101|2027-02-20|Saturday 20 February 2027: the tea|worked
-102|2027-02-21|Sunday 21 February: Marta, the brake|stated
-103|2027-02-28|Sunday 28 February, Monday 1 March (the pit), and that Friday|worked
-104|2027-03|March 2027, on the dairy|worked
-105|2027-03|March 2027: five small things|stated
-106|2027-03-28|Late March 2027|stated
-107|2027-04-01|The first of April 2027, the pit: Priya's ankle|stated
-108|2027-04-01|Thursday 1 April 2027 to the next Friday|stated
-109|2027-04-10|April to June 2027: the juniper|stated
-110|2027-06|June to Friday 9 July 2027|stated
-111|2027-07-09|Friday dinner, 9 July 2027; then the same evening|worked
-112|2027-07-16|The next Friday|stated
-113|2027-10-02|Early October 2027, a Saturday to Tuesday: the tractor|stated
-114|2027-10-11|The afternoon before the October meeting|stated
-115|2027-10-12|A Tuesday in the middle of October 2027: the meeting; then the same night|stated
-116|2027-10-13|Six the next morning|stated
-117|2027-10-13|That night|stated
-118|2027-10-23|The Saturday before the festival|stated
-119|2027-10-25|The Monday of festival week|stated
-120|2027-10-30|The last night of the festival: the fire|worked
-121|2027-11-01|The week after; he packs on Tuesday 9 November 2027|worked
-122|2027-11-09|The same Tuesday|stated
+76|2026-03-17|The middle of March 2026: his birthday, the Telecaster (edit 435)|stated
+77|2026-05|May 2026: the rover|stated
+78|2026-05|Two nights later|stated
+79|2026-05-22|A Friday in May 2026, before dinner: Miles Renner on the big screen|worked
+80|2026-06-12|Friday 12 June to 30 June 2026: the models go dark|stated
+81|2025-11-28|The Friday after Thanksgiving 2025 to July 2026: the pay|stated
+82|2026-08|August to October 2026: the pits|stated
+83|2026-10|October 2026: the laser weeder; Marta|stated
+84|2026-10|The night after: the amp at the pond|stated
+85|2026-10|October 2026: the first fire video; a week later|worked
+86|2026-10|The same morning, and that Friday|stated
+87|2026-10|To Friday 6 November 2026, after the midterms|stated
+88|2026-11-10|October to November 2026: the weeks after the pond; the morning in his T-shirt|stated
+89|2026-11-10|That afternoon, in the shop: Marta's look|stated
+90|2026-11-20|Friday 20 November 2026; Thanksgiving is the 26th|stated
+91|2026-12-05|Saturday 5 December 2026: the well|stated
+92|2026-12-15|December 2026: the storm|stated
+93|2027-01|January 2027: the grange kitchen|stated
+94|2027-01|January 2027: the annual meeting|worked
+95|2027-01|A few nights after|stated
+96|2027-02|The night before the county meeting|stated
+97|2027-02|The county meeting|worked
+98|2027-02|The third week of the apprenticeship|stated
+99|2027-02-12|February 2027, a Friday: the plan|stated
+100|2027-02-15|The Monday after, and two days later|stated
+101|2027-02-16|That week|stated
+102|2027-02-20|Saturday 20 February 2027: the tea|worked
+103|2027-02-21|Sunday 21 February: Marta, the brake|stated
+104|2027-02-28|Sunday 28 February, Monday 1 March (the pit), and that Friday|worked
+105|2027-03|March 2027, on the dairy|worked
+106|2027-03|March 2027: five small things|stated
+107|2027-03-28|Late March 2027|stated
+108|2027-04-01|The first of April 2027, the pit: Priya's ankle|stated
+109|2027-04-01|Thursday 1 April 2027 to the next Friday|stated
+110|2027-04-10|April to June 2027: the juniper|stated
+111|2027-06|June to Friday 9 July 2027|stated
+112|2027-07-09|Friday dinner, 9 July 2027; then the same evening|worked
+113|2027-07-16|The next Friday|stated
+114|2027-10-02|Early October 2027, a Saturday to Tuesday: the tractor|stated
+115|2027-10-11|The afternoon before the October meeting|stated
+116|2027-10-12|A Tuesday in the middle of October 2027: the meeting; then the same night|stated
+117|2027-10-13|Six the next morning|stated
+118|2027-10-13|That night|stated
+119|2027-10-23|The Saturday before the festival|stated
+120|2027-10-25|The Monday of festival week|stated
+121|2027-10-30|The last night of the festival: the fire|worked
+122|2027-11-01|The week after; he packs on Tuesday 9 November 2027|worked
 123|2027-11-09|The same Tuesday|stated
-124|2027-11-09|Two days south; the rose garden; Manny's|stated
-125|2027-11-25|Thursday 25 November 2027|stated
-126|2027-11-23|Tuesday 23 to Thursday 25 November 2027|stated
-127|2027-11-25|Thanksgiving night, the Bear Flag|stated
-128|2027-11-25|The same night|stated
-129|2027-12|December 2027 to April 2028|stated
+124|2027-11-09|The same Tuesday|stated
+125|2027-11-09|Two days south; the rose garden; Manny's|stated
+126|2027-11-25|Thursday 25 November 2027|stated
+127|2027-11-23|Tuesday 23 to Thursday 25 November 2027|stated
+128|2027-11-25|Thanksgiving night, the Bear Flag|stated
+129|2027-11-25|The same night|stated
+130|2027-12|December 2027 to April 2028|stated
 """
-BACK_ON_PURPOSE = {36, 48, 52, 55, 64, 65, 79, 125}  # renumbered after edit 267 merged thirteen scenes  # scenes the book tells out of order
+BACK_ON_PURPOSE = {36, 48, 52, 55, 64, 65, 80, 126}  # renumbered after edit 267 merged thirteen scenes  # scenes the book tells out of order
 
 
 def D(y, m, d):
@@ -762,7 +763,7 @@ OBJECTS = [
         ("The duffel went in the Ranger, and the notebooks, and the amp.", "packed in the Ranger (he stays)"),
         ("The amp had been sitting by the shouse door since he moved in, still under its blanket.", "the shouse, by the door"),
         ("drove it down past the pump house to the pond and set it on the tailgate, facing the water.", "the Ranger's tailgate, at the pond"),
-        ("He pulled the blanket off the amp and plugged in", "the shouse"),
+        ("He took it out and pulled the blanket off the amp and plugged in", "the shouse"),
         ("He carried it back and set it down on the floor by the stove.", "the shouse, by the stove: left behind"),
         ("put it in the leather pouch on the side of the amp, under the picks.", "the pouch: his note goes in under the picks"),
         ("where the amp sat on the floor under its blanket, just as Elijah had left it.", "the shouse, by the stove"),
@@ -866,6 +867,7 @@ def objects(book, outdir, date):
 # fine to be left unanswered ... Not essential to the story as far as I'm concerned." The line cited is where each is left).
 # A question in the scene sheet that is missing here stops the run.
 PLANTS = {
+    "When will he play it?": ("paid", "He played the opening of \"The Weight,\" and missed the change into the chorus"),
     "What will the realtors do with his offer?": ("paid", "Then Donna spent a weekend with it."),
     "Who is Aaron?": ("paid", "Aaron Bidwell did not read. He had a person for that."),
     "Will it leave?": ("paid", "It hadn't left. It was standing on his mother's ground, drinking her well."),

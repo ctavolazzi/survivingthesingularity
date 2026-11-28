@@ -5523,6 +5523,49 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      this scene. The question is his wondering; the hand on the wheel is the frustration; no feeling is named.
      SLIP: Claude put CT's description of a thought on the page as the thought. Lesson added to WRITING-INSTRUCTIONS.
 
+435. **Elijah's birthday and the Telecaster (Ch 26), the campfire guitar (Ch 36), what he plays leaving (Ch 37), "So do I." (Ch 39).** CT, 28 Nov,
+     looking over the story sheets: "I see one gap, one opportunity, because Elijah pawns his Telecaster and loses
+     it." His beats, over four messages: Grace colludes with Marta and others to get him one for his birthday; Lou's
+     little speech ("Lou, you always have a speech." "Yes, and they're always worth listening to."; "A year ago, you
+     came to us ... And by your presence alone ... Your energy has been a welcome addition to our group, and I, for
+     one, am very grateful you chose to come here."); a joke, everybody groans; the cake ("You guys, you didn't have
+     to do this." "You're right, we didn't have to. We wanted to, because we like you, idiot."); "Oh, there's one more
+     thing"; the guitar ("this isn't just some Fender Squier"; "It's the same one my dad used to play." "You mean this
+     is your father's?" "No, same model ..."; the flat wound strings, pre-stretched at the music shop in town); he
+     offers to play; Marta: "When you're ready. You don't need to perform for us." "Or anyone." She purses her lips
+     and nods; the mood killer cut off ("Is it your birthday today? Or is it his?"); he hugs it; "Can't wait to hear
+     you play, spreadsheet. In your time. On your time." Then: the farm's campfire guitar is "a classical with nylon
+     strings", and for Wes's "we have a guitar" he thinks, "yeah, so do I." Told the page had no birthday scene and
+     four places that depend on the lost guitar, he said: "Yes, write the birthday scene and log all four."
+     (a) Chapter 26, a new scene after "It was a small thing. He thought about it for a week." and before "The robot
+     was Tyler's idea.": from "Elijah turned thirty-eight in the middle of March." to "The amp stayed under its
+     blanket." 699 words. Scene sheet row 131, placed after row 75; the calendar dates it 17 March 2026.
+     (b) Chapter 36, the bonfire: "There was a guitar." is now "There was the campfire guitar, a classical with nylon
+     strings."
+     (c) Chapter 37, packing: "The guitar from the bonfire was still in the corner, where somebody had leaned it that
+     night and nobody had come back for it. He pulled the blanket off the amp and plugged in" is now "The Telecaster
+     was in its case in the corner. He took it out and pulled the blanket off the amp and plugged in"; and "Afterward
+     he leaned the guitar back in its corner and put the blanket back on." is now "Afterward he laid the Telecaster
+     back in its case and carried it out to the Ranger. The blanket went back on the amp." He still leaves the amp.
+     (d) Chapter 39, after Wes's "come sit in. we have a guitar.": The case was out in the Ranger, behind the seat.
+     *Yeah*, he thought. *So do I.* His text to Wes ("The guitar's gone, by the way. I hocked it in Santa Rosa and
+     never went back.") stands: it is the old one.
+     His: every quoted line above, word for word, and the order of the beats. Mine: the narration; Curtis's "I, for
+     two" (the joke); Priya for "idiot"; Denny as the mood killer and Marta as the one who cuts him off (he named
+     Priya or Marta); Tyler's "He likes it!"; "Elijah blinked. His fork was still in his hand, and he set it down."
+     for his "taken aback"; "Elijah's chin started to go. He held it." for "he won't cry, but he'll start to".
+     INVENTED, flagged to CT: his birthday in the middle of March and his age, thirty-eight (the page only bounds it:
+     36 in early March 2025, 37 that May); Reuben having his date of birth on a payroll form and telling Grace; the
+     year before, the day passing with nobody told (CT's 27 Nov plan); the model, a used Fender American Standard
+     Telecaster, sunburst, maple neck (made 1988 to 2016, so her father could have played one; about his $800 used);
+     Curtis seeing the pawn ticket in the truck when he had the dash apart (Ch 19 has him under the dash); Wren
+     shielding the candles; the old thread with Nate and Wes that night.
+     HELD BACK, flagged: he does not plug in that night. CT's first message had him play later that night; Pondwater
+     (October 2026) says "It was the first music out of that amp in three years. It wasn't his music", and Chapter 37
+     has "His hands had forgotten more than he thought." So he reads the old band texts and the amp stays covered,
+     and the first time he plays it is the morning he leaves. NOT PLANTED: "You said you like flat wound strings"
+     points at a talk that is not on the page. Check row 172 narrowed (the "Afterward he leaned" line).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

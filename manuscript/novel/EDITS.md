@@ -5265,6 +5265,38 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      His words; "Eat up," is mine, to give the statement something to hang on at a dinner table. The truck keeps
      "That's food under capitalism for ya" (edit 413), now said only once in the chapter.
 
+417. **Chapter 18: he is settling in, before Companion 2.0.** CT, 28 Nov, reading V9 (page 325): "We need to add a line
+     about Elijah feeling like he was settling in before the Companion 2.0 part. About the routine he was settling
+     into. Almost two full months he's been there. Many dinners, many conversations where he's getting it know people
+     Pull from the backstory files on the characters and say stuff about them / Elijah had learned a lot about his new
+     community. This person did this, this person had a master's degree in that, they all had much more to them than
+     met the eye. / Everyone Elijah had met so far was seemingly intelligent, hardworking, and generous with their
+     time and their opinions. Yet, somehow, even when they ferociously disagreed, they all stil treated one another
+     with respect. / Maybe that was just how it was out here. Elijah had chosen to stop looking this gift horse in the
+     mouth and to just enjoy himself instead. / If these horses were about to build their own flying cars (reference
+     to earlier conversation) then he wanted to see it play out. / And besides, Rosa cooked as good or better than
+     anyone he's ever met, and his food was free. That alone made it more than worth it."
+     Six paragraphs now open Chapter 18, ahead of "Elijah's next crisis found him in late April":
+     Almost two full months in, Elijah was settling into a routine. Weekdays he swept the shop, Saturdays were work
+     days, Sundays he called his mother, and on Fridays he ate at the plywood tables and stayed for the arguing. /
+     Elijah had learned a lot about his new community. Denny could route forty trucks in his head. Priya had a
+     master's degree in soil science and had come within two hundred votes of the county commission. Curtis had
+     written repair quotes for twenty-one years. Marta welded for a living and knew the history of the Luddites cold.
+     They all had much more to them than met the eye. / then his four paragraphs, word for word.
+     His: "Elijah had learned a lot about his new community.", "They all had much more to them than met the eye.",
+     and everything from "Everyone Elijah had met so far" on. Mine: the routine paragraph (each piece is on the page:
+     the broom, the Saturday work days of Ch 18, the Sunday calls, the Friday tables) and the four people.
+     INVENTED, flagged to CT: Priya's master's degree in soil science (the page calls her a scientist and has her run
+     on soil testing; no degree is on the page or in her notes). The other three are from the page: Denny's forty
+     trucks and Marta's Luddites at the first dinner, Curtis's twenty-one years of quotes in the truck.
+     Left out on purpose, because later chapters reveal them: Lou's pears and his wife's pension (Ch 20), Marta's
+     plant (Ch 18, Gary) and her shoulder, Reuben and Wren (not yet introduced).
+     CHANGED from his words, flagged: "Rosa cooked" is "Grace cooked". Rosa is the woman on the route with her wrist
+     in a brace who asked for food she could heat; Grace runs the kitchen. Also "he's ever met" to "he'd ever met",
+     "stil" to "still", and the bracketed note dropped. He has been there seven weeks and two days when Companion 2.0
+     ships (4 March to 24 April 2025), so "almost two full months" holds; "many dinners" is not said, since it has
+     been four Fridays. The scene sheet's opening words and count for scene 48 are updated.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

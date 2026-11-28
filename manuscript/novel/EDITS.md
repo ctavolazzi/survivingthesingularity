@@ -5593,7 +5593,7 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      thought of just about everything." and before "They danced on a hillside every few nights ...", five short
      paragraphs: the sound of an electric guitar comes down from the shouse; Grace stops with a crate on her hip; "It
      was the Telecaster, plugged in at last."; "God damn," Grace said. "He's still really good."; Marta set her crate
-     down. "You like him, don't you?"; Grace doesn't answer and listens until the song is over. His: both spoken
+     down. "You like him, don't you?"; the crate stays on her hip until the song is over. His: both spoken
      lines (he restated Grace's; the last version is the line). Mine: the rest. No song is named. It is inside the
      existing scene (sheet row 87), which already leaves Elijah's shoulder for Grace ("she was enjoying taking the
      scenic route"), so no scene was added. Pondwater's "the first music out of that amp in three years. It wasn't

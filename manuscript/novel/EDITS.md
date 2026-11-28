@@ -5183,6 +5183,13 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      is not named (Wren is not introduced until Chapter 20, and Grace, Marta and Priya are each busy on this page),
      the plate, the chair, and the cornbread (on the table since "They got to him before the cornbread did").
 
+408. **Chapter 17: how he goes to bed after the first dinner.** CT, 28 Nov, reading V9: "Went to bed feeling full, with
+     the light of this new community pushing away at the darkness that had invaded his heart." "A chuckle came over
+     him and he went to bed that night feeling a little bit lighter." (his line of edit 104) is now "A chuckle came
+     over him and he went to bed that night feeling full, with the light of this new community pushing away at the
+     darkness that had invaded his heart." His words; the last version is the line. "A little bit lighter" is out so
+     "lighter" and "light" don't sit in one sentence (flagged to CT).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

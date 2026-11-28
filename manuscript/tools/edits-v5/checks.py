@@ -114,7 +114,8 @@ C=[
 (101,"Ch 15",["Can't be much worse, he thought."],["Can't be worse, he thought."]),
 (102,"Ch 17",["Denny picked up his water glass","\"So the robots have taken over,\" he said."],[]),
 (103,"Ch 17",["Priya was looking straight at Denny","But Denny kept going anyway, oblivious to the mood of the people around him, as he usually was."],[]),
-(104,"Ch 17",["He looked at the page a long time, while listening to the frogs at the pond nearby.","You know, he thought, this is a pretty good bleed-out spot.","A chuckle came over him and he went to bed that night feeling a little bit lighter."],[]),
+# edit 408 (CT) restated the end of this line; the row now stops at "feeling"
+(104,"Ch 17",["He looked at the page a long time, while listening to the frogs at the pond nearby.","You know, he thought, this is a pretty good bleed-out spot.","A chuckle came over him and he went to bed that night feeling"],[]),
 (105,"Ch 17",["[break] That Sunday Grace helped him clean out the truck."],[]),
 (106,"Ch 17",["\"Can I?\"","She asked me first, Elijah thought.","his nervous system was beginning to let down its guard.","She had the amp out on the tailgate, turning it to the light"],["She had the amp out on the tailgate before he could say anything"]),
 (107,"Ch 14",["shaking it with the whole force of his body. Somehow it stayed attached.","\"I lost everything!\" He shook it again. \"Everything!!\""],[]),
@@ -445,4 +446,5 @@ C=[
 # edit 407 put the seconds between Lou's chuckle and the dog; this row now ends at the chuckle
 (406, 'Ch 17', ['"Denny, you live on a farm. You\'re not going to go hungry." Lou chuckled, trying to get others to laugh along with him, but only a few did.'], ['Somebody laughed, once, the kind that lets everyone breathe.']),
 (407, 'Ch 17', ['but only a few did.\nA woman near the middle of the table stood up with her plate. "Does anybody want seconds?"\n"Yes, I\'ll come with you," somebody said, and a chair scraped back. Around the two of them people started talking again, about the cornbread, about anything.\nThe dog moved under the table.\nUnder the plywood'], []),
+(408, 'Ch 17', ['A chuckle came over him and he went to bed that night feeling full, with the light of this new community pushing away at the darkness that had invaded his heart.'], ['feeling a little bit lighter']),
 ]

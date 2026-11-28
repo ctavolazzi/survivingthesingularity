@@ -163,13 +163,14 @@ WHEN = """
 124|2027-11-09|The same Tuesday|stated
 125|2027-11-09|The same Tuesday|stated
 126|2027-11-09|Two days south; the rose garden; Manny's|stated
-127|2027-11-25|Thursday 25 November 2027|stated
-128|2027-11-23|Tuesday 23 to Thursday 25 November 2027|stated
-129|2027-11-25|Thanksgiving night, the Bear Flag|stated
-130|2027-11-25|The same night|stated
-131|2027-12|December 2027 to April 2028|stated
+127|2027-11-15|Mid November 2027: Bidwell hears he left (edit 442)|worked
+128|2027-11-25|Thursday 25 November 2027|stated
+129|2027-11-23|Tuesday 23 to Thursday 25 November 2027|stated
+130|2027-11-25|Thanksgiving night, the Bear Flag|stated
+131|2027-11-25|The same night|stated
+132|2027-12|December 2027 to April 2028|stated
 """
-BACK_ON_PURPOSE = {36, 48, 52, 55, 64, 65, 80, 127}  # renumbered after edit 267 merged thirteen scenes  # scenes the book tells out of order
+BACK_ON_PURPOSE = {36, 48, 52, 55, 64, 65, 80, 128}  # renumbered after edit 267 merged thirteen scenes  # scenes the book tells out of order
 
 
 def D(y, m, d):
@@ -868,6 +869,7 @@ def objects(book, outdir, date):
 # fine to be left unanswered ... Not essential to the story as far as I'm concerned." The line cited is where each is left).
 # A question in the scene sheet that is missing here stops the run.
 PLANTS = {
+    "How does Bidwell know the name Mr. Spreadsheet?": ("left open (CT, 27 Nov)", "I have a feeling this isn't the end for Mr. Spreadsheet."),
     "When will he play it?": ("paid", "He played the opening of \"The Weight,\" and missed the change into the chorus"),
     "What will the realtors do with his offer?": ("paid", "Then Donna spent a weekend with it."),
     "Who is Aaron?": ("paid", "Aaron Bidwell did not read. He had a person for that."),

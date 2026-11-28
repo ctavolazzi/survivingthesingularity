@@ -5678,6 +5678,29 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Check row 439 narrowed. Edit 437 (the Telecaster plugged in, "one evening in those weeks") now comes after this
      fire, as planned.
 
+442. **Lou and Bidwell are no longer related; a new Meanwhile after Chapter 37.** CT, 28 Nov. (a) "Okay, we don't want
+     anything about Lou and Bidwell." In the Meanwhile after Chapter 23, the six lines from '"Hm," Bidwell said. "And
+     the farmer?"' through '"No," Bidwell said, which was true.' (Lou Parker, Hutchinson, the half-sister, "Parker")
+     are now '"Hm," Bidwell said.' and the scene goes on at "He went back to the wall". In the Appendix, Bidwell's
+     entry loses "His mother's younger half-sister was Lou Parker's mother, which makes them cousins. He has never
+     said so to anyone." 111 words out of the scene. The knowledge sheet's fact G4 is retired.
+     (b) "We need one more meanwhile scene near the end after Elijah leaves the farm and goes back home ... the reader
+     tells Bidwell that Elijah left, and Bidwell's like, he left the farm, huh? Yeah. And Bidwell will go, he left
+     that all behind. The reader's like, indeed, sir. And Bidwell's like, thinking about it, furrowed brow ... his
+     eyebrows clenched together, pursed lips ... why would he do that? ... lovers quarrel, sir. ... ah. Gets the best
+     of us all at some point, doesn't it? ... again, but in a different tone, indeed, sir. ... right, well, keep an
+     eye on him. Let me know if he does anything interesting. ... very well, sir ... Would you like someone new to
+     stay close to him? ... No, just make sure to check in on him every once in a while ... I have a feeling this
+     isn't the end for Mr. Spreadsheet. Ooh, yeah. Because then we're like, oh, is it Marta? Or how does he know about
+     the Mr. Spreadsheet line?" A new section headed Meanwhile, after Chapter 37's last line ("... and set it in
+     Manny's rack.") and before Chapter 38; 147 words; a Meanwhile line added to the contents. Scene sheet row 133;
+     the calendar puts it in mid November 2027. His: every spoken line, the brow and the pursed lips, "in a
+     different tone". Mine: "The reader had one page that morning, and it was short."; "The farm boy left" (the
+     reader's name for him in the earlier Meanwhile); "Yes, sir." for his "Yeah"; the wall map with the hole still
+     in it, and the finger on the map (Bidwell's gesture in both earlier scenes). The book still never says who the
+     watcher is, and now it does not say how the name reached him either: the question is on the plants sheet as
+     left open on his word.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

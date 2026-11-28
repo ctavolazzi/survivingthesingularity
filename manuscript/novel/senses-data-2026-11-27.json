@@ -2637,6 +2637,20 @@
   ]
  },
  {
+  "scene": 133,
+  "sound": [],
+  "touch": [
+   "Bidwell put one finger on the map, lightly."
+  ],
+  "smell": [],
+  "taste": [],
+  "sight": [
+   "Bidwell's eyebrows clenched together. He pursed his lips."
+  ],
+  "physics": [],
+  "food_or_drink_not_tasted": []
+ },
+ {
   "scene": 125,
   "sound": [
    "It was one sound, forty phones on plywood, like a truck going over a cattle guard",

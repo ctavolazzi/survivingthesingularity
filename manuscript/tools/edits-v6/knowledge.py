@@ -224,9 +224,7 @@ FACTS = [
         E("Reuben", "S", "a registered agent can represent a hundred unrelated clients", note="knows the pattern, never the man"),
         E("Table", "S", "He presented it at Friday dinner with a laser pointer.", note="knows the pattern, never the man"),
     ]),
-    ("G4", "Bidwell", "Lou's mother was the half-sister of Bidwell's mother", [
-        E("Bidwell", "K", '"Parker," he said.', note="the page never shows Lou knowing"),
-    ]),
+    # G4 (Lou's mother was the half-sister of Bidwell's mother) taken out of the book by edit 442 (CT: "we don't want anything about Lou and Bidwell")
     ("G5", "Bidwell", "Bidwell's people hold a copy of the co-op's journal from the night it was left open", [
         E("Elijah", "S", "Three crawlers had been through.", note="knows it was copied, not by whom"),
         E("Table", "S", "and read them the timestamps.", note="know it was copied, not by whom"),

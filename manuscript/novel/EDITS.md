@@ -5246,6 +5246,19 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      skips off (Ch 26); he renames ruby to "Don't" (Ch 37) and chooses not to call it (Ch 39). So the payoff CT
      asks about is already there, and this line plants it on the farm.
 
+415. **Chapter 17: Curtis's thing about capitalism, set up at the first dinner.** CT, 28 Nov: "Where do we establish
+     that Elijah knows Curtis hates capitalism? Can we establish it earlier or can we add a third person to the truck
+     without wrecking our story continuity?" Told the dinner was the place (four lines on the page say two people are
+     in the truck): "Yes, put it at the dinner". Two changes at the first Friday dinner.
+     (a) Curtis's "Judgment Day" line now ends "... so nobody could say they weren't warned. That's capitalism for
+     ya." and Grace's "Face down, Curtis," Grace said. is now "Oh come on, Curtis, not now," Grace said. "Face down."
+     ("Oh come on Curtis, not now" is CT's line from edit 413, now said by the person it was written for.)
+     (b) Grace's aside to Elijah (edit 405) now opens: "He's got a thing about capitalism," she said, low. Then his
+     lines as they were: "He really means well, he does, but he's just…".
+     Mine: "That's capitalism for ya." at the table (his truck line, cut down), and the wording of Grace's sentence.
+     The truck (edits 413, 414) is unchanged; Curtis's "This is where Grace says, 'Oh come on, Curtis, not now.'" now
+     quotes something Elijah heard her say, and his "you hate capitalism" has four days behind it.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

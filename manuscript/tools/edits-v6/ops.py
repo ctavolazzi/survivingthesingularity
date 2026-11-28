@@ -1992,6 +1992,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (412, "a question he hadn't had a minute ago. Agreed on what?", "a question he hadn't had a minute ago. Agreed on what? Was there another shoe at play?"),
 (413, '"That\'s food." Curtis downshifted for the grade. "Costs money to grow. Costs money to haul. Costs money to cook. Always has."\n"I just mean the whole system\'s…"', '"That\'s food under capitalism for ya," Curtis said. He downshifted for the grade. "Costs money to grow. Costs money to haul. Costs money to cook. Always has." He laughed. "This is where Grace says, \'Oh come on, Curtis, not now.\' They\'ll all tell you I\'ve got a thing about capitalism."\n"I mean, who doesn\'t?" Elijah said, the trauma of recent events coursing through him. "The whole system\'s…"'),
 (414, 'You don\'t knock out a wall till you know what it\'s holding up." Curtis adjusted himself in the seat.', 'You don\'t knock out a wall till you know what it\'s holding up."\n"Curtis, you hate capitalism. Why are you defending it?"\n"Common misconception! I don\'t hate the theory of capital, I hate billionaires."\nElijah\'s mind snapped to the two billionaires still saved in his phone, and he kept his mouth shut.\nCurtis adjusted himself in the seat.'),
+(415, 'so nobody could say they weren\'t warned."\n"Face down, Curtis," Grace said.', 'so nobody could say they weren\'t warned. That\'s capitalism for ya."\n"Oh come on, Curtis, not now," Grace said. "Face down."'),
+(415, '"He really means well, he does, but he\'s just…" She watched', '"He\'s got a thing about capitalism," she said, low. "He really means well, he does, but he\'s just…" She watched'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

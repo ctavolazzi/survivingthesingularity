@@ -4870,7 +4870,7 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      CT's words; "Elijah said" and the tense of his note are the only things added. It is the first "fate" in the
      chapter, ahead of the old man's line about signs (shown to CT, not logged yet). 47 words in. Logged only.
 
-382. **Chapter 15: one email from Grace, read on Tuesday and answered on Friday; fate.** CT, 28 Nov, reading V9, in five
+382. **Chapter 15: one email from Grace, read on Tuesday and answered on Saturday; fate.** CT, 28 Nov, reading V9, in five
      messages: "This needs to change because the reply to the email is what changes his fate"; "It needs to be more
      clear that this is fate. I want Elijah to hesitate on replying to the email until after the conversation with the
      old man, and have him start drafting a response, but think himself out of it. \"They don't want someone like me,\"
@@ -4880,7 +4880,7 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      the plan, "I agree with your choices and I want you to name the coop I don't care what it's called. Something cutesy
      like \"Blue Lemon\" coop or something like that".
      The book had two messages from Grace in this chapter: a message on his page (read on the Tuesday, not answered) and
-     an older April email (found on the Friday, answered). Now there is one email.
+     an older April email (found on the Saturday, after the food bank, and answered). Now there is one email.
      (a) **Tuesday.** After the lien notice he logs back in; "His email had eleven hundred unread, give or take, and most
      of them were people who wanted something. One was from a name he didn't know. / Grace Lane. / He didn't know why he
      stopped on it. Most people never do, at moments like that. But something told him to open it, so he did." Then the
@@ -4895,7 +4895,7 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      the crackers." becomes CT's "By the end of the week it would be four dollars and a sleeve of crackers."
      (b) **The old man**, as he gets up: "The Universe gives you signs every day. It's up to you whether or not you want
      to listen." (CT's line) before "If you spend all your time focused on what you can't do ...".
-     (c) **Friday, after the food bank.** "*Focus on the people that say yes*, an old man had told him. It's up to you
+     (c) **Saturday, after the food bank** (the old man comes on Friday afternoon; the food bank is the next day). "*Focus on the people that say yes*, an old man had told him. It's up to you
      whether or not you want to listen. / The phone was face down on the dash, where it had been since Tuesday. Her
      email was still open." (Claude's joins), "Elijah took a breath and read the email again, waiting to feel different."
      (the book's), then CT's dictated passage, word for word: "He didn't know why exactly, but something about this one

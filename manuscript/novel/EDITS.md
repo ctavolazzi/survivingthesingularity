@@ -5106,6 +5106,24 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      those Sundays a man he didn't know came up the gravel ...", which ties it to the calls just described and drops the
      count. Claude's wording of his ask; told to him. The scene sheet's date note for scene 43 updated. Logged only.
 
+401. **Chapter 17: Lou tells Marta to wait.** CT, 28 Nov, reading V9 (page 300): "Can we add a conversation where Lou
+     tells Marta and others to wait, let him bloom in his own time? \"You can't force a flower to bloom,\" Lou said,
+     \"and the ones most worth waiting for sometimes take the longest.\"" Placed in his first three days, among the
+     voices he hears through the wall of the kitchen trailer, after "Do you actually believe he's just some guy who made
+     a video or two?" and before "He had a cot in the room over the pump house.":
+
+     > "He swept my floor till dark and never once asked what came next." That was Marta. "What's he waiting for?"
+     >
+     > "You can't force a flower to bloom," Lou said, "and the ones most worth waiting for sometimes take the longest."
+     >
+     > "We'll see," Marta said.
+
+     Lou's line is CT's, word for word. Marta's two lines are Claude's: the first from the page (Ch 16: "He swept until
+     the sun was low"; "He didn't want to be the one to ask what happened after."), the second her "We'll see" (Grace,
+     Ch 16: "That's her yes."). It stays on Elijah's side of the wall, so no new scene away from him. Told to him: later
+     in the same chapter Lou says to Grace, "He will play when he's ready. We cannot force the music out of him." (his,
+     edit 108), the same thought about the amp. 44 words in. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

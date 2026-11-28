@@ -1976,6 +1976,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (399, 'He told the radio about his week. The co-op let him be.', 'He told his ma about his week and got back nothing but the sound of the radio and a half-sleepy "Barry?" With a now-familiar heaviness in his heart, he told her he loved her and got off the phone. The co-op let him be.'),
 # 400, Ch 17: "One of those Sundays" for "The second Sunday" (CT, 28 Nov, reading V9)
 (400, "The second Sunday a man he didn't know came up the gravel", "One of those Sundays a man he didn't know came up the gravel"),
+# 401, Ch 17: Lou tells Marta to wait: "You can't force a flower to bloom" (CT's line and beat, 28 Nov, reading V9; Marta's two lines are Claude's)
+(401, '"Do you actually believe he\'s just some guy who made a video or two?"\nHe had a cot in the room over the pump house.', '"Do you actually believe he\'s just some guy who made a video or two?"\n"He swept my floor till dark and never once asked what came next." That was Marta. "What\'s he waiting for?"\n"You can\'t force a flower to bloom," Lou said, "and the ones most worth waiting for sometimes take the longest."\n"We\'ll see," Marta said.\nHe had a cot in the room over the pump house.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

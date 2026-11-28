@@ -4831,6 +4831,16 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      CT's words, word for word; the only marks changed are the ellipsis character and a capital on "If". "Wingnut" is
      now in the book four times (Ch 15, 17, 21, 27); told to him. 72 words in. Logged only.
 
+377. **Chapter 15: the insurance policy comes back.** CT, 28 Nov, reading V9 (page 237), after asking "When and where do
+     we show Elijah getting the arms and then storing them?": "We need a callback to that moment here". Where he turns
+     down the scrap yard, after "he'd seen what two of those could do.": "Back at the cannery he had called them his
+     insurance policy, something to stand on if the floor went out. Well, the floor was out." Claude's two sentences,
+     shown first; the first repeats Chapter 11's phrase ("The two spares would be his insurance policy, something to
+     stand on if the floor went out."). CT: "log the callback". 25 words in. Logged only.
+378. **Chapter 15: "He never told anybody that part." out.** CT, 28 Nov, reading V9 (page 239): "Remove 'he never told
+     anybody that part'". "He still made videos, too. He never told anybody that part. The app paid him ..." becomes "He
+     still made videos, too. The app paid him ...". 6 words out. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

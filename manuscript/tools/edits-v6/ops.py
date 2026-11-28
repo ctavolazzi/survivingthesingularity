@@ -1924,6 +1924,10 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (375, "He did something then that he had never done in his life. He blocked her.", "Then he did something he never imagined he'd ever have done in his life.\nHe blocked her."),
 # 376, Ch 15: the street is peaceful; critters and contrast; the raccoons (CT's words, 28 Nov, reading V9)
 (376, 'Nobody was there because they loved small spaces.\nAt night, in the cab, he applied', "Nobody was there because they loved small spaces.\nIt really wasn't that scary out there on the street. Folks had always warned him, but honestly, it was kind of… peaceful.\nBesides the occasional whacked-out wingnut, most of what Elijah saw out there were critters and contrast.\nIf you've never seen it, there is a certain kind of poetic juxtaposition between the nicely trimmed hedges along private property lines and the utterly ungovernable raccoons that live in the sewers beneath them.\nAt night, in the cab, he applied"),
+# 377, Ch 15: the insurance policy comes back when he turns down the scrap yard (CT's ask, 28 Nov, reading V9; Claude's two sentences, shown first)
+(377, "It wasn't enough money, and he'd seen what two of those could do. Somewhere there was a place", "It wasn't enough money, and he'd seen what two of those could do. Back at the cannery he had called them his insurance policy, something to stand on if the floor went out. Well, the floor was out. Somewhere there was a place"),
+# 378, Ch 15: "He never told anybody that part." out (CT, 28 Nov, reading V9)
+(378, "He still made videos, too. He never told anybody that part. The app paid him", "He still made videos, too. The app paid him"),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

@@ -4854,6 +4854,22 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      didn't look at." becomes "Two hundred followers had turned into a number he didn't really want to acknowledge. It
      just felt too surreal." CT's words. Logged only.
 
+381. **Chapter 15: "fate really is cruel to everyone".** CT, 28 Nov, reading V9 (page 252): "Right here we have an
+     opportunity to write \"God, fate really is cruel to everyone isn't it?\" / \"Sure,\" the old man said, \"if you want
+     to look at it that way.\" / Elijah can be a bit confused and irritated. He didn't even ask for this conversation,
+     why was the old man arguing with him?" Placed where his screenshot shows, after the old man buttons his wife's
+     picture back into his pocket and before "So how come you haven't eaten today?":
+
+     > "God, fate really is cruel to everyone, isn't it?" Elijah said.
+     >
+     > "Sure," the old man said, "if you want to look at it that way."
+     >
+     > Elijah was a bit confused, and irritated. He hadn't even asked for this conversation. Why was the old man arguing
+     > with him?
+
+     CT's words; "Elijah said" and the tense of his note are the only things added. It is the first "fate" in the
+     chapter, ahead of the old man's line about signs (shown to CT, not logged yet). 47 words in. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

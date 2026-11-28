@@ -1932,6 +1932,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (379, "A supplement company wrote to him, and a crypto thing, and a man", "A supplement company wrote to him, and a gambling thing, and a man"),
 # 380, Ch 15: the number he didn't want to acknowledge (CT's words, 28 Nov, reading V9)
 (380, "Two hundred followers had turned into a number he didn't look at.", "Two hundred followers had turned into a number he didn't really want to acknowledge. It just felt too surreal."),
+# 381, Ch 15: "fate really is cruel to everyone" (CT's lines, 28 Nov, reading V9)
+(381, 'He took the picture back and buttoned it into the pocket.\n"So how come you haven\'t eaten today?"', 'He took the picture back and buttoned it into the pocket.\n"God, fate really is cruel to everyone, isn\'t it?" Elijah said.\n"Sure," the old man said, "if you want to look at it that way."\nElijah was a bit confused, and irritated. He hadn\'t even asked for this conversation. Why was the old man arguing with him?\n"So how come you haven\'t eaten today?"'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

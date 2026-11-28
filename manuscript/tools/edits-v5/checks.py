@@ -410,4 +410,5 @@ C=[
 (378, 'Ch 15', ["He still made videos, too. The app paid him less than a dollar"], ["He never told anybody that part."]),
 (379, 'Ch 15', ["A supplement company wrote to him, and a gambling thing, and a man who sold buckets of freeze-dried food."], ["a crypto thing"]),
 (380, 'Ch 15', ["Two hundred followers had turned into a number he didn't really want to acknowledge. It just felt too surreal."], ["a number he didn't look at."]),
+(381, 'Ch 15', ['"God, fate really is cruel to everyone, isn\'t it?" Elijah said.\n"Sure," the old man said, "if you want to look at it that way."', "Elijah was a bit confused, and irritated. He hadn't even asked for this conversation. Why was the old man arguing with him?"], []),
 ]

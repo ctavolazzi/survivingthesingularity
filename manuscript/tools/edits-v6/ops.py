@@ -1963,6 +1963,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (393, '"What? You want something?"', '"What, you want something to be wrong?"'),
 # 394, Ch 17: why he lies about the arms (CT's words, 28 Nov, reading V9)
 (394, 'and he had known these people four days.', "and he had known these people for all of four days. He wasn't about to trust anybody with a secret that big, at least, not right away.\nNot after everything he'd already been through."),
+# 395, Ch 17: "She dropped the subject. But she didn't keep her mouth shut about it." (CT's words, 28 Nov, reading V9)
+(395, 'Grace said she was sorry. She never asked about them again.', "Grace said she was sorry. She dropped the subject. But she didn't keep her mouth shut about it."),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

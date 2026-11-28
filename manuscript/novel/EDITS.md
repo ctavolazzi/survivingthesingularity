@@ -5003,6 +5003,14 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      away." and, as a paragraph of its own, "Not after everything he'd already been through." CT's words; "4" in words
      and "he's" to "he'd" for the tense are the only changes. 26 words in. Logged only.
 
+395. **Chapter 17: "She dropped the subject."** CT, 28 Nov, reading V9 (page 288): "\"She never asked about them again\"
+     change to \"she dropped the subject.\" / But she didn't keep her mouth shut about it." "Grace said she was sorry.
+     She never asked about them again." (Claude's, edit 234) becomes "Grace said she was sorry. She dropped the subject.
+     But she didn't keep her mouth shut about it." CT's words. It leads straight into "Lou found him on the pump house
+     steps that evening. / \"Grace says your arms went at a lien sale,\" Lou said." Grace still believes the arms are
+     gone until Chapter 34 (edit 234); nothing on the page has her ask about them after this. Check row 234 narrowed.
+     Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

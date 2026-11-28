@@ -5174,6 +5174,15 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      laughed, once, the kind that lets everyone breathe." (my call; flagged to CT). The senses data's sound for the
      scene moves to Lou's chuckle.
 
+407. **Chapter 17: seconds, and the table starts talking again.** CT, 28 Nov, after edit 406: "They relax a little and
+     latch on to the opportunity to chill. \"Does anybody want seconds?\" Someone female should ask as they get up, and
+     then crosstalk begins because someone else says yes, I'll come with you and a new conversation pod breaks out".
+     After Lou's chuckle and before the dog: A woman near the middle of the table stood up with her plate. "Does
+     anybody want seconds?" / "Yes, I'll come with you," somebody said, and a chair scraped back. Around the two of them
+     people started talking again, about the cornbread, about anything. The two spoken lines are his. Mine: the woman
+     is not named (Wren is not introduced until Chapter 20, and Grace, Marta and Priya are each busy on this page),
+     the plate, the chair, and the cornbread (on the table since "They got to him before the cornbread did").
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

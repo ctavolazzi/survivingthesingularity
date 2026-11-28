@@ -476,4 +476,5 @@ C=[
 # edit 429 added a sentence to the thought; this row now ends at "helper's heart."
 (428, 'Ch 19', ["and it was work he was actually trained to do.\nLou was right, he found himself thinking, shaking his head. God damn it, I do have a helper's heart."], []),
 (429, 'Ch 19', ["God damn it, I do have a helper's heart. I wonder what else I haven't clocked about myself.\nHe designed a beautiful thing."], []),
+(430, 'Ch 36', ["That was what choosing for people looked like. He'd been paid for it.\nAnd he had done it here. The Iowa board, Frank's chart, the arms in Praether's barn. Each time he had kept something to himself, he had chosen what the table got to know.\nThey looked at each other."], []),
 ]

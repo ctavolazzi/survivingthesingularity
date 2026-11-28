@@ -5430,6 +5430,15 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      machine lay out and tells no one about (this chapter; confessed in Ch 22), and the look he had "never caught" in
      two years at the table (Ch 31).
 
+430. **Chapter 36: his hiding is the same mistake.** CT, 28 Nov, after stating the book's spine (the checkpoint has it):
+     told that the bonfire fight ties "choosing for people" to his mother's house and Wes's flyers but never to his
+     hiding, and that one sentence would join the two, he said: "yeah, add that sentence to the fight." After "That
+     was what choosing for people looked like. He'd been paid for it." and before "They looked at each other.", a new
+     paragraph: And he had done it here. The Iowa board, Frank's chart, the arms in Praether's barn. Each time he had
+     kept something to himself, he had chosen what the table got to know. Words mine, to his go. All three are on the
+     page: the board he let a machine lay out (Ch 19, confessed Ch 22), the eight months he sat on Frank's decline
+     (Ch 25), the two arms (Ch 17, revealed Ch 34). 31 words in. Chapter 36 is before the lightest-touch line (37 on).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

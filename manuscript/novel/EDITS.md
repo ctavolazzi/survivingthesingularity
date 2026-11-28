@@ -4930,6 +4930,27 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      no stars is not something the build has (an empty paragraph prints as the scene-break stars); told to him. No
      other narration paragraph in the book is fully italic. Logged only.
 
+384. **Chapter 14: the thirty years, with the body in it.** CT, 28 Nov, reading V9 (page 228): "A little bit too much
+     pronoun repetition on this page and not enough physical / emotional imagery". Shown first; logged on his "Please
+     log all the edits in the appropriate places" at the close. In the paragraph "The phone was quiet, and the quiet let
+     everything else in ...": "over a piece of cake" gains ", with the frosting still on his thumb"; "just to watch him
+     try" gains ", and the heat coming up in his face while he tried"; "He had heard every one of them from people ..."
+     becomes "Every one of them had come from people ..."; "He gave away the bigger piece. He picked up the tab. He
+     played every wedding and said sure to every request, and he learned to read a room ..." becomes "The bigger piece
+     went to somebody else after that, every time. The tab was his before anyone could reach for it. Every wedding got
+     played and every request got a sure, and along the way he learned to read a room ..."; and the next paragraph opens
+     "His face was hot now, the same as on the bus." before "And here he was, in a truck under a tree ...". Five "He"
+     openers out. Claude's wording; the frosting, the heat in his face and "after that, every time" are invented. Kept
+     exactly: "Everything he had ever done to be liked, he had done to be anything but that." 41 words in. Logged only.
+385. **Chapter 15: the Chipotle notification.** CT, 28 Nov, reading V9 (page 261), on the old "he hadn't checked his email
+     in a while. Months, maybe." (already out since edit 382): "This feels like a continuity error and contradiction ...
+     He should maybe feel pulled toward checking it for some reason like he gets a notification about Chipotle rewards?"
+     On the Saturday, after the old man's words come back to him, "The phone was face down on the dash, where it had
+     been since Tuesday. Her email was still open." (Claude's, edit 382) becomes "The phone buzzed on the dash. He turned
+     it over. Chipotle wanted him to know he had enough points for free guac. / Behind the notification, her email was
+     still open." CT's idea, Claude's wording, shown first; logged at the close on his word. It is the "sign" the old
+     man has just told him about, and it brings back the free guac of the paragraph edit 382 took out. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

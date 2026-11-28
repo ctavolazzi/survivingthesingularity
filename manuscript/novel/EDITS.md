@@ -5566,6 +5566,24 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      and the first time he plays it is the morning he leaves. NOT PLANTED: "You said you like flat wound strings"
      points at a talk that is not on the page. Check row 172 narrowed (the "Afterward he leaned" line).
 
+436. **Chapter 36: the campfire guitar is Curtis's uncle's, and Elijah plays it.** CT, 28 Nov, on edit 435(b): "The guitar
+     at the campfire is somebody's uncle's, and they need to say so. Just a throwaway line. That was my uncle's. Been
+     in the family nearly 40 years. And it looked like it. It looked like it had been through quite a few bonfires,
+     all beaten up, like it had been dropped a few times. There was a chunk missing from the top part of the neck.
+     The fretboard was new, so they did get it worked on sometimes, but the body looked like it had been dragged
+     through hell and back. It's perfect, Elijah said. Exactly the way he liked it. Right before he says it's
+     perfect, he says exactly the way he liked his instruments ... And then he plays a song at the bonfire. Maybe
+     it's the first song that he's played around a group in a long time." "There was the campfire guitar, a classical
+     with nylon strings." is now: There was a guitar going around too, a classical with nylon strings. / "That was my
+     uncle's," Curtis said, when it came to Elijah. "Been in the family nearly forty years." / It looked like it. [his
+     description, word for word] ... dragged through hell and back. Exactly the way he liked his instruments. / "It's
+     perfect," Elijah said. / He played the Gillian Welch song, the one Grace had made him play twice at the pond. It
+     was the first song he had played in front of a group in a long time. His fingers were slow on the changes, and
+     nobody minded. His: the uncle's line, the whole description, "Exactly the way he liked his instruments", "It's
+     perfect". Mine, flagged: Curtis as the nephew; "going around too"; the song (Pondwater has him play her Gillian
+     Welch off her phone, "and then asked him to play it again"; no title is on the page); "His fingers were slow on
+     the changes, and nobody minded." Check row 435 narrowed.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -4996,6 +4996,13 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      to be wrong?" Grace's answer to "Is this too good to be true?", "\"What? You want something?\"" (his, edit 231),
      becomes "\"What, you want something to be wrong?\"" CT's words. Logged only.
 
+394. **Chapter 17: why he lies about the arms.** CT, 28 Nov, reading V9 (page 288), typed: "And he had known these people
+     for all of 4 days. He wasn't about to trust anybody with a secret that big, at least, not right away. / Not after
+     everything he's already been through." "... and he had known these people four days." becomes "... and he had known
+     these people for all of four days. He wasn't about to trust anybody with a secret that big, at least, not right
+     away." and, as a paragraph of its own, "Not after everything he'd already been through." CT's words; "4" in words
+     and "he's" to "he'd" for the tense are the only changes. 26 words in. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

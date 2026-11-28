@@ -1961,6 +1961,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (392, 'He had told her in six lines, and she let the six lines be all of it.', 'He had told her the situation in about six lines, and she let the six lines be all of it.'),
 # 393, Ch 17: "What, you want something to be wrong?" (CT's words, 28 Nov, reading V9)
 (393, '"What? You want something?"', '"What, you want something to be wrong?"'),
+# 394, Ch 17: why he lies about the arms (CT's words, 28 Nov, reading V9)
+(394, 'and he had known these people four days.', "and he had known these people for all of four days. He wasn't about to trust anybody with a secret that big, at least, not right away.\nNot after everything he'd already been through."),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

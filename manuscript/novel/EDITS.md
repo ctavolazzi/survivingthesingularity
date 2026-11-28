@@ -4992,6 +4992,10 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      six lines, and she let the six lines be all of it." becomes "He had told her the situation in about six lines, and
      she let the six lines be all of it." CT's words. Logged only.
 
+393. **Chapter 17: "What, you want something to be wrong?"** CT, 28 Nov, reading V9 (page 286): "What, you want something
+     to be wrong?" Grace's answer to "Is this too good to be true?", "\"What? You want something?\"" (his, edit 231),
+     becomes "\"What, you want something to be wrong?\"" CT's words. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

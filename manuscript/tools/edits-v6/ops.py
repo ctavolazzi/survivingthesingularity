@@ -1959,6 +1959,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (391, '"Oh," she said. "Oh, shit. You came."', '"Oh," she said. "Oh, shit. You actually came through."'),
 # 392, Ch 17: "the situation in about six lines" (CT's words, 28 Nov, reading V9)
 (392, 'He had told her in six lines, and she let the six lines be all of it.', 'He had told her the situation in about six lines, and she let the six lines be all of it.'),
+# 393, Ch 17: "What, you want something to be wrong?" (CT's words, 28 Nov, reading V9)
+(393, '"What? You want something?"', '"What, you want something to be wrong?"'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

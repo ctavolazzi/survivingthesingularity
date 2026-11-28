@@ -426,4 +426,5 @@ C=[
 (390, 'Ch 16', ["She was a woman in her thirties with dark olive skin, the way coffee looks when you add too much cream. She had on rubber boots"], ["dark-skinned woman"]),
 (391, 'Ch 16', ['"Oh," she said. "Oh, shit. You actually came through."'], ['Oh, shit. You came.']),
 (392, 'Ch 17', ["He had told her the situation in about six lines, and she let the six lines be all of it."], ["He had told her in six lines"]),
+(393, 'Ch 17', ['"Is this too good to be true?"\n"What, you want something to be wrong?"'], ['What? You want something?']),
 ]

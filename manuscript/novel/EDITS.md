@@ -5384,6 +5384,14 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      ("mother", as she says it three lines up). With edit 420 she now names the call twice, coming in ("You've got a
      call in half an hour") and going out; left, flagged to CT.
 
+424. **Chapter 18: Grace fills a jar again.** CT, 28 Nov, reading V9 (page 337): "This is an opportunity to show Grace's
+     emotions. Remember, show, don't tell. So this is an opportunity to show Grace's emotions and indicate that she
+     likes him. How do we do that?" Offered three ways and one version; CT: "Yes put that in". After Elijah's "I think
+     the way you're doing it is just right," and before the birds: She looked up from the jars for the first time.
+     Then she turned to the pot on the stove, filled one of them again, and held it out to him with both hands. / "Bring it back
+     when it's empty," she said. Words mine, to his direction. She has looked only at the jars since he came in, so
+     the look is the first; the refilled jar gives him a reason to come back. No feeling is named.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

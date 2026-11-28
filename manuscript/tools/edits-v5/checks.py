@@ -181,7 +181,8 @@ C=[
 (163,"Ch 17",["\"I don't know, I'm kind of turned off on telling it.\""],["\"I don't know. I'm kind of off telling it.\""]),
 (164,"Ch 17",["Without being conscious of it, his shoulders relaxed a few inches."],["He noticed his shoulders relax a bit."]),
 (165,"Ch 17",["said one word, \"Musicians,\" the same way you might say termites,"],["said one word, \"Musician,\" the way you'd say termites."]),
-(166,"Ch 18",["\"I think the way you're doing it is just right,\" Elijah said.\nOut by the pond, the birds were chirping magnificently.\nChapter 19"],["\"I think what you're doing is just right,\" he said."]),
+# edit 424 (CT) put Grace's jar between Elijah's line and the birds; this row now starts at the birds
+(166,"Ch 18",["Out by the pond, the birds were chirping magnificently.\nChapter 19"],["\"I think what you're doing is just right,\" he said."]),
 (167,"Ch 19",["Chapter 19: Eleven, One, Zero\nEarlier that April the order had come"],["The co-op's first real manufacturing run was forty greenhouse controllers."]),
 (168,"Ch 19",["I just want you to spend a little more time making this feel like it was made by us and not Claypot.\""],["more like us than like Claypot."]),
 (169,"Ch 19",["and the fledgling production team fixed what they found before the rest went out."],["and Elijah fixed what they found"]),
@@ -465,4 +466,5 @@ C=[
 (421, 'Ch 18', ["He stood in the doorway after she left, in the cold, and for a while he didn't move.\nRuby had offered him a million dollars at an elevator. Gus had written a phone number on the back of a gas receipt. Nina had walked him around a parking structure so the news wouldn't blindside him. In Stockton it had cost seventeen dollars to stand under hot water and take stock, alone.\nMarta had come up the steps on a Sunday, poured herself coffee in one of his mugs, and told him about two men she used to work with.\nShe just helped me, he thought. She just did more for me than any billionaire or manager ever had.\nHe brought the jars in and put the phone on Do Not Disturb"], ['in the cold. He brought the jars in']),
 (422, 'Ch 18', ['"\'No pressure. G.\'" She set it back down.'], ['Blessings, G.']),
 (423, 'Ch 18', ['You don\'t disappear because you missed a work day."\nShe stood up. "And you\'ve got that call with your mother coming up. Those are important. You can gain back all the money in the world, if you\'re clever enough to make it. But you can\'t gain back time with someone you love."\nAt the door she stopped.'], []),
+(424, 'Ch 18', ['"I think the way you\'re doing it is just right," Elijah said.\nShe looked up from the jars for the first time. Then she turned to the pot on the stove, filled one of them again, and held it out to him with both hands.\n"Bring it back when it\'s empty," she said.\nOut by the pond, the birds were chirping magnificently.'], []),
 ]

@@ -5803,6 +5803,17 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      me to turn it up?"' Words mine in (a), on his go; (b) is a cut. The video still goes out before he walks in, and
      he first watches it on the bar's television.
 
+448. **Chapter 39: "You really haven't seen this?"** CT, 28 Nov, after edit 447: "Have David be shocked that Elijah hasn't
+     seen it. He's like, you really haven't seen this, Mad? ... no, I don't think he'd even say that. He'd be like,
+     you really haven't seen this? I thought this was like your whole thing. And Elijah could be like, yeah, well, it
+     was, but and then instead of finishing his sentence, he just looks up at the TV in the bar and watches the
+     video." After the red banner line, "David had turned to watch it. He reached for the remote." is now: David had
+     turned to watch it, and then he was watching Elijah watch it. / "You really haven't seen this?" he said. "I
+     thought this was like your whole thing." / "Yeah, well, it was, but..." Elijah looked up at the television and
+     watched the video. / David reached for the remote. "You want me to turn it up?" His: both spoken lines (he took
+     "Mad" back out) and the unfinished sentence. Mine: "and then he was watching Elijah watch it", which is how
+     David can tell. Check row 447 narrowed.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

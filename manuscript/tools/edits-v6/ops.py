@@ -2046,6 +2046,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (446, '"I should have been there," Elijah said.', '"I should have been there," Elijah said.\n"I\'m just glad to see you alive," David said. "Am I pissed at you a little bit for missing such an important event? Yeah, I am. But if there\'s anything I\'ve learned from all this..." He looked at the stool where his dad used to sit. "It\'s not to hold grudges." He made a face at Elijah. "And if a familiar face walks back into my bar, the least I can do is give \'em a seat."'),
     (447, 'He knew what it was, and had known since a hinge and a gatepost in July.', 'He knew what it was, and had known since the poem about tide pools in July.'),
     (447, '"That\'s your thing," David said. He\'d turned to watch it. "From the video. Son of a bitch. Thanksgiving." He reached for the remote. "You want me to turn it up?"', 'David had turned to watch it. He reached for the remote. "You want me to turn it up?"'),
+    (448, 'David had turned to watch it. He reached for the remote. "You want me to turn it up?"', 'David had turned to watch it, and then he was watching Elijah watch it.\n"You really haven\'t seen this?" he said. "I thought this was like your whole thing."\n"Yeah, well, it was, but..." Elijah looked up at the television and watched the video.\nDavid reached for the remote. "You want me to turn it up?"'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

@@ -576,6 +576,11 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
 
 ## 15h. Learned 28 November (the final review: Lou's goodbye, Ch 37)
 
+- **Put the object in the room before someone uses it** (edit 425, Ch 18). Claude had Grace turn "to the pot on the
+  stove" and fill a jar, with no pot anywhere on the page before that. CT: "I didn't see where we referenced the pot
+  spatially before that to prime the reader to know physically in space where these things are." Fix: the pot is on
+  the stove in the scene's first line. When a beat needs a thing, check the scene has already shown where it is.
+
 - **Don't narrate that someone noticed what just happened to them.** Claude wrote "Elijah dropped his shoulder and moved
   out from under the hand. Lou noticed. He let the hand fall, and he stayed where he was." CT: "That Lou noticed line is
   awkward ... Of course Lou noticed. It just happened." It became "Lou let the hand fall, and he stayed where he was."

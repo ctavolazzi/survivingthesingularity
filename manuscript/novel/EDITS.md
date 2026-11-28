@@ -5392,6 +5392,14 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      when it's empty," she said. Words mine, to his direction. She has looked only at the jars since he came in, so
      the look is the first; the refilled jar gives him a reason to come back. No feeling is named.
 
+425. **Chapter 18: the pot is there before she fills from it.** CT, 28 Nov, on edit 424: "Grace is filling it from the
+     pot. I get that, but like, I didn't see where we referenced the pot spatially before that to prime the reader to
+     know physically in space where these things are." The scene's first line, "He found Grace at the kitchen trailer
+     that week and gave her back three clean jars.", is now "He found Grace at the kitchen trailer that week, at the
+     stove with a pot of soup going, and gave her back three clean jars." And in edit 424's beat "she turned to the
+     pot on the stove" is now "she turned back to the pot". Words mine. Lesson for WRITING-INSTRUCTIONS: put an
+     object in the room before a character uses it.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

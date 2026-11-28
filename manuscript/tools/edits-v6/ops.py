@@ -2006,6 +2006,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (422, '"\'No pressure. Blessings, G.\'"', '"\'No pressure. G.\'"'),
 (423, 'You don\'t disappear because you missed a work day."\nAt the door she stopped.', 'You don\'t disappear because you missed a work day."\nShe stood up. "And you\'ve got that call with your mother coming up. Those are important. You can gain back all the money in the world, if you\'re clever enough to make it. But you can\'t gain back time with someone you love."\nAt the door she stopped.'),
 (424, '"I think the way you\'re doing it is just right," Elijah said.\nOut by the pond', '"I think the way you\'re doing it is just right," Elijah said.\nShe looked up from the jars for the first time. Then she turned to the pot on the stove, filled one of them again, and held it out to him with both hands.\n"Bring it back when it\'s empty," she said.\nOut by the pond'),
+(425, 'He found Grace at the kitchen trailer that week and gave her back three clean jars.', 'He found Grace at the kitchen trailer that week, at the stove with a pot of soup going, and gave her back three clean jars.'),
+(425, 'Then she turned to the pot on the stove, filled one of them again', 'Then she turned back to the pot, filled one of them again'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

@@ -1972,6 +1972,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (397, 'The arms arrived on time. Elijah canceled the storage unit, and Lou helped him put the arms in the barn.', "The arms arrived on time. They came north with the baler and were dropped where the baler was going, a place on the other side of Ardell. Elijah and Lou put them on the flatbed and took them out to Praether's barn. Canceling the storage unit took Elijah two minutes on his phone, and it felt like setting down something heavy."),
 # 398, Ch 17: Lou: "You're a helper, you've got the ol' servant's heart." (CT's words, 28 Nov, reading V9)
 (398, "That's why I like you. You just always want to help. But this is something", "That's why I like you. You're a helper, you've got the ol' servant's heart. But this is something"),
+# 399, Ch 17: the Sunday calls, said plainly (CT's words, 28 Nov, reading V9)
+(399, 'He told the radio about his week. The co-op let him be.', 'He told his ma about his week and got back nothing but the sound of the radio and a half-sleepy "Barry?" With a now-familiar heaviness in his heart, he told her he loved her and got off the phone. The co-op let him be.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

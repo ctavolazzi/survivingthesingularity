@@ -1,6 +1,6 @@
 Who,With,Lines traded,Scenes,First,Last,Where
 Elijah,Grace,226,35,Ch 15,Ch 39,"Ch 15, Ch 16, Ch 17, Ch 18, Ch 19, Ch 21, Ch 22, Ch 23, Ch 24, Ch 25, Ch 26, Pondwater, Ch 27, Ch 30, Ch 31, Ch 32, Ch 33, Ch 34, Ch 36, Ch 39"
-Elijah,Lou,128,17,Ch 17,Ch 38,"Ch 17, Ch 20, Ch 21, Ch 26, Ch 29, Ch 30, Ch 32, Ch 33, Ch 34, Ch 35, Ch 37, Ch 38"
+Elijah,Lou,120,16,Ch 17,Ch 38,"Ch 17, Ch 20, Ch 21, Ch 26, Ch 29, Ch 30, Ch 32, Ch 33, Ch 34, Ch 35, Ch 37, Ch 38"
 David,Elijah,95,8,Ch 0,Ch 39,"Ch 0, Ch 1, Ch 5, Ch 7, Ch 13, Ch 39"
 Elijah,Marta,67,19,Ch 16,Ch 37,"Ch 16, Ch 17, Ch 18, Ch 19, Ch 21, Ch 22, Ch 24, Pondwater, Ch 27, Ch 29, Ch 31, Ch 33, Ch 34, Ch 37"
 Elijah,the old man,66,2,Ch 15,Ch 17,"Ch 15, Ch 17"
@@ -28,6 +28,7 @@ Curtis,Elijah,15,8,Ch 17,Ch 33,"Ch 17, Ch 19, Ch 22, Pondwater, Ch 28, Ch 29, Ch
 Marta,Tyler,13,5,Ch 19,Ch 33,"Ch 19, Ch 27, Ch 29, Ch 30, Ch 33"
 Lou,Patricia,12,3,Ch 21,Ch 34,"Ch 21, Ch 33, Ch 34"
 Priya,Tyler,12,6,Ch 26,Ch 38,"Ch 26, Ch 27, Ch 33, Ch 38"
+Lou,Ma,10,1,Ch 17,Ch 17,Ch 17
 Lou,Priya,10,7,Ch 19,Ch 32,"Ch 19, Ch 21, Ch 22, Ch 23, Ch 26, Ch 32"
 Grace,Tyler,10,5,Ch 19,Ch 38,"Ch 19, Ch 21, Ch 25, Ch 33, Ch 38"
 Lou,Tyler,10,3,Ch 22,Ch 34,"Ch 22, Ch 33, Ch 34"

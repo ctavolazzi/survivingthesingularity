@@ -97,7 +97,8 @@ C=[
 (59,"Ch 25",["a mortgage and three kids in a good school"],["two kids in a good school"]),
 (87,"Ch 17",["For three days, no one really asked him anything.","Do you actually believe he's just some guy who made a video or two?"],["For three weeks nobody asked him anything."]),
 (88, 'Ch 17 (changed by 205)', [], ['The arms came up that first week, the day before the lien sale.']),
-(89,"Ch 17",["He told the radio about his week. The co-op let him be."],["That was Lou. Lou ran the growing side"]),
+# 89 moved to edit 399's words (CT changed his own line)
+(89,"Ch 17",["he told her he loved her and got off the phone. The co-op let him be."],["That was Lou. Lou ran the growing side"]),
 (90,"Ch 17",["He looked at his plate.","Only if you're comfortable,\" he said.","\"I like him already,\" Denny said.","the first genuine camaraderie he'd felt in a hot minute."],["\"Good,\" said Denny.","Okay. Say you work on a horse ranch."]),
 (91,"Ch 0",["The hand that feeds you controls you. Remember that.","Man, I sure wish I could get a handout."],[]),
 (92,"Ch 8",["For a second it was his father's voice."],[]),
@@ -433,4 +434,5 @@ C=[
 (396, 'Ch 17', ['turned so his homie could see it. On the screen a robot arm about the size of a desk lamp was picking up a block and setting it down.', "Watching the little arm work, he was suddenly filled with an idea. He hadn't meant to ask anybody, but sometimes the twists and turns of life had different plans. He just blurted it out.", "Well, he thought, if things don't work out, or if I break something, at least I'll have some way of paying these people back.\nHe decided to ask Lou for help.\nLou came up with the plan.", "It felt like a scene from a movie, but at this point Elijah had experienced enough of those that this really didn't faze him.", 'Lou and Praether went way back, it turned out, to when Lou first arrived in the state many years ago.', 'straight out of the bayou: overalls, a checkered shirt, and a white beard he had plainly cut himself.', 'I must be dreaming, Elijah thought. There is no way this is really happening.\nBut happening it was.\n"Lou here tells me'], ['Getting them north was the easy part.', 'They left the Ranger by the mailbox.', 'in a canvas coat', 'He asked him.']),
 (397, 'Ch 17', ["The arms arrived on time. They came north with the baler and were dropped where the baler was going, a place on the other side of Ardell. Elijah and Lou put them on the flatbed and took them out to Praether's barn. Canceling the storage unit took Elijah two minutes on his phone, and it felt like setting down something heavy.\nThe door was unlocked"], ["Lou helped him put the arms in the barn."]),
 (398, 'Ch 17', ["That's why I like you. You're a helper, you've got the ol' servant's heart. But this is something"], ["You just always want to help."]),
+(399, 'Ch 17', ['He told his ma about his week and got back nothing but the sound of the radio and a half-sleepy "Barry?" With a now-familiar heaviness in his heart, he told her he loved her and got off the phone. The co-op let him be.'], ['He told the radio about his week.']),
 ]

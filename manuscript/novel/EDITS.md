@@ -5091,6 +5091,14 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Thanksgiving (Ch 27) and Lou says "Your heart is in the right place" (Ch 35); the three are far apart and read as
      the farm seeing the same thing in him. Logged only.
 
+399. **Chapter 17: the Sunday calls, said plainly.** CT, 28 Nov, reading V9 (page 298): "he told the radio about his week?
+     Confusing. he told his ma about his week and got back nothing but the sound of the radio and a half-sleepy
+     \"Barry?\" With a now-familiar heaviness in his heart, he told her he loved her and got off the phone." "He told the
+     radio about his week." (his own line, edit 89) becomes "He told his ma about his week and got back nothing but the
+     sound of the radio and a half-sleepy \"Barry?\" With a now-familiar heaviness in his heart, he told her he loved her
+     and got off the phone." "The co-op let him be." stays. CT's words, word for word. Check row 89 moved. 32 words in.
+     Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

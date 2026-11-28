@@ -5456,6 +5456,33 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      proverb in the middle of the fight would cheapen it. He then acts on it the next night ("it's not our
      responsibility to choose for them"). Flagged to CT.
 
+432. **Chapter 15: the old man's horse and Coca-Cola, pointed at Elijah; what he carries to the email.** CT, 28 Nov, on
+     edit 431: "Ooh, even better for the old man. You can lead a horse to water, but if it prefers Coca-Cola, you
+     can't change its mind about what it wants to drink. Even if you forcefully take away all its options. That horse
+     still feels things you'll never know about. And then the old man, like, there's a physical change, because I love
+     doing this, right? Like a physical movement. Best to let each animal just do what it wants. As long as what it
+     wants isn't hurting anybody, including itself, which is pointed at Elijah. And Elijah will feel that, and that's
+     one of the things that begins to start the change in his heart. So he starts to realize, oh man, I am really
+     only hurting myself here, aren't I? I'm not doing anybody any favors, and maybe my self-imposed exile is causing
+     more harm than good. And that reflection leads to him checking his email. The Chipotle notification leads to him
+     checking his email, but that reflection is what he carries with him into checking his emails." Three changes.
+     (a) The curb. The short horse line of edit 431 comes off the end of the "storm" speech. After Elijah's "Yeah.
+     That's kind of what I went through.": "You can lead a horse to water, but if it prefers Coca-Cola, you can't
+     change its mind about what it wants to drink. Even if you forcefully take away all its options. That horse still
+     feels things you'll never know about." / The old man set the duffel down between his feet and turned on the curb
+     to face him. "Best to let each animal just do what it wants. As long as what it wants isn't hurting anybody." He
+     nodded at the truck, and then at Elijah. "Including itself." / Elijah felt his face go hot. He looked at his
+     shoes. Then the old man's "All right, look. You gotta take care of you first" as before.
+     (b) In the truck after the food bank, between "It's up to you whether or not you want to listen." and "The phone
+     buzzed on the dash.": Including itself, the old man had said, and looked right at him. / *Oh man, I am really
+     only hurting myself here, aren't I?* he thought. *I'm not doing anybody any favors. Maybe my self-imposed exile
+     is causing more harm than good.* Then the Chipotle notification and the email, unchanged.
+     (c) Chapter 35: his repeat to Lou now carries the Coca-Cola ("You can lead a horse to water, but if it prefers
+     Coca-Cola, you can't change its mind about what it wants to drink.").
+     His: every spoken word of the old man and the thought, word for word. Mine: the movement (the duffel set down,
+     turning on the curb to face him), the nod at the truck and then at Elijah (his "pointed at Elijah"), "Elijah
+     felt his face go hot. He looked at his shoes." (his "Elijah will feel that"), and the recall line in the truck.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

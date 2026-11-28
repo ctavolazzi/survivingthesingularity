@@ -1,0 +1,94 @@
+# Checkpoint, 28 Nov 2026: the final review, V9, and CT's read of V9
+
+The chat that ran `FINAL-REVIEW-PROMPT.md`. It ruled on everything open, built V9 at edit 365, and then logged CT's
+fixes as he read the V9 PDF on his phone (pages 11 to 266, Chapter 0 into Chapter 15).
+
+**Where it stands:** edits 1 to 385 logged; **next edit 386**. make_v6.py on the v5 read (revision
+AHj4eMResiURoAJEhT0nN-6E...): 878 replacements, all 386 check rows pass. `final_check.py gate`: READY. The scene sheet
+matches the book (129 scenes); every story check reruns clean. 109,122 words in the chapters (`story_report.py`).
+Neither Google Doc was changed: edits 224 to 385 are in GitHub only.
+
+## What this chat did, in order
+
+1. **The open list (edits 349 to 365).** Every item of `cover-to-cover-read-2026-11-28.md` has CT's ruling written
+   beside it: the read's 16 items, the 17 audit items, the Thanksgiving coats (left as they are) and the two flagged
+   lines of edit 296 (one cut, edit 365; one kept). The big ones: Lou's goodbye in Chapter 37 rewritten from CT's
+   dictation (edit 359: Lou pushes back, Elijah's inventory, the hug; edit 363: the payroll card with forty-eight
+   hundred dollars).
+2. **V9, on his go, at edit 365.** "StS v9 large print CURRENT (28 Nov, edits 1 to 365, the final review).pdf"
+   (`1w1951hqLXB5Q3S3YNt4sEwd65GTkFYU_`), 794 pages, every build check passes. Beside it, "StS V9: before and after
+   (28 Nov, edits 323 to 365)" (`1SfFQiUXdS1dIUs9kmDG-xgFg0X8VlJXS0ltQwu9ypf0`; here `v9-before-and-after-2026-11-28.md`,
+   57 places, made by diffing the book built at edit 322 against the book at 365). The v8 PDF is "OLD:" in "Older
+   builds".
+3. **His read of V9 (edits 366 to 385).** Twenty edits and two build changes. The ones that changed the story:
+   - Ch 11 (371): why he is broke, and the arguments at home. (368): the woman with the cooling company passes his email
+     to the car factory.
+   - Ch 12 (370): why he won't go home, the accusation that followed him ("Greedy little grub"). (372): "He'd spent his
+     whole life saying yes"; he lets it ride.
+   - Ch 13 (373, 374): the pronoun openers, 35 rows, with senses; "The smell of tobacco as he approached was comforting."
+   - Ch 15 (376 to 385): the street is peaceful, the raccoons; the insurance-policy callback; no crypto; **one email
+     from Grace** where there were two messages (382), read on Tuesday, answered on Saturday after the old man ("The
+     Universe gives you signs every day"), with her picture on the homepage of bluelemoncoop.com; the Chipotle
+     notification.
+4. **Two build changes** (not numbered edits; recorded in `EDITS.md` beside the edits): the first paragraph after a
+   chapter or section heading is indented like the rest (CSS and the Word style); and edit 383 set one of CT's
+   paragraphs in roman that had been italic by mistake.
+
+## What CT taught in this chat (all in `WRITING-INSTRUCTIONS.md`, 15h)
+
+Don't narrate noticing. Count openers in any draft made from his beats. A sense line says the plain thing, reaches for
+a word the nearby pages have not used, and says how it lands on him (his model: "The smell of tobacco as he approached
+was comforting."). Pronoun runs: keep it sparse, open on what the sentence is about, about four senses to a chapter;
+a run that builds like a list stays (Ch 14's "He'd been a farm kid ..."), and so does a beat like the walk to buy
+cigarettes. Subtle does not mean thin: when he asks for the psychology, explain it so a reader can relate. No crypto.
+
+## V10: what it needs, in order
+
+CT, at the close: "prepare to make v10 of the manuscript." Nothing is built; the PDF waits on his go.
+
+1. **Rule on what is still open** (below).
+2. **The pronoun pass for the other chapters** (CT: "you can extrapolate out from this what I might want you to do").
+   Counted 28 Nov: 149 paragraphs with three or more sentences opening on He, She, Her or His; Chapter 15 has 17,
+   Chapter 31 has 11, Chapters 18, 32, 36 and 39 have 7 each. Chapter 13 is done (edit 373). Method and tests are in
+   `WRITING-INSTRUCTIONS.md` 15h. One edit per chapter, a before-and-after row for each change. He has read through
+   page 266 (into Chapter 15); do not change pages he has already passed without showing him. Chapters 0 to 10 only on
+   his word (the published sample); Chapter 37 on gets the lightest touch. Two runs are already marked for it in
+   `final-check-ledger.csv` (Ch 15, the videos; Ch 15, the Friday the old man comes).
+3. **Read Chapter 37 whole, in place.** Edits 359 and 363 added about 850 words to the ending from drafts; nobody has
+   read the chapter through since.
+4. **Build V10** the way V9 was built (`EDIT-LOGGING-PROCEDURE.md`, "Making the large print PDF"): gate READY, every
+   check row passing, `"version": "v10"` in `publication/novel/build/book.json`, `make_v6.py ... --no-pictures`,
+   `build.py OUT/v6.docx --only large --skip-edit-gate`, `final_check.py pdf`, first and last five pages.
+5. **The before-and-after list for V10:** every change since edit 365 (edits 366 to the last, and the first-paragraph
+   indent), made the way `v9-before-and-after-2026-11-28.md` was: build the book at commit `251d0b3` (edit 365) with
+   `git archive 251d0b3 manuscript/tools`, diff its `v6.txt` against the current one by paragraph, find each page in the
+   new PDF.
+6. **Drive:** the PDF as "StS v10 large print CURRENT (date, edits 1 to N, ...).pdf" in "StS Publication Files"; the V9
+   PDF renamed "OLD:" and moved to "Older builds"; the list beside it as a Google Doc.
+
+## Still open with CT
+
+- **Grace's reply an hour after his** ("We have a farm, and we'd like to have you on it ...") now reads like a second
+  invitation after the merged email. Trim it, or leave it?
+- **A blank line with no stars** after Grace's reply, which he asked for: the build prints any empty paragraph as the
+  scene-break stars. Add a plain-gap option, or is roman type enough?
+- **"Wingnut"** is in the book four times since edit 376.
+- **The four sense lines in Chapter 13** (edit 373) describe the sense and do not say how it lands on him; his model
+  does. Go back and add the feeling?
+- **Edit 369** (Ruby's room): the five words "I've been in the room." are gone, and Chapter 33 echoes them.
+- **Chapter 37:** he sobs with Lou and cries again at the gate; Lou's "sell those arms" is a plant with no payoff
+  checked; the card holds forty-eight hundred dollars and in Chapter 39 he still cashes a check and hears "grub".
+- **The free sample on the site** (Chapters 0 to 10) lacks edits 323, 349, 350, 351, 366, 367 and 369. Remake it when he
+  says; the site was not touched.
+- Carried over, only CT can do: the ISBN, edits 224 to 385 into a Google Doc, the merge to `main`.
+
+## Slips in this chat, so they are not repeated
+
+- Edit 361 was first logged as Chapter 11; it is Chapter 12. Check the chapter against `find_in_book.py chapters`.
+- `verify.py` was run on the v5 read and overwrote `EDITS-status.md`; restored in the next commit. verify.py takes a
+  read of the v8 Doc, and this chat never made one.
+- `whose_words.py` says "base text" for anything in the v5 Doc, and edits 1 to 86 are in that Doc. Seven sentences
+  reworded in edit 373 were CT's dictated lines. Check `EDITS.md` and the check rows for edits 1 to 86 before calling a
+  line untouched.
+- A scripted clean-up of `checks.py` removed the comma after the last row; the next appended row broke the file. Append
+  rows with their comma.

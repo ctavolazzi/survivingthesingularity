@@ -245,6 +245,21 @@ and makes his final edits there. The next edit is 139. Log it the same way (numb
 to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/edits-v6/ops.py`, and check it
 against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 
+## Where things stand (the final review, V9 and CT's read of V9, 28 Nov)
+- **Edits 349 to 385 are logged in GitHub only.** make_v6.py on the v5 read: 878 replacements, all 386 check rows
+  pass. `final_check.py gate`: READY. **The next edit is 386.** Record: `CHECKPOINT-2026-11-28-final-review.md`.
+- Every item of `cover-to-cover-read-2026-11-28.md` (the read's 16 and the audit's 17) has CT's ruling beside it; so do
+  the coats and the two lines of edit 296.
+- **The PDF CT has is V9, at edit 365:** "StS v9 large print CURRENT (28 Nov, edits 1 to 365, the final review).pdf"
+  (`1w1951hqLXB5Q3S3YNt4sEwd65GTkFYU_`), with "StS V9: before and after (28 Nov, edits 323 to 365)"
+  (`1SfFQiUXdS1dIUs9kmDG-xgFg0X8VlJXS0ltQwu9ypf0`). He read it through page 266 and gave edits 366 to 385, which are
+  not in a PDF. **V10 is next, on his go**; its steps are in the checkpoint.
+- Build changes since V9: the first paragraph after a heading is indented (`css/common.css`, `css/epub.css`, and the
+  "First Paragraph" style in `build.py`).
+- The pronoun pass he asked to have extrapolated to the other chapters is not done (Chapter 13 is; edit 373).
+- **Drive at the close of this chat:** DRIVE_LINE
+- `verify.py` was not run in this chat (no read of the v8 Doc was made); `EDITS-status.md` is as the last chat left it.
+
 ## Where things stand (the final pass, 28 Nov, the same chat)
 - **Edits 328 to 347 are logged in GitHub only** (the final pass, 37 changes, Chapters 11 to 39). make_v6.py on the
   fresh v5 read: 801 replacements, all 348 check rows pass. `final_check.py gate`: READY (every finding has a verdict

@@ -5417,6 +5417,12 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      tangible, and it was work he was actually trained to do. His words; he said it twice ("more real", then
      "tangible"), and the last version is the line. The page's "actually trained to do" is kept on the end.
 
+428. **Chapter 19: "I do have a helper's heart."** CT, 28 Nov, after edit 427: "Lou was right, he found himself
+     thinking, shaking his head. God damn it, I do have a helper's heart." Added as its own paragraph after "... work
+     he was actually trained to do." and before "He designed a beautiful thing.": *Lou was right*, he found himself
+     thinking, shaking his head. *God damn it, I do have a helper's heart.* His words; the thought italic, the tag
+     roman. It calls back to Lou at Praether's barn: "You're a helper, you've got the ol' servant's heart" (edit 398).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

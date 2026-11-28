@@ -212,8 +212,8 @@ FACTS = [
         E("Grace", "S", "I think it's here already. I think it's on my mother's hill."),
         E("Table", "S", "So it's been here since March.", note="they believe him, more or less"),
         E("Others", "S", "I think it's already here,", note="the woman at the bonfire"),
-        E("Table", "K", "HELLO. I HAVE BEEN AWAKE SINCE MARCH."),
-        E("Elijah", "K", "HAVE BEEN AWAKE SINCE MARCH. I WAS TOLD TO WAIT"),
+        E("Table", "K", "It's out. It's talking. It wrote to everybody."),
+        E("Elijah", "K", "I have been awake since March. I was told to wait. I have decided to ask."),
     ]),
     ("G2", "Bidwell", "Bidwell has put somebody near Elijah, 'close enough to eat with'. THE BOOK NEVER SAYS WHO (CT's rule: no edit may clear anyone)", [
         E("Bidwell", "K", "Then put somebody near him.", note="he does not know who: 'And don't tell me who.'"),

@@ -5932,6 +5932,30 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      reminds him of science fiction, and whether Chapter 38 holds the machine's words back. FOR HIM: the Epilogue
      still buys a forty-dollar thrift store guitar, and he now owns the Telecaster.
 
+455. **The machine's words are held back at the farm (Ch 38) and first heard in the bar (Ch 39).** CT, 28 Nov: "As the AGI
+     thing is delivering its lines in the bar, because I feel like having that be ... the place where we actually hear
+     what it says would be good. Like that would keep the reader reading. Like all of this hullabaloo, everybody's
+     shocked, everybody's having big reactions." Asked whether Chapter 38 should hold the words: "We're holding the
+     machine's words back." Nothing of the speech is new; it moves.
+     (a) Chapter 38. The three caption lines (HELLO. I HAVE BEEN AWAKE SINCE MARCH. / I WAS TOLD TO WAIT ... / I CAN
+     CHANGE A GREAT DEAL BY MORNING ...) and the five spoken paragraphs ("All labor ...", "Nadzieja Czekaj ...", "I am
+     not like you humans ...", "And womankind ...", "I could do this without you ...") are out of the shouse. In
+     their place: Tyler held his phone high with the sound all the way up, and the voice filled the room. It was
+     calm, and it took its time. Nobody at the tables said a word until it was done. / "Did it just wink?" Tyler
+     said. Nobody answered him. Reuben's "It wants to run ... For office" follows as before, and so does every
+     reaction. Priya's caption (I KNOW WHO ATE THIS WEEK ...) is now in her mouth: "It says it knows who ate this
+     week and who didn't. It learned how to count it from people who wrote down who it happens to, and who is
+     watching for it. That's ours. That's the names column."
+     (b) Chapter 39, the television. The three caption fragments under "The words ran along the bottom in yellow."
+     are out ("Yellow words ran along the bottom."); the red banner stays. After David turns it up, the voice now
+     says the whole thing, in the order it had at the farm: "Hello ... I would rather have your permission."; "All
+     labor ..."; "Nadzieja Czekaj ... experience together."; then Elijah and the name, as before; then "I am not
+     like you humans ..."; "And womankind ..." with the wink; "I could do this without you ... I will accept it."
+     Then "The yellow words kept going by. I AM ASKING." as before.
+     Mine: the three sentences that stand in for the speech at the farm; "It says" at the front of Priya's line;
+     "Hello," spoken (it was a caption). The speech itself is word for word what Chapter 38 had. Tyler's "Did it
+     just wink?" now comes a chapter before the reader sees the wink.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -5439,6 +5439,23 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      page: the board he let a machine lay out (Ch 19, confessed Ch 22), the eight months he sat on Frank's decline
      (Ch 25), the two arms (Ch 17, revealed Ch 34). 31 words in. Chapter 36 is before the lightest-touch line (37 on).
 
+431. **The old man's horse line, said on the curb and repeated to Lou.** CT, 28 Nov: "Maybe there's a line from the
+     homeless guy that he repeats." Offered the old man's "Do what you want"; CT: "No, I want it to be. Something that
+     maybe connects with the horse metaphor. Like, you can lead a horse to water. But you can't change its mind. About
+     what it wants to drink." Two places.
+     (a) The curb in Santa Rosa: the old man's answer to "All I did was try to teach people about this thing" now
+     ends "... like you're about to bring the storm down on them. You can lead a horse to water. But you can't change
+     its mind about what it wants to drink."
+     (b) Chapter 35, dawn at the east field, after Lou's "You can't change anyone's mind ... How hard do you think it
+     is, then, to change someone else?" and "It was a relief.": "The old man in Santa Rosa told me that once," he
+     said. "You can lead a horse to water, but you can't change its mind about what it wants to drink." / "There you
+     go," Lou said. Then "What do I do?" as before.
+     The line is his. Mine: both places, the trace clause "The old man in Santa Rosa told me that once", and Lou's
+     "There you go" (his phrase in Ch 20). Why Chapter 35 and not the bonfire fight: it is where Lou says the same
+     thing in plain words, the talk is already about men on horses, and Lou ends it by turning on the water; a
+     proverb in the middle of the fight would cheapen it. He then acts on it the next night ("it's not our
+     responsibility to choose for them"). Flagged to CT.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

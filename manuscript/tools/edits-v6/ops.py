@@ -2013,6 +2013,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (428, 'and it was work he was actually trained to do.', "and it was work he was actually trained to do.\n*Lou was right*, he found himself thinking, shaking his head. *God damn it, I do have a helper's heart.*"),
 (429, "God damn it, I do have a helper's heart.", "*God damn it, I do have a helper's heart. I wonder what else I haven't clocked about myself.*"),
 (430, "That was what choosing for people looked like. He'd been paid for it.", "That was what choosing for people looked like. He'd been paid for it.\nAnd he had done it here. The Iowa board, Frank's chart, the arms in Praether's barn. Each time he had kept something to himself, he had chosen what the table got to know."),
+(431, 'they look at you like you\'re about to bring the storm down on them."', 'they look at you like you\'re about to bring the storm down on them. You can lead a horse to water. But you can\'t change its mind about what it wants to drink."'),
+(431, 'felt about nine years old. It was a relief.\n"What do I do?"', 'felt about nine years old. It was a relief.\n"The old man in Santa Rosa told me that once," he said. "You can lead a horse to water, but you can\'t change its mind about what it wants to drink."\n"There you go," Lou said.\n"What do I do?"'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

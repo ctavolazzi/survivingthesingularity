@@ -449,4 +449,5 @@ C=[
 (408, 'Ch 17', ['A chuckle came over him and he went to bed that night feeling full, with the light of this new community pushing away at the darkness that had invaded his heart.'], ['feeling a little bit lighter']),
 (409, 'Ch 17', ['She smelled great, better than anyone he\'d ever smelled before. He hadn\'t noticed it at the dinner, but now, without all the people and food around, it was quite noticeable. Perhaps a new perfume?\n"Hey, I\'m sorry," he said.'], []),
 (410, 'Ch 17', ['"You do that," he said.\n\nTwo days later, Curtis asked whether he wanted to ride along.'], ['The following Tuesday']),
+(411, 'Ch 17', ['Curtis got there first.\n"Oh Rosa, they could make a bajillion robots and none of them could ever replace you here in my heart," he said.\n"Oh mijo," Rosa said with a hearty laugh, "You do too much!"\nThey were flirting, but in the friend way. Elijah had seen this a lot when he was playing gigs. It felt familiar, in the best way, like going back to swim in a river you know well or watching an old movie you love.\nThey got to the kitchen before it closed.'], ["Doesn't change your dinner"]),
 ]

@@ -5204,6 +5204,15 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      23 other lines in the book still say Tuesday; none was changed here (CT has the list of offered replacements,
      not yet answered).
 
+411. **Chapter 17: Curtis and Rosa at her door.** CT, 28 Nov, reading V9 (page 323): "This line falls falt \"doesn't
+     change your dinner\" / \"Oh Rosa, they could make a bagillion robots and none of them could ever replace you
+     here in my heart,\" / \"Oh mijo,\" Rosa said with a hearty laugh, \"You do too much!\" / They were flirting, but
+     in the friend way. Elijah had seen this a lot when he was playing gigs. It felt familiar, in the best way, like
+     going back to swim in a river you know well or watching an old movie you love." Curtis's "Doesn't change your
+     dinner," he said. is replaced by those three paragraphs, word for word, after "Curtis got there first." Mine:
+     the tag "he said" (his line ended on a comma) and the spelling "bajillion" for "bagillion". The desires data's
+     quote for Curtis in this scene moves to the new line.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

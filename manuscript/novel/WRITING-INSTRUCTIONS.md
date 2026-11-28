@@ -576,6 +576,15 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
 
 ## 15h. Learned 28 November (the final review: Lou's goodbye, Ch 37)
 
+- **Trace the connection for the reader** (CT, 28 Nov, reading V9 page 344, on "The cases came from Tyler, the kid at
+  the register who had sent him out to Praether's", edit 396). His words: "that's good continuity tracing for the
+  readers. When stuff like this happens and we haven't mentioned the connection in a while, it could be a good idea to
+  do this again. Just, you know, remind them of what had been happening previously, and also maybe foreshadow a little
+  bit of what's about to happen later. That's how you hold people's interest ... We don't want to make them do a whole
+  bunch of work. We do want to help them through it, but we don't want to hold their hand." Claude's reading: when a
+  person or thing comes back after a gap, give one clause that says where the reader last saw it; where a later scene
+  depends on something, one light line ahead of it. A clause, not a recap.
+
 - **Put the object in the room before someone uses it** (edit 425, Ch 18). Claude had Grace turn "to the pot on the
   stove" and fill a jar, with no pot anywhere on the page before that. CT: "I didn't see where we referenced the pot
   spatially before that to prime the reader to know physically in space where these things are." Fix: the pot is on

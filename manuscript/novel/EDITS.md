@@ -5620,6 +5620,20 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      answers. It sits minutes before the woman from Spokane and the fight, on purpose: the trip is what the fight
      costs.
 
+439. **Chapter 36: Grace asks about the trip.** CT, 28 Nov, on edit 438: "Would you ever go on a trip with me? Elijah
+     reacts with surprise. Eyes get wide. You want to go on a trip? He asks. Well, I'm just thinking, you know. I've
+     always wanted to go out to X, Y, or Z place, and you said something about something. So I figured, you know, why
+     not? And he'd be like, hell, like, whatever the word for blowing air out your nose is. Grace? And he'd say, I
+     could go anywhere with you. And I bet I'd love every minute of it." The six lines of edit 438 where Elijah asks
+     ("Would you ever want to go on a trip together?" ... "Then yes anyway.") are now: "Would you ever go on a trip
+     with me?" she said. / His eyes went wide. "You want to go on a trip?" / "Well, I'm just thinking, you know. I've
+     always wanted to go out to the coast, and you said something about tide pools. So I figured, you know, why not?"
+     / A breath went out through his nose, almost a laugh. "Hell, Grace," he said. "I could go anywhere with you. And
+     I bet I'd love every minute of it." / She leaned into him. His: every spoken line. Mine, flagged: the place and
+     the thing he said (the coast, and tide pools, from the poem about tide pools he tells the table about in Chapter
+     33); "A breath went out through his nose, almost a laugh." for his "blowing air out your nose"; "She leaned into
+     him." kept from 438. Check row 438 narrowed.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -1,5 +1,5 @@
 Who,With,Lines traded,Scenes,First,Last,Where
-Elijah,Grace,236,36,Ch 15,Ch 39,"Ch 15, Ch 16, Ch 17, Ch 18, Ch 19, Ch 21, Ch 22, Ch 23, Ch 24, Ch 25, Ch 26, Pondwater, Ch 27, Ch 30, Ch 31, Ch 32, Ch 33, Ch 34, Ch 36, Ch 39"
+Elijah,Grace,237,36,Ch 15,Ch 39,"Ch 15, Ch 16, Ch 17, Ch 18, Ch 19, Ch 21, Ch 22, Ch 23, Ch 24, Ch 25, Ch 26, Pondwater, Ch 27, Ch 30, Ch 31, Ch 32, Ch 33, Ch 34, Ch 36, Ch 39"
 Elijah,Lou,131,17,Ch 17,Ch 38,"Ch 17, Ch 20, Ch 21, Ch 26, Ch 29, Ch 30, Ch 32, Ch 33, Ch 34, Ch 35, Ch 37, Ch 38"
 David,Elijah,95,8,Ch 0,Ch 39,"Ch 0, Ch 1, Ch 5, Ch 7, Ch 13, Ch 39"
 Elijah,Marta,69,21,Ch 16,Ch 37,"Ch 16, Ch 17, Ch 18, Ch 19, Ch 21, Ch 22, Ch 24, Ch 26, Pondwater, Ch 27, Ch 29, Ch 31, Ch 33, Ch 34, Ch 37"
@@ -29,13 +29,13 @@ Marta,Tyler,15,6,Ch 19,Ch 33,"Ch 19, Ch 26, Ch 27, Ch 29, Ch 30, Ch 33"
 Lou,Priya,14,8,Ch 17,Ch 32,"Ch 17, Ch 19, Ch 21, Ch 22, Ch 23, Ch 26, Ch 32"
 Lou,Patricia,12,3,Ch 21,Ch 34,"Ch 21, Ch 33, Ch 34"
 Priya,Tyler,12,6,Ch 26,Ch 38,"Ch 26, Ch 27, Ch 33, Ch 38"
-Elijah,Wren,11,6,Ch 20,Ch 37,"Ch 20, Ch 23, Ch 31, Ch 36, Ch 37"
 Grace,Tyler,10,5,Ch 19,Ch 38,"Ch 19, Ch 21, Ch 25, Ch 33, Ch 38"
 Lou,Tyler,10,3,Ch 22,Ch 34,"Ch 22, Ch 33, Ch 34"
 Curtis,Wren,10,4,Ch 23,Ch 38,"Ch 23, Ch 26, Ch 31, Ch 38"
 Elijah,Reuben,9,4,Ch 19,Ch 38,"Ch 19, Ch 29, Ch 34, Ch 38"
 Elijah,Irene,9,3,Ch 26,Ch 33,"Ch 26, Ch 32, Ch 33"
 Irene,Priya,9,2,Ch 27,Ch 34,"Ch 27, Ch 34"
+Elijah,Wren,8,6,Ch 20,Ch 37,"Ch 20, Ch 23, Ch 31, Ch 36, Ch 37"
 Lou,Marta,7,4,Ch 17,Ch 33,"Ch 17, Ch 33"
 Denny,Marta,7,6,Ch 17,Ch 34,"Ch 17, Ch 26, Ch 27, Ch 29, Ch 33, Ch 34"
 Curtis,Marta,7,5,Ch 17,Ch 31,"Ch 17, Ch 19, Ch 22, Ch 27, Ch 31"
@@ -85,6 +85,7 @@ Irene,Wren,2,2,Ch 26,Ch 32,"Ch 26, Ch 32"
 Curtis,Lupe,2,1,Ch 28,Ch 28,Ch 28
 Marta,Yvonne,2,1,Ch 29,Ch 29,Ch 29
 Marta,Rosa,2,1,Ch 29,Ch 29,Ch 29
+Grace,Wren,2,2,Ch 31,Ch 36,"Ch 31, Ch 36"
 Marta,Patricia,2,2,Ch 33,Ch 38,"Ch 33, Ch 38"
 Frank,Patricia,2,2,Ch 33,Ch 38,"Ch 33, Ch 38"
 Bidwell's reader,Lou,2,1,Ch 34,Ch 34,Ch 34
@@ -104,7 +105,6 @@ Elijah,the aide,1,1,Ch 26,Ch 26,Ch 26
 Patricia,the aide,1,1,Ch 26,Ch 26,Ch 26
 Curtis,Tyler,1,1,Pondwater,Pondwater,Pondwater
 Irene,Rosa,1,1,Ch 30,Ch 30,Ch 30
-Grace,Wren,1,1,Ch 31,Ch 31,Ch 31
 Irene,Lou,1,1,Ch 33,Ch 33,Ch 33
 Denny,Frank,1,1,Ch 33,Ch 33,Ch 33
 Lupe,Priya,1,1,Ch 34,Ch 34,Ch 34

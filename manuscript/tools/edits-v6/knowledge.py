@@ -155,7 +155,7 @@ FACTS = [
     ]),
     ("C9", "His things", "He pawned the Telecaster and lost it", [
         E("Elijah", "K", "By the time he remembered, his Telecaster was in the window on Fourth Street."),
-        E("Others", "K", "I hocked it in Santa Rosa and never went back.", note="Wes; in Ch 17 he hides the ticket from Grace"),
+        E("Curtis", "K", "It's in a pawnshop window in Santa Rosa.", note="he tells Curtis (edit 451); in Ch 17 he hides the ticket from Grace"),
     ]),
     # ---- between people
     ("D1", "Grace and Elijah", "'You're just the lamp': what he said to her during the tea", [

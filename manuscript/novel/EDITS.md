@@ -5885,6 +5885,53 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      guess. Check row 306 narrowed; the knowledge sheet's fact A4 now has Elijah wrong in Chapter 17 and knowing in
      Chapter 37.
 
+454. **Chapter 39: the phone goes off, and comes back on at the door ("the hero's call").** CT, 28 Nov, over three
+     messages. The drive: "I don't want him to suspect what it is at all ... He doesn't want to take a call. He
+     doesn't want to talk to anybody. He pushes through do not disturb, and that rattles him ... And he just turns the
+     phone all the way off." ("Not on this drive. Not when he's about to do what he's about to go do.") The door:
+     "he decides to turn the phone back on to text Wes at David's suggestion. You should text Wes. And Elijah will be
+     like, really? Why? And David's like, he's been asking about you. We all miss you, man ... You know we love you.
+     It's like, yeah, I do. And he's not thinking this, he's not saying this, but the feeling ... yeah, well, you
+     could have fucking helped when I really needed it, bro ... But also, you know, I'm glad I did. Somehow we need
+     to convey that in a smooth, butter smooth way ... The phone was dry except for a single text from an unknown
+     number with his full name, Elijah Galen Madrone. Suspicious, he went to open it, but as he was just about to
+     touch the notification, a second text appeared with an address. In New York City. And a timestamp. 11:59.
+     12:31. 2027 ... He decided to ignore it for now. And then goes to text Wes instead ... Hey, Wes, he says. Pretty
+     decent chance your stuff is in that thing. Wes wrote back almost immediately. He must have had his phone in his
+     hand. Yeah, I kind of figured, he said. Where are you? And that's it ... He walks out into the night."
+     Five changes.
+     (a) The drive. "He knew what it was, and had known since the poem about tide pools in July. He let it buzz."
+     (edit 447) is out. Now: He didn't want to take a call. He didn't want to talk to anybody. Not on this drive. Not
+     when he was about to go do what he was about to go do. He put it on do not disturb and turned it face down. /
+     It went off again anyway. It pushed right through. Elijah looked over at it, confused. *The fuck?* he thought.
+     *I just turned on do not disturb.* The screen went black when he held the button down.
+     (b) Behind the Bear Flag he no longer picks the phone up: the text to Wes ("Yes ... All of it. I should have
+     said so that night. The guitar's gone, by the way. I hocked it in Santa Rosa and never went back.") is out, and
+     the line is "Behind the Bear Flag he turned the engine off and went in."
+     (c) After "You never looked up.", Wes's replies are out: "figured.", "we got the grange saturday. come sit in.
+     we have a guitar.", "The case was out in the Ranger, behind the seat. Yeah, he thought. So do I." (edit 435 d)
+     and "Can't this time ...". FLAGGED TO CT: "So do I" was his idea this morning and it is gone with the old texts.
+     (d) At the door, after "You forgot your book." / "No, I didn't.": Elijah zips his jacket; David: "Hey. You
+     should text Wes."; "Really? Why?"; "He's been asking about you. We all miss you, man. You know we love you.";
+     "Yeah. I do."; then: He did. It would have been good to hear a few years back, in a truck, in the fifth month.
+     But he had been somewhere since then that he would not have found any other way, and he was glad of it. He
+     turns the phone on; "The phone was dry except for a single text from an unknown number, with his full name.";
+     *Elijah Galen Madrone.*; his "Suspicious ..." sentence; *11:59 PM. 12/31/2027.*; "He decided to ignore it for
+     now."; then Devendra's "Dinner's on me!" comes in third (it was two lines earlier, and needs the phone on).
+     (e) He smiles at that one, opens the band chat, scrolls back five years to *is my stuff in that thing.*, and
+     types *Hey, Wes. Pretty decent chance your stuff is in that thing.* "Wes wrote back almost immediately. He must
+     have had his phone in his hand." *yeah i kind of figured. where are you* Then the two fingers, and the
+     sidewalk, unchanged. He does not answer on the page.
+     His: every quoted line and the order. Mine: the feeling paragraph ("He did. It would have been good to hear
+     ..."), which is how his unspoken "you could have helped ... but I'm glad I did" is carried, with the truck and
+     the fifth month from Chapter 15; "held the button down"; the band chat; where Devendra's text lands; Wes's
+     reply in lower case with no question mark, like his other texts. "Dry" is as he said it. The address is not
+     given, only the city. "Galen" is new to the page; the payroll card says ELIJAH G. MADRONE (Ch 37). The year is
+     as he dictated it, 2027 (five weeks after this night).
+     NOT IN THIS EDIT, waiting on him: the old-timer and the board game, "Here, let me turn it up", the face that
+     reminds him of science fiction, and whether Chapter 38 holds the machine's words back. FOR HIM: the Epilogue
+     still buys a forty-dollar thrift store guitar, and he now owns the Telecaster.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

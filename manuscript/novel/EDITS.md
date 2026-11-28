@@ -5072,6 +5072,17 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      flatbed"; the Ranger on this trip; Praether's canvas coat; Elijah at the horn (Lou drives). Check row 234 narrowed.
      245 words in, net. Logged only.
 
+397. **Chapter 17: the crates go to the barn on the flatbed.** CT, 28 Nov, reading V9 (page 296), settling the collision
+     noted under edit 396: "The arms arrive on time, because they're shipped up, but they are delivered to a separate
+     location where Elijah and Lou put them on the flatbed and take them to Praether's barn". "The arms arrived on time.
+     Elijah canceled the storage unit, and Lou helped him put the arms in the barn." becomes "The arms arrived on time.
+     They came north with the baler and were dropped where the baler was going, a place on the other side of Ardell.
+     Elijah and Lou put them on the flatbed and took them out to Praether's barn. Canceling the storage unit took
+     Elijah two minutes on his phone, and it felt like setting down something heavy." CT's beat; Claude's wording (the
+     last sentence gives the run of steps a feeling, his method; the checker had flagged three flat steps). Invented: that the drop is where the baler was going, on the other side of Ardell
+     (no place is named). It fits what follows: the loader, and "a tie-down let go with a bang". Check row 230 and the
+     knowledge sheet's quote moved to the new words. 39 words in. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

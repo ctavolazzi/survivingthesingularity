@@ -55,7 +55,7 @@ FACTS = [
         E("Grace", "F", "He told her they were gone.", note="believes they went at a lien sale"),
         E("Tyler", "S", "Or old Praether, out past the grange.", note="sent him there for 'a couple of big crates'; never told what was in them"),
         E("Others", "K", "Lou here tells me you want to store some robot arms out in my old barn", note="Praether"),
-        E("Elijah", "K", "The arms arrived on time. Elijah canceled the storage unit, and Lou helped him put the arms in the barn."),
+        E("Elijah", "K", "Elijah and Lou put them on the flatbed and took them out to Praether's barn."),
         E("Lou", "K", "Lou had the first crate up on the forks"),
         E("Table", "K", "They're in Richard Praether's pole barn, out past the grange."),
         E("Grace", "K", "You've kept the arms from me this whole time?"),

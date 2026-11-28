@@ -438,4 +438,5 @@ C=[
 (400, 'Ch 17', ["The co-op let him be.\nOne of those Sundays a man he didn't know came up the gravel with his phone already out."], ["The second Sunday a man"]),
 (401, 'Ch 17', ['"You can\'t force a flower to bloom," Lou said, "and the ones most worth waiting for sometimes take the longest."\n"We\'ll see," Marta said.\nHe had a cot in the room over the pump house.', '"He swept my floor till dark and never once asked what came next." That was Marta.'], []),
 (402, 'Ch 17', ["He's got this big ass tower computer that chugs electricity like it's free.", 'Elijah remembered his own tower computer and the $2,000 electrical bill, and winced. Almost nobody at the table noticed, but Lou did.', '"Let\'s change the subject," he said. "Tell us about ASI."\n"ASI is a hand'], ['than my wife\'s nephew."\n"ASI']),
+(403, 'Ch 17', ['"Well," he said, begrudgingly. "Imagine you run a bullshit horse ranch."\n"I like him already," Denny said.'], ['run a horse ranch."']),
 ]

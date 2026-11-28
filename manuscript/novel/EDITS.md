@@ -5135,6 +5135,11 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      "he said", and ASI for AGI, because Elijah has just defined AGI seven lines up and his next line is "ASI is a
      hand that's better than every hand who ever lived." The bill on the page is $2,011.46 (Ch 5). Flagged to CT.
 
+403. **Chapter 17: "a bullshit horse ranch".** CT, 28 Nov, reading V9 (page 303): "Imaging you run a bullshit horse
+     ranch. The foul language is what Denny likes, we don't need to say it, it's implied." "Imagine you run a horse
+     ranch." is now "Imagine you run a bullshit horse ranch." Denny's "I like him already" stays as it is, with no
+     line saying why. His word; "Imaging" read as "Imagine" (dictation). One word in.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

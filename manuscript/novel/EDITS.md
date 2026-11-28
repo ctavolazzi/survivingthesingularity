@@ -5374,6 +5374,16 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      "'No pressure. Blessings, G.'", is now "'No pressure. G.'". The words were old draft text. Grace's reply in
      Chapter 15 still signs off "Blessings, / Grace" (his edits 83 and 84); not changed, asked.
 
+423. **Chapter 18: Marta on the call with his mother.** CT, 28 Nov, after edit 422: "I also want her to remind him that
+     he's got a call with his mom coming up and that those things are very important. Maybe she could say, you can
+     gain back all the money in the world, if you're clever enough to make it. But you can't gain back time with
+     someone you love." After her "You don't disappear because you missed a work day." and before "At the door she
+     stopped.": She stood up. "And you've got that call with your mother coming up. Those are important. You can gain
+     back all the money in the world, if you're clever enough to make it. But you can't gain back time with someone
+     you love." The last two sentences are his, word for word. Mine: "She stood up.", and the wording of the reminder
+     ("mother", as she says it three lines up). With edit 420 she now names the call twice, coming in ("You've got a
+     call in half an hour") and going out; left, flagged to CT.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

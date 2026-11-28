@@ -6033,6 +6033,41 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Faith). FOR HIM: Pondwater (October 2026) still tells her father's story at more length and ends "That was all
      she said about it."
 
+459. **The old guys' game in the back of the Bear Flag: planted in Chapters 0 and 7, named in Chapter 39.** CT, 28 Nov, on
+     the Go board (edit 457): "It's a good little Easter egg at the end. I was thinking about like having ... an old
+     guy game tournament at the very beginning. The old guys play board games in the back same night every week for
+     25 years or something like that. Same back area where Elijah and Wes and everybody else played their gigs ...
+     But we shouldn't reveal what game it is until the end, until that moment." Then the line: "Same night every week
+     for 25 years, rain or shine, holidays or not." Shown a plan of three touches: "Yes, it's a go."
+     (a) Chapter 0, the night of the demo, after Ray on the last stool and the framed prayer: In the back, where
+     Elijah's band used to set up, the old guys had their game going. Same night every week for twenty-five years,
+     rain or shine, holidays or not. Elijah had never looked to see what they were playing.
+     (b) Chapter 7, the Thursday in January 2024, after "Off the clock," he said, to an empty bar.: It was the old
+     guys' night in the back, but they never came in before seven.
+     (c) Chapter 39. The old-timer is no longer "at the table by the door": "It was one of the regulars, one of the
+     old guys in the back, who had been coming in about as long as the two of them had been alive. It was their
+     night, holiday or not." And the reveal: "Elijah looked, finally, to see what the game was. It was a Go board,
+     black stones and white." The rest of edit 457 stands.
+     His: the old guys, the back where the band played, the middle sentence of (a) word for word, and holding the
+     game back. Mine: "Elijah had never looked to see what they were playing." (how the game stays hidden; it sits
+     beside "he never looked up to check who was watching" in the same chapter and David's "You never looked up." in
+     Chapter 39); the Chapter 7 clause; "It was their night, holiday or not."; "Elijah looked, finally".
+     THE NIGHT OF THE WEEK: Chapter 7 is "a Thursday" and Thanksgiving 2027 is a Thursday, so their night is
+     Thursday, and the demo and the toast in Chapter 0 are Thursdays too. No day is on the page in Chapter 0; the
+     calendar sheet had guessed a Tuesday for the toast (from "one Tuesday they simply turned it on") and now says
+     Thursday.
+     CHAPTERS 0 AND 7 ARE IN THE PUBLISHED SAMPLE. TODO.md says the free sample must be remade. The site was not
+     touched.
+
+460. **Chapter 38: edit 456 reversed.** CT, 28 Nov: "Why would they be curious about that? It just literally said it
+     wants to run for office. Look at the speech from the AGI again." The table has just heard "I am asking for your
+     vote"; nobody there would ask "Run where? Run how?" Reuben's line is restored as it was before 456: "It wants to
+     run," Reuben said. He had his glasses pushed up on his forehead. "For office. It doesn't say which. It says it
+     could simply do the work, and it would prefer to be elected to it." Denny's and Frank's lines are out.
+     SLIP: his message before that ("It wants to run. Run where? Run how? Run for office. It wants to run for office?
+     Question mark.") was him reading Reuben's line as a reader, and Claude logged it as dialogue. A question is
+     answered, not acted on. Check row 456 is emptied, with a note.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

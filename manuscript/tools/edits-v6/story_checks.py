@@ -37,8 +37,8 @@ NUM = r"(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirte
 TIME = re.compile(r"(?i)\b(20[12]\d|January|February|March|April|May\b(?! be)|June|July|August|September|October|November|December|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|spring|summer|fall\b|winter|Thanksgiving|Christmas|midterms|" + NUM + r"[ -](?:days?|weeks?|months?|years?)\b(?: (?:ago|later|after|before|back|old|out))?|thirty-\w+ years old|first of the month)")
 
 WHEN = """
-1|2022-11-08|November 2022, the night he shows the realtors, with his back story (scenes merged by edit 255)|worked
-2|2022-11-15|A week later, a Tuesday: the toast|stated
+1|2022-11-10|November 2022, the night he shows the realtors, with his back story (scenes merged by edit 255)|worked
+2|2022-11-17|A week later, a Thursday (the old guys' night, edit 459): the toast|worked
 3|2022-11-15|That night, 12:30 a.m.|stated
 4|2022-11-21|The Monday after the toast: the bet|stated
 5|2022-11-21|The same Monday, at the Bear Flag|stated

@@ -5011,6 +5011,67 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      gone until Chapter 34 (edit 234); nothing on the page has her ask about them after this. Check row 234 narrowed.
      Logged only.
 
+396. **Chapter 17: the desk arm at the hardware store; he decides to ask Lou; the flatbed to Praether's.** CT, 28 Nov,
+     reading V9 (pages 289 to 291), in three messages. (1) "He hadn't meant to ask anybody but sometimes the twists and
+     turns of life had different plans. (I want the kid to be excitedly sharing a video about tabletop manufacturing
+     with his homie, look up online a small robot arm that fits on top of a desk. I know they exist)". (2) "the
+     connection is that Elijah will be suddenly filled with an idea, and he'll just ask. He just blurted it out." (3)
+     "This falls flat to me. Why would Elijah say he didn't trust anyone and then in just a few pages later ask Lou for
+     help? There's no reason, no bridge here, no demonstration of what Elijah is thinking feeling experiencing or
+     smelling. He should think \"well, if things don't work out, or if I break something, at least I'll have some way of
+     paying these people back.\" Then he decides to ask Lou for help. Lou comes up with the plan, asks one of the
+     families on the farm if he can borrow their flatbed, and then off they go to retrieve the arms and store them in
+     Old Man Praether's barn. It felt like a scene from a movie, but at this point Elijah had experienced enough of those
+     that this really didn't phase him. What is even happening, he thought, looking at the scenery moving by the
+     passenger side window of the flatbed and smelling the crop fields as they passed by (awkward phrasing, please
+     improve). Then Lou and Elijah make small talk in the cab, and eventually roll up on Praether's land. Lou and
+     Praether go way back, Elijah finds out, back to when Lou first arrived in the state many years ago. Don't go into
+     detail and don't write dialogue ... Praether, who comes out on his porch looking like he's straight out of the
+     bayou. Overalls, checkered shirt, classic look. I must be dreaming, Elijah will think, there is no way this is
+     really happening. But happening it was. Then dialogue, which should already be written". Shown twice; logged on his
+     "yes, log the edits. You don't need to ask permission to log edits".
+     The stretch now runs: the hardware store ("The kid at the register had a laptop open on the counter, turned so his
+     homie could see it. On the screen a robot arm about the size of a desk lamp was picking up a block and setting it
+     down." / "\"Dude. It's a hundred bucks in parts,\" the kid said. \"You print the rest yourself. This guy's running a
+     whole little assembly line off his desk.\"" / "... Watching the little arm work, he was suddenly filled with an
+     idea. He hadn't meant to ask anybody, but sometimes the twists and turns of life had different plans. He just
+     blurted it out."); Tyler's answer, unchanged; "Elijah carried the name around for a day. He had meant to trust
+     nobody with this. But Lou already knew, and Lou had put up his own money without saying why." / "*Well*, he
+     thought, *if things don't work out, or if I break something, at least I'll have some way of paying these people
+     back.*" / "He decided to ask Lou for help." / "Lou came up with the plan. He knew a man outside Stockton with a
+     baler that needed to come north anyway, and the crates could ride up with it. One of the families on the farm had a
+     flatbed, and Lou asked if he could borrow it. Lou said he'd have a word with Richard Praether first. Then the two
+     of them drove out to ask the man together." / "It felt like a scene from a movie, but at this point Elijah had
+     experienced enough of those that this really didn't faze him." / "*What is even happening*, he thought. The county
+     road slid by outside the passenger window of the flatbed, and the smell of turned fields came in through the
+     vents." / "He and Lou made small talk in the cab. Lou and Praether went way back, it turned out, to when Lou first
+     arrived in the state many years ago."; the yard paragraph, unchanged; "They left the flatbed by the mailbox. Lou
+     leaned on the horn until a man came out on his porch. He stopped where he could see the road and both of them at
+     once. He was seventy or so, and he looked like he was straight out of the bayou: overalls, a checkered shirt, and a
+     white beard he had plainly cut himself."; and, after the burn barrel, "*I must be dreaming*, Elijah thought. *There
+     is no way this is really happening.*" / "But happening it was." Then the dialogue as it was.
+     **CT's words:** the twists-and-turns line, "suddenly filled with an idea", "He just blurted it out", the thought
+     about paying these people back, "He decided to ask Lou for help", "Lou came up with the plan", the movie line
+     ("phase" spelled "faze"), "What is even happening", the small talk and "went way back ... when Lou first arrived
+     in the state many years ago", "straight out of the bayou", overalls and the checkered shirt, "I must be dreaming
+     ... no way this is really happening", "But happening it was." **Claude's:** the laptop turned toward the homie, the
+     arm "about the size of a desk lamp" and the kid's two lines; "Watching the little arm work,"; the bridge ("Elijah
+     carried the name around for a day ... without saying why."); "and the crates could ride up with it"; "The county
+     road slid by ... the smell of turned fields came in through the vents." (his "awkward phrasing, please improve";
+     early March, so turned dirt, not crops); "it turned out,".
+     **The desk arm is real and fits the date** (the scene is March 2025): the SO-100, an open-source arm to 3D-print,
+     about $100 in parts, from Hugging Face and The Robot Studio, October 2024 (TechCrunch, 28 Apr 2025,
+     https://techcrunch.com/2025/04/28/hugging-face-releases-a-3d-printed-robotic-arm-starting-at-100; CNX Software, 30
+     Dec 2024, https://cnx-software.com/?p=143011; https://github.com/TheRobotStudio/SO-ARM100). No brand is named on
+     the page. The kid's "whole little assembly line" is his hype.
+     **One collision, resolved and told to him:** his beat has them "retrieve the arms"; Praether's dialogue, which he
+     said to keep, has "So you're going to have them shipped up here?" and "They'll be here on Wednesday." So the arms
+     still come north with the baler, and the flatbed ride is the trip to ask Praether. **Out:** "the kid ringing it up
+     had a laptop open under the counter with the sound off. He was teaching himself something between customers."; "He
+     asked him."; "Getting them north was the easy part. Somebody had a flatbed, because up there somebody always had a
+     flatbed"; the Ranger on this trip; Praether's canvas coat; Elijah at the horn (Lou drives). Check row 234 narrowed.
+     245 words in, net. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -627,6 +627,16 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
 - **No crypto anywhere in the book (CT, 28 Nov, edit 379):** "Take out mention of crypto. Anywhere in the book. NO
   CRYPTO." A scam or a hustle that needs naming is "a gambling thing". Tyler's "cryptography" (Ch 27) is about codes
   and stays unless he says otherwise.
+- **Log it; don't ask first (CT, 28 Nov, after a day of "Do I log this?"):** "And yes, log the edits. You don't need to
+  ask permission to log edits, I'm expecting you to do that that's the point of why we're here right now". So: his
+  lines go in at once; when he gives beats, write it, log it, and show him what went in with Claude's choices marked. A
+  correction then replaces it in place. Still ask one short question when the page can't answer something (which line
+  he means, a fact only he has) or when his beat collides with a page he said to keep.
+- **A decision needs its bridge (CT, 28 Nov, Ch 17, edit 396):** "Why would Elijah say he didn't trust anyone and then in
+  just a few pages later ask Lou for help? There's no reason, no bridge here, no demonstration of what Elijah is
+  thinking feeling experiencing or smelling." When a character changes course, give the thought that turns him, in his
+  own plain words, then the decision, then what the ride there looks and smells like. "Don't go into detail and don't
+  write dialogue" for the stretch that only gets people from one scene to the next.
 - A table row for section 16: Claude wrote "Lou noticed." and a run of "He" openers | "Of course Lou noticed. It just
   happened." "You're still repeating the he pattern" | the noticing cut; openers counted before showing.
 

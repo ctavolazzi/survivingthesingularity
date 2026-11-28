@@ -5734,6 +5734,50 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      thing"). 63 words in. Chapter 15 is outside the published sample. The rest of his note (David's offer, a loan,
      texting Wes, writing in the truck) is a plan waiting on his answers, not written.
 
+445. **Chapter 39: the reunion at the Bear Flag, warmer; Chapter 15: David's plate.** CT, 28 Nov. Asked why Elijah turns
+     David down: "Yeah, he definitely doesn't want to pile more onto David's plate. And he wishes, honestly, that he
+     could be there for his friend instead of needing his friend. But it's a lesson that we can bring full circle in
+     the end of the book when he's back at the bar and he sees the empty spot where David's dad used to be." Then his
+     beats for the bar: "holy shit, look what the fucking cat dragged in. Where the hell have you been? ... he's
+     hostile at first, but it's not really real hostility. And he just, like, hugs him, big bear hug. And Elijah
+     could be like, I'm really sorry, man. And Dave will be like, I know. And put his hands on his shoulders and he's
+     like, I love you. I already forgave you a while ago. And Elijah can say, I should have been there ... David
+     could ... shrug, make that like face where ... you purse your lips ... look, we all make choices. Maybe I should
+     have listened to you a little more. I mean, shit. You were right. You're never going to hear me say this again,
+     Mad ... I was wrong. You were right. And Elijah can, like, smirk and, like, raise his eyebrows ... Sorry, what
+     was that? ... talk through his teeth ... And Elijah will smack his hand on the bar top. And David will go ...
+     not about everything. Point to him. I still don't trust this fucking thing ... In one moment, the last few
+     years flashed through his mind like a bullet train on an exponential growth curve. I like that line ... I mean,
+     I agree. I don't know if I trust it either. And then, you know, pours him a beer ... Same thing, or have your
+     world travels changed you completely? And then, like, we finish out the rest of the scene in ways that make
+     sense given the context of what we already have."
+     (a) Chapter 15, after "So he did not call. He was not going to ask twice." (edit 444): And David had offered
+     once already. Elijah didn't want to pile more onto David's plate. He wished, honestly, that he could be there
+     for his friend instead of needing his friend. His words; "And David had offered once already." is mine and
+     points at Chapter 13, where David offers him shifts at the bar and he says "I can't, Dave."
+     (b) Chapter 39, from David looking up at the door through "It's also Barry." and the beer. NEW, his: the cat
+     line, the bear hug, "I'm really sorry, man." / "I know ... I love you. I already forgave you a while ago.", "I
+     should have been there", the shrug and "Look, we all make choices.", "Maybe I should have listened to you a
+     little more. I mean, shit. You were right.", "Sorry, what was that?" through his teeth, "You're never going to
+     hear me say this again, Mad. I was wrong. You were right.", the hand on the bar top, "Not about everything ...
+     I still don't trust this fucking thing.", the bullet train line, "I mean, I agree. I don't know if I trust it
+     either.", and "Same thing, or have your world travels changed you completely?" KEPT from the page, in a new
+     order: the empty stool and the picture of the man with a horse; "He drove out to that place every Sunday ...
+     He said somebody ought to."; the visitor book; all of Barry; "You said Thanksgiving in that video"; "Whatever's
+     four dollars." / "Nothing's four dollars. It's six now." (the chapter's title); "Your money's no good here."
+     through "No, man. You're good."; "It was two words ... He would have to listen."; "He pocketed the ones."
+     OUT, because his new lines replace them: "he didn't look surprised"; "What'll it be, Mad?"; "I figured you'd
+     want to be somewhere you could gloat." / "I'm not here to gloat." / "I know you're not."; "You missed my dad."
+     / "I know." / "No. You don't."; "And you couldn't come down for one hour to bury him."; "I was fixing something
+     I broke. It's not a reason ... I'm sorry, Dave. I should've been standing there."; "David nodded ... He wasn't
+     going to say it was okay, because it hadn't been. It was just over."; and, from the "two words" paragraph, "He
+     wasn't forgiven, exactly. He wasn't cast out, either. Not for good." (David now says he forgave him).
+     Mine: "It came out hard, and there was nothing hard under it."; "He set the glass down, came around the bar"; "Nobody was on it."; "with his lips pressed together and the corners of his mouth pulled down" for
+     the face he described; David looking at the television before "You said Thanksgiving", and pointing at it for
+     "this fucking thing" (the machine's video is on it later in the scene); "David took a glass off the shelf."
+     From "Dad would've told you to sit down" on, the chapter is untouched. Chapter 39 is in the lightest-touch
+     zone; this is on his word.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

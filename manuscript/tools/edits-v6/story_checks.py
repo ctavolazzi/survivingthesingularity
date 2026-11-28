@@ -478,7 +478,7 @@ DESIRES = [
     ("David McGrath", r"\bDavid\b", "to keep Mad the way he was: at the bar, in his lane, playing", "Why don't you just stick to music?",
      "for Mad to stop carrying what isn't his", "You're not that powerful, Mad,",
      "he gives him the beer and says he's good", "\"No, man,\" he said. \"You're good.\"",
-     "partly: forgiven in practice, not in words", "He wasn't forgiven, exactly. He wasn't cast out, either."),
+     "yes: David says he forgave him a while ago (edit 445)", "I love you. I already forgave you a while ago."),
     ("Ray McGrath", r"David's father|\bRay\b", "to spare his family his sins", "You and your mother shouldn't have to pay the interest on my sins.",
      "someone at Ma's side on Sundays", "He said somebody ought to.",
      "(off the page) he starts visiting Ma", "She asked Dad the first week and he about fell off the chair.",

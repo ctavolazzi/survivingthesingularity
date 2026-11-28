@@ -5639,6 +5639,45 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      head on his shoulder". After "... I bet I'd love every minute of it.", "She leaned into him." (Claude's, vague)
      is now "She put her head on his shoulder." His.
 
+441. **The harvest fire of October 2026 (Ch 27, a new scene); the 2027 fire trimmed (Ch 36).** CT, 28 Nov. Told that
+     the Chapter 36 fire comes after the arms are out (Ch 34), so "I trust you" has nothing to plant there: "Yes,
+     obviously the arms still need to be secret or else that whole scene doesn't work." So the guitar fire moves a
+     year earlier, to the end of October 2026, two weeks after the pond, before "After the pond, it went on like that
+     for weeks". It carries edits 436, 438, 439 and 440 with them, and his new beats from two messages.
+     (a) Chapter 27, a new scene after "... and he didn't know how to start." (the Friday of the midterms) and before
+     "After the pond, it went on like that for weeks": from "The harvest fire came at the end of October, two weeks
+     after the pond." to "*Man*, he thought. *I fucking missed this.*" 1069 words. Scene sheet row 132, placed after
+     row 86; the calendar dates it 31 October 2026.
+     His, word for word: the getting ready ("19 families. That's a lot of food ... a bunch of kids"); Priya's
+     "Safety" and the keys in one place; "Priya, the kids aren't going to get up and drive a tractor." "Well, they
+     might. You don't know." "Did that happen to you?" "You don't know what we got up to when I was a kid." "Yeah,
+     you're right. You don't tell us anything about your childhood." "Yeah, there's a reason for that." "All we know
+     is that you grew up in ..."; the uncle's guitar and "It's perfect" (436); "Yeah, well, maybe nobody ever called
+     Picasso an asshole. But I'll call you an asshole any day."; "Guilty as charged. I wear it proudly."; "I mean,
+     most of Jonathan's songs are just a few chords long, so..."; the speaker and the dancier music; all of the
+     Jonathan Richman talk ("That was wonderful ..." through "... enjoyed just being part of a small community");
+     they both look around the farm; the trip (439) and her head on his shoulder (440); "We have it real good here."
+     "People here may have some secrets. But if we have it real good here, nobody needs to lie." "I trust everyone
+     out here." "I trust you."; "Grace." / "Grace! Come get your pie before it goes cold!"; "You can tell me later
+     ... Mr. Spreadsheet."; "Come on. Really?"; she dances away; "Man, I fucking missed this."
+     Mine: the narration; Denny as the one who fires back and the pencil; Tyler with the speaker; Marta calling the
+     pie; what he and Grace see (the kids with flashlights, the shouse window); the northern lights and Irene (438).
+     His inner state at "I trust you" is shown with what is on the page (15h): the two crates in Praether's barn,
+     Lou's "Don't tell anybody you have these", "Grace most of all" and "an ace in the hole" (all Ch 17), the guitar
+     she gave him, and "His face went hot in the dark."
+     INVENTED, flagged: Priya grew up in Fresno (he left the place blank); "better than sixty people"; Lou lights
+     the pile and Grace sits a long way back from the heat (the page has her eight feet from a stove in 2025 and
+     building the fire herself in 2027, so in 2026 she keeps her distance); "you said something about the ocean
+     once" in place of the tide pools of 439, which come from a July 2027 scene. LEFT OUT, flagged: "a few $100,000
+     worth of robot arms if he can find a buyer". The page says nobody would bid on them (Ch 15, Ch 25) and that
+     arms cost "a few thousand" (Ch 34), so no figure is given. The real people and places in Elijah's account of
+     Jonathan Richman are CT's.
+     (b) Chapter 36, the 2027 fire: everything from "There was a guitar going around too ..." through "She put her
+     head on his shoulder." is now "Curtis's uncle's guitar went around." Grace builds that fire; the woman from
+     Spokane and the fight follow as before, and the fight now pays off "I trust you."
+     Check row 439 narrowed. Edit 437 (the Telecaster plugged in, "one evening in those weeks") now comes after this
+     fire, as planned.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

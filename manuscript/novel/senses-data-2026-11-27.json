@@ -1789,6 +1789,30 @@
   ]
  },
  {
+  "scene": 132,
+  "sound": [
+   "The whole fire laughed.",
+   "Everybody around the fire who knew it sang along",
+   "It moved slowly and didn't make a sound."
+  ],
+  "touch": [
+   "where the heat didn't reach",
+   "She put her head on his shoulder.",
+   "A little lump came up in his throat, and he swallowed.",
+   "His face went hot in the dark."
+  ],
+  "smell": [],
+  "taste": [],
+  "sight": [
+   "Low over the north ridge the sky had gone green.",
+   "Kids were chasing each other through the stubble with flashlights"
+  ],
+  "physics": [],
+  "food_or_drink_not_tasted": [
+   "Come get your pie before it goes cold!"
+  ]
+ },
+ {
   "scene": 87,
   "sound": [
    "she said, into the pillow"

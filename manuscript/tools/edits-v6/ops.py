@@ -1987,6 +1987,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (407, 'but only a few did.\nThe dog moved under the table.', 'but only a few did.\nA woman near the middle of the table stood up with her plate. "Does anybody want seconds?"\n"Yes, I\'ll come with you," somebody said, and a chair scraped back. Around the two of them people started talking again, about the cornbread, about anything.\nThe dog moved under the table.'),
 (408, 'he went to bed that night feeling a little bit lighter.', 'he went to bed that night feeling full, with the light of this new community pushing away at the darkness that had invaded his heart.'),
 (409, "She smelled great, better than anyone he'd ever smelled before.", "She smelled great, better than anyone he'd ever smelled before. He hadn't noticed it at the dinner, but now, without all the people and food around, it was quite noticeable. *Perhaps a new perfume?*"),
+(410, 'The following Tuesday, Curtis asked whether he wanted to ride along.', 'Two days later, Curtis asked whether he wanted to ride along.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

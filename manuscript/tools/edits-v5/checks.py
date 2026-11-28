@@ -448,4 +448,5 @@ C=[
 (407, 'Ch 17', ['but only a few did.\nA woman near the middle of the table stood up with her plate. "Does anybody want seconds?"\n"Yes, I\'ll come with you," somebody said, and a chair scraped back. Around the two of them people started talking again, about the cornbread, about anything.\nThe dog moved under the table.\nUnder the plywood'], []),
 (408, 'Ch 17', ['A chuckle came over him and he went to bed that night feeling full, with the light of this new community pushing away at the darkness that had invaded his heart.'], ['feeling a little bit lighter']),
 (409, 'Ch 17', ['She smelled great, better than anyone he\'d ever smelled before. He hadn\'t noticed it at the dinner, but now, without all the people and food around, it was quite noticeable. Perhaps a new perfume?\n"Hey, I\'m sorry," he said.'], []),
+(410, 'Ch 17', ['"You do that," he said.\n\nTwo days later, Curtis asked whether he wanted to ride along.'], ['The following Tuesday']),
 ]

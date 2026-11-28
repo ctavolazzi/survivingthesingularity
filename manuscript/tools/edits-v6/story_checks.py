@@ -82,7 +82,7 @@ WHEN = """
 43|2025-03-12|March 2025: the barn; his first Sundays|worked
 44|2025-03-28|Friday 28 March 2025, three weeks after the broom: his first dinner; then the same dinner|worked
 45|2025-03-30|That Sunday; then the same day|stated
-46|2025-04-01|The following Tuesday|stated
+46|2025-04-01|Two days later (after the Sunday of the truck; 'The following Tuesday' until edit 410)|worked
 47|2025-04-24|Late April 2025, Thursday to Monday, seven weeks after the broom|stated
 48|2025-04-01|Earlier that April, to May: the order, the two designs|stated
 49|2025-05-03|The first build weekend|worked

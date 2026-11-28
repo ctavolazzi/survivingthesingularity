@@ -5196,6 +5196,14 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      his "Hey, I'm sorry ... what kind of perfume you're wearing?" His words; "noticable" spelled "noticeable".
      "Perhaps a new perfume?" is set in italics as his thought (rule of edit 387; my call, flagged to CT).
 
+410. **Chapter 17: "The following Tuesday" out.** CT, 28 Nov, reading V9 (page 320), with the line on screen: "Again with
+     the Tuesday!s!" (He asked the same at Chapter 15: "Why the fuck do we mention Tuesday so much".) "The following
+     Tuesday, Curtis asked whether he wanted to ride along." is now "Two days later, Curtis asked whether he wanted to
+     ride along." The scene before it is the Sunday of the truck, so the day is still Tuesday 1 April 2025 and the
+     calendar holds; the route runs on Tuesdays (Ch 36), which the page no longer needs to say here. Words mine.
+     23 other lines in the book still say Tuesday; none was changed here (CT has the list of offered replacements,
+     not yet answered).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

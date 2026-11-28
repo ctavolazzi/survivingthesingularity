@@ -1990,6 +1990,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (410, 'The following Tuesday, Curtis asked whether he wanted to ride along.', 'Two days later, Curtis asked whether he wanted to ride along.'),
 (411, '"Doesn\'t change your dinner," he said.', '"Oh Rosa, they could make a bajillion robots and none of them could ever replace you here in my heart," he said.\n"Oh mijo," Rosa said with a hearty laugh, "You do too much!"\nThey were flirting, but in the friend way. Elijah had seen this a lot when he was playing gigs. It felt familiar, in the best way, like going back to swim in a river you know well or watching an old movie you love.'),
 (412, "a question he hadn't had a minute ago. Agreed on what?", "a question he hadn't had a minute ago. Agreed on what? Was there another shoe at play?"),
+(413, '"That\'s food." Curtis downshifted for the grade. "Costs money to grow. Costs money to haul. Costs money to cook. Always has."\n"I just mean the whole system\'s…"', '"That\'s food under capitalism for ya," Curtis said. He downshifted for the grade. "Costs money to grow. Costs money to haul. Costs money to cook. Always has." He laughed. "This is where Grace says, \'Oh come on, Curtis, not now.\' They\'ll all tell you I\'ve got a thing about capitalism."\n"I mean, who doesn\'t?" Elijah said, the trauma of recent events coursing through him. "The whole system\'s…"'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

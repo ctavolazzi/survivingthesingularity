@@ -5217,6 +5217,20 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      another shoe at play?\"" Added after "Agreed on what?" at the kitchen pass, before "They drove back." His words,
      set roman like the question before it. Seven words in.
 
+413. **Chapter 17: Curtis's thing about capitalism.** CT, 28 Nov, reading V9 (page 325): "That's food under capitalism
+     for ya,\" Curtis said (continue the lines) \"Oh come on Curtis, not now.\" (Have someone explain to Elijah that
+     Curtis has a thing about capitalism)". Told that only Curtis and Elijah are in the truck, he added: "I mean, who
+     doesn't Elijah can say, the trauma of recent events coursing through him". On the drive home, "That's food."
+     Curtis downshifted ... / "I just mean the whole system's…" is now: "That's food under capitalism for ya," Curtis
+     said. He downshifted for the grade. "Costs money to grow. Costs money to haul. Costs money to cook. Always has."
+     He laughed. "This is where Grace says, 'Oh come on, Curtis, not now.' They'll all tell you I've got a thing about
+     capitalism." / "I mean, who doesn't?" Elijah said, the trauma of recent events coursing through him. "The whole
+     system's…" His: the capitalism line, "Oh come on, Curtis, not now", "I mean, who doesn't?" and its tag. Mine,
+     because nobody else is in the truck: Curtis says Grace's line for her (she told him "not now" twice at the pass
+     an hour before) and does the explaining himself; "He laughed."; "I just mean" dropped so "I mean" isn't said
+     twice. His next speech ("Nobody designed it. It grew.") is unchanged: his thing is that he won't stop talking
+     about it, not that he wants it knocked down. Flagged to CT.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

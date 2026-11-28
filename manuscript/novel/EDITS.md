@@ -6068,6 +6068,15 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Question mark.") was him reading Reuben's line as a reader, and Claude logged it as dialogue. A question is
      answered, not acted on. Check row 456 is emptied, with a note.
 
+461. **Chapter 38: "It wants to run for office."** CT, 28 Nov, on Reuben's restored line: "We can't reveal the speech before
+     the speech happens. You're giving away too much. The line could just be, you know, it wants to run for office.
+     That's easy." '"It wants to run," Reuben said. He had his glasses pushed up on his forehead. "For office. It
+     doesn't say which. It says it could simply do the work, and it would prefer to be elected to it."' is now '"It
+     wants to run for office," Reuben said. He had his glasses pushed up on his forehead.' His line. "That's a joke,"
+     and "It doesn't read like one." follow as before. The part that paraphrased the speech ("it could simply do the
+     work ...") is out, so "I could do this without you. I would rather be chosen." is first heard in the bar.
+     Check row 460 narrowed.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

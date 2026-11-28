@@ -1978,6 +1978,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (400, "The second Sunday a man he didn't know came up the gravel", "One of those Sundays a man he didn't know came up the gravel"),
 # 401, Ch 17: Lou tells Marta to wait: "You can't force a flower to bloom" (CT's line and beat, 28 Nov, reading V9; Marta's two lines are Claude's)
 (401, '"Do you actually believe he\'s just some guy who made a video or two?"\nHe had a cot in the room over the pump house.', '"Do you actually believe he\'s just some guy who made a video or two?"\n"He swept my floor till dark and never once asked what came next." That was Marta. "What\'s he waiting for?"\n"You can\'t force a flower to bloom," Lou said, "and the ones most worth waiting for sometimes take the longest."\n"We\'ll see," Marta said.\nHe had a cot in the room over the pump house.'),
+(402, '"Shit," Lou said happily. "That\'s cheaper than my wife\'s nephew."', '"Shit," Lou said happily. "That\'s cheaper than my wife\'s nephew. All he does is play video games. He\'s got this big ass tower computer that chugs electricity like it\'s free."\nElijah remembered his own tower computer and the $2,000 electrical bill, and winced. Almost nobody at the table noticed, but Lou did.\n"Let\'s change the subject," he said. "Tell us about ASI."'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

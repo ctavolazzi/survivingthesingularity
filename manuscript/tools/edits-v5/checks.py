@@ -437,4 +437,5 @@ C=[
 (399, 'Ch 17', ['He told his ma about his week and got back nothing but the sound of the radio and a half-sleepy "Barry?" With a now-familiar heaviness in his heart, he told her he loved her and got off the phone. The co-op let him be.'], ['He told the radio about his week.']),
 (400, 'Ch 17', ["The co-op let him be.\nOne of those Sundays a man he didn't know came up the gravel with his phone already out."], ["The second Sunday a man"]),
 (401, 'Ch 17', ['"You can\'t force a flower to bloom," Lou said, "and the ones most worth waiting for sometimes take the longest."\n"We\'ll see," Marta said.\nHe had a cot in the room over the pump house.', '"He swept my floor till dark and never once asked what came next." That was Marta.'], []),
+(402, 'Ch 17', ["He's got this big ass tower computer that chugs electricity like it's free.", 'Elijah remembered his own tower computer and the $2,000 electrical bill, and winced. Almost nobody at the table noticed, but Lou did.', '"Let\'s change the subject," he said. "Tell us about ASI."\n"ASI is a hand'], ['than my wife\'s nephew."\n"ASI']),
 ]

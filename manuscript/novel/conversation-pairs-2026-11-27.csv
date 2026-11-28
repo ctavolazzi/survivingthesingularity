@@ -1,6 +1,6 @@
 Who,With,Lines traded,Scenes,First,Last,Where
 Elijah,Grace,226,35,Ch 15,Ch 39,"Ch 15, Ch 16, Ch 17, Ch 18, Ch 19, Ch 21, Ch 22, Ch 23, Ch 24, Ch 25, Ch 26, Pondwater, Ch 27, Ch 30, Ch 31, Ch 32, Ch 33, Ch 34, Ch 36, Ch 39"
-Elijah,Lou,125,16,Ch 17,Ch 38,"Ch 17, Ch 20, Ch 21, Ch 26, Ch 29, Ch 30, Ch 32, Ch 33, Ch 34, Ch 35, Ch 37, Ch 38"
+Elijah,Lou,127,16,Ch 17,Ch 38,"Ch 17, Ch 20, Ch 21, Ch 26, Ch 29, Ch 30, Ch 32, Ch 33, Ch 34, Ch 35, Ch 37, Ch 38"
 David,Elijah,95,8,Ch 0,Ch 39,"Ch 0, Ch 1, Ch 5, Ch 7, Ch 13, Ch 39"
 Elijah,Marta,67,19,Ch 16,Ch 37,"Ch 16, Ch 17, Ch 18, Ch 19, Ch 21, Ch 22, Ch 24, Pondwater, Ch 27, Ch 29, Ch 31, Ch 33, Ch 34, Ch 37"
 Elijah,the old man,66,2,Ch 15,Ch 17,"Ch 15, Ch 17"
@@ -28,8 +28,8 @@ Curtis,Elijah,15,8,Ch 17,Ch 33,"Ch 17, Ch 19, Ch 22, Pondwater, Ch 28, Ch 29, Ch
 Marta,Tyler,13,5,Ch 19,Ch 33,"Ch 19, Ch 27, Ch 29, Ch 30, Ch 33"
 Lou,Patricia,12,3,Ch 21,Ch 34,"Ch 21, Ch 33, Ch 34"
 Priya,Tyler,12,6,Ch 26,Ch 38,"Ch 26, Ch 27, Ch 33, Ch 38"
+Lou,Priya,11,8,Ch 17,Ch 32,"Ch 17, Ch 19, Ch 21, Ch 22, Ch 23, Ch 26, Ch 32"
 Lou,Ma,10,1,Ch 17,Ch 17,Ch 17
-Lou,Priya,10,7,Ch 19,Ch 32,"Ch 19, Ch 21, Ch 22, Ch 23, Ch 26, Ch 32"
 Grace,Tyler,10,5,Ch 19,Ch 38,"Ch 19, Ch 21, Ch 25, Ch 33, Ch 38"
 Lou,Tyler,10,3,Ch 22,Ch 34,"Ch 22, Ch 33, Ch 34"
 Curtis,Wren,10,4,Ch 23,Ch 38,"Ch 23, Ch 26, Ch 31, Ch 38"
@@ -44,7 +44,6 @@ Elijah,the realtor,6,1,Ch 0,Ch 0,Ch 0
 Elijah,Trent,6,2,Ch 11,Ch 12,"Ch 11, Ch 12"
 Lou,Praether,6,1,Ch 17,Ch 17,Ch 17
 Denny,Marta,6,5,Ch 17,Ch 34,"Ch 17, Ch 27, Ch 29, Ch 33, Ch 34"
-Denny,Priya,6,5,Ch 17,Ch 34,"Ch 17, Ch 21, Ch 26, Ch 31, Ch 34"
 Denny,Reuben,6,3,Ch 23,Ch 33,"Ch 23, Ch 31, Ch 33"
 Elijah,Frank,6,3,Ch 25,Ch 38,"Ch 25, Ch 38"
 Priya,Wren,6,4,Ch 26,Ch 38,"Ch 26, Pondwater, Ch 33, Ch 38"
@@ -53,13 +52,13 @@ Ma,the moderator,5,1,Ch 8,Ch 8,Ch 8
 Elijah,Rosa,5,3,Ch 17,Ch 30,"Ch 17, Ch 27, Ch 30"
 Grace,Rosa,5,2,Ch 17,Ch 27,"Ch 17, Ch 27"
 Patricia,Tyler,5,2,Ch 19,Ch 38,"Ch 19, Ch 38"
+Denny,Priya,5,4,Ch 21,Ch 34,"Ch 21, Ch 26, Ch 31, Ch 34"
 Irene,Marta,5,3,Ch 23,Ch 34,"Ch 23, Ch 29, Ch 34"
 Denny,Wren,5,2,Ch 26,Ch 34,"Ch 26, Ch 34"
 Curtis,Denny,5,3,Ch 27,Ch 33,"Ch 27, Ch 30, Ch 33"
 Lupe,Marta,5,3,Ch 28,Ch 34,"Ch 28, Ch 29, Ch 34"
 Patricia,Priya,5,2,Ch 33,Ch 34,"Ch 33, Ch 34"
 Elijah,the Architect,4,2,Ch 3,Ch 39,"Ch 3, Ch 39"
-Denny,Lou,4,2,Ch 17,Ch 33,"Ch 17, Ch 33"
 Curtis,Rosa,4,1,Ch 17,Ch 17,Ch 17
 Grace,Reuben,4,2,Ch 23,Ch 38,"Ch 23, Ch 38"
 Priya,Reuben,4,4,Ch 23,Ch 38,"Ch 23, Ch 33, Ch 34, Ch 38"
@@ -69,6 +68,7 @@ Frank,Marta,4,2,Ch 27,Ch 34,"Ch 27, Ch 34"
 Irene,Tyler,4,2,Ch 27,Ch 32,"Ch 27, Ch 32"
 Tyler,Wren,4,2,Ch 32,Ch 34,"Ch 32, Ch 34"
 David,the Architect,4,1,Ch 39,Ch 39,Ch 39
+Denny,Lou,3,2,Ch 17,Ch 33,"Ch 17, Ch 33"
 Curtis,Reuben,3,3,Ch 23,Ch 34,"Ch 23, Ch 31, Ch 34"
 Denny,Tyler,3,2,Ch 25,Ch 33,"Ch 25, Ch 33"
 Curtis,Frank,3,2,Ch 27,Ch 27,Ch 27

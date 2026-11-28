@@ -5124,6 +5124,17 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      in the same chapter Lou says to Grace, "He will play when he's ready. We cannot force the music out of him." (his,
      edit 108), the same thought about the amp. 44 words in. Logged only.
 
+402. **Chapter 17: Lou's nephew and the tower computer.** CT, 28 Nov, reading V9 (page 301): "Cheaper than my wife's
+     nephew is confusing, add a line about video games and a tower computer. \"he's got this big ass tower computer
+     that chugs electricity like it's free.\" Elijah remembered his own tower computer and the $2000 electrical bill,
+     and winced. Almost nobody at the table noticed, but Lou did. \"Let's change the subject, tell us about AGI.\""
+     After "That's cheaper than my wife's nephew." Lou goes on: "All he does is play video games. He's got this big ass
+     tower computer that chugs electricity like it's free." Then: "Elijah remembered his own tower computer and the
+     $2,000 electrical bill, and winced. Almost nobody at the table noticed, but Lou did." / "Let's change the subject,"
+     he said. "Tell us about ASI." Mine: "All he does is play video games." (the video-game line he asked for), the tag
+     "he said", and ASI for AGI, because Elijah has just defined AGI seven lines up and his next line is "ASI is a
+     hand that's better than every hand who ever lived." The bill on the page is $2,011.46 (Ch 5). Flagged to CT.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

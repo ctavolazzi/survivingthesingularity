@@ -5352,6 +5352,23 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      the 9:40 call at the end of the scene are unchanged and now have this behind them. The senses data's quote for
      the knock follows the new wording.
 
+421. **Chapter 18: he stands there and takes it in.** CT, 28 Nov, reading V9 (page 336): "Instead of immediately having
+     him take action and bring the jars in, have him just sit there and process what just happened. Think back to all
+     the people from his past that, you know, offered him opportunities or doubts that he had, or, you know, maybe
+     even think about the truck stop $17 shower and then come to the conclusion reasonably and think to himself, she
+     just helped me. She just did more for me. Than any billionaire or manager ever had. Something like that."
+     Between "He stood in the doorway after she left, in the cold" and "He brought the jars in":
+     ... in the cold, and for a while he didn't move. / Ruby had offered him a million dollars at an elevator. Gus had
+     written a phone number on the back of a gas receipt. Nina had walked him around a parking structure so the news
+     wouldn't blindside him. In Stockton it had cost seventeen dollars to stand under hot water and take stock,
+     alone. / Marta had come up the steps on a Sunday, poured herself coffee in one of his mugs, and told him about
+     two men she used to work with. / *She just helped me*, he thought. *She just did more for me than any
+     billionaire or manager ever had.*
+     His: the thought, word for word (italic, tag roman), and the direction. Mine: which people and what each did,
+     every one from the page (Ruby's million at the elevator, Ch 10; Gus's gas receipt, Ch 11; Nina's walk round the
+     parking structure, Ch 6; the seventeen-dollar shower where he "took stock", Ch 12; Marta's coffee in his mug,
+     this scene). Nothing invented. He stands; the page has him in the doorway, so he does not sit.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -2009,6 +2009,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (425, 'He found Grace at the kitchen trailer that week and gave her back three clean jars.', 'He found Grace at the kitchen trailer that week, at the stove with a pot of soup going, and gave her back three clean jars.'),
 (425, 'Then she turned to the pot on the stove, filled one of them again', 'Then she turned back to the pot, filled one of them again'),
 (426, 'Including you, spreadsheet."', 'Including you, Mr. Spreadsheet."'),
+(427, 'He had spent his first weeks sweeping and learning the shop, and here at last was something he was actually trained to do.', "Up until this point he'd mostly been doing chores, little tasks, odds and ends, sharing his knowledge, answering questions when people asked. He'd really enjoyed bonding with folks over their mutual interests, but this was an opportunity for him to contribute something that felt tangible, and it was work he was actually trained to do."),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

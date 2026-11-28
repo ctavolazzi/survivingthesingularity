@@ -5405,6 +5405,18 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      "Including you, Mr. Spreadsheet." It is the second "Mr. Spreadsheet" in the book; the first is her opening line
      in Chapter 16 (edit 388). One word in.
 
+427. **Chapter 19: why he volunteers for the design.** CT, 28 Nov, reading V9 (pages 338 to 344): "He should start to
+     feel like he's contributing real value. Up until this point, he'd mostly been doing chores, little tasks, odds
+     and ends, sharing his knowledge, answering questions when people asked, that sort of thing. And he'd really
+     enjoyed bonding with folks over their mutual interests, but this was an opportunity for him to really contribute
+     something that felt more real. Contribute something that felt tangible." After "Elijah volunteered for the
+     design.", the sentence "He had spent his first weeks sweeping and learning the shop, and here at last was
+     something he was actually trained to do." is now: Up until this point he'd mostly been doing chores, little
+     tasks, odds and ends, sharing his knowledge, answering questions when people asked. He'd really enjoyed bonding
+     with folks over their mutual interests, but this was an opportunity for him to contribute something that felt
+     tangible, and it was work he was actually trained to do. His words; he said it twice ("more real", then
+     "tangible"), and the last version is the line. The page's "actually trained to do" is kept on the end.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

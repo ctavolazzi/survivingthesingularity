@@ -2040,6 +2040,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (443, '"I saw the pawn ticket in your truck when I had the dash apart," Curtis said. "Didn\'t seem right."\n"It\'s the same one my dad used to play," Grace said.', '"It\'s the same one my dad used to play," Grace said.'),
     (443, 'scrolled back to the old thread with Nate and Wes. Load-in times. Set lists. A picture of the three of them at the Gravenstein fair. He read for a long time. The amp stayed under its blanket.', 'scrolled back to the old thread with Nate and Wes. It was mostly load-in times and set lists, and one picture of the three of them at the Gravenstein fair. He read back to the first message. The amp stayed under its blanket.'),
     (443, "Don't tell anybody you have these, Lou had said. Grace most of all. An ace in the hole. And up in the shouse,", "Don't tell anybody you have these, Lou had said, Grace most of all. An ace in the hole, he'd called it. And up in the shouse,"),
+    (444, 'He would have starved before he proved her right.', "He would have starved before he proved her right.\nHe could have called David, or Wes. The one time he had asked anybody for anything, he had asked with a phone propped on a steering wheel, and what came back was *Fuck you. You're just asking for handouts.* and Nate telling him to take the band's name off the page. So he did not call. He was not going to ask twice."),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

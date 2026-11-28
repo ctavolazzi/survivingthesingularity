@@ -5720,6 +5720,20 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      lightest-touch zone; he has now played at the harvest fire (October 2026), plugged in that November, and played
      at the 2027 fire.
 
+444. **Chapter 15: why he doesn't call anyone, said out loud.** CT, 28 Nov: "ultimately 5 months homeless after selling his
+     mom's farm with nowhere to go doesn't seem reasonable. Like, he's got friends he could ask ... he needs to go
+     through some more thought processes to show that he's not just being boneheaded." Told that Chapter 13 already
+     holds half the reason (the one time he asks for help, on video in the hospital garage, the replies are "Fuck
+     you. You're just asking for handouts." and Nate's "Take the band's name off that page.") and that the book never
+     ties it to the truck months, he said: "Connect the two out loud in the book". After the paragraph about the
+     account ("... He would have starved before he proved her right."), a new paragraph: He could have called David,
+     or Wes. The one time he had asked anybody for anything, he had asked with a phone propped on a steering wheel,
+     and what came back was *Fuck you. You're just asking for handouts.* and Nate telling him to take the band's name
+     off the page. So he did not call. He was not going to ask twice. Words mine, to his go; every piece is on the
+     page in Chapter 13 (the phone "propped on the wheel", the two messages, "he had never asked them for one
+     thing"). 63 words in. Chapter 15 is outside the published sample. The rest of his note (David's offer, a loan,
+     texting Wes, writing in the truck) is a plan waiting on his answers, not written.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

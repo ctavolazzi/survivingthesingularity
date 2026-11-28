@@ -409,4 +409,5 @@ C=[
 (377, 'Ch 15', ["Back at the cannery he had called them his insurance policy, something to stand on if the floor went out. Well, the floor was out. Somewhere there was a place"], []),
 (378, 'Ch 15', ["He still made videos, too. The app paid him less than a dollar"], ["He never told anybody that part."]),
 (379, 'Ch 15', ["A supplement company wrote to him, and a gambling thing, and a man who sold buckets of freeze-dried food."], ["a crypto thing"]),
+(380, 'Ch 15', ["Two hundred followers had turned into a number he didn't really want to acknowledge. It just felt too surreal."], ["a number he didn't look at."]),
 ]

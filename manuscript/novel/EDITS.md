@@ -4849,6 +4849,11 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      codes and bank accounts, and "the coin slot" of Chapter 2, a coin-operated machine. Rule for the book from here:
      no crypto. Logged only.
 
+380. **Chapter 15: the number he didn't want to acknowledge.** CT, 28 Nov, reading V9 (page 245): "Into a number he
+     didn't really want to acknowledge. it just felt too surreal." "Two hundred followers had turned into a number he
+     didn't look at." becomes "Two hundred followers had turned into a number he didn't really want to acknowledge. It
+     just felt too surreal." CT's words. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -1930,6 +1930,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (378, "He still made videos, too. He never told anybody that part. The app paid him", "He still made videos, too. The app paid him"),
 # 379, Ch 15: no crypto; a gambling thing (CT, 28 Nov, reading V9)
 (379, "A supplement company wrote to him, and a crypto thing, and a man", "A supplement company wrote to him, and a gambling thing, and a man"),
+# 380, Ch 15: the number he didn't want to acknowledge (CT's words, 28 Nov, reading V9)
+(380, "Two hundred followers had turned into a number he didn't look at.", "Two hundred followers had turned into a number he didn't really want to acknowledge. It just felt too surreal."),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

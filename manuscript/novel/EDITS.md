@@ -5711,7 +5711,7 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      (b) The birthday, the last paragraph: "Load-in times. Set lists. A picture of the three of them at the
      Gravenstein fair. He read for a long time." (stacked fragments, section 10; "a long time" is a counted habit)
      is now "It was mostly load-in times and set lists, and one picture of the three of them at the Gravenstein
-     fair. He read all the way to the top."
+     fair. He read back to the first message."
      (c) The harvest fire (Ch 27): "Don't tell anybody you have these, Lou had said. Grace most of all. An ace in the
      hole." (three fragments in a row) is now "Don't tell anybody you have these, Lou had said, Grace most of all.
      An ace in the hole, he'd called it."

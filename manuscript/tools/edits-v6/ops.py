@@ -1983,6 +1983,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (404, 'He put both hands on the table. "We\'re the ones who just built the flying car.', 'He put both hands on the table. "Who raised the horses? We did. We\'re the ones who just built the flying car.'),
 (405, 'The real fight started over something small.\nThe man with the gray ponytail was Curtis Cudworth.', 'The man with the gray ponytail had kept his glass on the table. His name was Curtis Cudworth.'),
 (405, 'After that night it was a rule.\nElijah offered what sounded like the reasonable middle.', 'After that night it was a rule.\nGrace leaned in close to Elijah, and he felt his face get a little warm.\n"He really means well, he does, but he\'s just…" She watched Curtis lift one corner of his phone, look under it, and lay it back down. "He\'s just… in a world of his own. We appreciate him."\nShe looked back at Elijah, and the voice she\'d used for Curtis didn\'t change.\n"We appreciate all sorts of unusual people around here."\n*Unusual people.*\nSo that\'s what they thought of him.\nElijah offered what sounded like the reasonable middle.'),
+(406, 'The dog moved under the table. Somebody laughed, once, the kind that lets everyone breathe.', '"Denny, you live on a farm. You\'re not going to go hungry." Lou chuckled, trying to get others to laugh along with him, but only a few did.\nThe dog moved under the table.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

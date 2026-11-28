@@ -5165,6 +5165,15 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Curtis didn't change" for the condescension he asked to have shown, not named. "Unusual people." is a thought,
      so italic (rule of edit 387). Grace is in the next chair (the page says so at the forearm, later in the scene).
 
+406. **Chapter 17: Lou tries to cut the tension.** CT, 28 Nov, reading V9 (page 310): "Lou will try to cut the tension
+     here, and say something like \"Denny, you live on a farm. You're not going to go hungry.\" Lou chuckled trying to
+     get others to laugh along with him, but only a few did." After Denny's "I need an answer that doesn't end with me
+     starting over hungry.": "Denny, you live on a farm. You're not going to go hungry." Lou chuckled, trying to get
+     others to laugh along with him, but only a few did. / The dog moved under the table. His words. Out, because it
+     was the same laugh told a second time and it said the table breathed, which his beat says it did not: "Somebody
+     laughed, once, the kind that lets everyone breathe." (my call; flagged to CT). The senses data's sound for the
+     scene moves to Lou's chuckle.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

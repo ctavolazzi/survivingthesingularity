@@ -5701,6 +5701,25 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      watcher is, and now it does not say how the name reached him either: the question is on the plants sheet as
      left open on his word.
 
+443. **Chapters 26 and 27: three of Claude's own lines tightened, after an editor's read of today's scenes.** CT, 28 Nov:
+     "make sure that all the edits are logged and that the birthday scene is good. Critique your work from the
+     perspective of an editor and a writer ... I want to have the story feel like my own work." Read against
+     WRITING-INSTRUCTIONS 6, 10 and 15; only words Claude wrote were touched, none of his.
+     (a) The birthday (Ch 26): Curtis's "I saw the pawn ticket in your truck when I had the dash apart. Didn't seem
+     right." is out. It was an invented fact, and it stood between "This is an American Standard." and Grace's "It's
+     the same one my dad used to play," which is his exchange.
+     (b) The birthday, the last paragraph: "Load-in times. Set lists. A picture of the three of them at the
+     Gravenstein fair. He read for a long time." (stacked fragments, section 10; "a long time" is a counted habit)
+     is now "It was mostly load-in times and set lists, and one picture of the three of them at the Gravenstein
+     fair. He read all the way to the top."
+     (c) The harvest fire (Ch 27): "Don't tell anybody you have these, Lou had said. Grace most of all. An ace in the
+     hole." (three fragments in a row) is now "Don't tell anybody you have these, Lou had said, Grace most of all.
+     An ace in the hole, he'd called it."
+     Read and left: openers.py finds no run in either new scene; every spoken line he dictated is as he said it.
+     FOR CT, not changed: Chapter 37's "His hands had forgotten more than he thought." is older text in the
+     lightest-touch zone; he has now played at the harvest fire (October 2026), plugged in that November, and played
+     at the 2027 fire.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

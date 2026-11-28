@@ -4920,6 +4920,16 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      later is still a second invitation. Check rows 100, 159, 197 and 304 narrowed; the italic list for the email
      rewritten. Net 9 words out. Logged only.
 
+383. **Chapter 15: his reflection after Grace's reply set in roman.** CT, 28 Nov, reading V9: "We got a formatting error
+     here where the email text and his reflection on it are both italicized for some reason. move his reflection to a
+     new paragraph with a line break (no stars)". Found by checking the italics of every paragraph around the messages
+     in the built .docx: after Grace's reply ("P.S. Eat something first. It's two days of driving and you look thin."),
+     the paragraph "There was something about the way she asked that reminded Elijah of the truth he had seen in the eyes
+     of the woman from the conference. As burned and cautious as he was, something in him felt a tug." (CT's, edit 84)
+     was in italics. It was already a paragraph of its own; it is now roman. The words do not change. A blank line with
+     no stars is not something the build has (an empty paragraph prints as the scene-break stars); told to him. No
+     other narration paragraph in the book is fully italic. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

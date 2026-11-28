@@ -6,21 +6,21 @@ Elijah,Marta,71,22,Ch 16,Ch 37,"Ch 16, Ch 17, Ch 18, Ch 19, Ch 21, Ch 22, Ch 24,
 Elijah,the old man,68,2,Ch 15,Ch 17,"Ch 15, Ch 17"
 Elijah,Ruby,63,3,Ch 8,Ch 10,"Ch 8, Ch 9, Ch 10"
 Bidwell,Bidwell's reader,51,4,Meanwhile (after Ch 2),Meanwhile (after Ch 37),"Meanwhile (after Ch 2), Meanwhile (after Ch 10), Meanwhile (after Ch 23), Meanwhile (after Ch 37)"
-Elijah,Priya,40,13,Ch 17,Ch 38,"Ch 17, Ch 19, Ch 21, Ch 22, Ch 26, Ch 27, Ch 29, Ch 31, Ch 32, Ch 38"
 Devendra,Elijah,38,6,Ch 1,Ch 37,"Ch 1, Ch 2, Ch 6, Ch 25, Ch 32, Ch 37"
+Elijah,Priya,38,12,Ch 17,Ch 32,"Ch 17, Ch 19, Ch 21, Ch 22, Ch 26, Ch 27, Ch 29, Ch 31, Ch 32"
 Denny,Elijah,36,9,Ch 17,Ch 38,"Ch 17, Ch 21, Ch 25, Ch 30, Ch 31, Ch 33, Ch 34, Ch 37, Ch 38"
+Curtis,Elijah,34,13,Ch 17,Ch 38,"Ch 17, Ch 19, Ch 22, Ch 26, Pondwater, Ch 27, Ch 28, Ch 29, Ch 30, Ch 33, Ch 38"
 Elijah,Gus,33,1,Ch 11,Ch 11,Ch 11
-Curtis,Elijah,32,12,Ch 17,Ch 33,"Ch 17, Ch 19, Ch 22, Ch 26, Pondwater, Ch 27, Ch 28, Ch 29, Ch 30, Ch 33"
 Elijah,Ma,30,9,Ch 0,Ch 36,"Ch 0, Ch 3, Ch 7, Ch 8, Ch 15, Ch 17, Ch 18, Ch 31, Ch 36"
 Ruby,the Architect,30,1,Ch 9,Ch 9,Ch 9
 Grace,Marta,29,8,Ch 16,Ch 38,"Ch 16, Ch 17, Ch 24, Ch 27, Ch 31, Ch 33, Ch 34, Ch 38"
 Curtis,Lou,28,9,Ch 19,Ch 38,"Ch 19, Ch 20, Ch 25, Ch 26, Ch 33, Ch 34, Ch 38"
 Elijah,the moderator,23,1,Ch 8,Ch 8,Ch 8
-Grace,Priya,21,8,Ch 17,Ch 38,"Ch 17, Ch 22, Ch 26, Ch 30, Ch 32, Ch 34, Ch 38"
 Marta,Priya,21,9,Ch 17,Ch 34,"Ch 17, Ch 21, Ch 22, Pondwater, Ch 27, Ch 28, Ch 29, Ch 34"
+Grace,Priya,20,7,Ch 17,Ch 34,"Ch 17, Ch 22, Ch 26, Ch 30, Ch 32, Ch 34"
 Curtis,Priya,20,9,Ch 19,Ch 34,"Ch 19, Ch 21, Ch 22, Ch 26, Pondwater, Ch 27, Ch 28, Ch 34"
 Lou,Wren,20,3,Ch 20,Ch 33,"Ch 20, Ch 26, Ch 33"
-Curtis,Grace,18,7,Ch 17,Ch 32,"Ch 17, Ch 22, Ch 26, Pondwater, Ch 27, Ch 29, Ch 32"
+Curtis,Grace,19,8,Ch 17,Ch 38,"Ch 17, Ch 22, Ch 26, Pondwater, Ch 27, Ch 29, Ch 32, Ch 38"
 Elijah,Tyler,18,8,Ch 19,Ch 38,"Ch 19, Ch 22, Pondwater, Ch 27, Ch 32, Ch 34, Ch 37, Ch 38"
 Elijah,Praether,17,1,Ch 17,Ch 17,Ch 17
 Grace,Lou,17,4,Ch 17,Ch 26,"Ch 17, Ch 23, Ch 26"
@@ -36,9 +36,9 @@ Curtis,Wren,10,4,Ch 23,Ch 38,"Ch 23, Ch 26, Ch 31, Ch 38"
 Elijah,the Architect,9,2,Ch 3,Ch 39,"Ch 3, Ch 39"
 Elijah,Irene,9,3,Ch 26,Ch 33,"Ch 26, Ch 32, Ch 33"
 Irene,Priya,9,2,Ch 27,Ch 34,"Ch 27, Ch 34"
+Denny,Marta,8,7,Ch 17,Ch 38,"Ch 17, Ch 26, Ch 27, Ch 29, Ch 33, Ch 34, Ch 38"
+Curtis,Marta,8,6,Ch 17,Ch 38,"Ch 17, Ch 19, Ch 22, Ch 27, Ch 31, Ch 38"
 Lou,Marta,7,4,Ch 17,Ch 33,"Ch 17, Ch 33"
-Denny,Marta,7,6,Ch 17,Ch 34,"Ch 17, Ch 26, Ch 27, Ch 29, Ch 33, Ch 34"
-Curtis,Marta,7,5,Ch 17,Ch 31,"Ch 17, Ch 19, Ch 22, Ch 27, Ch 31"
 Elijah,Wren,7,5,Ch 20,Ch 37,"Ch 20, Ch 23, Ch 31, Ch 37"
 Grace,Irene,7,4,Ch 30,Ch 38,"Ch 30, Ch 32, Ch 34, Ch 38"
 Elijah,the realtor,6,1,Ch 0,Ch 0,Ch 0
@@ -69,6 +69,7 @@ Denny,Lou,3,2,Ch 17,Ch 33,"Ch 17, Ch 33"
 Curtis,Rosa,3,1,Ch 17,Ch 17,Ch 17
 Curtis,Reuben,3,3,Ch 23,Ch 34,"Ch 23, Ch 31, Ch 34"
 Denny,Tyler,3,2,Ch 25,Ch 33,"Ch 25, Ch 33"
+Curtis,Tyler,3,2,Pondwater,Ch 38,"Pondwater, Ch 38"
 Curtis,Frank,3,2,Ch 27,Ch 27,Ch 27
 Grace,Rosa,3,1,Ch 27,Ch 27,Ch 27
 Frank,Wren,3,2,Ch 34,Ch 38,"Ch 34, Ch 38"
@@ -89,6 +90,7 @@ Marta,Patricia,2,2,Ch 33,Ch 38,"Ch 33, Ch 38"
 Frank,Patricia,2,2,Ch 33,Ch 38,"Ch 33, Ch 38"
 Bidwell's reader,Lou,2,1,Ch 34,Ch 34,Ch 34
 Hector,Lupe,2,1,Ch 34,Ch 34,Ch 34
+Denny,Rosa,2,1,Ch 38,Ch 38,Ch 38
 Elijah,Manny,1,1,Ch 3,Ch 3,Ch 3
 Ma,the Architect,1,1,Ch 3,Ch 3,Ch 3
 Elijah,Ray,1,1,Ch 5,Ch 5,Ch 5
@@ -102,7 +104,6 @@ Lou,Lupe,1,1,Ch 21,Ch 21,Ch 21
 Curtis,Patricia,1,1,Ch 21,Ch 21,Ch 21
 Elijah,the aide,1,1,Ch 26,Ch 26,Ch 26
 Patricia,the aide,1,1,Ch 26,Ch 26,Ch 26
-Curtis,Tyler,1,1,Pondwater,Pondwater,Pondwater
 Irene,Rosa,1,1,Ch 30,Ch 30,Ch 30
 Grace,Wren,1,1,Ch 31,Ch 31,Ch 31
 Irene,Lou,1,1,Ch 33,Ch 33,Ch 33
@@ -113,6 +114,6 @@ Patricia,Reuben,1,1,Ch 34,Ch 34,Ch 34
 Lou,Reuben,1,1,Ch 34,Ch 34,Ch 34
 Grace,Ma,1,1,Ch 36,Ch 36,Ch 36
 Devendra,Lou,1,1,Ch 37,Ch 37,Ch 37
+Priya,Rosa,1,1,Ch 38,Ch 38,Ch 38
 Patricia,Rosa,1,1,Ch 38,Ch 38,Ch 38
-Denny,Rosa,1,1,Ch 38,Ch 38,Ch 38
 Frank,Irene,1,1,Ch 38,Ch 38,Ch 38

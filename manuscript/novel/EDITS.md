@@ -6077,6 +6077,23 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      work ...") is out, so "I could do this without you. I would rather be chosen." is first heard in the bar.
      Check row 460 narrowed.
 
+462. **Chapter 38: the table's questions; Chapter 39: "While they bickered and argued on the farm ..."** CT, 28 Nov: "They
+     should ask more questions like, what does this mean? Is it over? What are we going to do about this? ...
+     Somebody needs to shut off our internet connection right now. How are we going to do that? It's satellite. I
+     don't care, cut the cord. While they bickered and argued on the farm about what to do, Elijah was blah, blah,
+     blah, blah, blah."
+     (a) Chapter 38, after Curtis's "It's in the walls" and "He's not wrong, Frank," Priya said., and before Lou's
+     "This is it.": "What does this mean?" Rosa said. / "Is it over?" Denny said. / "What are we going to do about
+     this?" Marta said. / "Somebody needs to shut off our internet connection right now," Curtis said. / "How are we
+     going to do that?" Tyler said. "It's satellite." / "I don't care. Cut the cord."
+     (b) Chapter 39, the drive, after he turns the phone off: "He went the long way, behind his grandmother's place
+     ..." now opens "While they bickered and argued on the farm about what to do, Elijah went the long way, behind
+     his grandmother's place, and slowed where the madrones stood in the dark."
+     His: every spoken line (he said the internet line three ways; the last is the line) and the first clause of
+     (b). Mine: who says each line (Curtis for the internet, since he wanted an EMP in Chapter 26 and has just said
+     "It's in the walls"; Tyler for the satellite); and what Elijah was doing, which he left open. Flagged: the
+     farm's connection being satellite is new to the page.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -4974,6 +4974,15 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      machine is coming for everybody's job.\"" becomes "\"Three. You really drove all the way up here to tell me a machine
      is going to take everybody's job? Seriously?\"" The rest of her speech is unchanged. CT's words. Logged only.
 
+390. **Chapter 16: Grace's skin.** CT, 28 Nov, reading V9: "Grace needs to have dark olive skin, not dark dark, like
+     medium dark, the way coffee looks when you add too much cream". Where Elijah first sees her, at the trailer hitch:
+     "She was a dark-skinned woman in her thirties, in rubber boots and a canvas coat with an apron under it, with a dark
+     braid coming apart down her back." becomes "She was a woman in her thirties with dark olive skin, the way coffee
+     looks when you add too much cream. She had on rubber boots and a canvas coat with an apron under it, and a dark
+     braid was coming apart down her back." "dark olive skin" and "the way coffee looks when you add too much cream" are
+     CT's; the split into two sentences is Claude's. It is the only place the book gives her skin. For the character
+     notes: medium dark, not very dark. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

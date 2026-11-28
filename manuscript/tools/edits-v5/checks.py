@@ -423,4 +423,5 @@ C=[
 (387, 'Ch 15', ["Figures, he thought. I hope they know a good mechanic."], ["I hope they have a good mechanic"]),
 (388, 'Ch 16', ["That's not a limitation, Mr. Spreadsheet. That's the load-b"], ["not a limitation, spreadsheet."]),
 (389, 'Ch 16', ["Three. You really drove all the way up here to tell me a machine is going to take everybody's job? Seriously?"], ["You drove up here to tell me a machine is coming for everybody's job."]),
+(390, 'Ch 16', ["She was a woman in her thirties with dark olive skin, the way coffee looks when you add too much cream. She had on rubber boots"], ["dark-skinned woman"]),
 ]

@@ -369,7 +369,7 @@ Everything here is from a line CT dictated or approved, or is in the book.
   her on "something that has eluded humanity's ..." and stopped: "No, she wouldn't talk like that." She can tease and
   swear inside an analogy ("Hold your horses, young lady."; "Just absolutely wreck your shit."). The table half
   listens to Curtis; when Marta is shaken, it stops eating.
-- **Grace.** Asks first: "Can I?" [106] Doubts herself out loud: "Maybe I'm a little too cautious." [123] Two voices,
+- **Grace.** Dark olive skin, medium dark, "the way coffee looks when you add too much cream" (CT, 28 Nov, edit 390); a dark braid. Asks first: "Can I?" [106] Doubts herself out loud: "Maybe I'm a little too cautious." [123] Two voices,
   the warm one and the one she uses on trailer hitches. Her written voice is formal with cheek ("that stupid Chobani
   yogurt commercial" [159]). She squints to show she's mad and grins anyway. "Intelligent", "assertive", "cares so
   much", "strong-willed, but she can be silly": shown, never listed.

@@ -1953,6 +1953,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (388, "That's not a limitation, spreadsheet.", "That's not a limitation, Mr. Spreadsheet."),
 # 389, Ch 16: Marta's "Three", as a question (CT's words, 28 Nov, reading V9)
 (389, '"Three. You drove up here to tell me a machine is coming for everybody\'s job." She pulled her glove off', '"Three. You really drove all the way up here to tell me a machine is going to take everybody\'s job? Seriously?" She pulled her glove off'),
+# 390, Ch 16: Grace's skin (CT's words, 28 Nov, reading V9)
+(390, 'She was a dark-skinned woman in her thirties, in rubber boots and a canvas coat with an apron under it, with a dark braid coming apart down her back.', 'She was a woman in her thirties with dark olive skin, the way coffee looks when you add too much cream. She had on rubber boots and a canvas coat with an apron under it, and a dark braid was coming apart down her back.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

@@ -5600,6 +5600,26 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      his music" still holds: this comes after it. Flagged: Chapter 37's "His hands had forgotten more than he
      thought" is now a year after he first plugs in, and a few days after he plays at the bonfire (edit 436).
 
+438. **Chapter 36: the bonfire, played out.** CT, 28 Nov: "I want the fire scene where he's playing songs and like
+     everybody's loving it. His fingers were slow on the changes, but nobody minded. And then, you know, it just kind
+     of comes back to him. Like, he just remembers how to play. And then somehow, contextually, somebody needs to
+     bring up Jonathan Richman, needs to bring up The Modern Lovers, needs to bring up Pablo Picasso was never called
+     an asshole, needs to bring up something about Mary ... There's got to be some sort of, like, nature up in
+     Washington that this farm could, like, demonstrate. Something beautiful ... And then, like, you know, the romance
+     between him and Grace heats up at that point. Would you ever want to go on a trip together? Something like
+     that." After "His fingers were slow on the changes, and nobody minded." (edit 436) and before "By ten he and
+     Grace were both a little drunk.", sixteen short paragraphs: "Then it came back to him."; Curtis, whose uncle's
+     guitar it is: "My uncle used to play Jonathan Richman on that thing ... The guy singing up in the tree in
+     There's Something About Mary."; Elijah: "The Modern Lovers"; Curtis on the Picasso song; Priya's crack; Elijah
+     plays it; Wren sees the northern lights over the north ridge; Irene has seen them four times from that field;
+     Grace comes around the fire; "Would you ever want to go on a trip together?" ... "Then yes anyway." His: the
+     beats, "it came back to him", the four names, and the trip question. Mine: everything else. The song is
+     described, not quoted (its lyric is not set on the page). INVENTED, flagged: Curtis's uncle playing Jonathan
+     Richman (Curtis is the book's movie man, so the film is his way in); the northern lights (seen from Washington
+     several times in 2024 and 2025; the scene is late October 2027) and Irene's count; Elijah asking, and Grace's
+     answers. It sits minutes before the woman from Spokane and the fight, on purpose: the trip is what the fight
+     costs.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

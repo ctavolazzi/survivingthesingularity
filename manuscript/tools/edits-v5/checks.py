@@ -473,5 +473,7 @@ C=[
 (426, 'Ch 19', ['when it fails during frost week. Including you, Mr. Spreadsheet."'], ['Including you, spreadsheet']),
 # edit 428 put his thought about Lou after this paragraph; the row now ends at "trained to do."
 (427, 'Ch 19', ["Elijah volunteered for the design. Up until this point he'd mostly been doing chores, little tasks, odds and ends, sharing his knowledge, answering questions when people asked. He'd really enjoyed bonding with folks over their mutual interests, but this was an opportunity for him to contribute something that felt tangible, and it was work he was actually trained to do."], ['He had spent his first weeks sweeping and learning the shop']),
-(428, 'Ch 19', ["and it was work he was actually trained to do.\nLou was right, he found himself thinking, shaking his head. God damn it, I do have a helper's heart.\nHe designed a beautiful thing."], []),
+# edit 429 added a sentence to the thought; this row now ends at "helper's heart."
+(428, 'Ch 19', ["and it was work he was actually trained to do.\nLou was right, he found himself thinking, shaking his head. God damn it, I do have a helper's heart."], []),
+(429, 'Ch 19', ["God damn it, I do have a helper's heart. I wonder what else I haven't clocked about myself.\nHe designed a beautiful thing."], []),
 ]

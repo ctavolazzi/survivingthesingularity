@@ -5423,6 +5423,13 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      thinking, shaking his head. *God damn it, I do have a helper's heart.* His words; the thought italic, the tag
      roman. It calls back to Lou at Praether's barn: "You're a helper, you've got the ol' servant's heart" (edit 398).
 
+429. **Chapter 19: "what else I haven't clocked about myself".** CT, 28 Nov, after edit 428: "I wonder what else I don't
+     know about myself. Well, I wonder what else I haven't clocked about myself. That's foreshadowing, right?" The
+     thought now ends: *God damn it, I do have a helper's heart. I wonder what else I haven't clocked about myself.*
+     His words; he restated it, and the last version is the line. What it points at on the page: the board he lets a
+     machine lay out and tells no one about (this chapter; confessed in Ch 22), and the look he had "never caught" in
+     two years at the table (Ch 31).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

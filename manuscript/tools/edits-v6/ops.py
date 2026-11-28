@@ -2011,6 +2011,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (426, 'Including you, spreadsheet."', 'Including you, Mr. Spreadsheet."'),
 (427, 'He had spent his first weeks sweeping and learning the shop, and here at last was something he was actually trained to do.', "Up until this point he'd mostly been doing chores, little tasks, odds and ends, sharing his knowledge, answering questions when people asked. He'd really enjoyed bonding with folks over their mutual interests, but this was an opportunity for him to contribute something that felt tangible, and it was work he was actually trained to do."),
 (428, 'and it was work he was actually trained to do.', "and it was work he was actually trained to do.\n*Lou was right*, he found himself thinking, shaking his head. *God damn it, I do have a helper's heart.*"),
+(429, "God damn it, I do have a helper's heart.", "*God damn it, I do have a helper's heart. I wonder what else I haven't clocked about myself.*"),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

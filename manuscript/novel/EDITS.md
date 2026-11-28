@@ -5814,6 +5814,77 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      "Mad" back out) and the unfinished sentence. Mine: "and then he was watching Elijah watch it", which is how
      David can tell. Check row 447 narrowed.
 
+449. **Chapter 17: "You have to give people time to come around."** CT, 28 Nov, asked whether Lou's one-sentence reason
+     for keeping the arms from Grace should stay: "Yeah, I like the explanation. She'll want to use it, and the farm's
+     just not ready for that. Which is why it's like you have to give people time to come around. Maybe that could be
+     what Lou says. You have to give people time to come around." Lou's answer at Praether's barn now ends "... She'd
+     want to put them to work, and this place isn't ready for that. You have to give people time to come around." His
+     words; of the versions he tried, this is the one in Lou's whole sentences.
+
+450. **Chapter 27, the harvest fire: what he is sitting on.** CT, 28 Nov, told the dollar figure was left out of edit
+     441 because the page says nobody would bid: "Well, nobody would buy the arms, but Elijah didn't exactly try that
+     hard, and he didn't wait that long. Like, with all the context that he's gained from Marta and other people,
+     he's pretty sure he could sell them. I mean, he does know two billionaires. He could probably text one of those
+     people ... He's just more confident." His first beat: "he's sitting on, at least a few $100,000 worth of robot
+     arms if he can find a buyer, and that would solve a lot of problems for everybody." After "An ace in the hole,
+     he'd called it.": A few hundred thousand dollars' worth of robot arms, if he could find a buyer, and by now he
+     was pretty sure he could. Two men in his phone could have bought them without checking a balance. That would
+     solve a lot of problems for everybody. His figure and both of his sentences; mine: "by now he was pretty sure he
+     could" and the two men in his phone (the two billionaires' numbers, Ch 11 and Ch 17). It fits Lou in Chapter 37
+     ("selling those arms before they lose too much more value").
+
+451. **The flat wound strings, planted (Ch 19), and who told Grace (Ch 26).** CT, 28 Nov: "I do want you to plant the flat
+     wound strings at some point when he's talking about being a musician to somebody earlier. He needs to tell
+     somebody that he likes flat wound strings. It might not necessarily need to be Grace, but Grace, it's clear that
+     she asked around, what kind of strings does he like to play on? Oh, he told me he likes flat wound ... it's the
+     thought that counts."
+     (a) Chapter 19, May 2025, after Curtis fixes the check-engine light ("... left the rest of the hose on the
+     dashboard.") and before "Elijah stashed the hose in the glove box.": "What do you play, anyway?" Curtis said,
+     winding up the gadget's cord. "Marta says you're a musician." / "Guitar. I had a Telecaster. It's in a pawnshop
+     window in Santa Rosa." / "My uncle played. Nylon strings, his whole life." / "I like flat wound strings. On an
+     electric. They're smooth, and they don't squeak when you move your hand." / "Flat whats?" / "Flat wound." /
+     "I'll take your word for it," Curtis said. Words mine, to his go. It sits one paragraph after the pawn ticket
+     runs out, so the lost guitar is what they are talking about. It also plants Curtis's uncle and his nylon
+     strings for the harvest fire (edit 441), and it means one person on the farm knows the Telecaster was pawned.
+     Marta's "Musicians" (Ch 17) is how Curtis knows to ask.
+     (b) Chapter 26, the birthday: Grace's "You said you like flat wound strings, so we got you those too." is now
+     "Curtis said you like flat wound strings, so we got you those too." She asked around.
+
+452. **Chapter 15: the loan he can't get, and the book he keeps writing.** CT, 28 Nov, on the truck months: "He considers
+     taking a loan, but maybe his credit score isn't that great or something else. Like, he needs to go through some
+     more thought processes to show that he's not just being boneheaded." And: "He's writing his little story. He's
+     working on his book. Maybe in the truck he can do some writing." After the scrap yard in Lodi ("... less than two
+     months of the unit."), two paragraphs: He tried for a loan, too, a small one, enough to carry the unit through
+     the winter. The form wanted an employer and an address. He had a delivery app and a side street. That answer
+     came back in under a minute as well, and it started with the same word. / Most nights, when the applications
+     were done, he lay across the seat with the laptop on his chest and worked on the book. It was slow, and some
+     nights it was one paragraph, but it was his. Words mine, on his beats. "The same word" is "Unfortunately", two
+     paragraphs up; "the laptop on his chest" and the "manuscript in a bag" are already in this chapter. Flagged:
+     why the loan fails is an employer and an address, not a credit score (no score is on the page). The unsent text
+     to Wes is not written: edit 444 already says why he won't ask.
+
+453. **Who paid off the storage unit (Ch 17), and Lou owning up (Ch 37).** CT, 28 Nov: "Somebody paid off his storage
+     unit. He doesn't know who. He guesses maybe it's one of the billionaires or somebody else. The audience, the
+     readers, might guess that it's Bidwell, but then we can reveal that it was Lou who paid off the storage unit."
+     (a) Chapter 17, the pump house steps. After "Sunday," he said. "This Sunday.", the three lines 'Lou said he
+     would cover what Elijah owed on the unit, and that it stayed between the two of them. / "Why?" / Lou didn't
+     say.' are now: Lou asked nothing else. / Two days later the storage place emailed him a receipt. The
+     unit was paid through the end of the month, late fees and all, and the lien sale was off. No name was on it.
+     Somebody had called it in with a card. / He sat on the pump house steps with the phone and tried to work out
+     who. It could have been one of the two billionaires in his phone. It could have been a stranger who had seen
+     his post. Nobody he could think of made any sense.
+     (b) Chapter 17, the thought that turns him toward Lou (edit 396): "But Lou already knew, and Lou had put up his
+     own money without saying why." is now "But Lou already knew the sale hadn't happened, and as far as Elijah
+     could tell, Lou had kept it to himself."
+     (c) Chapter 37, Lou's goodbye, after "... find a buyer before too long.": Lou scratched his jaw. "And that
+     storage unit, down in California. That was me." / "That was you?" / "You had known us four days. I did not want
+     you owing me before you knew me."
+     His: the mystery, the guess, the reveal. Mine: all the wording, the receipt by email, where the reveal sits (the
+     goodbye, beside the payroll card, the other money Lou handled for him), and Lou's reason. Bidwell is not named
+     in Chapter 17; the Meanwhile after Chapter 10 has already put "somebody near him", which is what lets a reader
+     guess. Check row 306 narrowed; the knowledge sheet's fact A4 now has Elijah wrong in Chapter 17 and knowing in
+     Chapter 37.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

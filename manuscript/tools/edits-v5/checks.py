@@ -493,4 +493,5 @@ C=[
 # edit 439 (CT) gave the trip question to Grace; this row no longer holds it
 (438, 'Ch 36', ['Then it came back to him.', '"My uncle used to play Jonathan Richman on that thing," Curtis said.', "There's Something About Mary", '"The Modern Lovers," Elijah said.', 'Low over the north ridge the sky had gone green.'], []),
 (439, 'Ch 36', ['"Would you ever go on a trip with me?" she said.', 'His eyes went wide. "You want to go on a trip?"', "I could go anywhere with you. And I bet I'd love every minute of it."], ['Would you ever want to go on a trip together?', 'Then yes anyway.']),
+(440, 'Ch 36', ['I bet I\'d love every minute of it."\nShe put her head on his shoulder.'], ['She leaned into him.']),
 ]

@@ -5634,6 +5634,11 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      33); "A breath went out through his nose, almost a laugh." for his "blowing air out your nose"; "She leaned into
      him." kept from 438. Check row 438 narrowed.
 
+440. **Chapter 36: "She put her head on his shoulder."** CT, 28 Nov, on edit 439: "Leaned into him? What do you mean leaned
+     into him? Do they kiss? Is she putting her head on his shoulder? What's going on there?" Then: "She puts her
+     head on his shoulder". After "... I bet I'd love every minute of it.", "She leaned into him." (Claude's, vague)
+     is now "She put her head on his shoulder." His.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

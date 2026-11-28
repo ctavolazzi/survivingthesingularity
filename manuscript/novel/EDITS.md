@@ -4870,6 +4870,56 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      CT's words; "Elijah said" and the tense of his note are the only things added. It is the first "fate" in the
      chapter, ahead of the old man's line about signs (shown to CT, not logged yet). 47 words in. Logged only.
 
+382. **Chapter 15: one email from Grace, read on Tuesday and answered on Friday; fate.** CT, 28 Nov, reading V9, in five
+     messages: "This needs to change because the reply to the email is what changes his fate"; "It needs to be more
+     clear that this is fate. I want Elijah to hesitate on replying to the email until after the conversation with the
+     old man, and have him start drafting a response, but think himself out of it. \"They don't want someone like me,\"
+     he thought, \"I'll just give them problems.\" Then the conversation with the old man has a line like \"The Universe
+     gives you signs every day. It's up to you whether or not you want to listen.\""; "By the end of the week it would
+     be $4 and a sleeve of crackers."; "Are there two instances of the email in the story? fix that please"; and, shown
+     the plan, "I agree with your choices and I want you to name the coop I don't care what it's called. Something cutesy
+     like \"Blue Lemon\" coop or something like that".
+     The book had two messages from Grace in this chapter: a message on his page (read on the Tuesday, not answered) and
+     an older April email (found on the Friday, answered). Now there is one email.
+     (a) **Tuesday.** After the lien notice he logs back in; "His email had eleven hundred unread, give or take, and most
+     of them were people who wanted something. One was from a name he didn't know. / Grace Lane. / He didn't know why he
+     stopped on it. Most people never do, at moments like that. But something told him to open it, so he did." Then the
+     one email, made from both messages with no new sentence: "Mr. Madrone, / You don't know me. I'm going to be honest
+     ... / I saw what you did ... like a casserole. / But now I see ... They both come to dinner Friday. / Are you
+     familiar with solarpunk? ... build it in real life. / If you're interested, there's a cot ... a bunch of land. And we
+     have an equipment shed ... We just have the room. / How do we work together? I want to pay you. We would like to
+     extend a formal invitation ... the spot is yours. / Looking forward to working with you, / Grace Lane". He reads
+     it; "His thumbs got two lines into a reply anyway. *They don't want someone like me*, he thought. *I'll just give
+     them problems.* The two lines came out again, the phone went face down on the dash, and he didn't answer." (the
+     thought is CT's; the rest of that is Claude's). "By Thursday it was four dollars and a sleeve of crackers. He ate
+     the crackers." becomes CT's "By the end of the week it would be four dollars and a sleeve of crackers."
+     (b) **The old man**, as he gets up: "The Universe gives you signs every day. It's up to you whether or not you want
+     to listen." (CT's line) before "If you spend all your time focused on what you can't do ...".
+     (c) **Friday, after the food bank.** "*Focus on the people that say yes*, an old man had told him. It's up to you
+     whether or not you want to listen. / The phone was face down on the dash, where it had been since Tuesday. Her
+     email was still open." (Claude's joins), "Elijah took a breath and read the email again, waiting to feel different."
+     (the book's), then CT's dictated passage, word for word: "He didn't know why exactly, but something about this one
+     caught his attention. Elijah felt it in his chest, the same feeling that told him to join the band, to call his
+     mother when something felt wrong, and to say no to the golden handcuffs. / The @ of the email said
+     bluelemoncoop.com. Elijah did a quick search and, sure enough, it looked like a real place. / There on the homepage
+     was a group of people looking as friendly as they were granola. One young woman caught his eye immediately.
+     Remarkable beauty wrapped in the garb of a deadbeat mechanic. / *I bet she thrifted all that*, he thought. For the
+     first time in a while, he smiled. / For whatever reason, or set of reasons, he decided to reply."
+     **Out, each told to him first:** "Hi Elijah." (the salutation is "Mr. Madrone,"); "It has been an absolute pleasure
+     watching you online. Everyone here at the farm agrees: you get it." (against "Half the table thinks you're right";
+     the audit's item 7); the free-guac paragraph and "Then, down in April, a name he knew now."; "She had been saying
+     yes to him since spring. He just hadn't been looking."; "He didn't answer right away ... didn't have anything left
+     to be."; "Inside his chest was that same little voice that told him to join Crop Dust ..."; "He started typing his
+     reply."; "He ate the crackers." (which also settles the audit's item 9). Several of these were CT's own lines from
+     edits 100 and 159.
+     **Invented, on his word:** the co-op's name, Blue Lemon, from his example; it appears only in the address
+     "bluelemoncoop.com". The book still calls the place "the co-op" and "the farm" everywhere else.
+     **Still true elsewhere:** the squash message in his requests stays unopened (Ch 17's "her message on his page" is
+     that one); Tyler finding his email address (Ch 16); "Grace's first email" (Ch 26); "I wrote to you, Elijah" (Ch 36).
+     Told to him: "to call his mother when something felt wrong" sits against Chapter 13, and Grace's answer an hour
+     later is still a second invitation. Check rows 100, 159, 197 and 304 narrowed; the italic list for the email
+     rewritten. Net 9 words out. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

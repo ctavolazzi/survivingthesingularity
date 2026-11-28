@@ -4816,6 +4816,21 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      her." "He did something then that he had never done in his life. He blocked her." becomes those two sentences,
      the second a paragraph of its own. CT's words, word for word. Logged only.
 
+376. **Chapter 15: the street is peaceful; critters and contrast; the raccoons.** CT, 28 Nov, reading V9 (page 235), typed:
+     "I think it would fit to say" and three paragraphs, placed after "Nobody was there because they loved small spaces."
+     and before "At night, in the cab, he applied for jobs ...":
+
+     > It really wasn't that scary out there on the street. Folks had always warned him, but honestly, it was kind of…
+     > peaceful.
+     >
+     > Besides the occasional whacked-out wingnut, most of what Elijah saw out there were critters and contrast.
+     >
+     > If you've never seen it, there is a certain kind of poetic juxtaposition between the nicely trimmed hedges along
+     > private property lines and the utterly ungovernable raccoons that live in the sewers beneath them.
+
+     CT's words, word for word; the only marks changed are the ellipsis character and a capital on "If". "Wingnut" is
+     now in the book four times (Ch 15, 17, 21, 27); told to him. 72 words in. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

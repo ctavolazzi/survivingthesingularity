@@ -4951,6 +4951,13 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      still open." CT's idea, Claude's wording, shown first; logged at the close on his word. It is the "sign" the old
      man has just told him about, and it brings back the free guac of the paragraph edit 382 took out. Logged only.
 
+386. **Chapter 15: the call warms the stove in his heart.** CT, 28 Nov, reading V9 (page 267), typed: "There was a
+     certain sense of familiarity right away. If you'd asked Elijah to explain it, he couldn't. But something about that
+     call warmed a corner of the stove in his heart that hadn't been lit in a hot minute." Placed as a paragraph of its
+     own after the video call with the kitchen ("... and nobody was performing for anybody.") and before "He liked
+     them. That was most of it." CT's words, word for word. "A hot minute" is also in Chapter 17 (his, edit 90). 40
+     words in. Logged after the close of the final review chat. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

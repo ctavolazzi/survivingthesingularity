@@ -419,4 +419,5 @@ C=[
 (383, 'Ch 15', ['you look thin.\nThere was something about the way she asked that reminded Elijah of the truth he'], []),
 (384, 'Ch 14', ['with the frosting still on his thumb.', 'and the heat coming up in his face while he tried.', 'The tab was his before anyone could reach for it.', 'Everything he had ever done to be liked, he had done to be anything but that.\nHis face was hot now, the same as on the bus. And here he was, in a truck under a tree'], ['He gave away the bigger piece. He picked up the tab.']),
 (385, 'Ch 15', ['The phone buzzed on the dash. He turned it over. Chipotle wanted him to know he had enough points for free guac.\nBehind the notification, her email was still open.\nElijah took a breath and read the email again'], ['where it had been since Tuesday']),
+(386, 'Ch 15', ["There was a certain sense of familiarity right away. If you'd asked Elijah to explain it, he couldn't. But something about that call warmed a corner of the stove in his heart that hadn't been lit in a hot minute.\nHe liked them."], []),
 ]

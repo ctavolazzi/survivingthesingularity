@@ -1945,6 +1945,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (384, 'And here he was, in a truck under a tree, and his sister', 'His face was hot now, the same as on the bus. And here he was, in a truck under a tree, and his sister'),
 # 385, Ch 15: the Chipotle notification puts her email back in front of him (CT's idea, 28 Nov; Claude's wording, shown first)
 (385, "Focus on the people that say yes, an old man had told him. It's up to you whether or not you want to listen.\nThe phone was face down on the dash, where it had been since Tuesday. Her email was still open.", "Focus on the people that say yes, an old man had told him. It's up to you whether or not you want to listen.\nThe phone buzzed on the dash. He turned it over. Chipotle wanted him to know he had enough points for free guac.\nBehind the notification, her email was still open."),
+# 386, Ch 15: the call warms the stove in his heart (CT's words, 28 Nov, reading V9)
+(386, 'and nobody was performing for anybody.\nHe liked them. That was most of it.', "and nobody was performing for anybody.\nThere was a certain sense of familiarity right away. If you'd asked Elijah to explain it, he couldn't. But something about that call warmed a corner of the stove in his heart that hadn't been lit in a hot minute.\nHe liked them. That was most of it."),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

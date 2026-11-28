@@ -5213,6 +5213,10 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      the tag "he said" (his line ended on a comma) and the spelling "bajillion" for "bagillion". The desires data's
      quote for Curtis in this scene moves to the new line.
 
+412. **Chapter 17: "Was there another shoe at play?"** CT, 28 Nov, reading V9 (page 324): "Add a line \"Was there
+     another shoe at play?\"" Added after "Agreed on what?" at the kitchen pass, before "They drove back." His words,
+     set roman like the question before it. Seven words in.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

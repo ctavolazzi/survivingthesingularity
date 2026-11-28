@@ -1989,6 +1989,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (409, "She smelled great, better than anyone he'd ever smelled before.", "She smelled great, better than anyone he'd ever smelled before. He hadn't noticed it at the dinner, but now, without all the people and food around, it was quite noticeable. *Perhaps a new perfume?*"),
 (410, 'The following Tuesday, Curtis asked whether he wanted to ride along.', 'Two days later, Curtis asked whether he wanted to ride along.'),
 (411, '"Doesn\'t change your dinner," he said.', '"Oh Rosa, they could make a bajillion robots and none of them could ever replace you here in my heart," he said.\n"Oh mijo," Rosa said with a hearty laugh, "You do too much!"\nThey were flirting, but in the friend way. Elijah had seen this a lot when he was playing gigs. It felt familiar, in the best way, like going back to swim in a river you know well or watching an old movie you love.'),
+(412, "a question he hadn't had a minute ago. Agreed on what?", "a question he hadn't had a minute ago. Agreed on what? Was there another shoe at play?"),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

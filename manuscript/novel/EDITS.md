@@ -5259,6 +5259,12 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      The truck (edits 413, 414) is unchanged; Curtis's "This is where Grace says, 'Oh come on, Curtis, not now.'" now
      quotes something Elijah heard her say, and his "you hate capitalism" has four days behind it.
 
+416. **Chapter 17: "before capitalism kills us all!"** CT, 28 Nov, after edit 415: "maybe he makes a statement like
+     \"Before capitalism kills us all!\"" At the first dinner, my "That's capitalism for ya." (edit 415) is replaced:
+     Curtis's line now ends "... so nobody could say they weren't warned. Eat up, before capitalism kills us all!"
+     His words; "Eat up," is mine, to give the statement something to hang on at a dinner table. The truck keeps
+     "That's food under capitalism for ya" (edit 413), now said only once in the chapter.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

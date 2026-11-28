@@ -1994,6 +1994,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (414, 'You don\'t knock out a wall till you know what it\'s holding up." Curtis adjusted himself in the seat.', 'You don\'t knock out a wall till you know what it\'s holding up."\n"Curtis, you hate capitalism. Why are you defending it?"\n"Common misconception! I don\'t hate the theory of capital, I hate billionaires."\nElijah\'s mind snapped to the two billionaires still saved in his phone, and he kept his mouth shut.\nCurtis adjusted himself in the seat.'),
 (415, 'so nobody could say they weren\'t warned."\n"Face down, Curtis," Grace said.', 'so nobody could say they weren\'t warned. That\'s capitalism for ya."\n"Oh come on, Curtis, not now," Grace said. "Face down."'),
 (415, '"He really means well, he does, but he\'s just…" She watched', '"He\'s got a thing about capitalism," she said, low. "He really means well, he does, but he\'s just…" She watched'),
+(416, 'so nobody could say they weren\'t warned. That\'s capitalism for ya."', 'so nobody could say they weren\'t warned. Eat up, before capitalism kills us all!"'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

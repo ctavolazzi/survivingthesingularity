@@ -5792,6 +5792,17 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      word; he restated the last words and "give 'em a seat" is the line. Mine: "the stool where his dad used to sit"
      for "the seat". It sets up "Dad would've told you to sit down," a page later.
 
+447. **Chapter 39: the tide pools named; David's second reaction to the video trimmed.** CT, 28 Nov. He asked how Elijah
+     knows what the phone is going off about and whether he watches the video; told the page says "had known since a
+     hinge and a gatepost in July" (the gate in Chapter 33, where he reads the poem) and that edit 445 has David say
+     "You were right" before the television scene, where he then reacts as if it were news, he said: "Yes, name it
+     plainly, and trim David's later lines". (a) "He knew what it was, and had known since a hinge and a gatepost in
+     July." is now "... had known since the poem about tide pools in July." (b) After the break, '"That's your
+     thing," David said. He'd turned to watch it. "From the video. Son of a bitch. Thanksgiving." He reached for the
+     remote. "You want me to turn it up?"' is now 'David had turned to watch it. He reached for the remote. "You want
+     me to turn it up?"' Words mine in (a), on his go; (b) is a cut. The video still goes out before he walks in, and
+     he first watches it on the bar's television.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

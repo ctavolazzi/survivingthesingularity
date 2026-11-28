@@ -1431,6 +1431,25 @@
   "food_or_drink_not_tasted": []
  },
  {
+  "scene": 134,
+  "sound": [
+   "They both laughed."
+  ],
+  "touch": [
+   "His chest had gone tight before he knew why.",
+   "Grace put her head on his shoulder.",
+   "he brought a hand up and petted her hair"
+  ],
+  "smell": [],
+  "taste": [],
+  "sight": [
+   "The sun was getting low over the ridge.",
+   "they watched the sun go down behind the ridge"
+  ],
+  "physics": [],
+  "food_or_drink_not_tasted": []
+ },
+ {
   "scene": 70,
   "sound": [
    "Geese were going over, south, calling to each other.",

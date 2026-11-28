@@ -5956,6 +5956,83 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      "Hello," spoken (it was a caption). The speech itself is word for word what Chapter 38 had. Tyler's "Did it
      just wink?" now comes a chapter before the reader sees the wink.
 
+456. **Chapter 38: "Run where? Run how?"** CT, 28 Nov, reading the farm's reactions now that the speech is held back: "It
+     wants to run. Run where? Run how? Run for office. It wants to run for office? Question mark." Reuben's one line
+     ("It wants to run ... For office. It doesn't say which ...") is now an exchange: "It wants to run," Reuben said.
+     He had his glasses pushed up on his forehead. / "Run where?" Denny said. "Run how?" / "Run for office." / "It
+     wants to run for office?" Frank said. / "It doesn't say which. It says it could simply do the work, and it
+     would prefer to be elected to it." His: the four lines. Mine: who says them (Denny and Frank).
+
+457. **Chapter 39: "Oh, bro, just listen," and the old-timers playing Go.** CT, 28 Nov: "He looks up and he sees this, you
+     know, animatronic sort of robot-ass looking face, but it almost looks human ... it reminds him of stuff he's
+     seen in sci-fi. That is enough ... what is this? And Dave will go, oh, bro, just listen. That, take out the line
+     of like, do you want me to turn it up? No. We could say instead, here, let me turn it up. And he's like, no,
+     that's okay. Like, he doesn't want to bother the other people at the bar. And David turns it up anyway. And then
+     ... somebody else at the bar be like, he turned that shit off. And ... they both look over at him. It's one of
+     the regulars who's been there for God knows how many years ... as long as both the guys have been alive. And the
+     old timer's like, I don't want to listen to no fucking clanker. Give some self-righteous speech. We're trying to
+     play." Asked which game: "I think I want them to play Go, because AlphaGo is like a real landmark ... I think we
+     should go with Go." Three changes at the television.
+     (a) After "... like a speech from a president.": The face was almost human. It reminded him of stuff he'd seen
+     in sci-fi.
+     (b) 'David reached for the remote. "You want me to turn it up?" / "No."' is now: "What is this?" / "Oh, bro,
+     just listen." David reached for the remote. "Here, let me turn it up." / "No, that's okay." There were other
+     people in the bar, and he didn't want to bother them. Then "David turned it up anyway ..." as before.
+     (c) After the speech ends ("... If the answer is no, I will accept it."): "Turn that shit off." / They both
+     looked over. It was one of the regulars, an old-timer who had been coming in about as long as the two of them
+     had been alive. He was at the table by the door with another old man, and a Go board between them, black stones
+     and white. / "I don't want to listen to no fucking clanker give some self-righteous speech," he said. "We're
+     trying to play." / They had seen it an hour ago, the same as everybody, and gone back to their game. Elijah
+     looked at the board. A machine had beaten one of the best Go players alive eleven years back, and it hadn't
+     stopped these two from sitting down to it. / David turned it down one notch.
+     His: every spoken line, the face, the regular, the game. Mine: "the table by the door" (the blazers' corner is
+     empty, a page earlier); the second old man; "They had seen it an hour ago ...", which answers his question
+     about time (he leaves his mother at six, drives the long way, and has the whole talk with David first, so the
+     networks are replaying it); the sentence about the machine and the Go player (AlphaGo beat Lee Sedol in March
+     2016; this night is November 2027); "David turned it down one notch." to close the remote business. No name is
+     given to the program or the player.
+
+458. **Chapter 25, a new scene: the argument he can't stand, and Grace at the fence.** CT, 28 Nov, earlier the same day:
+     "he might react really strongly to losing things and try to resolve it ... People might be confused, he's
+     overreacting, like, hey, we're just having an argument over here, man, it's really not that big of a deal. And
+     he's like, yeah, but you can't ... you can't let things like this get between you, okay? Just don't let it. And
+     then he doesn't finish his sentence, and maybe Grace takes him outside ... hey, what was that? ... I hope no one
+     has to know what it's like to lose both their parents before they even hit 40. But that happens to people
+     sometimes, I understand. I just wish it wasn't my fate ... I wish it wasn't yours too ... not to make this about
+     me, but I understand ... her father ... choosing numbness over everything he had ... I never really knew my mom.
+     I mean, I met her a few times. She came once with her new family when I was 11, and then I tracked her down when
+     I was 21. I wanted to know why she left ... I mean, I understand why she left my dad, but I wanted to know why
+     she left me ... Did you find her? ... Yeah, but I decided not to go through with it ... What do you mean? ...
+     Well, I got all the way out to Florida, flew there on a credit card, and then I just couldn't. I got all the way
+     up to the casino where she worked and just sat there in the parking lot for over an hour and then flew back
+     home ... Oh, Florida, thinking of Melody in Miami, hate that place ... Hate that place! ... one big goddamn
+     strip mall, the whole state ... they'd pave over the whole Everglades if they could, turn it into one giant
+     parking lot. And then they both laugh ... put her head on his shoulder ... pet her hair ... watch the sunset
+     together ... I'm used to people leaving ... Maybe that's why sometimes I leave first ... But for what it's worth,
+     I'm kind of hoping you stay." Then, tonight: "Please write it and then use the spreadsheets to map where it is
+     in space and time."
+     WHERE AND WHEN, from the sheets: the first week of November 2025, at the wash station and then "the fence along the east field" (the old wooden
+     fence of Ch 16 and Ch 26). It is a new scene in Chapter 25, after Frank and the cyberdeck
+     (sheet row 69) and before "The last of the forty boxes went out in the second week of November" (row 70), the
+     scene where he packs his duffel and she kisses him at the pond. Scene sheet row 134; the calendar dates it 5
+     November 2025. Why there: it has to come after the first night of his stove (September, row 65), where they
+     first trade confessions and she first sits near him, and after their sister stories (July, row 58), so "my
+     sister" and Melody are known; and it has to come before the pond, so "I'm kind of hoping you stay" is the line
+     he walks away from when he packs, and her "I really hope you stay" a week later is the same wish said harder.
+     Her "sometimes I leave first" points back at the marriage she left (row 65) and ahead to her winter away (Ch 26).
+     His, word for word: every line of the talk at the fence, and "We're just having an argument over here, man",
+     "Yeah, but you can't", "You can't let things like this get between you, okay? Just don't let it".
+     Mine: who is arguing and about what (Curtis drives the route; Denny takes the truck out with the boxes, row 70);
+     "His chest had gone tight before he knew why."; Nate as what he is remembering (Ch 13: "who had stood two feet
+     to his left for eighteen years"); "Walk with me"; his answer to "What was that?" (the band, his sister, his
+     father ten years gone, his mother and Barry: she knows all of it by now, so he says it short and she says "God.
+     I'm so sorry."); "Elijah waited."; "The light was nearly gone." His note that Elijah thinks of Melody is the one
+     plain sentence "Melody was in Miami."
+     INVENTED, flagged: the gas gauge and the gas can. Her mother, the new family, the casino and Florida are his,
+     and new to the page; nothing earlier contradicts them (her family on the page is her father and her sister
+     Faith). FOR HIM: Pondwater (October 2026) still tells her father's story at more length and ends "That was all
+     she said about it."
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

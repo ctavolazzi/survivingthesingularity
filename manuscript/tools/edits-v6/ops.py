@@ -1970,6 +1970,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (396, 'The smoke lay down flat across the yard and got into everything.\n"Lou here tells me', 'The smoke lay down flat across the yard and got into everything.\n*I must be dreaming*, Elijah thought. *There is no way this is really happening.*\nBut happening it was.\n"Lou here tells me'),
 # 397, Ch 17: the crates are dropped elsewhere and go to the barn on the flatbed (CT's beat, 28 Nov, reading V9; Claude's wording)
 (397, 'The arms arrived on time. Elijah canceled the storage unit, and Lou helped him put the arms in the barn.', "The arms arrived on time. They came north with the baler and were dropped where the baler was going, a place on the other side of Ardell. Elijah and Lou put them on the flatbed and took them out to Praether's barn. Canceling the storage unit took Elijah two minutes on his phone, and it felt like setting down something heavy."),
+# 398, Ch 17: Lou: "You're a helper, you've got the ol' servant's heart." (CT's words, 28 Nov, reading V9)
+(398, "That's why I like you. You just always want to help. But this is something", "That's why I like you. You're a helper, you've got the ol' servant's heart. But this is something"),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

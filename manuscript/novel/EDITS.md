@@ -5083,6 +5083,14 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      (no place is named). It fits what follows: the loader, and "a tie-down let go with a bang". Check row 230 and the
      knowledge sheet's quote moved to the new words. 39 words in. Logged only.
 
+398. **Chapter 17: Lou's "ol' servant's heart".** CT, 28 Nov, reading V9 (page 297): "You always want to help is out of
+     place here. They barely know each other at this point. \"You're a helper, you've got the ol' servant's heart." At
+     the barn, Lou's "I know you want to help. That's why I like you. You just always want to help. But this is
+     something ..." becomes "I know you want to help. That's why I like you. You're a helper, you've got the ol'
+     servant's heart. But this is something ..." CT's words. Told to him: Rosa says "heart of a helper" to Elijah at
+     Thanksgiving (Ch 27) and Lou says "Your heart is in the right place" (Ch 35); the three are far apart and read as
+     the farm seeing the same thing in him. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

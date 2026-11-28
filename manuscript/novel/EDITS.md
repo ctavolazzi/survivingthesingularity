@@ -5471,7 +5471,7 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      change its mind about what it wants to drink. Even if you forcefully take away all its options. That horse still
      feels things you'll never know about." / The old man set the duffel down between his feet and turned on the curb
      to face him. "Best to let each animal just do what it wants. As long as what it wants isn't hurting anybody." He
-     nodded at the truck, and then at Elijah. "Including itself." / Elijah felt his face go hot. He looked at his
+     pointed at the truck, and then at Elijah. "Including itself." / Elijah felt his face go hot. He looked at his
      shoes. Then the old man's "All right, look. You gotta take care of you first" as before.
      (b) In the truck after the food bank, between "It's up to you whether or not you want to listen." and "The phone
      buzzed on the dash.": Including itself, the old man had said, and looked right at him. / *Oh man, I am really
@@ -5480,7 +5480,7 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      (c) Chapter 35: his repeat to Lou now carries the Coca-Cola ("You can lead a horse to water, but if it prefers
      Coca-Cola, you can't change its mind about what it wants to drink.").
      His: every spoken word of the old man and the thought, word for word. Mine: the movement (the duffel set down,
-     turning on the curb to face him), the nod at the truck and then at Elijah (his "pointed at Elijah"), "Elijah
+     turning on the curb to face him), the finger pointed at the truck and then at Elijah (his "pointed at Elijah"), "Elijah
      felt his face go hot. He looked at his shoes." (his "Elijah will feel that"), and the recall line in the truck.
 
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of

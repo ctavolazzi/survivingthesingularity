@@ -435,4 +435,5 @@ C=[
 (397, 'Ch 17', ["The arms arrived on time. They came north with the baler and were dropped where the baler was going, a place on the other side of Ardell. Elijah and Lou put them on the flatbed and took them out to Praether's barn. Canceling the storage unit took Elijah two minutes on his phone, and it felt like setting down something heavy.\nThe door was unlocked"], ["Lou helped him put the arms in the barn."]),
 (398, 'Ch 17', ["That's why I like you. You're a helper, you've got the ol' servant's heart. But this is something"], ["You just always want to help."]),
 (399, 'Ch 17', ['He told his ma about his week and got back nothing but the sound of the radio and a half-sleepy "Barry?" With a now-familiar heaviness in his heart, he told her he loved her and got off the phone. The co-op let him be.'], ['He told the radio about his week.']),
+(400, 'Ch 17', ["The co-op let him be.\nOne of those Sundays a man he didn't know came up the gravel with his phone already out."], ["The second Sunday a man"]),
 ]

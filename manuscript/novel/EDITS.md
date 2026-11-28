@@ -5099,6 +5099,13 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      and got off the phone." "The co-op let him be." stays. CT's words, word for word. Check row 89 moved. 32 words in.
      Logged only.
 
+400. **Chapter 17: "One of those Sundays".** CT, 28 Nov, reading V9 (page 298): "The second Sunday is confusing, The
+     FOLLOWING Sunday is better, but it's even less confusing to make it the same Sunday for continuity sake". The
+     paragraph before is about every Sunday ("On Sundays at 9:40 he sat on the pump house steps ..."), so there is no
+     single Sunday to be "the same" as; "The second Sunday a man he didn't know came up the gravel ..." becomes "One of
+     those Sundays a man he didn't know came up the gravel ...", which ties it to the calls just described and drops the
+     count. Claude's wording of his ask; told to him. The scene sheet's date note for scene 43 updated. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

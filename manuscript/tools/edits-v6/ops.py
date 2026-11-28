@@ -1974,6 +1974,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (398, "That's why I like you. You just always want to help. But this is something", "That's why I like you. You're a helper, you've got the ol' servant's heart. But this is something"),
 # 399, Ch 17: the Sunday calls, said plainly (CT's words, 28 Nov, reading V9)
 (399, 'He told the radio about his week. The co-op let him be.', 'He told his ma about his week and got back nothing but the sound of the radio and a half-sleepy "Barry?" With a now-familiar heaviness in his heart, he told her he loved her and got off the phone. The co-op let him be.'),
+# 400, Ch 17: "One of those Sundays" for "The second Sunday" (CT, 28 Nov, reading V9)
+(400, "The second Sunday a man he didn't know came up the gravel", "One of those Sundays a man he didn't know came up the gravel"),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

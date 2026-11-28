@@ -4983,6 +4983,10 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      CT's; the split into two sentences is Claude's. It is the only place the book gives her skin. For the character
      notes: medium dark, not very dark. Logged only.
 
+391. **Chapter 16: "You actually came through."** CT, 28 Nov, reading V9 (page 280): "You actually came through." Grace's
+     first words to him, "\"Oh,\" she said. \"Oh, shit. You came.\"", become "\"Oh,\" she said. \"Oh, shit. You actually
+     came through.\"" CT's words. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

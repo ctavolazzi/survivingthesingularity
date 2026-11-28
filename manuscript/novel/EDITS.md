@@ -5329,6 +5329,29 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      for it." Curtis's "Your knack for marketing is going to come in real handy" keeps the word. Which one changed,
      and "talent", are mine.
 
+420. **Chapters 17 and 18: Marta and the Sunday call.** CT, 28 Nov, reading V9 (page 331): "Priya had noticed the lights
+     and all this other stuff, but we need to task Marta with knowing that he called his mother every Sunday. Somehow
+     that needs to connect with an earlier part of the story. Maybe he could like ask her for a favor. Hey, can I ask
+     you for a favor? Or something. I'm not sure, but I feel like there needs to be a connection where she sees that
+     as her opening. Like, she doesn't want to seem too, overbearing or commanding. He's a guest after all, but he has
+     been there for 2 months, and she feels like, she doesn't want to see him go off the deep end when he's just
+     starting to get back on his feet." Two changes.
+     (a) Chapter 17, ahead of "On Sundays at 9:40 he sat on the pump house steps ...": His first Saturday he found
+     Marta at the plasma table. / "Hey, can I ask you for a favor?" he said. "I call my mother on Sundays at 9:40.
+     Could the grinder wait till ten?" / "We'll see," Marta said. The shop was quiet at 9:40 that Sunday, and every
+     Sunday after.
+     (b) Chapter 18, Sunday morning: "Marta rapped once and let herself in." is now "Marta had left him alone for
+     three days, because he was a guest and it wasn't her place. But it was ten past nine on a Sunday, and she had
+     kept her grinder off for his call seven Sundays running, so she rapped once and let herself in." And after she
+     looks at the dashboard, before "She didn't say anything about the dishes.": "You've got a call in half an hour,"
+     she said.
+     His: "Hey, can I ask you for a favor?", the guest, and the opening. Mine, all flagged to CT: the favor itself
+     (the grinder off at 9:40), the plasma table, "We'll see" (Grace has told him it is "her yes", Ch 16), "seven
+     Sundays running" (9 March to 20 April 2025; this Sunday is 27 April), "ten past nine" (he calls at 9:40 later on
+     the page) and her line. INVENTED: that Marta runs the grinder on Sunday mornings. Her "So could your mother." and
+     the 9:40 call at the end of the scene are unchanged and now have this behind them. The senses data's quote for
+     the knock follows the new wording.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

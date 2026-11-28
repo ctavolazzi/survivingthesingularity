@@ -1980,6 +1980,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (401, '"Do you actually believe he\'s just some guy who made a video or two?"\nHe had a cot in the room over the pump house.', '"Do you actually believe he\'s just some guy who made a video or two?"\n"He swept my floor till dark and never once asked what came next." That was Marta. "What\'s he waiting for?"\n"You can\'t force a flower to bloom," Lou said, "and the ones most worth waiting for sometimes take the longest."\n"We\'ll see," Marta said.\nHe had a cot in the room over the pump house.'),
 (402, '"Shit," Lou said happily. "That\'s cheaper than my wife\'s nephew."', '"Shit," Lou said happily. "That\'s cheaper than my wife\'s nephew. All he does is play video games. He\'s got this big ass tower computer that chugs electricity like it\'s free."\nElijah remembered his own tower computer and the $2,000 electrical bill, and winced. Almost nobody at the table noticed, but Lou did.\n"Let\'s change the subject," he said. "Tell us about ASI."'),
 (403, '"Imagine you run a horse ranch."', '"Imagine you run a bullshit horse ranch."'),
+(404, 'He put both hands on the table. "We\'re the ones who just built the flying car.', 'He put both hands on the table. "Who raised the horses? We did. We\'re the ones who just built the flying car.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

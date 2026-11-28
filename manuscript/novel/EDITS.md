@@ -5140,6 +5140,10 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      ranch." is now "Imagine you run a bullshit horse ranch." Denny's "I like him already" stays as it is, with no
      line saying why. His word; "Imaging" read as "Imagine" (dictation). One word in.
 
+404. **Chapter 17: "Who raised the horses? We did."** CT, 28 Nov, reading V9 (page 305): "Add \"who raised the
+     horses? We did.\"" Put in Denny's answer, after he puts both hands on the table and before "We're the ones who
+     just built the flying car." His words; the place is mine. Six words in.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

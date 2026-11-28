@@ -5190,6 +5190,12 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      darkness that had invaded his heart." His words; the last version is the line. "A little bit lighter" is out so
      "lighter" and "light" don't sit in one sentence (flagged to CT).
 
+409. **Chapter 17: why he smells her only now.** CT, 28 Nov, reading V9 (the truck, the Sunday after the first dinner):
+     "He hadn't noticed it at the dinner, but now, without all the people and food around, it was quite noticable.
+     Perhaps a new perfume?" Added after "She smelled great, better than anyone he'd ever smelled before." and before
+     his "Hey, I'm sorry ... what kind of perfume you're wearing?" His words; "noticable" spelled "noticeable".
+     "Perhaps a new perfume?" is set in italics as his thought (rule of edit 387; my call, flagged to CT).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

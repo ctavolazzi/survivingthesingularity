@@ -1999,6 +1999,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (418, "The town kitchen had three deliveries Grace couldn't cover. There was a cooler", "The town kitchen had three deliveries Grace couldn't cover. The kitchen was Grace's. It cooked meals in town for people who couldn't cook for themselves or couldn't pay, and the route carried those meals to their doors. Nobody got a bill. There was a cooler"),
 (418, '"Can I ask you something? At Rosa\'s, Curtis told her she didn\'t owe us a work day." Out loud, it sounded like a complaint.', '"Can I ask you something, Grace?" he said. "Rosa doesn\'t pay for any of this. She doesn\'t owe a work day. I\'ve been eating your food for a month and nobody\'s handed me a bill either. How does that work?" Out loud, it sounded like a complaint.'),
 (418, '"Your knowledge earns your keep here, Elijah. That\'s all."', '"It\'s grants, mostly," she said. "Marta brings them in. She\'s got a knack for it. She can write a mean grant. One year we got over a quarter million to set up the high tunnels and a greenhouse. Sometimes things are a little lean, but we sell lettuce and other fast-growing staples at the farmers market, so there\'s almost always at least some income coming in."\n"Your knowledge earns your keep here, Elijah. That\'s all."'),
+(419, '"Marta brings them in. She\'s got a knack for it. She can write a mean grant.', '"Marta brings them in. She\'s got a talent for it. She can write a mean grant.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

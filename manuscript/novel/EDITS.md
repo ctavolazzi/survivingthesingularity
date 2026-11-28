@@ -5324,6 +5324,11 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Marta and Curtis's "Your knack for marketing"; left, flagged to CT. Lou's answer in Chapter 20 is unchanged.
      What Grace and Curtis agreed stays unanswered.
 
+419. **Chapter 17: one "knack", not two.** CT, 28 Nov, on the flag in edit 418: "Yeah, I agree. Change the knack so that
+     there's more variety." Grace's "She's got a knack for it." (of Marta and the grants) is now "She's got a talent
+     for it." Curtis's "Your knack for marketing is going to come in real handy" keeps the word. Which one changed,
+     and "talent", are mine.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -1957,6 +1957,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (390, 'She was a dark-skinned woman in her thirties, in rubber boots and a canvas coat with an apron under it, with a dark braid coming apart down her back.', 'She was a woman in her thirties with dark olive skin, the way coffee looks when you add too much cream. She had on rubber boots and a canvas coat with an apron under it, and a dark braid was coming apart down her back.'),
 # 391, Ch 16: "You actually came through." (CT's words, 28 Nov, reading V9)
 (391, '"Oh," she said. "Oh, shit. You came."', '"Oh," she said. "Oh, shit. You actually came through."'),
+# 392, Ch 17: "the situation in about six lines" (CT's words, 28 Nov, reading V9)
+(392, 'He had told her in six lines, and she let the six lines be all of it.', 'He had told her the situation in about six lines, and she let the six lines be all of it.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

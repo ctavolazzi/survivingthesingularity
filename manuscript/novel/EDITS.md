@@ -4987,6 +4987,11 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      first words to him, "\"Oh,\" she said. \"Oh, shit. You came.\"", become "\"Oh,\" she said. \"Oh, shit. You actually
      came through.\"" CT's words. Logged only.
 
+392. **Chapter 17: "the situation in about six lines".** CT, 28 Nov, reading V9 (page 285): "He had told her the
+     situation in about six lines, and" (his message stops there; the rest of the sentence stands). "He had told her in
+     six lines, and she let the six lines be all of it." becomes "He had told her the situation in about six lines, and
+     she let the six lines be all of it." CT's words. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

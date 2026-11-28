@@ -329,7 +329,8 @@ C=[
  ['came back around. The other meaning of his name']),
 (290, 'Ch 0', ['gone back to nodding. Elijah did not like the corporate bobbleheading, but he did enjoy the money.'], []),  # narrowed at edit 291 (CT's next line follows it)
 (291, 'Ch 0', ["enjoy the money. His father always said he had a champagne appetite on a beer budget. Now he could afford the occasional caviar, and he often caught himself wishing he could rub that in his father's face. Elijah worked out of a satellite office"], []),
-(292, 'Ch 27', ['taking the scenic route. Once they started they just never stopped talking. Topics crossed intellectual property lines, ranging from ancient texts to which aisle was their favorite in the grocery store. There was something about Grace that made him want to know what she thought of just about everything. They danced on a hillside'], []),
+# edit 437 (CT) put the Telecaster passage before 'They danced on a hillside'; the row stops at 'just about everything.'
+(292, 'Ch 27', ['taking the scenic route. Once they started they just never stopped talking. Topics crossed intellectual property lines, ranging from ancient texts to which aisle was their favorite in the grocery store. There was something about Grace that made him want to know what she thought of just about everything.'], []),
 (293, 'Ch 27', ["Their coats had soaked up Rosa's cooking all afternoon, sage and turkey fat, and the little room filled with it the minute the door shut."], ['Their coats had soaked up the kitchen all afternoon']),  # row 206 narrowed to "Their coats had soaked up" at edit 293
 (294, 'Ch 13', ['There were pallets where the hay had been. The boards still gave off the smell of it. White buckets'], []),
 (295, 'Ch 36', ["grinned like a kid. The old fence was still wet from the week's rain, and when it caught, its smoke came out low over the field and smelled like moss. Elijah watched her from the far side, through the heat."], []),  # row 233's 'grinned like a kid. Elijah watched her' item now reads 'grinned like a kid. The old fence was still wet' (edit 295 sits between)
@@ -488,4 +489,5 @@ C=[
 # edit 436 (CT) rewrote the campfire guitar line; this row no longer holds it
 (435, 'Ch 26, 36, 37 and 39', ['"Lou, you always have a speech," Grace said.', 'And by your presence alone.', 'Because we like you, idiot.', 'This is an American Standard.', 'You said you like flat wound strings', '"Or anyone." She pursed her lips and nodded.', 'In your time. On your time.', 'The Telecaster was in its case in the corner.', 'carried it out to the Ranger. The blanket went back on the amp.', 'So do I.'], ['The guitar from the bonfire', 'There was a guitar.']),
 (436, 'Ch 36', ['"That was my uncle\'s," Curtis said, when it came to Elijah. "Been in the family nearly forty years."', 'dragged through hell and back. Exactly the way he liked his instruments.', '"It\'s perfect," Elijah said.', 'He played the Gillian Welch song'], ['There was the campfire guitar']),
+(437, 'Ch 27', ['It was the Telecaster, plugged in at last.', '"God damn," Grace said. "He\'s still really good."', 'Marta set her crate down. "You like him, don\'t you?"'], []),
 ]

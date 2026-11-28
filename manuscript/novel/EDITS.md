@@ -5584,6 +5584,22 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Welch off her phone, "and then asked him to play it again"; no title is on the page); "His fingers were slow on
      the changes, and nobody minded." Check row 435 narrowed.
 
+437. **Chapter 27: he plugs the Telecaster in, and Grace and Marta hear it.** CT, 28 Nov: "we need another scene where
+     he plays the Telecaster, where he plugs in, and then like, ooh, maybe that can coincide with the scene where
+     Marta talks to Grace about him. You like him, don't you? Like, Grace is admiring the sound that she hears. She's
+     like, God damn, he really is good. God damn, he's still really good." Asked whether it goes after Pondwater, with
+     the two of them listening from outside the shouse: "And yes, after Pondwater. Yes, great. the listening outside
+     after Pondwater. Yes." In the weeks after the pond (mid October to mid November 2026), after "... what she
+     thought of just about everything." and before "They danced on a hillside every few nights ...", five short
+     paragraphs: the sound of an electric guitar comes down from the shouse; Grace stops with a crate on her hip; "It
+     was the Telecaster, plugged in at last."; "God damn," Grace said. "He's still really good."; Marta set her crate
+     down. "You like him, don't you?"; Grace doesn't answer and listens until the song is over. His: both spoken
+     lines (he restated Grace's; the last version is the line). Mine: the rest. No song is named. It is inside the
+     existing scene (sheet row 87), which already leaves Elijah's shoulder for Grace ("she was enjoying taking the
+     scenic route"), so no scene was added. Pondwater's "the first music out of that amp in three years. It wasn't
+     his music" still holds: this comes after it. Flagged: Chapter 37's "His hands had forgotten more than he
+     thought" is now a year after he first plugs in, and a few days after he plays at the bonfire (edit 436).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

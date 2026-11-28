@@ -322,7 +322,7 @@ much. Find the middle path ... this is better, but it's lost some of its charm."
   italicized in Wes's text. It needs to be." Grace's email is set in italics, like every message in the book [159, the
   edit list's note]. In ops rows,
   wrap them in `*...*`. (Edits 196, 198 and 200 went in without them and were fixed on 26 Nov.)
-- Thoughts: the book has both. Recent edits use roman with a tag ("Figures, he thought."; "She asked me first, Elijah
+- **Thoughts are italic (CT, 28 Nov, edit 387: "This thinking needs to be italicized."):** the thought in italics, the tag in roman: "*Figures*, he thought. *I hope they know a good mechanic.*" Older rule, for the record: the book has both. Recent edits used roman with a tag ("Figures, he thought."; "She asked me first, Elijah
   thought."). Keep italics where a thought already has them [101].
 - Casual texts are lower case with little punctuation ("you probably want to lock your journal, brother"). The
   chatbot talks like a chatbot on purpose [97]. The Architect and the machine use no contractions [28, 49].

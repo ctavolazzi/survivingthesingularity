@@ -4958,6 +4958,12 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      them. That was most of it." CT's words, word for word. "A hot minute" is also in Chapter 17 (his, edit 90). 40
      words in. Logged after the close of the final review chat. Logged only.
 
+387. **Chapter 15: his thought in italics, and "know a good mechanic".** CT, 28 Nov, reading V9 (page 270): "This
+     thinking needs to be italicized. Figures, / I hope they know a good mechanic." The chapter's last line, "Figures, he
+     thought. I hope they have a good mechanic." (CT's, edit 188), becomes "*Figures*, he thought. *I hope they know a
+     good mechanic.*": the two thoughts in italics, "he thought" in roman, and "have" becomes "know". Checked in the
+     built .docx. Check row 188 moved to the new word. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

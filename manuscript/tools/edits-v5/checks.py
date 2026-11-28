@@ -422,4 +422,5 @@ C=[
 (386, 'Ch 15', ["There was a certain sense of familiarity right away. If you'd asked Elijah to explain it, he couldn't. But something about that call warmed a corner of the stove in his heart that hadn't been lit in a hot minute.\nHe liked them."], []),
 (387, 'Ch 15', ["Figures, he thought. I hope they know a good mechanic."], ["I hope they have a good mechanic"]),
 (388, 'Ch 16', ["That's not a limitation, Mr. Spreadsheet. That's the load-b"], ["not a limitation, spreadsheet."]),
+(389, 'Ch 16', ["Three. You really drove all the way up here to tell me a machine is going to take everybody's job? Seriously?"], ["You drove up here to tell me a machine is coming for everybody's job."]),
 ]

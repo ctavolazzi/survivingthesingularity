@@ -1951,6 +1951,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
 (387, 'Figures, he thought. I hope they have a good mechanic.', '*Figures*, he thought. *I hope they know a good mechanic.*'),
 # 388, Ch 16: "Mr. Spreadsheet" the first time (CT, 28 Nov, reading V9)
 (388, "That's not a limitation, spreadsheet.", "That's not a limitation, Mr. Spreadsheet."),
+# 389, Ch 16: Marta's "Three", as a question (CT's words, 28 Nov, reading V9)
+(389, '"Three. You drove up here to tell me a machine is coming for everybody\'s job." She pulled her glove off', '"Three. You really drove all the way up here to tell me a machine is going to take everybody\'s job? Seriously?" She pulled her glove off'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

@@ -4969,6 +4969,11 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      not a limitation, spreadsheet. That's the load-bearing wall." becomes "That's not a limitation, Mr. Spreadsheet. ..."
      Every later use stays "spreadsheet". CT's words. Logged only.
 
+389. **Chapter 16: Marta's "Three", as a question.** CT, 28 Nov, reading V9: "Three You really drove all the way up
+     here to tell me a machine is going to take everybody's job? Seriously?" "\"Three. You drove up here to tell me a
+     machine is coming for everybody's job.\"" becomes "\"Three. You really drove all the way up here to tell me a machine
+     is going to take everybody's job? Seriously?\"" The rest of her speech is unchanged. CT's words. Logged only.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

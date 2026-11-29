@@ -6220,6 +6220,20 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      not to jeopardize his room and board by getting entangled.
      His word, "thought" in italics as he wrote it. Nothing else in the paragraph changed.
 
+469. **Chapters 13 and 29: one line each for how the buyer comes to drive up, and why Reuben has Ma's deed.** CT, 29 Nov:
+     "Feels weird that Ruben is so connected...except for the Bidwell thing!!" ... "It's just a thought a reader will
+     likely have and question. We need an unconvincing reason" ... "Of why he was the mom deed holder" ... "Does that
+     guy just drive up one day? I mean people do that. If there's a public notice...right?" ... "Ok then let's make it
+     a little more clear why and how with just a halfass line". Asked which of the two: "Both".
+     Chapter 13, after "The man from Sacramento got out with a folder.":
+     > "The sale's posted at the county," he said, before Elijah could ask. "I drive out to all of them."
+     Chapter 29, inside Reuben's line:
+     > "I checked it that week," Reuben said. "I pull everything an outfit like that records. Thirty years of habit.
+     > I've had this a year and a half."
+     Both lines are Claude's wording, on his ask. They rest on what the page has: the notice taped to the front door with
+     the sale date on it (Ch 13), and Reuben's thirty years as a title officer at the county (Ch 19). Nothing else
+     changed. Devendra's account in Chapter 37 (he pushed the offer to the top) stands beside the buyer's line.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -536,4 +536,5 @@ C=[
 (466, 'Ch 34', ['"The little one\'s down," Priya said, before her coat was off.', "Marta kept the co-op's books and wrote most of its grants", '"No," Marta said. "I\'ll bring it up at the next board meeting."', '"And I\'ll receive the robots."', 'Marta got up and stirred it. "Let\'s order one," she said.', 'Then Marta brought up the tall one.'], ["Reuben's page"]),
 (467, 'Ch 8', ['"Kaluga caviar under the egg," Ruby said. "Uni butter on the bread. And black truffles."'], ['white truffles']),
 (468, 'Ch 26', ["Even though she thought she'd made it clearer than an alpine day that she was into him"], ["Even though she'd made it clearer"]),
+(469, 'Ch 13 and Ch 29', ['"The sale\'s posted at the county," he said, before Elijah could ask. "I drive out to all of them."', '"I pull everything an outfit like that records. Thirty years of habit. I\'ve had this a year and a half."'], []),
 ]

@@ -5,7 +5,7 @@ Paste everything below the line into a new chat.
 ---
 
 This continues work on my novel "Surviving the Singularity". The last chat read the whole book at edit 494
-and made a first cut list. Another chat has since taken the book to edit 501. It is not good enough to decide from yet. Your job in this chat is to work through
+and made a first cut list. That list is not good enough to decide from yet. Another chat has since taken the book to edit 501. Your job in this chat is to work through
 that list, row by row, and bring me a well-researched, well-reasoned cut list. Cut nothing until I say which.
 
 **Why we are cutting.** At edit 494 the book was about 119,947 words; count it again at the edit you build. The large print PDF is 858 pages and Amazon's limit for 6 by 9

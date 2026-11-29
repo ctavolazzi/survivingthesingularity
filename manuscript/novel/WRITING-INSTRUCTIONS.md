@@ -803,6 +803,13 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   change or add anything" for the cut work. A pass may offer a cut, a swap or a combining; his words in a swap are
   still his to write or approve.
 
+## 15l. Learned 29 November (the V11 session: rulings on the dataset)
+
+- **The land (CT, 29 Nov):** "It's leased to start, the first 40 are still leased, the second 40 are owned, and the new
+  parts and pieces are also purchased"; "they want to buy the original 40 of course, but right now the arrangement is
+  still working for everyone so why rock the boat?" Any line about the farm's ground follows this: the first forty is
+  Irene Calder's, rented month to month; the endowment forty and the parcels are owned.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

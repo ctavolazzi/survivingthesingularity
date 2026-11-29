@@ -1,0 +1,416 @@
+{
+  "about": "The sheets bridge: every Google Sheet the novel keeps in Drive, which files in this repository make each tab, which edit each one holds, and which tabs link to which. Read and changed only by manuscript/tools/edits-v6/sheets_bridge.py (never edit heldAt or an id by hand: `record` writes them after `verify` passes). Drive ids are the live ones; older copies are titled OLD: and sit in Older builds.",
+  "driveFolders": {
+    "publication": "1QmqU-MsDcqfh1sC5Q_DsGeqcdyf_kLB_",
+    "olderBuilds": "12CbC-hEUy_5rArVtz8v393rc_ciV9Ltv"
+  },
+  "scenesTab": {
+    "workbook": "scene-sheet",
+    "tab": "Scenes"
+  },
+  "workbooks": [
+    {
+      "key": "scene-sheet",
+      "title": "Surviving the Singularity: scene sheet",
+      "titleTemplate": "{base} (edits 1 to {edit})",
+      "id": "13hXnHxprSx-IGW_-TOFzeJFHIpzWyicHx_NtTgaya7o",
+      "heldAt": 501,
+      "mode": "in-place",
+      "format": "csv",
+      "tabs": [
+        {
+          "name": "Scenes",
+          "gid": 1437472826,
+          "source": "scene-sheet-2026-11-27.csv",
+          "made": "by hand, one row per scene (a reader's pass); `scene_sheet.py check` tests it against the built book"
+        },
+        {
+          "name": "Numbers to check",
+          "gid": 1952690973,
+          "source": "numbers-to-check-2026-11-29.csv",
+          "made": "by hand (Claude's audit notes); its scene numbers are the scene sheet's # and `sheets_bridge.py check` tests them against the book",
+          "ledger": {
+            "sceneCol": "Scenes (#, as numbered in the scene sheet now)",
+            "quoteCol": "On the page"
+          }
+        }
+      ]
+    },
+    {
+      "key": "story-checks",
+      "title": "Surviving the Singularity: story checks",
+      "titleTemplate": "{base} (edits 1 to {edit})",
+      "id": "11zW0LizfKqEXEmFIrTQ5MpeuW7rLtg9C5mrqm1zjsf8",
+      "heldAt": 488,
+      "mode": "in-place",
+      "format": "csv",
+      "tabs": [
+        {
+          "name": "Who knows what",
+          "gid": 1521021790,
+          "source": "knowledge-sheet-2026-11-27.csv",
+          "made": "knowledge.py"
+        },
+        {
+          "name": "Knows by phase",
+          "gid": 1407193389,
+          "source": "knowledge-flags-2026-11-27.csv",
+          "made": "knowledge.py"
+        },
+        {
+          "name": "Knowledge evidence",
+          "gid": 1610233119,
+          "source": "knowledge-evidence-2026-11-27.csv",
+          "made": "knowledge.py"
+        },
+        {
+          "name": "Calendar",
+          "gid": 223299770,
+          "source": "calendar-2026-11-27.csv",
+          "made": "story_checks.py calendar"
+        },
+        {
+          "name": "Calendar checks",
+          "gid": 949260991,
+          "source": "calendar-checks-2026-11-27.csv",
+          "made": "story_checks.py calendar"
+        },
+        {
+          "name": "Conversations by scene",
+          "gid": 1397499226,
+          "source": "conversations-2026-11-27.csv",
+          "made": "story_checks.py conversations"
+        },
+        {
+          "name": "Pairs",
+          "gid": 2118224294,
+          "source": "conversation-pairs-2026-11-27.csv",
+          "made": "story_checks.py conversations"
+        },
+        {
+          "name": "Lines by chapter",
+          "gid": 2054598093,
+          "source": "conversation-lines-2026-11-27.csv",
+          "made": "story_checks.py conversations"
+        },
+        {
+          "name": "Desires: characters",
+          "gid": 42765424,
+          "source": "desires-characters-2026-11-27.csv",
+          "made": "story_checks.py desires"
+        },
+        {
+          "name": "Desires: scenes",
+          "gid": 909968352,
+          "source": "desires-scenes-2026-11-27.csv",
+          "made": "story_checks.py desires (from desires-scenes-data-2026-11-27.json)"
+        },
+        {
+          "name": "Conversations: layer two",
+          "gid": 760533819,
+          "source": "conversations-layer-two-2026-11-27.csv",
+          "made": "story_checks.py conversations2"
+        },
+        {
+          "name": "Money: figures",
+          "gid": 1979077390,
+          "source": "money-figures-2026-11-27.csv",
+          "made": "story_checks.py money"
+        },
+        {
+          "name": "Money: checks",
+          "gid": 256586860,
+          "source": "money-checks-2026-11-27.csv",
+          "made": "story_checks.py money"
+        },
+        {
+          "name": "Objects",
+          "gid": 1444367810,
+          "source": "objects-2026-11-27.csv",
+          "made": "story_checks.py objects"
+        },
+        {
+          "name": "Plants and payoffs",
+          "gid": 533929024,
+          "source": "plants-payoffs-2026-11-27.csv",
+          "made": "story_checks.py plants"
+        },
+        {
+          "name": "Senses",
+          "gid": 1953946026,
+          "source": "senses-2026-11-27.csv",
+          "made": "story_checks.py senses (from senses-data-2026-11-27.json)"
+        }
+      ]
+    },
+    {
+      "key": "map",
+      "title": "Surviving the Singularity: rising and falling action",
+      "titleTemplate": "{base} (edits 1 to {edit})",
+      "id": "1Rjm26E81PlgfBPcKU9AYD3LICyjim71VMLuYZVeuUmY",
+      "heldAt": 488,
+      "mode": "remake",
+      "format": "xlsx",
+      "xlsx": "rising-falling-2026-11-29.xlsx",
+      "folder": "publication",
+      "tabs": [
+        {
+          "name": "Curve",
+          "gid": 1170923127,
+          "sheet": "Curve",
+          "made": "formulas over the Scenes tab, with the line chart"
+        },
+        {
+          "name": "Scenes",
+          "gid": 607909881,
+          "sheet": "Scenes",
+          "made": "rising-falling-2026-11-29.csv (scores are Claude's reading) plus a link to each scene's row here and in the Desires tab"
+        },
+        {
+          "name": "Storylines",
+          "gid": 2135078909,
+          "sheet": "Storylines",
+          "made": "by hand"
+        },
+        {
+          "name": "People",
+          "gid": 1008723945,
+          "sheet": "People",
+          "made": "by hand"
+        },
+        {
+          "name": "Gaps",
+          "gid": 38432855,
+          "sheet": "Gaps",
+          "made": "by hand"
+        },
+        {
+          "name": "The rule",
+          "gid": 1215594928,
+          "sheet": "The rule",
+          "made": "by hand"
+        }
+      ]
+    },
+    {
+      "key": "problems",
+      "title": "Surviving the Singularity: problems worked out on the page",
+      "titleTemplate": "{base} (edits 1 to {edit})",
+      "id": "1zFejDGjaLeWzrpsUSfVVUXtbUOXjYGcFtWPu9ACUX98",
+      "heldAt": 488,
+      "mode": "in-place",
+      "format": "xlsx",
+      "xlsx": "problem-scenes-2026-11-29.xlsx",
+      "folder": "publication",
+      "tabs": [
+        {
+          "name": "Problems worked out",
+          "gid": 1585474326,
+          "sheet": "Problems worked out",
+          "paste": "normal",
+          "made": "problem_scenes.py (its rows are written by hand in the script)"
+        },
+        {
+          "name": "Read me",
+          "gid": 1044178151,
+          "sheet": "Read me",
+          "paste": "normal",
+          "made": "problem_scenes.py"
+        }
+      ]
+    },
+    {
+      "key": "ch17-sunday",
+      "title": "StS Chapter 17: the second Sunday, piece by piece",
+      "titleTemplate": "{base} (29 Nov, edits 495 to {edit})",
+      "id": "1GcbbKyCLdajeN6QeSEOXWrGsXjPD85hTJAh24mla8H4",
+      "heldAt": 501,
+      "mode": "in-place",
+      "format": "csv",
+      "folder": "publication",
+      "tabs": [
+        {
+          "name": "Pieces",
+          "gid": 219595836,
+          "source": "ch17-sunday-pieces-2026-11-29.csv",
+          "made": "pieces.py, then notes merged by hand"
+        }
+      ]
+    }
+  ],
+  "regen": [
+    {
+      "cmd": [
+        "story_checks.py",
+        "calendar"
+      ],
+      "args": [
+        "--date",
+        "2026-11-27"
+      ],
+      "writes": [
+        "calendar-2026-11-27.csv",
+        "calendar-checks-2026-11-27.csv"
+      ]
+    },
+    {
+      "cmd": [
+        "story_checks.py",
+        "conversations"
+      ],
+      "args": [
+        "--date",
+        "2026-11-27"
+      ],
+      "writes": [
+        "conversations-2026-11-27.csv",
+        "conversation-pairs-2026-11-27.csv",
+        "conversation-lines-2026-11-27.csv"
+      ]
+    },
+    {
+      "cmd": [
+        "story_checks.py",
+        "desires"
+      ],
+      "args": [
+        "--date",
+        "2026-11-27"
+      ],
+      "writes": [
+        "desires-characters-2026-11-27.csv",
+        "desires-scenes-2026-11-27.csv"
+      ]
+    },
+    {
+      "cmd": [
+        "story_checks.py",
+        "conversations2"
+      ],
+      "args": [
+        "--date",
+        "2026-11-27"
+      ],
+      "writes": [
+        "conversations-layer-two-2026-11-27.csv"
+      ]
+    },
+    {
+      "cmd": [
+        "story_checks.py",
+        "money"
+      ],
+      "args": [
+        "--date",
+        "2026-11-27"
+      ],
+      "writes": [
+        "money-figures-2026-11-27.csv",
+        "money-checks-2026-11-27.csv"
+      ]
+    },
+    {
+      "cmd": [
+        "story_checks.py",
+        "objects"
+      ],
+      "args": [
+        "--date",
+        "2026-11-27"
+      ],
+      "writes": [
+        "objects-2026-11-27.csv"
+      ]
+    },
+    {
+      "cmd": [
+        "story_checks.py",
+        "plants"
+      ],
+      "args": [
+        "--date",
+        "2026-11-27"
+      ],
+      "writes": [
+        "plants-payoffs-2026-11-27.csv"
+      ]
+    },
+    {
+      "cmd": [
+        "story_checks.py",
+        "senses"
+      ],
+      "args": [
+        "--date",
+        "2026-11-27"
+      ],
+      "writes": [
+        "senses-2026-11-27.csv"
+      ]
+    },
+    {
+      "cmd": [
+        "knowledge.py"
+      ],
+      "args": [
+        "--date",
+        "2026-11-27"
+      ],
+      "writes": [
+        "knowledge-sheet-2026-11-27.csv",
+        "knowledge-flags-2026-11-27.csv",
+        "knowledge-evidence-2026-11-27.csv"
+      ]
+    }
+  ],
+  "repoOnly": [
+    {
+      "file": "rising-falling-2026-11-29.csv",
+      "why": "the map's Scenes tab in plain text; sheets_agree.py reads it; the xlsx is the Drive source"
+    },
+    {
+      "file": "problem-scenes-2026-11-29.csv",
+      "why": "the problems sheet in plain text; the xlsx is the Drive source"
+    },
+    {
+      "file": "character-arcs-2026-11-28.csv",
+      "why": "no Drive copy; sheets_agree.py checks it"
+    },
+    {
+      "file": "character-arcs-by-person-2026-11-28.csv",
+      "why": "no Drive copy"
+    },
+    {
+      "file": "character-lines-2026-11-28.csv",
+      "why": "no Drive copy"
+    },
+    {
+      "file": "habits-ledger.csv",
+      "why": "a working ledger, not a sheet"
+    },
+    {
+      "file": "habits-sheet-before-pass.csv",
+      "why": "a record of the habits pass"
+    },
+    {
+      "file": "habits-sheet.csv",
+      "why": "a working ledger, not a sheet"
+    },
+    {
+      "file": "final-check-ledger.csv",
+      "why": "verdicts for final_check.py"
+    },
+    {
+      "file": "final-check-sheet.csv",
+      "why": "final_check.py's findings"
+    },
+    {
+      "file": "character-arcs-2026-11-28.xlsx",
+      "why": "the xlsx twin of character-arcs-2026-11-28.csv; no Drive copy"
+    },
+    {
+      "file": "character-lines-2026-11-28.xlsx",
+      "why": "the xlsx twin of character-lines-2026-11-28.csv; no Drive copy"
+    }
+  ]
+}

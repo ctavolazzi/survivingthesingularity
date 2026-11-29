@@ -1,0 +1,843 @@
+"""The sheets bridge: the Google Sheets the novel keeps in Drive, tied to the files here that make them.
+
+    python3 manuscript/tools/edits-v6/sheets_bridge.py status [--strict]
+    python3 manuscript/tools/edits-v6/sheets_bridge.py check OUT/v6.txt [--regen]
+    python3 manuscript/tools/edits-v6/sheets_bridge.py links [--fix]
+    python3 manuscript/tools/edits-v6/sheets_bridge.py stage KEY OUTDIR
+    python3 manuscript/tools/edits-v6/sheets_bridge.py copies KEY STAGING.json
+    python3 manuscript/tools/edits-v6/sheets_bridge.py plan KEY TARGET.json [--edit N]
+    python3 manuscript/tools/edits-v6/sheets_bridge.py verify KEY READ.json [--edit N] [--json OUT] [--novel DIR]
+    python3 manuscript/tools/edits-v6/sheets_bridge.py record KEY --edit N --verified OUT.json [--read READ.json]
+    python3 manuscript/tools/edits-v6/sheets_bridge.py export md
+    python3 manuscript/tools/edits-v6/sheets_bridge.py selftest
+
+Written 29 Nov 2026, on CT's word: "Updating all the spreadsheets and creating some kind of code bridge to allow
+for them to really make sure everything is carefully and thoroughly connected and up to date."
+
+It is the sheets' counterpart of scripts/sts-bridge.mjs, and works the same way: it reads and writes files and
+never calls Google. Claude does the Drive calls with the connectors, saves each result to a file, and this script
+says what to send and whether what is in Drive now is what the repository says it should be.
+
+The registry is manuscript/novel/sheets-bridge.json: each workbook (its Drive id), each tab (its gid and the file
+that makes it), and the edit each workbook holds. Nothing else in the repository says which Drive tab is which
+file, so a new sheet is added there first.
+
+What each command tests, with no Google call:
+  status    each workbook against the newest edit in ops.py: current or behind by N
+  check     the registry is whole (every file exists, every spreadsheet file in manuscript/novel is accounted for);
+            every HYPERLINK in the map and the problems sheet opens the row it names (the map's Desires links for
+            scenes 44 and 45 were wrong at edit 501 until this was written); sheets_agree.py and the scene sheet
+            check pass; the hand-kept "Numbers to check" tab names real scenes that hold its quotes; the notes
+            (procedure, TODO, STATE, LOG) all say the same edit. --regen runs every generator again into a copy
+            and compares each CSV byte for byte
+  links     the HYPERLINK check alone; --fix rewrites a wrong row in the xlsx in place, changing nothing else
+  stage     builds the file to upload to Drive for one workbook and prints the upload call
+  copies    prints the copy_sheet_to_another_spreadsheet calls (needs a read of the staging sheet's tab ids)
+  plan      prints the one update_spreadsheet call that clears each tab, pastes its copy over it and deletes the copy
+  verify    compares a saved read of the workbook in Drive with the files, cell by cell, and checks the title, the
+            tab ids and the links. Exit 1 on any difference
+  record    after verify passes: writes the edit and any new id into the registry
+  export    SHEETS-BRIDGE.md: the registry as a page
+
+The way a workbook is brought up to date (the recipe `stage` prints for each):
+  1. stage            writes the upload file under OUTDIR
+  2. Drive create_file with the file reference it prints (converts to a Sheet); then get_spreadsheet on the new
+     Sheet with fields ["properties.title","sheets.properties"], saved to STAGING.json
+  3. copies           for each tab, Sheets copy_sheet_to_another_spreadsheet into the workbook; then get_spreadsheet
+     on the workbook, same fields, saved to TARGET.json
+  4. plan             the update_spreadsheet call; send it
+  5. get_spreadsheet on the workbook with includeGridData and READ_FIELDS (below: title, tab properties,
+     userEnteredValue, effectiveFormat), saved to READ.json. The connector saves a big result to a file and
+     prints only its path; copy that file to READ.json
+  6. verify, then record
+  7. Retitle the staging Sheet "OLD: staging copy (...)" and move it to Older builds. Never trash.
+A workbook whose mode is "remake" (the map: a chart and formulas that point at other tabs cannot be copied tab by
+tab) is uploaded whole as a new Sheet; its old copy is retitled "OLD: ... (newer: ID)" and moved to Older builds,
+and `record` takes the new id and tab ids from READ.json.
+"""
+import argparse
+import csv
+import hashlib
+import html
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import zipfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2]
+NOVEL = REPO / "manuscript" / "novel"
+REG_PATH = NOVEL / "sheets-bridge.json"
+sys.path.insert(0, str(HERE))
+
+NUM = re.compile(r"^-?(0|[1-9]\d*)(\.\d+)?$")
+LINK = re.compile(r'=HYPERLINK\("(https://docs\.google\.com/spreadsheets/d/([^/"]+)/edit#gid=(\d+)&range=A(\d+))","([^"]*)"\)')
+# What Claude asks get_spreadsheet for. effectiveFormat is only there to make the result big enough that the
+# connector saves it to a file instead of pouring it into the chat; verify ignores it.
+READ_FIELDS = ["properties.title", "sheets.properties", "sheets.data.rowData.values.userEnteredValue",
+               "sheets.data.rowData.values.effectiveFormat"]
+PROP_FIELDS = ["properties.title", "sheets.properties"]
+
+
+# ---------------------------------------------------------------- registry
+
+def load_reg(path=REG_PATH):
+    return json.load(open(path, encoding="utf-8"))
+
+
+def save_reg(reg, path=REG_PATH):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(reg, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
+def wb_of(reg, key):
+    for w in reg["workbooks"]:
+        if w["key"] == key:
+            return w
+    sys.exit("No workbook called %r. Keys: %s" % (key, ", ".join(w["key"] for w in reg["workbooks"])))
+
+
+def current_edit():
+    from ops import OPS
+    return max(n for n, *_ in OPS)
+
+
+def title_for(w, edit):
+    return w["titleTemplate"].format(base=w["title"], edit=edit)
+
+
+# ---------------------------------------------------------------- cells
+
+def canon(v):
+    """One spelling for a cell, so 6, 6.0 and "6" agree."""
+    if v is None:
+        return ""
+    if isinstance(v, bool):
+        return "TRUE" if v else "FALSE"
+    if isinstance(v, (int, float)):
+        if isinstance(v, float) and v.is_integer():
+            v = int(v)
+        return str(v)
+    s = str(v).replace("\r\n", "\n")
+    if NUM.match(s):
+        f = float(s)
+        return str(int(f)) if f.is_integer() else repr(f)
+    return s
+
+
+def fnorm(f):
+    return re.sub(r"\s+", "", f)
+
+
+def trim(rows):
+    """Drop empty rows at the bottom and empty columns at the right."""
+    rows = [list(r) for r in rows]
+    while rows and all(c in (None, "") for c in rows[-1]):
+        rows.pop()
+    width = 0
+    for r in rows:
+        for i, c in enumerate(r):
+            if c not in (None, ""):
+                width = max(width, i + 1)
+    return [(r + [None] * width)[:width] for r in rows]
+
+
+def read_csv_rows(path):
+    with open(path, newline="", encoding="utf-8") as f:
+        return trim(list(csv.reader(f)))
+
+
+def read_xlsx_sheet(path, sheet):
+    import openpyxl
+    wb = openpyxl.load_workbook(path)
+    return trim([list(r) for r in wb[sheet].iter_rows(values_only=True)])
+
+
+def expected(w, tab, novel=NOVEL):
+    """The tab's cells as the repository says they should be: rows of values; a formula is a string starting '='."""
+    if w["format"] == "csv":
+        return read_csv_rows(Path(novel) / tab["source"])
+    return read_xlsx_sheet(Path(novel) / w["xlsx"], tab["sheet"])
+
+
+def source_files(w):
+    if w["format"] == "xlsx":
+        return [w["xlsx"]]
+    return [t["source"] for t in w["tabs"] if t.get("source")]
+
+
+# ---------------------------------------------------------------- reading what Drive sent back
+
+def parse_read(path):
+    """A saved get_spreadsheet result -> (title, {tab title: {gid, rows, cols, cells{(r,c): ('f'|'v', text)}}})."""
+    d = json.load(open(path, encoding="utf-8"))
+    d = d.get("content", d)
+    title = d.get("properties", {}).get("title")
+    tabs = {}
+    for s in d.get("sheets", []):
+        p = s["properties"]
+        cells = {}
+        for data in s.get("data", []):
+            r0, c0 = data.get("startRow", 0), data.get("startColumn", 0)
+            for ri, row in enumerate(data.get("rowData", [])):
+                for ci, cell in enumerate(row.get("values", [])):
+                    u = cell.get("userEnteredValue")
+                    if not u:
+                        continue
+                    if "formulaValue" in u:
+                        cells[(r0 + ri, c0 + ci)] = ("f", u["formulaValue"])
+                    elif "stringValue" in u:
+                        if u["stringValue"] != "":
+                            cells[(r0 + ri, c0 + ci)] = ("v", canon(u["stringValue"]))
+                    elif "numberValue" in u:
+                        cells[(r0 + ri, c0 + ci)] = ("v", canon(u["numberValue"]))
+                    elif "boolValue" in u:
+                        cells[(r0 + ri, c0 + ci)] = ("v", canon(u["boolValue"]))
+        g = p.get("gridProperties", {})
+        tabs[p["title"]] = {"gid": p["sheetId"], "rows": g.get("rowCount", 0), "cols": g.get("columnCount", 0),
+                            "cells": cells, "has_data": bool(s.get("data"))}
+    return title, tabs
+
+
+def a1(r, c):
+    s = ""
+    c += 1
+    while c:
+        c, m = divmod(c - 1, 26)
+        s = chr(65 + m) + s
+    return "%s%d" % (s, r + 1)
+
+
+# ---------------------------------------------------------------- links
+
+def link_targets(reg, novel=NOVEL):
+    """(workbook id, gid) -> list of first-column labels by row, from the files that make that tab."""
+    out = {}
+    for w in reg["workbooks"]:
+        for t in w["tabs"]:
+            if w["format"] == "csv" and t.get("source") and (Path(novel) / t["source"]).exists():
+                out[(w["id"], str(t["gid"]))] = [str(canon(r[0])) if r else "" for r in read_csv_rows(Path(novel) / t["source"])]
+    return out
+
+
+def label_id(label):
+    m = re.search(r"#?(\d+)$", label)
+    return m.group(1) if m else label
+
+
+def check_link(m, targets):
+    """Return None if the link opens the row its label names, else a sentence."""
+    url, wid, gid, row, label = m.groups()
+    labels = targets.get((wid, gid))
+    if labels is None:
+        return "points at a tab the registry does not know (%s, gid %s)" % (wid, gid)
+    row = int(row)
+    want = label_id(label)
+    got = labels[row - 1] if 0 < row <= len(labels) else None
+    if got != want:
+        where = [i + 1 for i, v in enumerate(labels) if v == want]
+        return "opens row %d, which holds #%s; #%s is on row %s" % (row, got, want, ", ".join(map(str, where)) or "nowhere")
+    return None
+
+
+def formulas_in(rows):
+    for ri, r in enumerate(rows):
+        for ci, v in enumerate(r):
+            if isinstance(v, str) and v.startswith("=HYPERLINK"):
+                yield ri, ci, v
+
+
+def scan_links(reg, novel=NOVEL):
+    """Check every HYPERLINK in the xlsx workbooks. Returns (count, [(file, tab, cell, problem, fixed formula)])."""
+    targets = link_targets(reg, novel)
+    n, bad = 0, []
+    for w in reg["workbooks"]:
+        if w["format"] != "xlsx":
+            continue
+        for t in w["tabs"]:
+            rows = expected(w, t, novel)
+            for ri, ci, f in formulas_in(rows):
+                n += 1
+                m = LINK.match(f)
+                if not m:
+                    bad.append((w["xlsx"], t["name"], a1(ri, ci), "a HYPERLINK in a shape the bridge does not read", None))
+                    continue
+                p = check_link(m, targets)
+                if p:
+                    url, wid, gid, row, label = m.groups()
+                    labels = targets.get((wid, gid))
+                    fixed = None
+                    if labels:
+                        want = label_id(label)
+                        if want in labels:
+                            fixed = f.replace("range=A%s" % row, "range=A%d" % (labels.index(want) + 1))
+                    bad.append((w["xlsx"], t["name"], a1(ri, ci), p, fixed))
+    return n, bad
+
+
+def fix_links_in_xlsx(path, targets):
+    """Rewrite wrong HYPERLINK rows inside the xlsx's sheet XML. Nothing else in the file changes."""
+    zin = zipfile.ZipFile(path)
+    tmp = Path(str(path) + ".tmp")
+    changed = 0
+    with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            if re.match(r"xl/worksheets/sheet\d+\.xml$", item.filename):
+                text = data.decode("utf-8")
+
+                def one(mo):
+                    nonlocal changed
+                    f = html.unescape(mo.group(2))
+                    m = LINK.match("=" + f.lstrip("="))
+                    if not m or not check_link(m, targets):
+                        return mo.group(0)
+                    url, wid, gid, row, label = m.groups()
+                    labels = targets[(wid, gid)]
+                    want = label_id(label)
+                    if want not in labels:
+                        return mo.group(0)
+                    new = f.replace("range=A%s" % row, "range=A%d" % (labels.index(want) + 1))
+                    changed += 1
+                    return mo.group(1) + html.escape(new, quote=False) + mo.group(3)
+
+                text = re.sub(r"(<f[^>]*>)([^<]*HYPERLINK[^<]*)(</f>)", one, text)   # a formula holds no "<": it cannot run past its own </f>
+                data = text.encode("utf-8")
+            zout.writestr(item, data)
+    zin.close()
+    tmp.replace(path)
+    return changed
+
+
+# ---------------------------------------------------------------- commands
+
+def cmd_status(a, reg):
+    cur = current_edit()
+    print("The newest edit in ops.py is %d.\n" % cur)
+    behind = 0
+    for w in reg["workbooks"]:
+        n = cur - w["heldAt"]
+        state = "current" if n <= 0 else "behind by %d" % n
+        behind += n > 0
+        print("  %-13s holds edit %-4d %-13s %2d tabs  %s" % (w["key"], w["heldAt"], state, len(w["tabs"]), w["id"]))
+    print("\n%d of %d workbooks are behind." % (behind, len(reg["workbooks"])))
+    return 1 if (behind and a.strict) else 0
+
+
+def cmd_links(a, reg):
+    n, bad = scan_links(reg)
+    for f, tab, cell, p, fixed in bad:
+        print("%s, %s %s: %s%s" % (f, tab, cell, p, "" if fixed else " (no fix known)"))
+    print("%d links read, %d wrong." % (n, len(bad)))
+    if a.fix and bad:
+        targets = link_targets(reg)
+        for w in reg["workbooks"]:
+            if w["format"] == "xlsx" and any(b[0] == w["xlsx"] for b in bad):
+                c = fix_links_in_xlsx(NOVEL / w["xlsx"], targets)
+                print("fixed %d links in %s" % (c, w["xlsx"]))
+        n2, bad2 = scan_links(reg)
+        print("after the fix: %d links read, %d wrong." % (n2, len(bad2)))
+        return 1 if bad2 else 0
+    return 1 if bad else 0
+
+
+def accounted_files(reg):
+    out = set()
+    for w in reg["workbooks"]:
+        out.update(source_files(w))
+    out.update(r["file"] for r in reg["repoOnly"])
+    return out
+
+
+def run(cmd, cwd=REPO):
+    p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+    return p.returncode, (p.stdout + p.stderr)
+
+
+def cmd_check(a, reg):
+    book = Path(a.book).resolve()
+    fails = []
+
+    def ok(msg):
+        print("  ok    " + msg)
+
+    def fail(msg):
+        fails.append(msg)
+        print("  FAIL  " + msg)
+
+    print("Registry")
+    seen = set()
+    for w in reg["workbooks"]:
+        for f in source_files(w):
+            if not (NOVEL / f).exists():
+                fail("%s: %s is not in manuscript/novel" % (w["key"], f))
+            seen.add(f)
+        gids = [t["gid"] for t in w["tabs"]]
+        names = [t["name"] for t in w["tabs"]]
+        if len(set(gids)) != len(gids) or len(set(names)) != len(names):
+            fail("%s: a tab name or gid is used twice" % w["key"])
+        if w["heldAt"] > current_edit():
+            fail("%s holds edit %d, newer than ops.py's %d" % (w["key"], w["heldAt"], current_edit()))
+    spreadsheets = sorted(p.name for p in NOVEL.iterdir() if p.suffix in (".csv", ".xlsx"))
+    loose = [f for f in spreadsheets if f not in accounted_files(reg)]
+    if loose:
+        fail("spreadsheet files no workbook or repoOnly row names: " + ", ".join(loose))
+    else:
+        ok("every spreadsheet file in manuscript/novel is a Drive tab or says why it is not (%d files)" % len(spreadsheets))
+    if not fails:
+        ok("%d workbooks, %d tabs" % (len(reg["workbooks"]), sum(len(w["tabs"]) for w in reg["workbooks"])))
+
+    print("Links")
+    n, bad = scan_links(reg)
+    for f, tab, cell, p, fixed in bad[:12]:
+        fail("%s, %s %s: %s" % (f, tab, cell, p))
+    if bad:
+        fail("%d of %d links are wrong (`links --fix` repairs them)" % (len(bad), n))
+    else:
+        ok("all %d HYPERLINKs open the row they name" % n)
+
+    print("Sheets against the book and each other")
+    code, out = run([sys.executable, str(HERE / "sheets_agree.py"), str(book), str(NOVEL), "--map", str(NOVEL / "rising-falling-2026-11-29.csv")])
+    last = [l for l in out.splitlines() if "hard disagreements" in l]
+    (ok if code == 0 else fail)("sheets_agree.py: " + (last[-1] if last else "no summary line"))
+    code, out = run([sys.executable, str(HERE / "scene_sheet.py"), "check", str(book), str(NOVEL / "scene-sheet-2026-11-27.csv")])
+    first = out.splitlines()[0] if out else ""
+    (ok if code == 0 else fail)("scene_sheet.py check: " + first)
+
+    print("Hand-kept tabs")
+    for w in reg["workbooks"]:
+        for t in w["tabs"]:
+            if t.get("ledger"):
+                for msg in check_ledger(reg, w, t, book):
+                    fail(msg)
+                if not any(m.startswith(t["name"]) for m in fails):
+                    ok("%s: every scene number is a real scene that holds a quoted line of its row" % t["name"])
+
+    print("Notes")
+    for msg in check_notes(current_edit()):
+        (ok if msg.startswith("ok ") else fail)(msg[3:] if msg.startswith("ok ") else msg)
+
+    if a.regen:
+        print("Generators, run again into a copy")
+        for msg in check_regen(reg, book):
+            (ok if msg.startswith("ok ") else fail)(msg[3:] if msg.startswith("ok ") else msg)
+
+    print("\n%s" % ("%d FAILED" % len(fails) if fails else "ALL PASS"))
+    return 1 if fails else 0
+
+
+def scene_texts(book):
+    import scene_sheet
+    rows = read_csv_rows(NOVEL / "scene-sheet-2026-11-27.csv")
+    head = rows[0]
+    live = [r for r in rows[1:] if r[head.index("Opens with")] != "(cut)"]
+    sc = scene_sheet.scenes(str(book))
+    if len(live) != len(sc):
+        raise SystemExit("The scene sheet has %d live rows and the book has %d scenes." % (len(live), len(sc)))
+    return {str(r[0]): " ".join(" ".join(paras).split()) for r, (_, _, paras) in zip(live, sc)}
+
+
+def normq(s):
+    return re.sub(r"\s+", " ", s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')).strip().lower()
+
+
+def check_ledger(reg, w, t, book):
+    cfg = t["ledger"]
+    rows = read_csv_rows(NOVEL / t["source"])
+    head = rows[0]
+    if cfg["sceneCol"] not in head or cfg["quoteCol"] not in head:
+        return ["%s: columns %r and %r are not both in %s" % (t["name"], cfg["sceneCol"], cfg["quoteCol"], t["source"])]
+    si, qi = head.index(cfg["sceneCol"]), head.index(cfg["quoteCol"])
+    texts = {k: normq(v) for k, v in scene_texts(book).items()}
+    out = []
+    for r in rows[1:]:
+        ids = [x.strip() for x in str(r[si] or "").split(",") if x.strip()]
+        quotes = [normq(q) for q in re.findall(r'["“]([^"”]{12,}?)["”]', str(r[qi] or ""))]
+        quotes = [q.rstrip(".,;: ") for q in quotes]
+        for i in ids:
+            if i not in texts:
+                out.append("%s, %r: scene %s is not in the scene sheet" % (t["name"], r[0], i))
+        for q in quotes:
+            where = [i for i, tx in texts.items() if q in tx]
+            if not where:
+                out.append("%s, %r: the quoted line %r is not in the book" % (t["name"], r[0], q[:60]))
+            elif not set(where) & set(ids):
+                out.append("%s, %r: %r is in scene %s, not in %s" % (t["name"], r[0], q[:50], ",".join(where[:3]), ",".join(ids)))
+    return out
+
+
+def check_notes(cur):
+    out = []
+    proc = (NOVEL / "EDIT-LOGGING-PROCEDURE.md").read_text(encoding="utf-8")
+    m = re.search(r"## Where things stand \(edit (\d+)", proc)
+    out.append(("ok " if m and int(m.group(1)) == cur else "") + "EDIT-LOGGING-PROCEDURE.md's newest \"Where things stand\" is edit %s (ops.py: %d)" % (m.group(1) if m else "?", cur))
+    todo = (NOVEL / "TODO.md").read_text(encoding="utf-8")
+    m = re.search(r"\*\*Next edit: (\d+)\.\*\*", todo)
+    out.append(("ok " if m and int(m.group(1)) == cur + 1 else "") + "TODO.md says the next edit is %s (should be %d)" % (m.group(1) if m else "?", cur + 1))
+    wb = REPO.parent / "_workbench"
+    for rel, what in (("STATE.md", "STATE.md"), ("sessions/LOG.md", "the newest LOG.md entry")):
+        p = wb / rel
+        if not p.exists():
+            out.append("ok _workbench/%s is not here; not checked" % rel)
+            continue
+        txt = p.read_text(encoding="utf-8")
+        if rel.endswith("LOG.md"):
+            txt = txt.split("\n## ", 2)[1] if "\n## " in txt else txt
+        found = re.findall(r"next edit (\d+)", txt, flags=re.I)
+        good = found and int(found[0]) == cur + 1
+        out.append(("ok " if good else "") + "%s says next edit %s (should be %d)" % (what, found[0] if found else "nothing", cur + 1))
+    return out
+
+
+def check_regen(reg, book):
+    out = []
+    tmp = Path(tempfile.mkdtemp(prefix="sheets-regen-"))
+    try:
+        shutil.copytree(NOVEL, tmp / "novel", ignore=shutil.ignore_patterns("*.pdf", "pictures-*"))
+        for g in reg["regen"]:
+            cmd = [sys.executable, str(HERE / g["cmd"][0])] + g["cmd"][1:] + [str(book), str(tmp / "novel")] + g["args"]
+            code, text = run(cmd)
+            if code:
+                out.append("%s failed: %s" % (" ".join(g["cmd"]), text.strip().splitlines()[-1] if text.strip() else ""))
+                continue
+            for f in g["writes"]:
+                same = (NOVEL / f).read_bytes() == (tmp / "novel" / f).read_bytes()
+                out.append(("ok " if same else "") + "%s %s" % (f, "is what %s writes now" % " ".join(g["cmd"]) if same else "differs from what %s writes now" % " ".join(g["cmd"])))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    return out
+
+
+# ---------------------------------------------------------------- staging
+
+def typed(v):
+    s = str(v)
+    if re.match(r"^-?(0|[1-9]\d*)$", s) and len(s) < 16:
+        return int(s)
+    return v
+
+
+def build_csv_xlsx(w, out, novel=NOVEL):
+    import openpyxl
+    wb = openpyxl.Workbook()
+    wb.remove(wb.active)
+    for t in w["tabs"]:
+        if not t.get("source"):
+            continue
+        ws = wb.create_sheet(t["name"])
+        for r in expected(w, t, novel):
+            row = []
+            for v in r:
+                row.append(None if v in (None, "") else typed(v))
+            ws.append(row)
+        for row in ws.iter_rows():
+            for c in row:
+                if isinstance(c.value, str):
+                    c.data_type = "s"          # a text cell that starts with = stays text
+        ws.freeze_panes = "A2"
+    wb.save(out)
+
+
+def cmd_stage(a, reg):
+    w = wb_of(reg, a.key)
+    out = Path(a.outdir).resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    f = out / ("%s-edit-%d.xlsx" % (w["key"], a.edit or current_edit()))
+    edit = a.edit or current_edit()
+    if w["format"] == "csv":
+        build_csv_xlsx(w, f)
+    else:
+        shutil.copy(NOVEL / w["xlsx"], f)
+    sha = hashlib.sha256(f.read_bytes()).hexdigest()
+    mime = "application/vnd.google-apps.spreadsheet" if False else "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    if w["mode"] == "remake":
+        title = title_for(w, edit)
+        parent = reg["driveFolders"][w.get("folder", "publication")]
+    else:
+        title = "OLD: staging copy (%s at edit %d)" % (w["key"], edit)
+        parent = reg["driveFolders"]["olderBuilds"]
+    print(json.dumps({
+        "file": str(f),
+        "tool": "mcp__Google_Drive__create_file",
+        "title": title,
+        "contentMimeType": mime,
+        "base64Content": "sha256:%s:%s" % (sha, f),
+        "parentId": parent,
+        "propFields": PROP_FIELDS,
+        "readFields": READ_FIELDS,
+        "note": ("the new Sheet is the workbook (mode remake): retitle the old one OLD: ... (newer: NEWID) and move it to Older builds"
+                 if w["mode"] == "remake" else
+                 "the new Sheet is only the staging copy: copy its tabs into %s, then it stays in Older builds" % w["id"]),
+    }, indent=2))
+    return 0
+
+
+def tab_ids(path):
+    d = json.load(open(path, encoding="utf-8"))
+    d = d.get("content", d)
+    return {s["properties"]["title"]: s["properties"] for s in d["sheets"]}
+
+
+def cmd_copies(a, reg):
+    w = wb_of(reg, a.key)
+    if w["mode"] == "remake":
+        sys.exit("%s is remade whole; nothing is copied tab by tab." % w["key"])
+    ids = tab_ids(a.staging)
+    calls = []
+    for t in w["tabs"]:
+        if not (t.get("source") or t.get("sheet")):
+            continue
+        if t["name"] not in ids:
+            sys.exit("The staging Sheet has no tab %r. It has: %s" % (t["name"], ", ".join(ids)))
+        calls.append({"tool": "mcp__Google_Sheets__copy_sheet_to_another_spreadsheet", "tab": t["name"],
+                      "spreadsheetId": "<STAGING SHEET ID>", "sheetId": ids[t["name"]]["sheetId"],
+                      "destinationSpreadsheetId": w["id"]})
+    print(json.dumps(calls, indent=2))
+    return 0
+
+
+def cmd_plan(a, reg):
+    w = wb_of(reg, a.key)
+    if w["mode"] == "remake":
+        sys.exit("%s is remade whole; there is no update_spreadsheet plan." % w["key"])
+    edit = a.edit or current_edit()
+    ids = tab_ids(a.target)
+    d = json.load(open(a.target, encoding="utf-8"))
+    d = d.get("content", d)
+    requests = []
+    for t in w["tabs"]:
+        if not (t.get("source") or t.get("sheet")):
+            continue
+        live = ids.get(t["name"])
+        if not live or live["sheetId"] != t["gid"]:
+            sys.exit("Tab %r is not at gid %s in the target (it is %s)." % (t["name"], t["gid"], live and live["sheetId"]))
+        copies = [p for n, p in ids.items() if n == "Copy of " + t["name"]]
+        if len(copies) != 1:
+            sys.exit("Expected one 'Copy of %s' in the target, found %d. Delete a stray one (it is only a copy) or copy again." % (t["name"], len(copies)))
+        cp = copies[0]
+        rows = expected(w, t)
+        nr, nc = len(rows), max((len(r) for r in rows), default=0)
+        g = live.get("gridProperties", {})
+        rc, cc = g.get("rowCount", 1000), g.get("columnCount", 26)
+        if nr > rc:
+            requests.append({"appendDimension": {"sheetId": t["gid"], "dimension": "ROWS", "length": nr - rc + 50}})
+            rc = nr + 50
+        if nc > cc:
+            requests.append({"appendDimension": {"sheetId": t["gid"], "dimension": "COLUMNS", "length": nc - cc}})
+            cc = nc
+        requests.append({"repeatCell": {"range": {"sheetId": t["gid"], "startRowIndex": 0, "endRowIndex": rc, "startColumnIndex": 0, "endColumnIndex": cc},
+                                         "cell": {}, "fields": "userEnteredValue"}})
+        requests.append({"copyPaste": {"source": {"sheetId": cp["sheetId"], "startRowIndex": 0, "endRowIndex": nr, "startColumnIndex": 0, "endColumnIndex": nc},
+                                        "destination": {"sheetId": t["gid"], "startRowIndex": 0, "endRowIndex": nr, "startColumnIndex": 0, "endColumnIndex": nc},
+                                        "pasteType": "PASTE_NORMAL" if t.get("paste") == "normal" else "PASTE_VALUES"}})
+        requests.append({"deleteSheet": {"sheetId": cp["sheetId"]}})
+    requests.append({"updateSpreadsheetProperties": {"properties": {"title": title_for(w, edit)}, "fields": "title"}})
+    print(json.dumps({"tool": "mcp__Google_Sheets__update_spreadsheet", "spreadsheetId": w["id"], "requests": requests}))
+    return 0
+
+
+# ---------------------------------------------------------------- verify and record
+
+def cmd_verify(a, reg):
+    w = wb_of(reg, a.key)
+    edit = a.edit or current_edit()
+    novel = Path(a.novel) if a.novel else NOVEL
+    title, tabs = parse_read(a.read)
+    problems = []
+    report = {"key": w["key"], "edit": edit, "tabs": {}}
+    want_title = title_for(w, edit)
+    if title != want_title:
+        problems.append("title is %r, should be %r" % (title, want_title))
+    targets = link_targets(reg, novel)
+    compared = differ = 0
+    for t in w["tabs"]:
+        src = t.get("source") or t.get("sheet")
+        live = tabs.get(t["name"])
+        if not live:
+            problems.append("tab %r is not in Drive" % t["name"])
+            continue
+        if w["mode"] != "remake" and live["gid"] != t["gid"]:
+            problems.append("tab %r has gid %s in Drive, the registry says %s" % (t["name"], live["gid"], t["gid"]))
+        if not src:
+            continue
+        if not live["has_data"]:
+            problems.append("the read has no cell data for %r (ask for includeGridData)" % t["name"])
+            continue
+        rows = expected(w, t, novel)
+        exp = {}
+        for ri, r in enumerate(rows):
+            for ci, v in enumerate(r):
+                if v in (None, ""):
+                    continue
+                is_formula = w["format"] == "xlsx" and isinstance(v, str) and v.startswith("=")
+                exp[(ri, ci)] = ("f", v) if is_formula else ("v", canon(v))
+        diffs = []
+        for k in sorted(set(exp) | set(live["cells"])):
+            e, g = exp.get(k), live["cells"].get(k)
+            same = e is not None and g is not None and e[0] == g[0] and (fnorm(e[1]) == fnorm(g[1]) if e[0] == "f" else e[1] == g[1])
+            compared += 1
+            if not same:
+                diffs.append((k, e, g))
+        differ += len(diffs)
+        report["tabs"][t["name"]] = {"rows": len(rows), "differ": len(diffs)}
+        if diffs:
+            problems.append("tab %r: %d cells differ" % (t["name"], len(diffs)))
+            for (r, c), e, g in diffs[:5]:
+                short = lambda x: "(empty)" if x is None else ("%s %s" % (x[0], x[1][:70]))
+                problems.append("    %s: repo %s | Drive %s" % (a1(r, c), short(e), short(g)))
+        for (r, c), g in live["cells"].items():
+            if g[0] == "f" and g[1].startswith("=HYPERLINK"):
+                m = LINK.match(g[1])
+                p = check_link(m, targets) if m else "a HYPERLINK the bridge cannot read"
+                if p:
+                    problems.append("tab %r %s: link %s" % (t["name"], a1(r, c), p))
+    report.update({"ok": not problems, "cellsCompared": compared, "differ": differ, "problems": problems,
+                   "gids": {n: tabs[n]["gid"] for n in tabs}})
+    for p in problems:
+        print("  " + p)
+    print("%s at edit %d: %d cells compared, %d differ, %s" % (w["key"], edit, compared, differ, "PASS" if not problems else "%d problems" % len(problems)))
+    if a.json:
+        json.dump(report, open(a.json, "w"), indent=2)
+    return 0 if not problems else 1
+
+
+def cmd_record(a, reg):
+    w = wb_of(reg, a.key)
+    v = json.load(open(a.verified))
+    if not v.get("ok") or v.get("key") != w["key"] or v.get("edit") != a.edit:
+        sys.exit("The verify result is not a pass for %s at edit %d. Nothing recorded." % (w["key"], a.edit))
+    w["heldAt"] = a.edit
+    if a.read:
+        _, tabs = parse_read(a.read)
+        if w["mode"] == "remake":
+            if not a.id:
+                sys.exit("A remade workbook needs --id NEWID (the new Sheet's id).")
+            for t in w["tabs"]:
+                t["gid"] = tabs[t["name"]]["gid"]
+    if a.id:
+        w["id"] = a.id
+    save_reg(reg)
+    print("recorded: %s holds edit %d (%s)" % (w["key"], a.edit, w["id"]))
+    return 0
+
+
+# ---------------------------------------------------------------- export
+
+def cmd_export(a, reg):
+    cur = current_edit()
+    L = ["# sheets-bridge: the sheets in Drive and the files that make them", "",
+         "Generated by `python3 manuscript/tools/edits-v6/sheets_bridge.py export md` from `manuscript/novel/sheets-bridge.json`. Do not edit by hand.",
+         "Newest edit in ops.py: **%d**." % cur, "",
+         "| Sheet | Holds edit | State | Drive id | Tabs |", "|---|---|---|---|---|"]
+    for w in reg["workbooks"]:
+        n = cur - w["heldAt"]
+        L.append("| %s | %d | %s | [%s](https://docs.google.com/spreadsheets/d/%s/edit) | %d |" % (
+            w["key"], w["heldAt"], "current" if n <= 0 else "behind by %d" % n, w["id"], w["id"], len(w["tabs"])))
+    for w in reg["workbooks"]:
+        L += ["", "## %s" % title_for(w, w["heldAt"]), "",
+              "Drive id `%s`; mode: %s; made from: %s." % (w["id"], w["mode"], ", ".join("`%s`" % f for f in source_files(w))), "",
+              "| Tab | gid | Made by |", "|---|---|---|"]
+        for t in w["tabs"]:
+            L.append("| %s | %s | %s |" % (t["name"], t["gid"], t.get("made", "")))
+    L += ["", "## Files that are not Drive tabs", ""]
+    for r in reg["repoOnly"]:
+        L.append("- `%s`: %s" % (r["file"], r["why"]))
+    L += ["", "## Bringing a workbook up to date", "",
+          "See the docstring of `manuscript/tools/edits-v6/sheets_bridge.py`: `stage`, upload, `copies`, `plan`, send, read back, `verify`, `record`.", ""]
+    print("\n".join(L))
+    return 0
+
+
+# ---------------------------------------------------------------- selftest
+
+def cmd_selftest(a, reg):
+    import openpyxl
+    tmp = Path(tempfile.mkdtemp(prefix="sheets-selftest-"))
+    try:
+        nov = tmp / "novel"
+        nov.mkdir()
+        (nov / "a.csv").write_text('#,Text,N\n1,"=not a formula, text",12\n2,"two\nlines",3.5\n', encoding="utf-8")
+        w = {"key": "t", "title": "T", "titleTemplate": "{base} (edits 1 to {edit})", "id": "X", "heldAt": 1, "mode": "in-place",
+             "format": "csv", "tabs": [{"name": "A", "gid": 7, "source": "a.csv"}]}
+        # stage keeps a leading = as text and typed integers as numbers
+        build_csv_xlsx(w, tmp / "s.xlsx", nov)
+        ws = openpyxl.load_workbook(tmp / "s.xlsx")["A"]
+        assert ws["B2"].data_type == "s" and ws["A2"].value == 1 and ws["C3"].value == "3.5", "stage typing"
+        # a faithful read passes; a changed cell and a stray cell are found
+        def read(cells, title="T (edits 1 to 9)"):
+            rows = {}
+            for (r, c), v in cells.items():
+                rows.setdefault(r, {})[c] = v
+            rd = [{"values": [rows.get(r, {}).get(c, {}) for c in range(max(rows[r]) + 1)]} for r in range(max(rows) + 1) if r in rows]
+            grid = {"rowData": [{"values": [rows[r].get(c, {}) for c in range(3)]} if r in rows else {} for r in range(max(rows) + 1)]}
+            return {"content": {"properties": {"title": title}, "sheets": [{"properties": {"sheetId": 7, "title": "A", "gridProperties": {"rowCount": 1000, "columnCount": 26}}, "data": [grid]}]}}
+        S = lambda s: {"userEnteredValue": {"stringValue": s}}
+        N = lambda n: {"userEnteredValue": {"numberValue": n}}
+        good = {(0, 0): S("#"), (0, 1): S("Text"), (0, 2): S("N"), (1, 0): N(1), (1, 1): S("=not a formula, text"), (1, 2): N(12),
+                (2, 0): N(2), (2, 1): S("two\nlines"), (2, 2): N(3.5)}
+        reg2 = {"workbooks": [w], "driveFolders": {}, "regen": [], "repoOnly": []}
+
+        class A: pass
+        def run_verify(cells, title="T (edits 1 to 9)"):
+            p = tmp / "r.json"
+            json.dump(read(cells, title), open(p, "w"))
+            args = A(); args.key = "t"; args.read = str(p); args.edit = 9; args.novel = str(nov); args.json = None
+            import contextlib, io
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                code = cmd_verify(args, reg2)
+            return code, buf.getvalue()
+        assert run_verify(good)[0] == 0, "a faithful read should pass"
+        bad = dict(good); bad[(1, 2)] = N(13)
+        code, out = run_verify(bad); assert code == 1 and "C2" in out, "a changed cell should fail"
+        stray = dict(good); stray[(5, 0)] = S("left over")
+        assert run_verify(stray)[0] == 1, "a stray cell should fail"
+        assert run_verify(good, "T (edits 1 to 8)")[0] == 1, "a wrong title should fail"
+        # the link check finds a wrong row and the fix rewrites only that
+        targets = {("W", "5"): ["#", "1", "2", "3"]}
+        m = LINK.match('=HYPERLINK("https://docs.google.com/spreadsheets/d/W/edit#gid=5&range=A2","3")')
+        assert check_link(m, targets) and "row 4" in check_link(m, targets), "a wrong link row should be found"
+        m = LINK.match('=HYPERLINK("https://docs.google.com/spreadsheets/d/W/edit#gid=5&range=A4","3")')
+        assert check_link(m, targets) is None
+        # xlsx patch: change one HYPERLINK row, nothing else
+        wb = openpyxl.Workbook(); sh = wb.active; sh.title = "S"
+        sh["A1"] = '=HYPERLINK("https://docs.google.com/spreadsheets/d/W/edit#gid=5&range=A2","3")'
+        sh["B1"] = "keep"
+        wb.save(tmp / "l.xlsx")
+        assert fix_links_in_xlsx(tmp / "l.xlsx", targets) == 1
+        sh = openpyxl.load_workbook(tmp / "l.xlsx")["S"]
+        assert "range=A4" in sh["A1"].value and sh["B1"].value == "keep", "link fix"
+        assert canon(6) == canon("6.0") == canon(6.0) == "6" and canon("6.40%") == "6.40%"
+        print("selftest: 9 checks pass")
+        return 0
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sp = ap.add_subparsers(dest="cmd", required=True)
+    s = sp.add_parser("status"); s.add_argument("--strict", action="store_true")
+    s = sp.add_parser("check"); s.add_argument("book"); s.add_argument("--regen", action="store_true")
+    s = sp.add_parser("links"); s.add_argument("--fix", action="store_true")
+    s = sp.add_parser("stage"); s.add_argument("key"); s.add_argument("outdir"); s.add_argument("--edit", type=int)
+    s = sp.add_parser("copies"); s.add_argument("key"); s.add_argument("staging")
+    s = sp.add_parser("plan"); s.add_argument("key"); s.add_argument("target"); s.add_argument("--edit", type=int)
+    s = sp.add_parser("verify"); s.add_argument("key"); s.add_argument("read"); s.add_argument("--edit", type=int); s.add_argument("--json"); s.add_argument("--novel")
+    s = sp.add_parser("record"); s.add_argument("key"); s.add_argument("--edit", type=int, required=True); s.add_argument("--verified", required=True); s.add_argument("--read"); s.add_argument("--id")
+    s = sp.add_parser("export"); s.add_argument("what", choices=["md"])
+    sp.add_parser("selftest")
+    a = ap.parse_args()
+    reg = load_reg() if a.cmd != "selftest" else None
+    fn = {"status": cmd_status, "check": cmd_check, "links": cmd_links, "stage": cmd_stage, "copies": cmd_copies, "plan": cmd_plan,
+          "verify": cmd_verify, "record": cmd_record, "export": cmd_export, "selftest": cmd_selftest}[a.cmd]
+    sys.exit(fn(a, reg))
+
+
+if __name__ == "__main__":
+    main()

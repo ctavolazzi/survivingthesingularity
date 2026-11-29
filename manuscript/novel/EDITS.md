@@ -6809,6 +6809,22 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      self-aware line but I feel like readers will understand your line about Star Trek more". Kept as it is.
      The same message rules on the Klingon in edit 495: "taH pagh taHbe'" (To be or not to be), already on the page.
 
+501. **Chapter 17: four line fixes in the second Sunday, from the final check.** Claude's, in a housekeeping pass CT
+     asked for on 29 Nov ("Bring everything up to par, clean code, tidy up, housekeeping pass"). `final_check.py` found
+     eight things in the new Sunday (edits 495 to 497), all in Claude's wording or placement; four are fixed here, the
+     other four marked in `final-check-ledger.csv` (Priya's three "She argued", moved as they were; the round of
+     reactions after Marta's credit card line; the old man's line quoted from Chapter 15; "Grace most of all" as a
+     callback).
+     - "One was a kid named Ruby, who had offered him a million dollars at an elevator." is now "One was Ruby, whose
+       great-grandfather froze peas, and who had tried to hire him for doing nothing." (the phrase was the third use
+       of "had offered him a million dollars at an elevator", after Chapters 12 and 18; the peas are Ruby's own line in
+       Chapter 10).
+     - The grasshopper line gets its speaker: '"I think that's why we have most of the problems we do," Lou said.'
+     - "She shrugged at the little machine." is "She tapped the little machine." (the third shrug or nod in the scene).
+     - "Grace ducked back into the cab. She pulled the blanket off the floor on the passenger side and stopped." is
+       "Grace ducked back into the cab, pulled the blanket off the floor on the passenger side, and stopped."
+     All Claude's words. `final_check.py gate`: READY at edit 501.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

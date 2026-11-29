@@ -6591,6 +6591,34 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      want it to be brief." "this is a get to know you scene ... we, as the readers, are getting to know what their
      priorities are." "And that's enough, right? Like, we don't need to have the eating scene." Asked where it goes:
      "Log the edits after you write them from your read of the text and context."
+     **Rebuilt the same day, with 496 and 497, on CT's word: "Rebuild 495 to 497 as One each."** What he had heard
+     back first: his "first big-time interaction" had been placed second, after the Friday dinner; his "brief" scene was
+     long; the tour was written as a break from the truck, which he had said he liked less. The choice was then worked
+     through five paths (`decisions/2026-11-29-ch17-sunday/`, `WRITING-INSTRUCTIONS.md` 15j). What "One each" is: the
+     second Sunday, 16 March by the calendar sheet, before the first Friday dinner; each side gives one thing and keeps
+     one (he gives the music question and keeps the arms; they give the truffle sniffer that never happened and Grace's
+     seven years, and keep what they hope he will be).
+     What moved:
+     - The whole Sunday (table, walk, truck, Lou and Grace in the kitchen) now sits after "Nobody had told him he could
+       come on Fridays, and he hadn't asked." and before "The co-op ate together every Friday." It opens "On his second
+       Sunday". The truck scene's own words are unchanged except "He hadn't noticed it at the dinner" (now "in the
+       kitchen").
+     - Priya and Curtis are met at the Sunday table, in the book's own sentences for them (the pencil, the county
+       commission, "She argued with the radio"; the gray ponytail, the basement, "the jolliest prophet of doom"). At the
+       Friday dinner Priya's line is now "That was Priya, at the far end, who hadn't said a thing since the check-in. It
+       was not like her."; "said a man with a gray ponytail" is "Curtis said"; and the paragraph opens "Curtis had kept
+       his glass on the table. He read the internet".
+     - The tour is the walk to the truck: the warehouse, the batteries, the ponies, then the equipment shed, then the
+       truck. Nobody leaves the truck and comes back.
+     - After the Friday dinner the book goes to the ride with Curtis: "A few days later, Curtis asked" (was "Two days
+       later", edit 410, which counted from the truck).
+     - Grace's aside at the Friday dinner, "He's got a thing about capitalism," (edit 415, Claude's wording, put there
+       so the ride had a setup) is now "You've seen how he gets," because Elijah has heard it at the Sunday table.
+     - The Klingon is "taH pagh taHbe'" (To be or not to be) and "Qapla'!" CT asked "Is there perhaps a better thing for
+       him to say in Klingon?"; the first line was Claude's offer and he has not ruled on it.
+     **Invented in the rebuild:** "He had heard them through that wall his first week, asking each other whether he was a
+     good idea, and he stopped on the step." (from the voices in the chapter's first paragraph); Lou's "The whole co-op
+     eats together on Fridays, in the shed. Come."; "A few days later"; "You've seen how he gets,".
      Where: after the notebook page that closes the Friday dinner ("pushing away at the darkness that had invaded his
      heart."), in place of "That Sunday Grace helped him clean out the truck." The scene is in the kitchen trailer with
      Grace at the stove and Lou, Marta, Priya and Curtis at the table. Full text: `manuscript/tools/edits-v6/ops.py`,
@@ -6627,11 +6655,13 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      actions (the spoon, the mug, the pencil, Lou's face, the forks); "She was the co-op's treasurer, and it was her job
      to notice."; the old man's line is quoted from Chapter 15; the truck's first sentence reworded so she fetches the
      bags on the way.
+     (The four paragraphs above describe the first placement; the note at the top of this entry says where it is now.)
      **Invented, for CT to rule on:** Elijah's question that stops the table, "Does anybody here read music?" (CT gave
      the moment, not the question). Priya's "Seventy-six. Flying insects, twenty-seven years, nature reserves in
      Germany." (the study behind Curtis's number is Hallmann and others, 2017: 76 percent of flying insect biomass over
-     27 years in German nature reserves; Claude's recollection, not looked up in this chat). The two Klingon lines:
-     "tlhIngan Hol Dajatlh'a'?" (Do you speak Klingon?) and "Qapla'!" (Success!).
+     27 years in German nature reserves; Claude's recollection, not looked up in this chat). The two Klingon lines
+     (first "tlhIngan Hol Dajatlh'a'?", Do you speak Klingon?; now "taH pagh taHbe'", To be or not to be) and "Qapla'!"
+     (Success!).
      **Collides with Chapter 34**, where Curtis says "I'm also a Trekkie" to "Blank faces, all the way down the
      plywood" and "Nobody's seen Star Trek around here?" If Grace can name his Klingon here, the faces there are not
      blank. Not changed. Recommendation: "Blank faces" becomes "Groans".
@@ -6648,7 +6678,10 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      minimizing it ... She'll empathize." "I don't think up until this point we've like properly described the scale of
      the farm. And so this is our opportunity."
      Where: after "Pepper spray and a big stick. And you lived like this for how long?" and before the blanket and the
-     amp. Full text: `ops.py`, row 496.
+     amp. **In the rebuild** the view comes after the walk, so it reads "He had just walked through a good
+     piece of the place, and he still hadn't taken it in.", the warehouse line is "Curtis had clearly spent a lot of
+     effort on climate control." (CT: "Really whoever set it up clearly spent a lot of effort"), "three weeks" is "a
+     week and a half", and it ends "Grace ducked back into the cab. She pulled the blanket off the floor". Full text: `ops.py`, row 496.
      His: "I'm kidding", the smack, "Good Lord.", "You must have been through a lot out there." "You wouldn't believe
      me if I told you." "You know what I believe?" "Look at all that."; the view, in his words and order (the trees
      "quite dense" along the creek, the pond "a little ways off", rolling hills to a set of foothills, one isolated
@@ -6690,8 +6723,13 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Because this is billed as a solarpunk novel, so he's going to show up on a solarpunk farm. And they have this
      automation running with the seedlings, but they don't have any, like, field automations. And that's where Elijah
      comes in."
-     Where: inside the truck scene, after edit 496's "Lou said to give you the tour." and before the blanket. They come
-     back to the truck for the amp. Full text: `ops.py`, row 497.
+     Where (first placement): inside the truck scene, as a break from the cleaning. **In the rebuild** it is the walk
+     from the kitchen trailer to the truck, as CT asked ("I like that better than they just, you know, take a break from
+     cleaning out the truck"), and it ends at the equipment shed: "That's the dry end," Grace said. "That was going to
+     be for your arms. I'm sorry about that. I really am." / The crates were sitting in a pole barn out past the grange,
+     and Lou had said Grace most of all. "Thanks," Elijah said. He kept his eyes on the swallows until the shed was
+     behind them. **Invented:** that exchange (the shed and its swallows are from Grace's email in Chapter 15; "Grace
+     most of all" is Lou's line in the barn). Full text: `ops.py`, row 497.
      His: "rows and rows and rows" of starts "in various stages of development", "all motorized with sensors"; "Curtis
      worked his ass off on this"; the truffle sniffer, "a little robot on wheels", pointed out and not handed over;
      "one of the first big grants Marta got went to that. It's a truffle sniffer." "Really? Are you serious?" "Yeah, it

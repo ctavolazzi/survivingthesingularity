@@ -6106,6 +6106,45 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      stays; Priya's master's degree in soil science (Ch 19, invented by Claude) stays; "So do I" stays out. The
      unknown number in Chapter 39 is recorded on the plants sheet as left open.
 
+464. **Chapter 8: Ruby takes him into the conference kitchen.** CT, 29 Nov. He asked whether there was a scene where
+     Elijah is "accosted" by the heat and smells of a kitchen (the word is not in the book), then: "I had envisioned a
+     scene where Ruby goes into the kitchen of the conference, and it's like a fancy moment, and Elijah's not allowed in
+     the kitchen, but it's because Ruby is Ruby. And so he's like, hey, are you hungry? And Elijah's like, I mean, yeah,
+     I could eat. And he's like, here, come with me 1 second ... Ruby stops Elijah, and he's like, wait right there. And
+     he just pushes his way through the double door, that restaurant, thin metal double door that kind of wobbles, but
+     has a window in it and slides both ways. If it's got a name, that would be cool ... he comes out with 2 plates,
+     small plates ... it's presented incredibly. It's a small dish, clearly fish of some kind. So it must be fresh. It's
+     got a little, one single egg on top in the dressing. And it's a little square, mini club sandwich ... the bread
+     ... thinnest, but still baked, perfect texture, fluffy, even though it was less than a fucking 1/8 of an inch
+     thin, just wafer thin bread ... Elijah will ask, what's the fish? And I want you to write in the fanciest fucking
+     fish you've ever seen. And Elijah will know what it is. And he'll say how much it is, just out loud. And Ruby will
+     ... clock him right there immediately ... Ruby will list them, and he'll be like, yeah, it's also got this, this,
+     and this, and white truffles. And Elijah gulps ... so do you own the kitchen? Or just the staff? And Ruby will
+     laugh ... how many employees do you have, Elijah? And Elijah will say, none ... Elijah would just say it because
+     he's forthcoming. He would just say man, one sandwich costs more than a month's rent. Or, something close to
+     that, whatever feels appropriate for the number ... this is a sparring match in one paragraph in just a couple of
+     sentences."
+     Where: Chapter 8, the loading dock at the conference, after Ruby balls up his napkin and before "Come on. I want to
+     show you something. The real people are at dinner." Ruby has been eating the speakers' room sandwiches by the
+     dumpster; this is the other kind of sandwich. 279 words in.
+     His: the beats and their order, "You hungry?" / "I mean, yeah. I could eat." / "come with me one second" / "Wait
+     right there.", the doors that wobble and swing both ways with a window, the plates, every detail of the dish (the
+     square mini club sandwich, the wafer-thin bread under an eighth of an inch, still baked and fluffy, clearly fish so
+     it had to be fresh, one single egg on top in the dressing, presented incredibly), white truffles, "Elijah gulped",
+     "So do you own the kitchen? Or just the staff?", the laugh, "How many employees do you have, Elijah?", "None."
+     Mine, flagged: the Eliason name (a real maker of double-acting restaurant kitchen doors with windows); the hall
+     smelling of bleach and onions; "Elijah was not allowed in there, and he knew it. Ruby was Ruby." (his account, put
+     plainly); the fish, otoro, fatty bluefin belly, and "thirty bucks a bite" (about what a piece costs at a good
+     American sushi bar); the egg as a quail egg; Kaluga caviar and uni butter with his white truffles; Ruby clocking
+     him shown as his eyes going to Elijah's shoes and jacket (no "noticed"); Elijah's money line as "That's a Friday
+     night of deliveries, right there" for "one sandwich costs more than a month's rent" (thirty bucks a bite makes
+     the sandwich a night's delivery pay, not a month's rent; his six years of delivery are Ch 0 and 15); "Six years
+     of delivery had taken him through the back door of every sushi bar in the county" (INVENTED: how he knows the
+     fish); the taste ("like the ocean with butter on it"); Ruby leaving the plates on the milk crate.
+     FOR CT: the conference is in February 2024, and white truffle season ends about January; February white truffles
+     would be the last of the season or kept. Black winter truffles are in season then. His word stays until he says.
+     CHAPTER 8 IS IN THE PUBLISHED SAMPLE: TODO.md says the free sample must be remade.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

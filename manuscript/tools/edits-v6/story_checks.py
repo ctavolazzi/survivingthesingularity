@@ -948,6 +948,7 @@ def objects(book, outdir, date):
 # fine to be left unanswered ... Not essential to the story as far as I'm concerned." The line cited is where each is left).
 # A question in the scene sheet that is missing here stops the run.
 PLANTS = {
+    "What does Ruby want with a man who has no employees?": ("paid", "He was being offered a million dollars, on the spot, just to exist."),
     "Will he stay?": ("paid", "Once the truck was gone, Elijah packed his duffel."),
     "How does Bidwell know the name Mr. Spreadsheet?": ("left open (CT, 27 Nov)", "I have a feeling this isn't the end for Mr. Spreadsheet."),
     "When will he play it?": ("paid", "It was the Telecaster, plugged in at last."),

@@ -128,6 +128,12 @@ def page_after(lines, ln, cut):
     return joined[spans[max(0, lo)][0]:spans[hi][1]].strip()
 
 
+def shown_parts(shown):
+    """A reader may give several quotes, each with its line: 'words (L2077); more words (L2080)'."""
+    parts = [p.strip().strip(";").strip() for p in re.split(r"\s*\(L\d+\)\s*;?", shown)]
+    return [p for p in parts if p]
+
+
 def rulings_that_quote(cut):
     """Which of CT's rulings files and the writing instructions quote words from the cut."""
     out = []
@@ -180,6 +186,8 @@ def main():
     ap.add_argument("--keep-cases", help="JSON list of {line, keep_case, holds, breaks} from the reader who argues to keep")
     ap.add_argument("--pass", dest="pass_", default="repeat", choices=["repeat", "claude-words"])
     ap.add_argument("--map", help="whose_map.py's output (pass two)")
+    ap.add_argument("--checks", help="JSON list of {line, cut, check, whose_evidence?, drop?}: what reading the record and the page "
+                                     "found for a row, kept apart from the readers' own words")
     a = ap.parse_args()
 
     text = Path(a.book).read_text()
@@ -202,6 +210,10 @@ def main():
             keep[int(k["line"])] = k
             if k.get("cut"):
                 keep[(int(k["line"]), k["cut"])] = k
+    checks = {}
+    if a.checks:
+        for k in json.load(open(a.checks)):
+            checks[(int(k["line"]), k["cut"])] = k
     rows, rejects = [], []
     cands = []
     for f in a.candidates:
@@ -235,12 +247,23 @@ def main():
             return "the map shows CT's words in the span: " + says, says
         ev = c.get("whose_evidence", "")
         m = re.search(r"edit (\d+)", " ".join(r["origin"] for r in sents) + " " + ev)
-        quotes = re.findall(r"[\"']([^\"']{12,})[\"']", ev) or ([ev] if len(ev) > 12 else [])
-        if m and quotes:
-            et = norm(entries_text.get(int(m.group(1)), ""))
-            if et and all(norm(q) in et for q in quotes):
-                return None, says + f"; the reader quoted edit {m.group(1)}'s entry and the quote is in it"
-            return f"the reader's quote of edit {m.group(1)}'s entry is not in the entry word for word", says
+        if m:
+            # the reader must have copied words from the entry that name Claude: three in a row, or two ("Claude's wording")
+            # when the entry also quotes the cut itself
+            # ("Claude's", "Claude", "Mine"); quotes may skip text with "...", so runs are matched one by one
+            ew = re.findall(r"[a-z0-9']+", entries_text.get(int(m.group(1)), "").lower().replace("’", "'"))
+            ej = " " + " ".join(ew) + " "
+            vw = re.findall(r"[a-z0-9']+", ev.lower().replace("’", "'"))
+            mark = ("claude's", "claude", "mine")
+            def found(n):
+                return [" ".join(vw[i:i + n]) for i in range(max(0, len(vw) - n + 1))
+                        if any(x in mark for x in vw[i:i + n]) and " " + " ".join(vw[i:i + n]) + " " in ej]
+            cw = re.findall(r"[a-z0-9']+", cut.lower().replace("’", "'"))
+            cut_quoted = any(" " + " ".join(cw[i:i + 4]) + " " in ej for i in range(max(1, len(cw) - 3)))
+            hits = found(3) or (found(2) if cut_quoted else [])
+            if hits:
+                return None, says + f"; the reader quoted edit {m.group(1)}'s entry naming Claude, and the words are in it ('{hits[0]}')"
+            return f"the reader's quote of edit {m.group(1)}'s entry naming Claude is not in the entry word for word", says
         return "the map cannot tell whose words these are, and no quote of the entry was given", says
 
     for c in cands:
@@ -250,8 +273,8 @@ def main():
         on_line = 0 < given <= len(lines) and lines[given - 1].count(cut) == 1
         if text.count(cut) != 1 and not on_line:
             why_out = f"the words to cut are in the book {text.count(cut)} times, and not once on line {given}"
-        elif first and first not in text:
-            why_out = "the telling that stays is not in the book word for word"
+        elif first and not all(part in text for part in shown_parts(first)):
+            why_out = ("the telling that stays" if a.pass_ == "repeat" else "the words that already show it") + " is not in the book word for word"
         if why_out:
             rejects.append({**c, "rejected": why_out})
             continue
@@ -262,7 +285,7 @@ def main():
             if why_not:
                 rejects.append({**c, "rejected": why_not})
                 continue
-        fl = next((i for i, l in enumerate(lines, 1) if first and first in l), "")
+        fl = next((i for i, l in enumerate(lines, 1) if first and shown_parts(first) and shown_parts(first)[0] in l), "")
         es = src.get(ln) or []
         if es:
             h, d, _s = H.commit_for(es[-1])
@@ -283,6 +306,10 @@ def main():
         touches = sorted({f"{s}: {lab}" for s, lab, q in quotes if q in nc or (len(nc) >= 30 and nc in q)})
         words = len(cut.split()) - len((c.get("keeps") or "").split())   # "keeps": words inside the span that stay
         kc = keep.get((ln, cut)) or keep.get(int(c.get("line", 0)), {})
+        ck = checks.get((ln, cut), {})
+        if ck.get("drop"):
+            rejects.append({**c, "rejected": ck["drop"]})
+            continue
         if a.pass_ == "claude-words":
             t = c.get("test") or {}
             rows.append({
@@ -305,8 +332,9 @@ def main():
                 "Words saved": words,
                 "Large print pages": round(words / wpp, 2),
                 "Whose words": c.get("whose", ""),
-                "Whose: evidence": c.get("whose_evidence", ""),
+                "Whose: evidence": ck.get("whose_evidence") or c.get("whose_evidence", ""),
                 "Map says": map_says,
+                "Checked against the record": ck.get("check", ""),
                 "Edit and commit": source,
                 "Strength": c.get("strength", ""),
                 "Flags": "; ".join(flags),

@@ -340,6 +340,18 @@ def main():
         for blk in re.findall(r"^> (.+)$", t, re.M):
             w = norm_words(blk)
             ct4 |= {" ".join(w[i:i + Q]) for i in range(max(1, len(w) - Q + 1))}
+    nv = NOVEL / "next-version-scenes-2026-11-26.md"        # his dictated scenes of 26 and 27 Nov, "His words, as sent"
+    if nv.exists():
+        t = nv.read_text()
+        for m in re.finditer(r"^### [^\n]*[Hh]is words[^\n]*\n(.*?)(?=^### |^## |\Z)", t, re.M | re.S):
+            if "draft" in m.group(0).split("\n")[0].lower():
+                continue
+            w = norm_words(m.group(1))
+            ct4 |= {" ".join(w[i:i + Q]) for i in range(max(1, len(w) - Q + 1))}
+        for b in re.findall(r"\*\*(.+?)\*\*", t, re.S):
+            w = norm_words(b)
+            if len(w) >= 2:
+                ct4 |= {" ".join(w[i:i + Q]) for i in range(max(1, len(w) - Q + 1))}
     for f in sorted((NOVEL / "drafts").glob("*.md")):      # the chapter drafts set his words in bold
         for b in re.findall(r"\*\*(.+?)\*\*", f.read_text(), re.S):
             w = norm_words(b)

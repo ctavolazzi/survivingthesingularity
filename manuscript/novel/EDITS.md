@@ -6234,6 +6234,23 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      the sale date on it (Ch 13), and Reuben's thirty years as a title officer at the county (Ch 19). Nothing else
      changed. Devendra's account in Chapter 37 (he pushed the offer to the top) stands beside the buyer's line.
 
+470. **Chapter 33: "Small damn world," and Reuben's "That's my company."** CT, 29 Nov: "But Ruben has many irons in many fires
+     and that's how he has the deed. It was Ruben who bought it". Told the page has the three-letter LLC as the buyer
+     (one of Bidwell's eleven companies; Devendra's "That was us"; Bidwell's reader not knowing "A man named Vance"),
+     and asked which he meant: "Small damn world, (someone there) said." Asked where and who, with Chapter 33 at the
+     table offered (after "I sold it to them. My mother's place. Three letters and an LLC."): "Yes. That's ideal" and
+     "And 'that's my company' Vance said. 'One moment.'"
+     Now, after Elijah's "I didn't want anybody up here to know.":
+     > "Small damn world," somebody said.
+     > "That's my company," Reuben said. "One moment."
+     Then "Reuben nodded, once, and wrote something on the tab of his folder." as before.
+     His: both lines, word for word, in the order he gave them. Mine: "somebody" for his "(someone there)", and
+     "Reuben said" for his "Vance said" (the narration calls him Reuben everywhere else).
+     NOT RECONCILED, WAITING ON CT: the page still says the buyer is Bidwell's (Ch 23 and its Meanwhile), Reuben still
+     asks "why I had to go and look" and says he pulls "everything an outfit like that records" (Ch 29, edit 469),
+     his land trust is written to keep ground from "a string of companies with one mailing address" (Ch 23), Devendra
+     still says "The three letters. That was us." (Ch 37), and nothing follows "One moment." yet.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

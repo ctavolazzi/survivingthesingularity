@@ -2101,6 +2101,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (468, "Even though she'd made it clearer than an alpine day", "Even though she *thought* she'd made it clearer than an alpine day"),
     (469, 'The man from Sacramento got out with a folder.', 'The man from Sacramento got out with a folder.\n"The sale\'s posted at the county," he said, before Elijah could ask. "I drive out to all of them."'),
     (469, '"I checked it that week," Reuben said. "I\'ve had this a year and a half."', '"I checked it that week," Reuben said. "I pull everything an outfit like that records. Thirty years of habit. I\'ve had this a year and a half."'),
+    (470, 'I didn\'t want anybody up here to know."\nReuben nodded, once,', 'I didn\'t want anybody up here to know."\n"Small damn world," somebody said.\n"That\'s my company," Reuben said. "One moment."\nReuben nodded, once,'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

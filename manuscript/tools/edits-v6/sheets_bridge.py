@@ -46,8 +46,8 @@ The way a workbook is brought up to date (the recipe `stage` prints for each):
   3. copies           for each tab, Sheets copy_sheet_to_another_spreadsheet into the workbook; then get_spreadsheet
      on the workbook, same fields, saved to TARGET.json
   4. plan             the update_spreadsheet call; send it
-  5. get_spreadsheet on the workbook with includeGridData and READ_FIELDS (below: title, tab properties,
-     userEnteredValue, effectiveFormat), saved to READ.json. The connector saves a big result to a file and
+  5. get_spreadsheet on the workbook with includeGridData and the readFields `stage` printed (title, tab
+     properties, userEnteredValue; a small workbook adds effectiveFormat so the result is saved), saved to READ.json. The connector saves a big result to a file and
      prints only its path; copy that file to READ.json
   6. verify, then record
   7. Retitle the staging Sheet "OLD: staging copy (...)" and move it to Older builds. Never trash.
@@ -66,6 +66,7 @@ import subprocess
 import sys
 import tempfile
 import zipfile
+from decimal import Decimal
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -75,11 +76,14 @@ REG_PATH = NOVEL / "sheets-bridge.json"
 sys.path.insert(0, str(HERE))
 
 NUM = re.compile(r"^-?(0|[1-9]\d*)(\.\d+)?$")
+PCT = re.compile(r"^-?(0|[1-9]\d*)(\.\d+)?%$")
 LINK = re.compile(r'=HYPERLINK\("(https://docs\.google\.com/spreadsheets/d/([^/"]+)/edit#gid=(\d+)&range=A(\d+))","([^"]*)"\)')
-# What Claude asks get_spreadsheet for. effectiveFormat is only there to make the result big enough that the
-# connector saves it to a file instead of pouring it into the chat; verify ignores it.
-READ_FIELDS = ["properties.title", "sheets.properties", "sheets.data.rowData.values.userEnteredValue",
-               "sheets.data.rowData.values.effectiveFormat"]
+# What Claude asks get_spreadsheet for. A small workbook's read comes back inside the chat (about 15,000 tokens)
+# unless it is big enough to be saved to a file, so a workbook marked "padRead" adds effectiveFormat, which is only
+# there to make the result big; verify ignores it. Never pad a big workbook: the 16-tab story checks read with
+# padding was too big for the connector and it dropped the connection.
+READ_FIELDS = ["properties.title", "sheets.properties", "sheets.data.rowData.values.userEnteredValue"]
+PAD_FIELD = "sheets.data.rowData.values.effectiveFormat"
 PROP_FIELDS = ["properties.title", "sheets.properties"]
 
 
@@ -124,6 +128,8 @@ def canon(v):
             v = int(v)
         return str(v)
     s = str(v).replace("\r\n", "\n")
+    if PCT.match(s):                       # "6.4%" typed as text and 0.064 shown as 6.4% are the same cell
+        return format((Decimal(s[:-1]) / 100).normalize(), "f")
     if NUM.match(s):
         f = float(s)
         return str(int(f)) if f.is_integer() else repr(f)
@@ -383,6 +389,11 @@ def cmd_check(a, reg):
             fail("%s: a tab name or gid is used twice" % w["key"])
         if w["heldAt"] > current_edit():
             fail("%s holds edit %d, newer than ops.py's %d" % (w["key"], w["heldAt"], current_edit()))
+    page = NOVEL / "SHEETS-BRIDGE.md"
+    if not page.exists() or page.read_text(encoding="utf-8") != export_text(reg):
+        fail("SHEETS-BRIDGE.md is not what `export md` writes from the registry (`python3 manuscript/tools/edits-v6/sheets_bridge.py export md > manuscript/novel/SHEETS-BRIDGE.md`)")
+    else:
+        ok("SHEETS-BRIDGE.md is the registry as a page")
     spreadsheets = sorted(p.name for p in NOVEL.iterdir() if p.suffix in (".csv", ".xlsx"))
     loose = [f for f in spreadsheets if f not in accounted_files(reg)]
     if loose:
@@ -515,6 +526,11 @@ def check_regen(reg, book):
 
 # ---------------------------------------------------------------- staging
 
+def stage_name(name):
+    """The tab's name inside the upload file: an xlsx sheet name cannot hold [ ] : * ? / \\ and is 31 characters at most."""
+    return re.sub(r"[\[\]:*?/\\]", "-", name)[:31]
+
+
 def typed(v):
     s = str(v)
     if re.match(r"^-?(0|[1-9]\d*)$", s) and len(s) < 16:
@@ -529,7 +545,7 @@ def build_csv_xlsx(w, out, novel=NOVEL):
     for t in w["tabs"]:
         if not t.get("source"):
             continue
-        ws = wb.create_sheet(t["name"])
+        ws = wb.create_sheet(stage_name(t["name"]))
         for r in expected(w, t, novel):
             row = []
             for v in r:
@@ -569,7 +585,7 @@ def cmd_stage(a, reg):
         "base64Content": "sha256:%s:%s" % (sha, f),
         "parentId": parent,
         "propFields": PROP_FIELDS,
-        "readFields": READ_FIELDS,
+        "readFields": READ_FIELDS + ([PAD_FIELD] if w.get("padRead") else []),
         "note": ("the new Sheet is the workbook (mode remake): retitle the old one OLD: ... (newer: NEWID) and move it to Older builds"
                  if w["mode"] == "remake" else
                  "the new Sheet is only the staging copy: copy its tabs into %s, then it stays in Older builds" % w["id"]),
@@ -592,10 +608,11 @@ def cmd_copies(a, reg):
     for t in w["tabs"]:
         if not (t.get("source") or t.get("sheet")):
             continue
-        if t["name"] not in ids:
-            sys.exit("The staging Sheet has no tab %r. It has: %s" % (t["name"], ", ".join(ids)))
+        sn = stage_name(t["name"])
+        if sn not in ids:
+            sys.exit("The staging Sheet has no tab %r. It has: %s" % (sn, ", ".join(ids)))
         calls.append({"tool": "mcp__Google_Sheets__copy_sheet_to_another_spreadsheet", "tab": t["name"],
-                      "spreadsheetId": "<STAGING SHEET ID>", "sheetId": ids[t["name"]]["sheetId"],
+                      "spreadsheetId": "<STAGING SHEET ID>", "sheetId": ids[sn]["sheetId"],
                       "destinationSpreadsheetId": w["id"]})
     print(json.dumps(calls, indent=2))
     return 0
@@ -616,9 +633,10 @@ def cmd_plan(a, reg):
         live = ids.get(t["name"])
         if not live or live["sheetId"] != t["gid"]:
             sys.exit("Tab %r is not at gid %s in the target (it is %s)." % (t["name"], t["gid"], live and live["sheetId"]))
-        copies = [p for n, p in ids.items() if n == "Copy of " + t["name"]]
+        cname = "Copy of " + stage_name(t["name"])
+        copies = [p for n, p in ids.items() if n == cname]
         if len(copies) != 1:
-            sys.exit("Expected one 'Copy of %s' in the target, found %d. Delete a stray one (it is only a copy) or copy again." % (t["name"], len(copies)))
+            sys.exit("Expected one %r in the target, found %d. Delete a stray one (it is only a copy) or copy again." % (cname, len(copies)))
         cp = copies[0]
         rows = expected(w, t)
         nr, nc = len(rows), max((len(r) for r in rows), default=0)
@@ -722,22 +740,19 @@ def cmd_record(a, reg):
     if a.id:
         w["id"] = a.id
     save_reg(reg)
-    print("recorded: %s holds edit %d (%s)" % (w["key"], a.edit, w["id"]))
+    (NOVEL / "SHEETS-BRIDGE.md").write_text(export_text(reg), encoding="utf-8")
+    print("recorded: %s holds edit %d (%s); SHEETS-BRIDGE.md rewritten" % (w["key"], a.edit, w["id"]))
     return 0
 
 
 # ---------------------------------------------------------------- export
 
-def cmd_export(a, reg):
-    cur = current_edit()
+def export_text(reg):
     L = ["# sheets-bridge: the sheets in Drive and the files that make them", "",
-         "Generated by `python3 manuscript/tools/edits-v6/sheets_bridge.py export md` from `manuscript/novel/sheets-bridge.json`. Do not edit by hand.",
-         "Newest edit in ops.py: **%d**." % cur, "",
-         "| Sheet | Holds edit | State | Drive id | Tabs |", "|---|---|---|---|---|"]
+         "Generated by `python3 manuscript/tools/edits-v6/sheets_bridge.py export md` from `manuscript/novel/sheets-bridge.json` (`record` rewrites it). Do not edit by hand. `python3 manuscript/tools/edits-v6/sheets_bridge.py status` says which are behind the newest edit.", "",
+         "| Sheet | Holds edit | Drive id | Tabs |", "|---|---|---|---|"]
     for w in reg["workbooks"]:
-        n = cur - w["heldAt"]
-        L.append("| %s | %d | %s | [%s](https://docs.google.com/spreadsheets/d/%s/edit) | %d |" % (
-            w["key"], w["heldAt"], "current" if n <= 0 else "behind by %d" % n, w["id"], w["id"], len(w["tabs"])))
+        L.append("| %s | %d | [%s](https://docs.google.com/spreadsheets/d/%s/edit) | %d |" % (w["key"], w["heldAt"], w["id"], w["id"], len(w["tabs"])))
     for w in reg["workbooks"]:
         L += ["", "## %s" % title_for(w, w["heldAt"]), "",
               "Drive id `%s`; mode: %s; made from: %s." % (w["id"], w["mode"], ", ".join("`%s`" % f for f in source_files(w))), "",
@@ -748,8 +763,12 @@ def cmd_export(a, reg):
     for r in reg["repoOnly"]:
         L.append("- `%s`: %s" % (r["file"], r["why"]))
     L += ["", "## Bringing a workbook up to date", "",
-          "See the docstring of `manuscript/tools/edits-v6/sheets_bridge.py`: `stage`, upload, `copies`, `plan`, send, read back, `verify`, `record`.", ""]
-    print("\n".join(L))
+          "See the top of `manuscript/tools/edits-v6/sheets_bridge.py`: `stage`, upload, `copies`, `plan`, send, read back, `verify`, `record`.", ""]
+    return "\n".join(L)
+
+
+def cmd_export(a, reg):
+    sys.stdout.write(export_text(reg))
     return 0
 
 
@@ -812,8 +831,14 @@ def cmd_selftest(a, reg):
         assert fix_links_in_xlsx(tmp / "l.xlsx", targets) == 1
         sh = openpyxl.load_workbook(tmp / "l.xlsx")["S"]
         assert "range=A4" in sh["A1"].value and sh["B1"].value == "keep", "link fix"
-        assert canon(6) == canon("6.0") == canon(6.0) == "6" and canon("6.40%") == "6.40%"
-        print("selftest: 9 checks pass")
+        assert canon(6) == canon("6.0") == canon(6.0) == "6"
+        assert canon("6.4%") == canon("6.40%") == canon(0.064) == "0.064" and canon("100%") == "1", "percent text and percent numbers agree"
+        assert stage_name("Desires: characters") == "Desires- characters" and stage_name("Plain") == "Plain"
+        wc = {"key": "c", "title": "C", "titleTemplate": "{base} (edits 1 to {edit})", "id": "X", "heldAt": 1, "mode": "in-place",
+              "format": "csv", "tabs": [{"name": "Money: figures", "gid": 9, "source": "a.csv"}]}
+        build_csv_xlsx(wc, tmp / "c.xlsx", nov)
+        assert openpyxl.load_workbook(tmp / "c.xlsx").sheetnames == ["Money- figures"], "a colon in a tab name must not stop staging"
+        print("selftest: 12 checks pass")
         return 0
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

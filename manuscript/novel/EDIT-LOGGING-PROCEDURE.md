@@ -272,7 +272,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   copy "OLD:" with a pointer; the map, "Surviving the Singularity: rising and falling action (edits 1 to 488)"
   (`1Rjm26E81PlgfBPcKU9AYD3LICyjim71VMLuYZVeuUmY`), the 466 one "OLD:"; and a new sheet, "Surviving the Singularity:
   problems worked out on the page (edits 1 to 488)" (`1zFejDGjaLeWzrpsUSfVVUXtbUOXjYGcFtWPu9ACUX98`). Staging file left,
-  not trashed: "OLD: staging copy (story sheets at edit 488, 29 Nov)" (`1lSyjvnbwJACVBFKgB12rzcZeS0McHlVWFkkCQzHMhf4`).
+  not trashed: "OLD: staging copy (story sheets at edit 488, 29 Nov)" (`1lSyjvnbwJACVBFKgB12rzcZeS0McHlVWFkkCQzHMhf4`) and "OLD: staging copy (who knows what at edit 488, 29 Nov)" (`1dqn3odGadLWSzx69pEbwhL6drwxoYbhrJlCX7AO7jEA`), used for the three knowledge tabs after four doubled facts were removed.
   Neither manuscript Doc was changed.
 - **Drive was at edit 385 (28 Nov):** the scene sheet's "Scenes" tab and the 14 story-check tabs that changed (same ids, both
   retitled "(edits 1 to 385)", brought up by the staging-file method and read back), and the edit list mirror "StS edit

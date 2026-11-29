@@ -2128,6 +2128,9 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (483, 'Elijah Galen Madrone.', '*Elijah Gaelen Madrone.*'),
     (484, '"Yeah, maybe we shouldn\'t," Lou said.\nElijah put it in the mailbox and shut the little door, and they left it there.', '"Ah, the damn VA," Lou said. He took it and put it in the mailbox and shut the little door. "God, they\'re so useless."\nElijah wanted to ask him about that. He didn\'t.'),
     (485, 'Ruby pushed through. The doors wobbled behind him and settled.', 'Ruby pushed through. Elijah was accosted by the air, the heat and the smell of it. Then the doors wobbled behind Ruby and settled.'),
+    (486, '"That\'s thirty bucks a bite."', '"That\'s sixty bucks a square."'),
+    (486, 'Ruby laughed. "How many employees do you have, Elijah?"\n"None." Elijah looked down at the little sandwich in his hand. "Man. That\'s a Friday night of deliveries, right there."', 'Ruby laughed. "Plates here can run hundreds to thousands. How many employees do you have, Elijah?"\n"None." Elijah looked down at the little sandwich in his hand. "God, that\'s more than my rent back home."'),
+    (487, '"Small damn world," somebody said.', '"Small damn world," Frank said.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

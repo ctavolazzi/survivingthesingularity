@@ -6415,6 +6415,33 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      the doors wobbled behind Ruby and settled.
      His words for the sentence; "Then" and "behind Ruby" are Claude's. CHAPTER 8 IS IN THE PUBLISHED SAMPLE.
 
+486. **Chapter 8: what the sandwich and the plates cost.** CT, 29 Nov, on Claude's "thirty bucks a bite" and "a Friday night of
+     deliveries" (edit 464): "$30 a byte? Is it really $30 a byte? That seems too cheap. I feel like the little club
+     sandwiches, the little squares would be like $60 each ... maybe Ruben could say some plates here run. Plates here
+     can run hundreds to thousands ... rich people will know what fancy food costs." (He means Ruby.) Shown a version
+     with "One plate costs more than a month's rent": "No, Ruby says plates here can run hundreds to thousands. And
+     then Elijah will just say, God, that's more than my rent back home ... That was more than my rent in college. No,
+     more than my rent back home. That's better. Because we haven't talked about Elijah going to college. We talked
+     about him teaching himself everything. So let's keep it consistent with that."
+     Now: "That's otoro. Bluefin belly." ... "That's sixty bucks a square." ... "So do you own the kitchen? Or just the
+     staff?" / Ruby laughed. "Plates here can run hundreds to thousands. How many employees do you have, Elijah?" /
+     "None." Elijah looked down at the little sandwich in his hand. "God, that's more than my rent back home."
+     His: the sixty dollars, Ruby's line and Elijah's line, word for word. Mine: "a square". Checked 29 Nov 2026: menus
+     put otoro at $12 to $21 a piece, uni $11 to $18, and tasting menus run to $975 a person (Atelier Crenn).
+     CHAPTER 8 IS IN THE PUBLISHED SAMPLE.
+
+487. **Chapter 33: "Small damn world," Frank said.** The line was "somebody" since edit 470. Claude's pick of Lou was turned
+     down ("I don't think Lou should say that line. I disagree with your pick."), and then: "I'm asking you to reason
+     through who should say it."
+     Reasoned from the page: at that table are Denny, Priya, Frank, Patricia, Tyler, Curtis, Marta, Grace, Lou and
+     Reuben. The line answers Elijah saying the company that bought his mother's farm is the one in the valley. Frank
+     is the one with the same money in his own story: the Memphis platform that bought his distributor and killed his
+     store (Ch 25) is among Bidwell's holdings (the Meanwhile after Ch 31). He talks in short sayings ("Gradually,
+     then suddenly"; "Three-eighths lag bolts", a few lines later in this scene), and he has no stake in the fight
+     that follows. Denny has just spoken, Curtis would say more than three words, Priya and Patricia are the
+     skeptics, Tyler is too young for the phrase, and Grace and Marta are saved for the end of the scene.
+     Claude's pick, on his ask.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

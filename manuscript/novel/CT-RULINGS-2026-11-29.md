@@ -3,7 +3,7 @@
 CT, 29 Nov: "I want you to be saving my judgments as part of like the editing notes, wherever that would be appropriate."
 This file holds his answers to the open questions (numbered as they were put to him), in his words, and the beats he
 has given that are not in the book yet. Logged edits are in `EDITS.md`; this file is for what is ruled but needs no
-edit, and for what is waiting. The book is at edit 485.
+edit, and for what is waiting. The book is at edit 487.
 
 ## Rulings that changed the book (see EDITS.md)
 
@@ -237,3 +237,23 @@ Against the page: the money is "grants, mostly", lettuce at the farmers market, 
 Rosa packs fruit); Chapter 26 says Elijah "would be the one person at that table drawing a check"; Denny says "I'm
 unpaid" (Ch 29) and "seven days a week for nothing" (Ch 31), and leaves over it. No farm animals are on the page: one
 dog at Friday dinner, the six eggs Curtis leaves, and a leg of lamb traded from a rancher (Ch 38).
+
+### Answers of 29 Nov (the "still open" list of nine)
+
+- **The magazine:** "Sure, Smithsonian. Fuck yeah. Let's have her be in the Smithsonian magazine. Like, holy shit, you
+  were in the Smithsonian? And then she can say, not in the actual museum itself, but in the magazine, yes."
+- **The bed scene lines (four or five months, spinstress):** "Number two, yeah, I agree."
+- **Ruby's plates and Elijah's rent:** in the book, edit 486.
+- **Her prices:** "without stones, 500 to a few thousand. With stones, the most expensive one I've ever sold was 12. And
+  Elijah will go, 1,000? And she's like, yep. $12,000 for one of these little guys. How long would that take her
+  realistically to do all these details and set the stones? I'm thinking like a month. And she's like, it took me a
+  month. Could have probably got it done in a couple weeks, but I decided to take my time and really do it right."
+- **Who says "Small damn world":** "I'm asking you to reason through who should say it." Frank; edit 487.
+- **Where the quad and the "extra talents" speech go:** "I'm asking you to reason through that, use the spreadsheets,
+  use your knowledge, use your information." Claude's answer: the speech in the room scene (June 2026), with examples
+  the page already has by then (Tyler showing Curtis the crimper, Ch 19; Frank reflowing Tyler's joints, Ch 25; Marta
+  and his welds, Ch 24; Lou and the string, Ch 26; Curtis and his headlines); the quad first in Chapter 20 (May 2025)
+  and again at "Watching Grace work the land" in Chapter 26.
+- **The Claypot reveal, which fight it feeds, and a Grace problem-solving scene:** "I still don't know what you're
+  talking about." (each). Claude stops asking: the reveal is his own beat and will be written with the room scene's
+  companion pieces; the fights are left as they are; no new problem scene unless he asks for one.

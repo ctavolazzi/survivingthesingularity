@@ -218,3 +218,22 @@ And Elijah's laughing and like really enjoying himself. And then we can just lik
 together and kind of finish this out."
 Against the page: nothing says how or when Grace joined. Chapter 33 has "Greg Holt, who started the place with Lou and
 then tried to run it, and left", which fits Lou "putting together the legal structure".
+
+### Everybody gets a little spending money; the farm has animals (29 Nov)
+
+Told the page has nobody at the co-op drawing a check: "So if nobody on the co-op draws a check, then how does that
+work? I don't agree with that. Because they're paying Elijah, they're trying to, and he just wasn't cashing his checks,
+so Lou created an account and started putting money in it for him. I like that. That's smart. I like that way of ending
+things. But like everybody needs to be getting paid at least a little spending money, like room and board included,
+sure. Meals, they grow as much as they can there, sure, but there's stuff that you can't get on a farm, even a nice one
+with 19 people on it, and 19 families on it, and like, yeah, they're contributing, yeah, there's like chickens. We
+haven't talked about animals really at all, I don't think. The sound of animals is something we should include. The
+smell of animals is definitely something we should include, especially when Elijah's first on the farm. And we need to
+put some numbers in there. A couple chicken coops you can see off in the distance, some sheep, you know, the standard
+farm animals. Like, this is a legit outfit. It's a real working farm, and they produce most of what they use, and they
+use most of what they produce. But there's things you can't get there, and so they need grocery store money. They need
+to go to the grocery store. You can't produce everything yourself."
+Against the page: the money is "grants, mostly", lettuce at the farmers market, and outside jobs (Yvonne on nights,
+Rosa packs fruit); Chapter 26 says Elijah "would be the one person at that table drawing a check"; Denny says "I'm
+unpaid" (Ch 29) and "seven days a week for nothing" (Ch 31), and leaves over it. No farm animals are on the page: one
+dog at Friday dinner, the six eggs Curtis leaves, and a leg of lamb traded from a rancher (Ch 38).

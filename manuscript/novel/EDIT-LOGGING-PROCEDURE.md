@@ -249,6 +249,18 @@ and makes his final edits there. The next edit is 139. Log it the same way (numb
 to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/book/ops.py`, and check it
 against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 
+## Where things stand (edit 501, pass three done, 29 Nov, late)
+
+- **The book is unchanged at edit 501**, all 502 check rows passing; next edit 502. No edit logged.
+- **Pass three, the revision pass, is a dataset** (CT: "streamlining scenes by combining things together to reduce
+  overhead when it's possible, relevant, and worth doing"; "let's also do a \"show don't tell\" check"):
+  `revision-dataset-2026-11-29.csv`, 305 options in book order (combine, swap, cut, tell-shown, trim), about 2,777
+  words; 68 found by both readers; passes one and two and the 29 Nov cut list folded in. `show-tell-gaps-2026-11-29.csv`:
+  7 places told and not shown. 58 rows set aside where the case for keeping held. Built by
+  `manuscript/tools/book/revision_dataset.py`; rules in `REVISION-PASS.md`; 34 readers' findings and four keep readers'
+  cases in `revision-pass-2026-11-29/`. Both CSVs registered in `sheets-bridge.json`; `sheets_bridge.py check` ALL PASS.
+- Two continuity slips in Chapter 38 found by the readers are listed in `TODO.md`, not fixed.
+
 ## Where things stand (edit 501, pass two done, 29 Nov, night)
 
 - **The book is unchanged at edit 501.** A fresh read of the base Doc built it with all 502 check rows passing (123,038

@@ -2108,6 +2108,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (472, 'The grantee had three letters and an LLC.', 'The grantee was RVH Land, LLC.'),
     (472, 'My mother\'s place. Three letters and an LLC."', 'My mother\'s place. RVH Land, LLC."'),
     (472, '"The three letters. That was us.', '"The three letters. RVH. That was us.'),
+    (473, 'Reuben came back with a copy of the deed and laid it on the table.', 'Reuben came back with a copy of the deed and laid it on the table. "The H is Harlan," he said. "My grandfather."'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

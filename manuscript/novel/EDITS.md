@@ -6280,6 +6280,14 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Reuben's "I'm asking why I had to go and look" (Ch 29), and the trust written against "a string of companies with
      one mailing address" (Ch 23).
 
+473. **Chapter 33: what the H in RVH stands for.** CT, 29 Nov, told the R and V of "RVH Land, LLC" (edit 472) are Reuben
+     Vance's and the H stands for nothing yet: "Invent something".
+     Now, when he comes back to the table: Reuben came back with a copy of the deed and laid it on the table. "The H is
+     Harlan," he said. "My grandfather."
+     INVENTED, all of it Claude's: the name Harlan, and that the H is the grandfather. It rests on Chapter 23 ("My
+     grandfather lost sixty acres to a signature he couldn't read.") and Chapter 29 ("My grandfather signed a page he
+     couldn't read."). The name is nowhere else in the book.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

@@ -1,4 +1,4 @@
-# How the storylines rise and fall (edits 1 to 466)
+# How the storylines rise and fall (edits 1 to 488)
 
 One early spike (Chapter 13), a long low middle, then six of Chapters 31 to 38 hit 10. It closes at 7 (Chapter 39) and 4 (Epilogue).
 
@@ -32,7 +32,7 @@ It can't be handed over. Lou: "You can't change anyone's mind." (Chapter 35). At
 
 ## How the threads cross
 
-Ma's farm goes to three letters and an LLC (Chapter 13), one of Bidwell's eleven companies (Chapter 23 and the Meanwhile after it). Devendra pushed the sale through: "The room got paid." (Chapter 37). The names column (Chapter 29) teaches the machine to count who ate (Chapter 38).
+Ma's farm goes to three letters and an LLC (Chapter 13), one of Bidwell's eleven companies (Chapter 23 and the Meanwhile after it). At the table Reuben says the buyer, RVH Land, LLC, is his own company (Chapter 33). Devendra pushed the sale through: "The room got paid." (Chapter 37). The names column (Chapter 29) teaches the machine to count who ate (Chapter 38).
 
 ## Our own time
 

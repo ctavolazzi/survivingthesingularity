@@ -1090,6 +1090,7 @@ PLANTS = {
     "Who paid off the storage unit?": ("paid", "And that storage unit, down in California. That was me."),
     "What will Curtis find for the co-op to sell?": ("paid", "It was Curtis who had landed it."),
     "What fills the empty line under Curtis's name?": ("paid", "Lou: enough to exist, he wrote. Ours."),
+    "How is the buyer of Ma's farm Reuben's company?": ("never", "my company|RVH"),
     "Will they go to the coast together?": ("never", "coast|on a trip|ocean"),
     "Why won't Priya talk about growing up in Fresno?": ("never", "Fresno|childhood|grew up"),
     "What did the machine say?": ("paid", '"Hello," the voice said, under the bar noise.'),

@@ -125,6 +125,11 @@ FACTS = [
         E("Reuben", "K", "I've had this a year and a half.", as_of="Chapter 23"),
         E("Table", "K", "I sold it to them. My mother's place."),
     ]),
+    ("C11", "Ma's farm", "RVH Land, LLC, the company that bought Ma's farm, is Reuben's company (edits 470 to 473)", [
+        E("Reuben", "K", '"That\'s my company," Reuben said.', note="his own company; the H is Harlan, his grandfather"),
+        E("Elijah", "K", '"The H is Harlan," he said.'),
+        E("Table", "K", '"That\'s my company," Reuben said.'),
+    ]),
     ("C3", "Ma's farm", "Devendra pushed Ma's farm to the top so the offer would beat the bank's sale", [
         E("Devendra", "K", "Your mother's place came across my screen eighteen days before you found the paper on her door.", as_of="Chapter 13"),
         E("Elijah", "K", "Your mother's place came across my screen eighteen days before you found the paper on her door."),

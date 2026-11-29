@@ -1,0 +1,458 @@
+[
+ {
+  "line": 553,
+  "cut": "David didn't say anything to that.",
+  "keep_case": "Orientation, but only as a name. It is the sentence that makes David the actor right after Elijah's speech. Cut it and the next sentence's \"He\" follows Elijah's own quoted line, so it points to Elijah unless it becomes \"David\". With that one-word fix nothing is lost: the refusal to answer is in the eyes dropping to the beer and staying there, and \"So Elijah showed him the last thing he had.\" follows from that just as well. Searched 'didn't say anything', 'helped create', 'to that': nothing later leans on David's silence about 'helped create it'. None of the five holds.",
+  "evidence": [
+   {
+    "line": 552,
+    "quote": "I kind of helped create it."
+   },
+   {
+    "line": 553,
+    "quote": "He let his eyes drop to his beer and kept them there."
+   },
+   {
+    "line": 554,
+    "quote": "So Elijah showed him the last thing he had."
+   }
+  ],
+  "holds": "no",
+  "breaks": "The pronoun. \"He let his eyes drop\" would follow Elijah's quoted line and read as Elijah. It has to become \"David let his eyes drop\", as the first reader planned. Nothing else."
+ },
+ {
+  "line": 1292,
+  "cut": ", and the quiet let everything else in",
+  "keep_case": "A weak case on 'confusing': the clause is the hinge from blocking Melody to the flood of thirty years (the texts stop and the silence lets the memories in). But the next sentence already gives the reason the memories come now, and it is CT's beat (\"Some part of him had decided it was time\"), so the clause sets a second cause beside his. Searched 'quiet let', 'let everything', 'everything else in': only this line; nothing leans on it. None I can make.",
+  "evidence": [
+   {
+    "line": 1286,
+    "quote": "Then the texts started. They came in one on top of the other, faster than he could read them."
+   },
+   {
+    "line": 1292,
+    "quote": "Some part of him had decided it was time, finally, to go through thirty years of things he had put away."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing. \"The phone was quiet.\" still says the texts have stopped, and the next sentence joins to it."
+ },
+ {
+  "line": 1292,
+  "cut": "Everything he had ever done to be liked, he had done to be anything but that.",
+  "keep_case": "None I can make. The strongest try is weight: it names the law under the list, that his being liked (the bigger piece, the tab, every request getting a sure) was armor against the insults, and the book later acts on that law when he will not cash the co-op checks because he hears Melody's word. But the same paragraph already says he spent his whole life trying to prove them wrong, and Chapter 12 says it outright. The later 'greedy little grub' lines lean on the insult, not on this sentence. Its \"that\" also reaches back past the whole list to the insults, which is loose.",
+  "evidence": [
+   {
+    "line": 1292,
+    "quote": "he had spent his whole life trying to prove them wrong"
+   },
+   {
+    "line": 1023,
+    "quote": "But he had spent so many years making it untrue that it had become part of his personality."
+   },
+   {
+    "line": 3077,
+    "quote": "He knew whose voice he would hear if he did. Greedy little grub."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing. The paragraph ends on \"make it like him\", and \"His face was hot now, the same as on the bus.\" joins to that."
+ },
+ {
+  "line": 1570,
+  "cut": "Going off wasn't the plan.",
+  "keep_case": "None I can make. It says what the next sentence says (\"All he'd meant to say was hello.\"). The only thing it adds is a second 'going off' after the line before, and \"And Elijah went off.\" carries the Chapter 1 callback by itself. Searched 'wasn't the plan', 'going off', 'went off': nothing leans on it.",
+  "evidence": [
+   {
+    "line": 125,
+    "quote": "He went off."
+   },
+   {
+    "line": 1569,
+    "quote": "And Elijah went off."
+   },
+   {
+    "line": 1570,
+    "quote": "All he'd meant to say was hello."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 2138,
+  "cut": "He had done that arithmetic at the whiteboard, and then he had kept going.",
+  "keep_case": "A weak case on orientation, under CT's 28 November rule to trace a connection for the reader: these are the only words in the paragraph that name where \"One company. Zero people who could read it.\" come from (Marta's whiteboard), and \"kept going\" says he knew the cost when he did it. But the whiteboard is sixty lines back in the same chapter, the chapter is titled with the numbers, and his knowing is already on the page at the board itself (\"he was one of the zero\") and in \"He didn't mention Iowa.\" The fragments still read as Marta's numbers without it. None that holds.",
+  "evidence": [
+   {
+    "line": 2064,
+    "quote": "she wrote three numbers on the whiteboard while he talked. 11, 1, 0."
+   },
+   {
+    "line": 2077,
+    "quote": "Zero people in the valley could say why it had put a trace where it did, and he was one of the zero."
+   },
+   {
+    "line": 2080,
+    "quote": "He didn't mention Iowa."
+   },
+   {
+    "line": 2138,
+    "quote": "Now a nineteen-year-old had done the same thing out loud."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing. Cut, \"the same thing\" in the next sentence points cleanly back to \"used one himself\"; with the line in, it could seem to mean the arithmetic, which Tyler never did."
+ },
+ {
+  "line": 2174,
+  "cut": "The last number on her whiteboard was still a zero. Nobody in the valley could read what was inside those boxes, including the two people who had put it there.",
+  "keep_case": "Close, on weight and setup. Weight: the scene before it ends on a fix and Marta laminating the card herself, which reads as the problem solved. This is the one line that says it is not: Marta's zero, the chapter's last number, still stands as the boxes go out. Line 2173 says so only for \"the four lines\"; this widens it to the whole box and to both makers, the board and the code. Setup: the book pays exactly that danger. In the heat wave a box fails in a way no card covered, at the part the Iowa machine placed, and in Chapter 26 Tyler admits he can't read his own code while forty boards are still out. It is also the line CT asked for (edit 136: \"come up with something that helps tie things together\"), with the moral he agreed was Marta's three numbers, and his 28 November rule asks for one light line ahead of a later scene that depends on something. Against it: 2171 and 2173 already say neither of them can read the code, and 2077 says it of the board, so no fact is lost.",
+  "evidence": [
+   {
+    "line": 2065,
+    "quote": "is how many people in this valley can fix a board sealed in resin when it fails during frost week."
+   },
+   {
+    "line": 2134,
+    "quote": "I read all of it. Most of it."
+   },
+   {
+    "line": 2173,
+    "quote": "Nobody could have told you why the four lines worked, and Elijah was in no position to complain about that."
+   },
+   {
+    "line": 2325,
+    "quote": "At three o'clock she went out with the hose and found the vent shut and the box dark."
+   },
+   {
+    "line": 2338,
+    "quote": "right where the Iowa company's machine had put it."
+   },
+   {
+    "line": 2953,
+    "quote": "I can't read it. I told Patricia I read all of it."
+   },
+   {
+    "line": 2965,
+    "quote": "Out in forty greenhouses were forty new boards, and it was June again."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The scene would end on the card going through the laminator, which reads as the problem closed; the warning the heat wave pays would rest on 2173's four lines alone."
+ },
+ {
+  "line": 2308,
+  "cut": "He liked it a lot more than he had expected to like a drawing of two boxes.",
+  "keep_case": "None I can make. The strongest try is weight: it marks the turn from \"What the fuck is a shouse?\" to delight, in CT's own flat way of naming a feeling. But \"Elijah forgot about the crimper\" and his own \"Wait. No, this is really cool\" carry the turn, and the rafters paragraph carries the marvel. \"Two boxes\" is a light echo of the drawing's two long boxes; nothing leans on it.",
+  "evidence": [
+   {
+    "line": 2306,
+    "quote": "\"What the fuck is a shouse?\" he asked."
+   },
+   {
+    "line": 2309,
+    "quote": "\"Wait. No, this is really cool,\" he said."
+   },
+   {
+    "line": 2313,
+    "quote": "Nobody had ever told him you were allowed to put them together."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 2537,
+  "cut": ", and Elijah did the part he knew",
+  "keep_case": "A weak case on weight: after Marta breaks his coupon, the clause names the split that settles it (she welds what holds the roof, he does what he was trained for), which echoes his first day in the shed. But the next two sentences show the part he knew (the sensors, the dashboard), and \"He kept the two halves.\" carries the comedown. Searched 'part he knew', 'did the part': only here; nothing leans on it. None that holds.",
+  "evidence": [
+   {
+    "line": 1580,
+    "quote": "I can't weld. But I can fix a pump, and I can read a manual, and I'm not in a hurry."
+   },
+   {
+    "line": 2536,
+    "quote": "He kept the two halves."
+   },
+   {
+    "line": 2537,
+    "quote": "Before the insulation went in, he laced the walls with temperature sensors"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing. \"his house\" keeps Elijah in the sentence, so the next \"he\" can only be him."
+ },
+ {
+  "line": 2828,
+  "cut": "She touched the low string with one finger.",
+  "keep_case": "Close, on weight. Grace has just said her dad hasn't had a guitar for a long time. The touch on the string is the only beat in her speech where that costs her anything before her words turn practical (the strings, the music shop). It is the same thing her hands did the first time her father came up, on the amp at the tailgate, and the book later pays the hurt under it: he started drinking, and he doesn't play anymore. Against it: at this point the reader cannot yet know that hurt, the gesture is small, and her words run on fine without it.",
+  "evidence": [
+   {
+    "line": 2828,
+    "quote": "My dad hasn't had a guitar for a long time."
+   },
+   {
+    "line": 1842,
+    "quote": "She ran her thumb over the crushed corner. \"My dad had one of these."
+   },
+   {
+    "line": 3174,
+    "quote": "He started drinking when I was in high school."
+   },
+   {
+    "line": 4021,
+    "quote": "He doesn't play anymore."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing. Her two sentences join as one speech."
+ },
+ {
+  "line": 3028,
+  "cut": "She ran a finger along the shelf.",
+  "keep_case": "A weak case on orientation: it moves her hand back to the figures before she picks one up. But the figures are already placed on the shelf above the books, \"She picked one up\" still points to \"these little guys\", and \"the shelf\" here is unclear anyway, since the magazine she just put back lives on the bottom shelf. None I can make.",
+  "evidence": [
+   {
+    "line": 2989,
+    "quote": "On the shelf above the books stood a row of little figures"
+   },
+   {
+    "line": 3000,
+    "quote": "Grace got up and pulled a magazine off the bottom shelf."
+   },
+   {
+    "line": 3026,
+    "quote": "Twelve thousand dollars for one of these little guys."
+   },
+   {
+    "line": 3029,
+    "quote": "She picked one up, turned it around and handed it to him."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3235,
+  "cut": ", where her note had been",
+  "keep_case": "None I can make. It is the third telling in four lines: 3232 says the note was cut off, and her own next words say it. The note itself is set up at 3228, and that stays. The clause says it first and takes the punch off \"They cut my note off.\"",
+  "evidence": [
+   {
+    "line": 3228,
+    "quote": "Marta wrote on the building drawings that they were a record of one project and not a recipe for anybody's site."
+   },
+   {
+    "line": 3232,
+    "quote": "Whoever it was had cut Marta's note off the drawings."
+   },
+   {
+    "line": 3235,
+    "quote": "\"They cut my note off,\" she said, and went back to her plate."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing. Why she looks at the bottom corner is answered by her line in the same paragraph."
+ },
+ {
+  "line": 3337,
+  "cut": "Nobody had brought an argument.",
+  "keep_case": "A weak case on 'confusing', from CT's rule that a line leaving the reader asking 'what kind?' gets the word that answers it: \"just dinner\" and \"a normal day\" are both general, and this is the one specific (a Friday without the co-op's arguments), calling back the pledge dinner and the show of hands earlier in the chapter. But \"just dinner\" is plain English for an ordinary meal, nothing later leans on the callback, and the turn is carried by Curtis standing up. None that holds.",
+  "evidence": [
+   {
+    "line": 3223,
+    "quote": "It went to a show of hands."
+   },
+   {
+    "line": 3237,
+    "quote": "The argument came to the table anyway."
+   },
+   {
+    "line": 3337,
+    "quote": "People were eating, and it was a normal day, right up until Curtis stood up with his phone in his hand."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3352,
+  "cut": ", and the table had learned to eat through his headlines",
+  "keep_case": "A weak case on setup inside the paragraph: \"learned to eat through his headlines\" is the habit that \"The forks stopped.\" breaks. But the eating is already set (\"People were eating\", Priya's \"Can't you see we're eating?\"), the habit is shown in her \"Not another one\" and at his first dinner on the page, and CT's pair \"Curtis was a wingnut. But Marta was shaken.\" reads whole. None that holds.",
+  "evidence": [
+   {
+    "line": 1908,
+    "quote": "he came to dinner with the end of the world in his pocket"
+   },
+   {
+    "line": 3339,
+    "quote": "Not another one. Can't you see we're eating?"
+   },
+   {
+    "line": 3352,
+    "quote": "The forks stopped."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3442,
+  "cut": "He didn't have to be asked.",
+  "keep_case": "None I can make. It names Tyler's turn, which \"He put the phone in his pocket.\" and three months of readings show. It also sits against the page: Priya did ask him, in so many words, to come back every month.",
+  "evidence": [
+   {
+    "line": 3438,
+    "quote": "You come back the same day every month, same paint, same chalk, pump off an hour."
+   },
+   {
+    "line": 3441,
+    "quote": "He put the phone in his pocket."
+   },
+   {
+    "line": 3442,
+    "quote": "He came back the first Saturday in January, and February, and March."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing. \"He came back\" after \"Irene ran her towels on Sunday.\" still means Tyler, the only man at the pump house."
+ },
+ {
+  "line": 3517,
+  "cut": "She didn't say who.",
+  "keep_case": "None of the five. What it does is make a pair: Reuben names a divorce and \"He didn't name anyone\", and the room's eyes say who; Lupe names a quitter and \"She didn't say who\", and Hector's eyes say who. That pattern is on the page, and the cut breaks it. But a pattern is not one of the five, the hint toward the Ochoas leaving is carried by \"Somebody quits\" and Hector looking at the floor, and the cut may sharpen that hint.",
+  "evidence": [
+   {
+    "line": 3514,
+    "quote": "He didn't name anyone."
+   },
+   {
+    "line": 3515,
+    "quote": "Nobody looked at Elijah and Grace."
+   },
+   {
+    "line": 3517,
+    "quote": "Beside her, Hector was looking at the floor."
+   },
+   {
+    "line": 4378,
+    "quote": "The Ochoas left the Saturday before the festival."
+   }
+  ],
+  "holds": "no",
+  "breaks": "The pair with Reuben's \"He didn't name anyone.\" three lines up. Otherwise nothing."
+ },
+ {
+  "line": 3575,
+  "cut": "Priya thought about that.",
+  "keep_case": "Orientation, as a name only: it is what tells the reader the next \"she said\" is Priya, since Grace spoke last. With \"Priya said\" in its place nothing is lost: her new order, a name before the number, shows she took Grace's point, and the payoff at the county meeting leans on Grace's \"You open with who\", which stays.",
+  "evidence": [
+   {
+    "line": 3574,
+    "quote": "You don't open with a number. You open with who."
+   },
+   {
+    "line": 3575,
+    "quote": "\"Then one name,\" she said. \"Then the number. Then stop.\""
+   },
+   {
+    "line": 3593,
+    "quote": "The name on the back of her hand was Rosa's."
+   }
+  ],
+  "holds": "no",
+  "breaks": "The speaker. \"Then one name,\" she said would follow Grace's line and read as Grace. It has to become \"Priya said\", as the first reader planned."
+ },
+ {
+  "line": 3870,
+  "cut": "His hands hadn't hurried once.",
+  "keep_case": "A weak case on weight: \"two minutes\" gives the speed and this gives the calm, the pair the reveal \"Combat.\" turns on, and it mirrors the scene's opening pair about Lou coming down the row. But the splint paragraph shows the calm step by step (one hand, without looking, the way he cracked walnuts, flat knots, nothing tied over the place that hurt), so the line names what is already shown. None that holds.",
+  "evidence": [
+   {
+    "line": 3856,
+    "quote": "He didn't run. He was there very fast."
+   },
+   {
+    "line": 3865,
+    "quote": "rolled them into long strips without looking, the way he cracked walnuts"
+   },
+   {
+    "line": 3877,
+    "quote": "\"Combat.\""
+   }
+  ],
+  "holds": "no",
+  "breaks": "The pair with \"He didn't run. He was there very fast.\" at the top of the scene (speed, then no hurry) loses its second half. The page still joins."
+ },
+ {
+  "line": 3925,
+  "cut": "Nobody let him have all of it.",
+  "keep_case": "Close, on 'confusing'. He has just said it was his doing. Of the three things that follow, only Lou's coffee can reads as sharing on its own: Curtis taking the route answers the box left at Mrs. Delgado's gate, and Priya wanting the shortfall to the dollar reads as bookkeeping. Nobody says a word to his claim. This line is the only thing that tells the reader all three are answers to his confession, and \"all of it\" says how: they take a share, they do not clear him. That is the scene's beat on the problem sheet (\"The table shares it.\"). Against it: the coffee can going round the table, set against his mother's hidden coffee can, carries the sharing without help, and CT's rule is to write the action and leave the naming sentence to him.",
+  "evidence": [
+   {
+    "line": 3925,
+    "quote": "He told them the payment was short and that he thought it was his doing: the plan, and Denny, and the channel."
+   },
+   {
+    "line": 3892,
+    "quote": "Hector set hers inside the gate, like the list said, and drove on."
+   },
+   {
+    "line": 3904,
+    "quote": "A coffee can of order slips, in the barn. She kept the payments off the table so I wouldn't worry."
+   },
+   {
+    "line": 3925,
+    "quote": "Lou got up, came back from the kitchen trailer with the coffee can they kept the change in, and set it on the plywood, and it went around the table."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing. \"his doing\" joins straight to Curtis's offer."
+ },
+ {
+  "line": 4360,
+  "cut": "and let it go",
+  "keep_case": "None I can make. It says Lou drops the Grace question, which the nod, the walnuts and his eyes on the fire, not on Elijah, already show. Lou asking once and leaving it is his habit on the page already.",
+  "evidence": [
+   {
+    "line": 4358,
+    "quote": "\"Grace talking to you yet?\" Lou said."
+   },
+   {
+    "line": 4360,
+    "quote": "He cracked two walnuts in one fist and looked at the fire, not at him."
+   },
+   {
+    "line": 2319,
+    "quote": "Lou screwed the cap back on his jug and didn't ask him anything else."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4791,
+  "cut": "It came out hard, and there was nothing hard under it.",
+  "keep_case": "A weak case on 'confusing': the reader knows Elijah missed Ray's funeral, so \"Where the hell have you been?\" could be real anger, and this line settles it. It is also CT's own beat in edit 445 (\"he's hostile at first, but it's not really real hostility\"). But the bear hug settles it in the next sentence of the same paragraph, and David's \"I already forgave you a while ago.\" says it in his own voice. The line names what the hug shows. None that holds.",
+  "evidence": [
+   {
+    "line": 2440,
+    "quote": "He told her Ray McGrath had died, and that he had not gone down."
+   },
+   {
+    "line": 4790,
+    "quote": "Where the hell have you been?"
+   },
+   {
+    "line": 4791,
+    "quote": "He set the glass down, came around the bar and got Elijah in a big bear hug."
+   },
+   {
+    "line": 4794,
+    "quote": "I love you. I already forgave you a while ago."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ }
+]

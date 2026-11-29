@@ -1,22 +1,104 @@
 [
- {"line": 553, "cut": "David didn't say anything to that.", "check": "Read entry 155: \"the joins, ... and \\\"David didn't say anything to that\\\" are Claude's\". Claude's. The next sentence opens \"He\", which becomes \"David\" (the reader's fix)."},
- {"line": 1292, "cut": ", and the quiet let everything else in", "check": "Read entry 94: \"[CT's beats. Claude's wording.]\" Claude's wording of his beat (\"his subconscious decides it's time to process decades of suppressed trauma\"). Edit 384 (28 Nov, CT reading V9 page 228) reworked the same paragraph for pronouns and left this clause."},
- {"line": 1292, "cut": "Everything he had ever done to be liked, he had done to be anything but that.", "check": "Read entry 94: Claude's wording of his beat (\"how he tried to make up for it by being generous and giving, and as a performer by getting people to like him\"). Entry 384: CT read this paragraph on 28 Nov and asked only for more imagery; the sentence was \"Kept exactly\"."},
- {"line": 1570, "cut": "Going off wasn't the plan.", "check": "Read entry 160: \"[Claude's wording; only the openings and joins change]\". It replaced his own sentence \"He hadn't meant to.\" (his 19 Nov Doc), done at his ask to vary the openings. The words are Claude's; the beat is his."},
- {"line": 2138, "cut": "He had done that arithmetic at the whiteboard, and then he had kept going.", "check": "Read entry 133: \"[Claude's wording; only the openings and joins change, plus edit 132]\"; the sentence is in its Change to, and in neither his 19 Nov Doc nor the base Doc."},
- {"line": 2174, "cut": "The last number on her whiteboard was still a zero. Nobody in the valley could read what was inside those boxes, including the two people who had put it there.", "check": "Read entry 136: \"Claude's wording throughout.\" Claude's. The plants sheet quotes it: this is where \"Can anyone read what's inside the boxes?\" opens, a setup (test question 2)."},
- {"line": 2308, "cut": "He liked it a lot more than he had expected to like a drawing of two boxes.", "check": "Read entry 296: \"**Claude's wording:** everything else\"; this line is not among his words listed there."},
- {"line": 2537, "cut": ", and Elijah did the part he knew", "check": "Read entry 227: \"all Claude's wording, none of CT's dictated lines\", with Ch 24 (\"went to his lane\") in its list."},
- {"line": 2828, "cut": "She touched the low string with one finger.", "check": "Read entry 435: \"His: every quoted line above, word for word ... Mine: the narration\". Narration, not one of his quoted lines. Edit 451 is also on the line and does not touch these words."},
- {"line": 3028, "cut": "She ran a finger along the shelf.", "check": "Read entry 489: listed under \"Claude's, flagged\"."},
- {"line": 3235, "cut": ", where her note had been", "check": "Read entry 206: \"written by Claude on CT's 'Do it'\"; the phrase is in its Change to (drafts/chapter-27.md); the entry gives only the farmers market as his."},
- {"line": 3337, "cut": "Nobody had brought an argument.", "check": "Read entry 229: \"Claude's wording: the opening paragraph\"; drafts/edit-229-riemann.md shows this sentence in that opening paragraph."},
- {"line": 3352, "cut": ", and the table had learned to eat through his headlines", "check": "Read entry 229: quoted under \"Claude's wording\"."},
- {"line": 3442, "cut": "He didn't have to be asked.", "check": "Not new in edit 206, as the reader said: the sentence is in the base Doc, in the well scene that manuscript/NOVEL-PROCESS-2026-11-23.md records as one of the six project scenes Claude drafted on 23 Nov (\"Everything else (... the scene drafts) was written by Claude\"); not in his 19 Nov Doc. Edit 206 carried it along.", "whose_evidence": "manuscript/NOVEL-PROCESS-2026-11-23.md: the well scene at the end of Chapter 27 is one of the six project scenes of 23 Nov, and \"Everything else (the lists, the proposals, the scene drafts) was written by Claude\"; the sentence is in the base Doc there and not in his 19 Nov Doc"},
- {"line": 3517, "cut": "She didn't say who.", "check": "Read entry 208: \"written by Claude\"; the lines it gives to others are Denny's, Lupe's, Tyler's, Marta's and Priya's, not this one."},
- {"line": 3575, "cut": "Priya thought about that.", "check": "Read entry 209: \"written by Claude\"."},
- {"line": 3870, "cut": "His hands hadn't hurried once.", "check": "Read entry 286: \"CT's scene of 26 Nov (his words in next-version-scenes-2026-11-26.md, section 3), drafted by Claude\". The sentence is in that section's draft (line 295 of the file), not in \"His words\"."},
- {"line": 3925, "cut": "Nobody let him have all of it.", "check": "Read entry 211: \"written by Claude\"; drafts/chapter-32.md: \"No new words of CT's on the page. Everything new is Claude's.\" Edit 233 is also on the line and does not touch these words."},
- {"line": 4360, "cut": "and let it go", "check": "Read entry 214: \"written by Claude\", \"he lets it go\". The words \"Lou nodded and let it go.\" are new in edit 214; the base Doc has \"let it go\" only elsewhere."},
- {"line": 4791, "cut": "It came out hard, and there was nothing hard under it.", "check": "Read entry 445: quoted under \"Mine:\"."}
+ {
+  "line": 553,
+  "cut": "David didn't say anything to that.",
+  "check": "Read entry 155: \"the joins, ... and \\\"David didn't say anything to that\\\" are Claude's\". Claude's. The next sentence opens \"He\", which becomes \"David\" (the reader's fix)."
+ },
+ {
+  "line": 1292,
+  "cut": ", and the quiet let everything else in",
+  "check": "Read entry 94: \"[CT's beats. Claude's wording.]\" Claude's wording of his beat (\"his subconscious decides it's time to process decades of suppressed trauma\"). Edit 384 (28 Nov, CT reading V9 page 228) reworked the same paragraph for pronouns and left this clause."
+ },
+ {
+  "line": 1292,
+  "cut": "Everything he had ever done to be liked, he had done to be anything but that.",
+  "check": "Read entry 94: Claude's wording of his beat (\"how he tried to make up for it by being generous and giving, and as a performer by getting people to like him\"). Entry 384: CT read this paragraph on 28 Nov and asked only for more imagery; the sentence was \"Kept exactly\"."
+ },
+ {
+  "line": 1570,
+  "cut": "Going off wasn't the plan.",
+  "check": "Read entry 160: \"[Claude's wording; only the openings and joins change]\". It replaced his own sentence \"He hadn't meant to.\" (his 19 Nov Doc), done at his ask to vary the openings. The words are Claude's; the beat is his."
+ },
+ {
+  "line": 2138,
+  "cut": "He had done that arithmetic at the whiteboard, and then he had kept going.",
+  "check": "Read entry 133: \"[Claude's wording; only the openings and joins change, plus edit 132]\"; the sentence is in its Change to, and in neither his 19 Nov Doc nor the base Doc."
+ },
+ {
+  "line": 2174,
+  "cut": "The last number on her whiteboard was still a zero. Nobody in the valley could read what was inside those boxes, including the two people who had put it there.",
+  "check": "Read entry 136: \"Claude's wording throughout.\" Claude's. The plants sheet quotes it: this is where \"Can anyone read what's inside the boxes?\" opens, a setup (test question 2).",
+  "drop": "fails test question 2, setup: the plants sheet quotes this line as where \"Can anyone read what's inside the boxes?\" opens, and the reader who argued to keep it showed the heat wave and Tyler's \"I can't read it\" (Ch 26) leaning on it; with a setup in doubt, the line stays"
+ },
+ {
+  "line": 2308,
+  "cut": "He liked it a lot more than he had expected to like a drawing of two boxes.",
+  "check": "Read entry 296: \"**Claude's wording:** everything else\"; this line is not among his words listed there."
+ },
+ {
+  "line": 2537,
+  "cut": ", and Elijah did the part he knew",
+  "check": "Read entry 227: \"all Claude's wording, none of CT's dictated lines\", with Ch 24 (\"went to his lane\") in its list."
+ },
+ {
+  "line": 2828,
+  "cut": "She touched the low string with one finger.",
+  "check": "Read entry 435: \"His: every quoted line above, word for word ... Mine: the narration\". Narration, not one of his quoted lines. Edit 451 is also on the line and does not touch these words."
+ },
+ {
+  "line": 3028,
+  "cut": "She ran a finger along the shelf.",
+  "check": "Read entry 489: listed under \"Claude's, flagged\"."
+ },
+ {
+  "line": 3235,
+  "cut": ", where her note had been",
+  "check": "Read entry 206: \"written by Claude on CT's 'Do it'\"; the phrase is in its Change to (drafts/chapter-27.md); the entry gives only the farmers market as his."
+ },
+ {
+  "line": 3337,
+  "cut": "Nobody had brought an argument.",
+  "check": "Read entry 229: \"Claude's wording: the opening paragraph\"; drafts/edit-229-riemann.md shows this sentence in that opening paragraph."
+ },
+ {
+  "line": 3352,
+  "cut": ", and the table had learned to eat through his headlines",
+  "check": "Read entry 229: quoted under \"Claude's wording\"."
+ },
+ {
+  "line": 3442,
+  "cut": "He didn't have to be asked.",
+  "check": "Not new in edit 206, as the reader said: the sentence is in the base Doc, in the well scene that manuscript/NOVEL-PROCESS-2026-11-23.md records as one of the six project scenes Claude drafted on 23 Nov (\"Everything else (... the scene drafts) was written by Claude\"); not in his 19 Nov Doc. Edit 206 carried it along.",
+  "whose_evidence": "manuscript/NOVEL-PROCESS-2026-11-23.md: the well scene at the end of Chapter 27 is one of the six project scenes of 23 Nov, and \"Everything else (the lists, the proposals, the scene drafts) was written by Claude\"; the sentence is in the base Doc there and not in his 19 Nov Doc"
+ },
+ {
+  "line": 3517,
+  "cut": "She didn't say who.",
+  "check": "Read entry 208: \"written by Claude\"; the lines it gives to others are Denny's, Lupe's, Tyler's, Marta's and Priya's, not this one."
+ },
+ {
+  "line": 3575,
+  "cut": "Priya thought about that.",
+  "check": "Read entry 209: \"written by Claude\"."
+ },
+ {
+  "line": 3870,
+  "cut": "His hands hadn't hurried once.",
+  "check": "Read entry 286: \"CT's scene of 26 Nov (his words in next-version-scenes-2026-11-26.md, section 3), drafted by Claude\". The sentence is in that section's draft (line 295 of the file), not in \"His words\"."
+ },
+ {
+  "line": 3925,
+  "cut": "Nobody let him have all of it.",
+  "check": "Read entry 211: \"written by Claude\"; drafts/chapter-32.md: \"No new words of CT's on the page. Everything new is Claude's.\" Edit 233 is also on the line and does not touch these words."
+ },
+ {
+  "line": 4360,
+  "cut": "and let it go",
+  "check": "Read entry 214: \"written by Claude\", \"he lets it go\". The words \"Lou nodded and let it go.\" are new in edit 214; the base Doc has \"let it go\" only elsewhere."
+ },
+ {
+  "line": 4791,
+  "cut": "It came out hard, and there was nothing hard under it.",
+  "check": "Read entry 445: quoted under \"Mine:\"."
+ }
 ]

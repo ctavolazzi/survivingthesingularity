@@ -4,11 +4,11 @@ Paste everything below the line into a new chat.
 
 ---
 
-This continues work on my novel "Surviving the Singularity". V10 is built at edit 494. The last chat read the whole
-book and made a first cut list. It is not good enough to decide from yet. Your job in this chat is to work through
+This continues work on my novel "Surviving the Singularity". The last chat read the whole book at edit 494
+and made a first cut list. Another chat has since taken the book to edit 501. It is not good enough to decide from yet. Your job in this chat is to work through
 that list, row by row, and bring me a well-researched, well-reasoned cut list. Cut nothing until I say which.
 
-**Why we are cutting.** The book is about 119,947 words. The large print PDF is 858 pages and Amazon's limit for 6 by 9
+**Why we are cutting.** At edit 494 the book was about 119,947 words; count it again at the edit you build. The large print PDF is 858 pages and Amazon's limit for 6 by 9
 is 828, so about 30 pages, about 4,200 words (an estimate, at about 140 words a page). Regular print is 409 pages and
 fine. Length is the reason we look, not the measure of a cut.
 
@@ -16,7 +16,7 @@ fine. Length is the reason we look, not the measure of a cut.
 the branch `claude/singularity-publication-build-kparqk` in both. Never push to main. Never open or watch a pull
 request. The Google Docs are not touched. Read first, in this order: both `CLAUDE.md` files; `_workbench/STATE.md` and
 the newest entry in `sessions/LOG.md`; then in `manuscript/novel/`: `REFERENCE.md` section 1 (how to build the book's
-text from the v5 Doc; all 495 check rows must pass; the next edit is 495), `WRITING-INSTRUCTIONS.md` (all of it),
+text from the v5 Doc; every check row must pass; the next edit number is in `TODO.md`), `WRITING-INSTRUCTIONS.md` (all of it),
 `CT-RULINGS-2026-11-29.md`, `CUT-READ-PROMPT.md` (my rules for cutting, in my words; they all still hold), and
 `EDIT-LOGGING-PROCEDURE.md` ("Where things stand").
 
@@ -52,7 +52,10 @@ speech, the shouse bracket sentence, the list of who taught whom); five pieces o
 two repeats in the Afterword; four tiny trims. Check these too. Do not take them on trust.
 
 **What I want you to do.**
-1. Build the book's text at edit 494 and confirm every check row passes. Work from the built text, not from memory
+1. Build the book's text at the newest edit and confirm every check row passes. The list and the readers' notes
+   were made at edit 494, so their line numbers have moved and some passages have changed (edits 495 to 501
+   rebuilt the second Sunday in Chapter 17 and I ruled on Curtis's Star Trek line in Chapter 34). Find every row
+   again by its words, read those edits in `EDITS.md`, and drop or redo any row an edit has overtaken. Work from the built text, not from memory
    and not from the sheets alone.
 2. Go through all 97 rows. For each one, read the passage in place with the page before and after it, read the long
    note for it, and check it yourself against the plants sheet, the who-knows-what sheet, the objects sheet, the

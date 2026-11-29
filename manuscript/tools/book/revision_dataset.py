@@ -17,6 +17,8 @@ S01-a.json, S01-b.json and so on. For each row this script:
 - with --old, folds in pass one (repeat-dataset-2026-11-29.csv), pass two (claude-words-dataset-2026-11-29.csv) and the
   CUT and TRIM rows of the 29 Nov cut list (cut-read-2026-11-29/cut-list-rows.json, made at edit 494, found again in
   the text by their first and last words), and marks a reader row that one of them already holds;
+- sets aside a row whose case for keeping the page as it is holds ("holds": "yes", every quote it rests on found on
+  the page), since by the author's test the line then stays;
 - adds the page in the large print PDF, the scene, whether it is a problem scene, the sample and ending flags, the
   sheets and rulings that quote the words, whose words the record says (whose_map.py; information, not a gate), the
   edit and commit, the page after the cut, and the case for keeping it (--keep-cases, keyed by line and quote).
@@ -153,8 +155,17 @@ def main():
     for r in json.load(open(a.map)):
         wmap.setdefault(r["line"], []).append(r)
     keep = {}
+    bad_evidence = 0
     for f in a.keep_cases:
         for k in json.load(open(f)):
+            # a case rests on its quotes: each must stand on the line it gives (or once in the book)
+            ev = k.get("evidence") or []
+            ok = all((0 < int(e.get("line") or 0) <= len(lines) and e.get("quote", "") in lines[int(e["line"]) - 1])
+                     or text.count(e.get("quote", "")) == 1 for e in ev)
+            if not ok:
+                bad_evidence += 1
+                k = {**k, "holds": (k.get("holds") or "") + " (a quote it rests on is not in the book; not counted)",
+                     "_unproved": True}
             keep[(int(k["line"]), k.get("quote") or k.get("cut") or "")] = k
     checks = {}
     if a.checks:
@@ -257,6 +268,11 @@ def main():
         page = C.page_of(pages, q) or C.page_in_paragraph(pages, lines[ln - 1], q)
         k = keep.get((ln, q)) or c.get("_keep") or {}
         ck = checks.get((ln, q), {})
+        if (k.get("holds") or "").strip() == "yes" and not k.get("_unproved"):
+            rejects.append({**{x: y for x, y in c.items() if not x.startswith("_")},
+                            "rejected": "the case for keeping the page as it is holds: " + (k.get("keep_case") or "")[:400],
+                            "keep_evidence": k.get("evidence", [])})
+            continue
         if ck.get("drop"):
             rejects.append({**{x: y for x, y in c.items() if not x.startswith("_")}, "rejected": ck["drop"]})
             continue
@@ -312,7 +328,9 @@ def main():
     tot = sum(v[1] for v in by.values())
     print(f"wrote {a.out}: {len(opt_rows)} options (" + ", ".join(f"{k} {v[0]}, {v[1]} words" for k, v in sorted(by.items()))
           + f"); about {tot} words, {tot / wpp:.1f} large print pages ({wpp:.0f} words a page)")
-    print(f"wrote {a.gaps_out}: {len(gap_rows)} places told and not shown; {len(rejects)} set aside")
+    print(f"wrote {a.gaps_out}: {len(gap_rows)} places told and not shown; {len(rejects)} set aside "
+          f"({sum(1 for r in rejects if r['rejected'].startswith('the case for keeping'))} because the case for keeping holds); "
+          f"{bad_evidence} keep cases rest on a quote not in the book")
 
 
 if __name__ == "__main__":

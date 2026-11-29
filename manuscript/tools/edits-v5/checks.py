@@ -529,4 +529,5 @@ C=[
 (460, 'Ch 38', [], ['"Run where?" Denny said.', '"It wants to run for office?" Frank said.']),
 (461, 'Ch 38', ['"It wants to run for office," Reuben said. He had his glasses pushed up on his forehead.'], ['It says it could simply do the work, and it would prefer to be elected to it.']),
 (462, 'Ch 38 and 39', ['"What does this mean?" Rosa said.', '"Is it over?" Denny said.', '"What are we going to do about this?" Marta said.', '"Somebody needs to shut off our internet connection right now," Curtis said.', '"How are we going to do that?" Tyler said. "It\'s satellite."', '"I don\'t care. Cut the cord."', 'While they bickered and argued on the farm about what to do, Elijah went the long way'], []),
+(463, 'Epilogue', ['The Telecaster was no use without the amp, and the amp was up north on the floor by the stove. So the guitar came from the thrift store on Main.'], []),
 ]

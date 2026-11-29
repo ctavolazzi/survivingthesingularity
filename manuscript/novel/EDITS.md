@@ -6094,6 +6094,18 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      "It's in the walls"; Tyler for the satellite); and what Elijah was doing, which he left open. Flagged: the
      farm's connection being satellite is new to the page.
 
+463. **Epilogue: why the thrift store guitar.** CT, 29 Nov. Asked before the spreadsheet pass to settle what was still
+     open, with a suggestion for each, and told the Epilogue still buys a forty-dollar guitar after he took the
+     Telecaster with him (edit 435), he asked "Does he take the telecaster with him?" (yes, Ch 37), then said yes to
+     the plan, whose first step applies the suggestions. "The guitar came from the thrift store on Main." now opens:
+     The Telecaster was no use without the amp, and the amp was up north on the floor by the stove. So the guitar came
+     from the thrift store on Main. Words mine. The amp is on the floor by the stove in Chapter 37 and on the floor at
+     the far end of the tables, blanket off, in Chapter 39's video. Lightest-touch zone; one sentence and "So".
+     The rest of that step's answers change no words: Priya's "That's the names column" stays (Ch 38); Grace's
+     father is mentioned at the fence (Ch 25) and told in Pondwater, both kept; "Blessings" in her Chapter 15 email
+     stays; Priya's master's degree in soil science (Ch 19, invented by Claude) stays; "So do I" stays out. The
+     unknown number in Chapter 39 is recorded on the plants sheet as left open.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

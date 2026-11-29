@@ -2077,6 +2077,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (461, '"It wants to run," Reuben said. He had his glasses pushed up on his forehead. "For office. It doesn\'t say which. It says it could simply do the work, and it would prefer to be elected to it."', '"It wants to run for office," Reuben said. He had his glasses pushed up on his forehead.'),
     (462, '"He\'s not wrong, Frank," Priya said.', '"He\'s not wrong, Frank," Priya said.\n"What does this mean?" Rosa said.\n"Is it over?" Denny said.\n"What are we going to do about this?" Marta said.\n"Somebody needs to shut off our internet connection right now," Curtis said.\n"How are we going to do that?" Tyler said. "It\'s satellite."\n"I don\'t care. Cut the cord."'),
     (462, "He went the long way, behind his grandmother's place, and slowed where the madrones stood in the dark.", "While they bickered and argued on the farm about what to do, Elijah went the long way, behind his grandmother's place, and slowed where the madrones stood in the dark."),
+    (463, 'The guitar came from the thrift store on Main.', 'The Telecaster was no use without the amp, and the amp was up north on the floor by the stove. So the guitar came from the thrift store on Main.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

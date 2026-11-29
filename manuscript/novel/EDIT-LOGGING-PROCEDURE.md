@@ -245,6 +245,19 @@ and makes his final edits there. The next edit is 139. Log it the same way (numb
 to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/edits-v6/ops.py`, and check it
 against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 
+## Where things stand (V10 pressed at edit 501, 29 Nov, evening)
+
+- **The PDF CT has is V10 at edit 501**, pressed on his word ("Press the v10 PDF before you rename anything"):
+  "StS v10 large print CURRENT (29 Nov, edits 1 to 501, the Chapter 17 second Sunday).pdf"
+  (`1TLotLAs6ve87xSPLzYxVwBgdlkayCHB0`) in "StS Publication Files". The edit-494 copy is now "OLD: StS v10 large print
+  (29 Nov, edits 1 to 494) (newer: 1TLotLAs6ve87xSPLzYxVwBgdlkayCHB0).pdf" in "Older builds".
+- **Measured by the build, 29 Nov:** 874 pages (46 over KDP's 828 for 6 x 9, so `--over-limit-ok`, a reading copy),
+  123,019 words, 56 sections, 87 scene breaks; every check in `publication/novel/output/CHECKS.md` passes, the text
+  matching the manuscript letter for letter. All 502 check rows pass; next edit 502.
+- No before-and-after list was made for edits 495 to 501; the Chapter 17 Sunday write-up in Drive lists them.
+- The repeat pass is under way (`REPEAT-PASS.md`, `REPEAT-LIST-2026-11-29.md`): four candidates in Chapters 17 to 26,
+  about 88 words, nothing cut. Page numbers in that list can now come from this PDF.
+
 ## Where things stand (edit 501, 29 Nov, the Chapter 17 Sunday chat)
 - **Edits 1 to 501 are logged; 224 to 501 are in GitHub only.** make_v6.py on the v5 read: all 502 check rows pass.
   `final_check.py gate`: READY. `sheets_agree.py`: 0 hard disagreements. **The next edit is 502.**

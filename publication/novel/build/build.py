@@ -352,10 +352,17 @@ def render_pdf(html_text, target, name):
     return len(doc.pages)
 
 
+OVER_LIMIT_OK = False
+
+
 def gutter_for(pages):
     for limit, inch in GUTTERS:
         if pages <= limit:
             return inch + GUTTER_EXTRA
+    if OVER_LIMIT_OK:
+        # a reading copy: KDP could not print it at this trim, so say so and use the widest gutter
+        print(f"WARNING: {pages} pages is over KDP's 828-page limit for this trim; built anyway as a reading copy")
+        return GUTTERS[-1][1] + GUTTER_EXTRA
     die(f"{pages} pages is over KDP's 828-page limit for this trim")
 
 
@@ -721,6 +728,8 @@ def main():
     ap.add_argument("--no-check", action="store_true")
     ap.add_argument("--accept-suggestions", action="store_true",
                     help="Google Docs JSON only: build as if every pending suggestion were accepted")
+    ap.add_argument("--over-limit-ok", action="store_true",
+                    help="build a reading copy even if the page count is over KDP's limit for the trim")
     ap.add_argument("--skip-edit-gate", action="store_true",
                     help="build even if the v5 edit list is not all in the source (not for release)")
     a = ap.parse_args()
@@ -731,6 +740,8 @@ def main():
 
     OUT.mkdir(exist_ok=True)
     source = a.source or default_source()
+    global OVER_LIMIT_OK
+    OVER_LIMIT_OK = a.over_limit_ok
     edit_gate(source, a.accept_suggestions, a.skip_edit_gate, a.only == "cover")
     prepare_cover()
     model = ingest(source)

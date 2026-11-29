@@ -266,6 +266,15 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   linking to its row in the scene sheet and to its Desires row). Staging file left in Drive, not trashed: "OLD: staging
   copy (story sheets at edit 466, 29 Nov)" (`1lFqNnXBzUOeffJa18DZBkekDc6XLm2glPgfEOWlZ2O4`). Neither manuscript Doc was
   changed.
+- **V10 is built, at edit 494 (29 Nov, on CT's go: "I want you to work on compiling the V10 of the manuscript", and "Yes, you
+  should write them" for his six held pieces, edits 489 to 494).** Large print, 858 pages, every build check passing
+  (measured by the build). It is over KDP's 828-page limit for the 6 x 9 trim, so it is a reading copy: `build.py` has a
+  new flag, `--over-limit-ok`, that builds it anyway with the widest gutter and prints a warning. In Drive: "StS v10
+  large print CURRENT (29 Nov, edits 1 to 494).pdf" (`1OBFfavNvINgDamgXYtFXerjYsI2HL1JR`) and "StS V10: before and after
+  (29 Nov, edits 366 to 494)" (`1ejnFPZEbKRZe7tDVY3TSaMtBirWxCkzIFVpF5sIHg58`, from `v10-before-and-after-2026-11-29.md`:
+  167 changes, made by building the book at commit `251d0b3` and diffing by paragraph; edit numbers matched by script).
+  The V9 PDF is "OLD:" in "Older builds". Not done for V10: the pronoun pass for the other chapters, and a whole read
+  of Chapter 37 in place. Neither manuscript Doc was changed.
 - **Drive is at edit 488 (29 Nov, later the same chat):** the scene sheet's "Scenes" tab and all 16 story-check tabs (same
   ids and gid links, both workbooks retitled "(edits 1 to 488)", by the staging-file method, read back); the edit list
   mirror "StS edit list, edits 1 to 488 (mirror of GitHub)" (`1XCyh_smTFjfrtraACmCbfDfl0_2I7TdeV4R_bSATEwA`), the 466

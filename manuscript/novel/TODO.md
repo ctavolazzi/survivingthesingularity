@@ -151,6 +151,7 @@ Not boxes, so `build_gate.py` can say READY when the real work is done:
 
 ## Done
 
+- 29 Nov, after the spreadsheet pass: edits 467 to 494 from CT's answers and his held scenes (`CT-RULINGS-2026-11-29.md`); the problem-scenes sheet; **V10 built at edit 494** (858 pages, a reading copy over KDP's 828) with its before-and-after list (ids in `EDIT-LOGGING-PROCEDURE.md`, "Where things stand").
 - 29 Nov, the spreadsheet pass: edits 435 to 466; the 27 added or changed scenes re-read into every sheet; `sheets_agree.py` (0 hard disagreements); the rising and falling action map and its brief report (`rising-falling-2026-11-29.*`); Drive brought to edit 466 with the map beside the sheets (ids in `EDIT-LOGGING-PROCEDURE.md`, "Where things stand").
 - 28 Nov, the final review chat: edits 349 to 385; every open item ruled on; the V9 large print PDF and its before-and-after list (at edit 365); CT's read of V9 through page 266; the first paragraph of each chapter indented; Drive brought to the newest edit (`CHECKPOINT-2026-11-28-final-review.md`).
 - [ ] **V10 (CT, 28 Nov: "prepare to make v10 of the manuscript"):** rule on what is open, the pronoun pass for the other chapters, read Chapter 37 in place, then build on his go (the checkpoint, "V10: what it needs").

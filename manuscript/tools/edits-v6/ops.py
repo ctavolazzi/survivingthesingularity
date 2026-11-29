@@ -2098,6 +2098,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (466, '"I\'ll go talk to Lupe," she said.\n"You do that," Irene said. "And somebody stir that pot before it catches. My hands are done for the day."', '"Okay," Priya said. "I\'ll tell them."\n"No," Marta said. "I\'ll bring it up at the next board meeting."\n"Okay, cool. You\'ll take care of that." Priya folded the sheet in half. "And I\'ll receive the robots."\n"And I\'ll go talk to Lupe," Grace said.\n"You do that," Irene said. "And somebody stir that pot before it catches. My hands are done for the day."\nMarta got up and stirred it. "Let\'s order one," she said.'),
     (466, 'Priya had one sheet of paper, and Marta and Grace had signed it under her.', 'Then Marta brought up the tall one. Priya had the sheet, and Marta and Grace had signed it under her.'),
     (467, 'Uni butter on the bread. And white truffles."', 'Uni butter on the bread. And black truffles."'),
+    (468, "Even though she'd made it clearer than an alpine day", "Even though she *thought* she'd made it clearer than an alpine day"),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

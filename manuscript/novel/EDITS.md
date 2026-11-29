@@ -6213,6 +6213,13 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      February (the Perigord black truffle is harvested in winter, about December to March).
      CHAPTER 8 IS IN THE PUBLISHED SAMPLE: TODO.md says the free sample must be remade.
 
+468. **Chapter 26: "she *thought* she'd made it clearer than an alpine day".** CT, 29 Nov, answering whether his own line (edit
+     226) should be cut, since it says he knew she was into him and his new beats have him say "I thought you didn't
+     like me": "She *thought* she'd made it clearer than an alpine day".
+     Now: Even though she *thought* she'd made it clearer than an alpine day that she was into him, he ultimately decided
+     not to jeopardize his room and board by getting entangled.
+     His word, "thought" in italics as he wrote it. Nothing else in the paragraph changed.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

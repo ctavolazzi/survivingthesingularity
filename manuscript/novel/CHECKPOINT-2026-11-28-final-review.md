@@ -68,6 +68,10 @@ CT, at the close: "prepare to make v10 of the manuscript." Nothing is built; the
 
 ## Still open with CT
 
+**29 Nov: CT went through this list and about forty more questions. His answer to each, in his words, is in
+`CT-RULINGS-2026-11-29.md`, and what is still open after that is in `CHECKPOINT-2026-11-29-v10.md`. The list below is
+kept as it was written.**
+
 - **Grace's reply an hour after his** ("We have a farm, and we'd like to have you on it ...") now reads like a second
   invitation after the merged email. Trim it, or leave it?
 - **A blank line with no stars** after Grace's reply, which he asked for: the build prints any empty paragraph as the

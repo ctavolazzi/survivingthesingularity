@@ -33,6 +33,12 @@ them: `STORY-REPORT-2026-11-26.md` (the evaluation) and `NEXT-BUILD.md` (the str
 
 | What | Where |
 |---|---|
+| Where things stand right now (29 Nov, V10 at edit 494) and the prompt for the next chat | `CHECKPOINT-2026-11-29-v10.md`; `CUT-READ-PROMPT.md` |
+| CT's rulings of 29 Nov on the open questions, in his words | `CT-RULINGS-2026-11-29.md` |
+| The PDF CT has now | "StS v10 large print CURRENT (29 Nov, edits 1 to 494).pdf" (`1OBFfavNvINgDamgXYtFXerjYsI2HL1JR`); change list "StS V10: before and after" (`1ejnFPZEbKRZe7tDVY3TSaMtBirWxCkzIFVpF5sIHg58`, repo copy `v10-before-and-after-2026-11-29.md`). The V9 row below is the one before it |
+| Rising and falling action, a 1 to 10 score for each scene's start and end | `rising-falling-2026-11-29.csv` and `.xlsx` (scores are Claude's reading, given at edit 463) |
+| The scenes where people work a problem out on the page | `problem-scenes-2026-11-29.csv` and `.xlsx`, made by `manuscript/tools/edits-v6/problem_scenes.py` |
+| Pictures of the story made for CT (29 Nov) | `pictures-2026-11-29/` |
 | The book as it stands (every logged edit applied) | make_v6.py's `OUT/v6.txt` (rebuilt each session from the v5 read) |
 | Each edit: who said what, Book now, Change to | `EDITS.md` (summary) and `drafts/chapter-NN.md` (full text, CT's words in bold) |
 | Edit status against the Doc | `EDITS-status.md` (written by verify.py) |
@@ -188,6 +194,9 @@ for what it is ("v7" is taken by a frozen side copy).
 | `... story_checks.py money OUT/v6.txt manuscript/novel` | Every money figure on the page (counted) and 12 checks with the lines they rest on |
 | `... story_checks.py objects OUT/v6.txt manuscript/novel` | Where each object is at every sighting, sorted into book order by the script |
 | `... story_checks.py plants OUT/v6.txt manuscript/novel` | Every question in the scene sheet's "Opens a question" column with a verdict and the line that pays it; for "never", the words searched and the hits. A sheet question with no verdict stops the run |
+| `python3 manuscript/tools/edits-v6/sheets_agree.py OUT/v6.txt manuscript/novel [--map CSV]` | Checks the sheets against each other and the book: scene counts, order, opening lines, quotes. 0 hard disagreements is the pass |
+| `python3 manuscript/tools/edits-v6/problem_scenes.py OUT/v6.txt CSV XLSX` | Writes the problem-scenes sheet |
+| `python3 publication/novel/build/build.py OUT/v6.docx --only large --skip-edit-gate --over-limit-ok` | The large print PDF as a reading copy when it is over KDP's page limit (`--only print` for regular print) |
 | `python3 manuscript/tools/book.py cast` | Rebuilds the character folders |
 | `node scripts/sts-bridge.mjs status` | Which Doc is CURRENT |
 

@@ -705,6 +705,58 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   her, or else the breakup doesn't work." A secret pays off only if the page has shown the person not knowing. Edit 230
   put Grace at Praether's and nobody asked what that did to the fire; edit 234 took her out.
 
+## 15i. Learned 29 November (the spreadsheet pass, the open questions, V10)
+
+- **A question from him about the scene is not a line for the scene.** He asked "It wants to run. Run where? Run how?"
+  as a reader, and Claude put it in a character's mouth (edit 456). CT: "Why would they be curious about that? It
+  just literally said it wants to run for office." Taken back out (edit 460). When it is not clear whether he is
+  dictating or asking, ask.
+- **Say the plain physical thing.** "She leaned into him." CT: "Leaned into him? What do you mean leaned into him? Do
+  they kiss? Is she putting her head on his shoulder?" It became "She puts her head on his shoulder."
+- **Don't give away what a later scene reveals.** CT: "We can't reveal the speech before the speech happens. You're
+  giving away too much." And for the arms: "obviously the arms still need to be secret or else that whole scene
+  doesn't work." Before placing a beat, check what the scenes after it need the reader, and each person, not to know
+  yet (15b says the same about who knows what).
+- **Keep his order of lines.** Claude put Ruby's "Plates here can run hundreds to thousands" ahead of the question it
+  answers. CT: "That's a weird thing for him to say right there ... That flow of conversation makes sense. I'm not
+  sure why you did it in a way that is weird and awkward." When he gives an exchange, the order is part of it.
+- **Would a person do that, again.** "Why would he walk some random guy into the kitchen? That doesn't make sense."
+  "It wouldn't take Grace's clients. It doesn't make physical stuff." Test an idea against how the thing works in the
+  world before offering it.
+- **Don't offer a filler idea to close a gap. [C]** Twice Claude filled one of his beats with something generic (the
+  route's labels as Grace's handwork; Companion taking her clients). CT: "that doesn't really enhance the story."
+  Start from a real problem on the page, or say the page has nothing yet.
+- **He wants to see people solve problems.** CT: "coming up with an obstacle, getting over that obstacle, talking
+  about it, learning from each other, changing because of those conversations. That's life." And: "We need to show
+  them disagreeing and then figuring things out." `problem-scenes-2026-11-29.csv` lists the 32 scenes that do it.
+  Grace fixes something with her own hands in only two of them.
+- **Evidence when he asks for it.** "My imagination is fine, but I want you to look up evidence for it." Prices,
+  seasons, a school's program: look it up, say what was found and when, and mark an estimate as one. "Rich people
+  will know what fancy food costs. And we need to make that part of the book more believable."
+- **A reference the lay reader knows.** Colossal was the accurate magazine and the wrong one: "it would be more
+  impressive and hit the story beat better if it was something a little more well-known to the lay person that's
+  reading this." Smithsonian.
+- **Names.** "Don't change the spelling of anybody's name unless I specifically tell you to. Otherwise, leave it.
+  Make sure it's consistent."
+- **Too many of one day name: move the thing, not the words.** "the route runs on Tuesdays, sure, but there's too many
+  Tuesdays. So I say we should make the route run on a different day." Check the calendar first (it held, with eight
+  lines and one date).
+- **Their age.** "Tickling, kind of immature. Not for two 40-year-olds." Play fighting.
+- **Numbers that are not integral are his to wave off.** Animal counts, the size of a share: "I don't care about
+  either of those ... You can estimate." Estimate from real figures, flag it, and do not ask again.
+- **Don't make him track a numbered list. [C]** Fifty open questions went to him by number, and he said "I don't know
+  what you're talking about" about a third of them. Say each question plainly every time, with the line it is about;
+  decide the small ones and flag them; never point back at a number.
+- **Lead with the count that matters. [C]** "Four places where a problem is solved in a sentence of summary" was heard
+  as "four problem-solving scenes in the whole book." Say the 32 first.
+- **Save his judgments as he gives them.** CT: "I want you to be saving my judgments as part of like the editing
+  notes." `CT-RULINGS-2026-11-29.md` holds them in his words, with the beats that were still to write. Start the file
+  the day he starts ruling.
+- **Tooling. [C]** A build piped through `tail` or `grep` inside an `&&` chain hides its failure (edit 473 was
+  committed with a row failing). Write the build's output to a file and test the file. A check script that filters
+  its output can hide a whole class of error ("no longer match" was filtered out for a day). A blanket find and
+  replace across the tools folder will also hit `ops.py`; name the files.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

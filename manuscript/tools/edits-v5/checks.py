@@ -553,6 +553,7 @@ C=[
 (483, 'Ch 39', ['Elijah Gaelen Madrone.\n'], ['Galen']),
 (484, 'Ch 17', ['"Ah, the damn VA," Lou said. He took it and put it in the mailbox and shut the little door. "God, they\'re so useless."', 'Elijah wanted to ask him about that. He didn\'t.\n"Richard went over to the Gulf in ninety-one," Lou said, in the truck.'], ['"Yeah, maybe we shouldn\'t," Lou said.']),
 (485, 'Ch 8', ['Ruby pushed through. Elijah was accosted by the air, the heat and the smell of it. Then the doors wobbled behind Ruby and settled.'], []),
-(486, 'Ch 8', ['"That\'s sixty bucks a square."', 'Ruby laughed. "Plates here can run hundreds to thousands. How many employees do you have, Elijah?"', '"God, that\'s more than my rent back home."'], ['thirty bucks a bite', 'a Friday night of deliveries']),
+(486, 'Ch 8', ['"That\'s sixty bucks a square."', 'Plates here can run hundreds to thousands', '"God, that\'s more than my rent back home."'], ['thirty bucks a bite', 'a Friday night of deliveries']),  # narrowed at edit 488 (the order put right)
 (487, 'Ch 33', ['"Small damn world," Frank said.'], ['"Small damn world," somebody said.']),
+(488, 'Ch 8', ['Ruby laughed. "How many employees do you have, Elijah?"\n"None." Elijah looked down at the little sandwich in his hand.\n"Plates here can run hundreds to thousands," Ruby said.\n"God, that\'s more than my rent back home."'], ['Ruby laughed. "Plates here can run']),
 ]

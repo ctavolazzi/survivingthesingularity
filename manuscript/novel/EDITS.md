@@ -6442,6 +6442,16 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      skeptics, Tyler is too young for the phrase, and Grace and Marta are saved for the end of the scene.
      Claude's pick, on his ask.
 
+488. **Chapter 8: the order of the plates exchange.** Edit 486 put Ruby's "Plates here can run hundreds to thousands" ahead
+     of his question about employees. CT, 29 Nov: "That's a weird thing for him to say right there. So you on the
+     kitchen or just the staff? Ruby laughed. How many employees do you have, Elijah? None, Elijah looks down.
+     Understand? Then Ruby would say, plates here can run hundreds to thousands. And then Elijah would say, God, that's
+     more than my rent back home. That flow of conversation makes sense."
+     Now: "So do you own the kitchen? Or just the staff?" / Ruby laughed. "How many employees do you have, Elijah?" /
+     "None." Elijah looked down at the little sandwich in his hand. / "Plates here can run hundreds to thousands,"
+     Ruby said. / "God, that's more than my rent back home."
+     His order and his lines. CHAPTER 8 IS IN THE PUBLISHED SAMPLE.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

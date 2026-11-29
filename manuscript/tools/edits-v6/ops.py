@@ -2131,6 +2131,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (486, '"That\'s thirty bucks a bite."', '"That\'s sixty bucks a square."'),
     (486, 'Ruby laughed. "How many employees do you have, Elijah?"\n"None." Elijah looked down at the little sandwich in his hand. "Man. That\'s a Friday night of deliveries, right there."', 'Ruby laughed. "Plates here can run hundreds to thousands. How many employees do you have, Elijah?"\n"None." Elijah looked down at the little sandwich in his hand. "God, that\'s more than my rent back home."'),
     (487, '"Small damn world," somebody said.', '"Small damn world," Frank said.'),
+    (488, 'Ruby laughed. "Plates here can run hundreds to thousands. How many employees do you have, Elijah?"\n"None." Elijah looked down at the little sandwich in his hand. "God, that\'s more than my rent back home."', 'Ruby laughed. "How many employees do you have, Elijah?"\n"None." Elijah looked down at the little sandwich in his hand.\n"Plates here can run hundreds to thousands," Ruby said.\n"God, that\'s more than my rent back home."'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

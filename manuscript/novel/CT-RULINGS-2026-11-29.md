@@ -3,7 +3,7 @@
 CT, 29 Nov: "I want you to be saving my judgments as part of like the editing notes, wherever that would be appropriate."
 This file holds his answers to the open questions (numbered as they were put to him), in his words, and the beats he
 has given that are not in the book yet. Logged edits are in `EDITS.md`; this file is for what is ruled but needs no
-edit, and for what is waiting. The book is at edit 487.
+edit, and for what is waiting. The book is at edit 488.
 
 ## Rulings that changed the book (see EDITS.md)
 
@@ -257,3 +257,21 @@ dog at Friday dinner, the six eggs Curtis leaves, and a leg of lamb traded from 
 - **The Claypot reveal, which fight it feeds, and a Grace problem-solving scene:** "I still don't know what you're
   talking about." (each). Claude stops asking: the reveal is his own beat and will be written with the room scene's
   companion pieces; the fights are left as they are; no new problem scene unless he asks for one.
+
+### Answers of 29 Nov, continued
+
+- **The order of the plates exchange:** fixed, edit 488.
+- **Frank and "Small damn world":** "Yeah, it makes sense for Frank to say it, I guess. I don't know if we've heard much
+  from Frank surrounding this moment." Stays (edit 487). He has one other line in that scene, "Three-eighths lag
+  bolts," to himself.
+- **Where the talents speech and the quad go:** "Okie dokie, I agree with you with where the extra talents go. The quad
+  in two places, sure."
+- **The thirty problem scenes:** "Book has 30 scenes of people working problems out, does it? List them. Put them in a
+  spreadsheet." Done: `problem-scenes-2026-11-29.csv` and `.xlsx` (32 scenes of the 94 from Chapter 16 on; built by
+  `manuscript/tools/edits-v6/problem_scenes.py`), and in Drive as "Surviving the Singularity: problems worked out on
+  the page (edits 1 to 488)" (`1zFejDGjaLeWzrpsUSfVVUXtbUOXjYGcFtWPu9ACUX98`).
+- **Animal counts and the size of the share:** "I don't care about either of those. I don't think those are integral to
+  the story. Like, we could just say it was a big, real working co-op farm with 19 families on it. Like, that's
+  enough. You can estimate. That's at least, 30, 40 people, and we would need enough to feed all of them, and they
+  would be taking care of animals together on a large plot of land. You can probably look up numbers for things like
+  this and extrapolate from there." Claude estimates, flags each as an estimate, and does not ask again.

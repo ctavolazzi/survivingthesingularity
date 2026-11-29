@@ -19,6 +19,14 @@ For each candidate (the JSON the readers write, fields in REPEAT-PASS.md) it:
 - adds the case for keeping it, from a second reader who argues the other side (--keep-cases);
 - lists any story sheet (plants and payoffs, who knows what, objects) that quotes words inside the cut, because a
   sheet that quotes them means something later may depend on them.
+
+Pass two (CT, 29 Nov: "Claude's connective words that nothing later leans on"; manuscript/novel/CLAUDE-WORDS-PASS.md)
+runs the same way with --pass claude-words --map MAP.json (whose_map.py's output). Then it also:
+- sets aside a candidate whose words are not in sentences the map shows as Claude's, unless the reader quoted the
+  edit's entry, and that quote is in the entry word for word;
+- writes the page after the cut itself, from the book (the sentence before and the sentence after, joined);
+- names any of CT's rulings files or WRITING-INSTRUCTIONS.md that quote the words;
+- writes the five test answers in their own columns.
 """
 import argparse, csv, json, re, subprocess, sys
 from pathlib import Path
@@ -92,6 +100,49 @@ def sheet_quotes():
     return out
 
 
+def page_after(lines, ln, cut):
+    """The page as it would read with the cut, from the book: the sentence before the cut and the sentence after it,
+    joined (the whole sentence, when the cut is inside one). A cut of a whole paragraph shows the paragraphs either
+    side, split by " / "."""
+    para = lines[ln - 1]
+    i = para.find(cut)
+    if i < 0:
+        return ""
+    before, after = para[:i], para[i + len(cut):]
+    if not before.strip() and not after.strip():
+        prev = next((lines[k] for k in range(ln - 2, -1, -1) if lines[k].strip()), "")
+        nxt = next((lines[k] for k in range(ln, len(lines)) if lines[k].strip()), "")
+        sb = re.split(r"(?<=[.!?\"])\s+(?=[A-Z\"*])", prev)[-1]
+        sa = re.split(r"(?<=[.!?\"])\s+(?=[A-Z\"*])", nxt)[0]
+        return f"{sb} / {sa}"
+    joined = (before.rstrip() + " " + after.lstrip()).strip() if before.strip() and after.strip() else (before + after).strip()
+    pos = len(before.rstrip())
+    spans, k = [], 0
+    for m in re.finditer(r"(?<=[.!?\"*])\s+(?=[A-Z\"*])", joined):
+        spans.append((k, m.start()))
+        k = m.end()
+    spans.append((k, len(joined)))
+    idx = next((n for n, (a0, a1) in enumerate(spans) if a1 >= pos), len(spans) - 1)
+    lo = idx - 1 if idx > 0 and spans[idx][0] >= pos else idx
+    hi = idx + 1 if spans[idx][1] <= pos + 1 and idx + 1 < len(spans) else idx
+    return joined[spans[max(0, lo)][0]:spans[hi][1]].strip()
+
+
+def rulings_that_quote(cut):
+    """Which of CT's rulings files and the writing instructions quote words from the cut."""
+    out = []
+    nc = norm(cut)
+    ws = re.findall(r"[a-z0-9']+", cut.lower())
+    runs = {" ".join(ws[i:i + 6]) for i in range(max(1, len(ws) - 5))} if len(ws) >= 6 else set()
+    for f in sorted(NOVEL.glob("CT-RULINGS-*.md")) + [NOVEL / "WRITING-INSTRUCTIONS.md"]:
+        t = f.read_text()
+        tn = norm(t)
+        tw = " ".join(re.findall(r"[a-z0-9']+", t.lower()))
+        if (len(nc) >= 20 and nc in tn) or any(r in tw for r in runs):
+            out.append(f.name)
+    return out
+
+
 def scene_index(book):
     """{line number: (scene sheet #, chapter head, scene n)} for every line in a scene."""
     rows = list(csv.DictReader(open(NOVEL / "scene-sheet-2026-11-27.csv")))
@@ -127,6 +178,8 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--rejects")
     ap.add_argument("--keep-cases", help="JSON list of {line, keep_case, holds, breaks} from the reader who argues to keep")
+    ap.add_argument("--pass", dest="pass_", default="repeat", choices=["repeat", "claude-words"])
+    ap.add_argument("--map", help="whose_map.py's output (pass two)")
     a = ap.parse_args()
 
     text = Path(a.book).read_text()
@@ -147,14 +200,51 @@ def main():
     if a.keep_cases:
         for k in json.load(open(a.keep_cases)):
             keep[int(k["line"])] = k
+            if k.get("cut"):
+                keep[(int(k["line"]), k["cut"])] = k
     rows, rejects = [], []
     cands = []
     for f in a.candidates:
         for c in json.load(open(f)):
             c["_from"] = Path(f).name
             cands.append(c)
+    wmap, entries_text = {}, {}
+    if a.pass_ == "claude-words":
+        if not a.map:
+            sys.exit("--pass claude-words needs --map (whose_map.py's output)")
+        for r in json.load(open(a.map)):
+            wmap.setdefault(r["line"], []).append(r)
+        import whose_map as W
+        entries_text = W.entries((NOVEL / "EDITS.md").read_text())
+
+    def claude_check(c, ln, cut):  # noqa: the map's sentences that overlap the cut decide
+        """None if the cut sits in sentences the map shows as Claude's, or the reader's entry quote is in the entry;
+        else the reason it is set aside. Also returns what the map says."""
+        para = lines[ln - 1]
+        c0 = para.find(cut)
+        c1 = c0 + len(cut)
+        sents = []
+        for r in wmap.get(ln, []):
+            k = para.find(r["text"])
+            if k >= 0 and k < c1 and k + len(r["text"]) > c0:
+                sents.append(r)
+        says = "; ".join(f"{r['whose']} ({r['origin']}: {r['evidence']})" for r in sents) or "no sentence of four words or more"
+        if sents and all(r["whose"] == "Claude" for r in sents):
+            return None, says
+        if any(r["whose"] == "CT" for r in sents):
+            return "the map shows CT's words in the span: " + says, says
+        ev = c.get("whose_evidence", "")
+        m = re.search(r"edit (\d+)", " ".join(r["origin"] for r in sents) + " " + ev)
+        quotes = re.findall(r"[\"']([^\"']{12,})[\"']", ev) or ([ev] if len(ev) > 12 else [])
+        if m and quotes:
+            et = norm(entries_text.get(int(m.group(1)), ""))
+            if et and all(norm(q) in et for q in quotes):
+                return None, says + f"; the reader quoted edit {m.group(1)}'s entry and the quote is in it"
+            return f"the reader's quote of edit {m.group(1)}'s entry is not in the entry word for word", says
+        return "the map cannot tell whose words these are, and no quote of the entry was given", says
+
     for c in cands:
-        cut, first = c.get("cut", ""), c.get("first", "")
+        cut, first = c.get("cut", ""), c.get("first", "") or c.get("shown_by", "")
         why_out = None
         given = int(c.get("line") or 0)
         on_line = 0 < given <= len(lines) and lines[given - 1].count(cut) == 1
@@ -166,6 +256,12 @@ def main():
             rejects.append({**c, "rejected": why_out})
             continue
         ln = given if on_line else next(i for i, l in enumerate(lines, 1) if cut in l)
+        map_says = ""
+        if a.pass_ == "claude-words":
+            why_not, map_says = claude_check(c, ln, cut)
+            if why_not:
+                rejects.append({**c, "rejected": why_not})
+                continue
         fl = next((i for i, l in enumerate(lines, 1) if first and first in l), "")
         es = src.get(ln) or []
         if es:
@@ -186,6 +282,42 @@ def main():
         nc = norm(cut)
         touches = sorted({f"{s}: {lab}" for s, lab, q in quotes if q in nc or (len(nc) >= 30 and nc in q)})
         words = len(cut.split()) - len((c.get("keeps") or "").split())   # "keeps": words inside the span that stay
+        kc = keep.get((ln, cut)) or keep.get(int(c.get("line", 0)), {})
+        if a.pass_ == "claude-words":
+            t = c.get("test") or {}
+            rows.append({
+                "Page (V10, edit 501)": page_of(pages, cut) or page_in_paragraph(pages, lines[ln - 1], cut),
+                "Chapter": head,
+                "Scene #": sc[0],
+                "Line": ln,
+                "Words to cut": cut,
+                "Kind": c.get("kind", ""),
+                "Shown on the page by": first,
+                "Its line": fl,
+                "Why it could go": c.get("why", ""),
+                "Test: fact": t.get("fact", ""),
+                "Test: setup": t.get("setup", ""),
+                "Test: orientation": t.get("orientation", ""),
+                "Test: confusing": t.get("confusing", ""),
+                "Test: weight": t.get("weight", ""),
+                "The page after the cut": page_after(lines, ln, cut) or c.get("after", ""),
+                "Fix needed": c.get("fix", ""),
+                "Words saved": words,
+                "Large print pages": round(words / wpp, 2),
+                "Whose words": c.get("whose", ""),
+                "Whose: evidence": c.get("whose_evidence", ""),
+                "Map says": map_says,
+                "Edit and commit": source,
+                "Strength": c.get("strength", ""),
+                "Flags": "; ".join(flags),
+                "Sheets that quote it": "; ".join(touches),
+                "Rulings that quote it": "; ".join(rulings_that_quote(cut)),
+                "Case for keeping": kc.get("keep_case", ""),
+                "Does the case hold": kc.get("holds", ""),
+                "What breaks if cut": kc.get("breaks", ""),
+                "CT's call": c.get("ct", ""),
+            })
+            continue
         rows.append({
             "Page (V10, edit 501)": page_of(pages, cut) or page_in_paragraph(pages, lines[ln - 1], cut),
             "Chapter": head,

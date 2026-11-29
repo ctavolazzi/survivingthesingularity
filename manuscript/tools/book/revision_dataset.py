@@ -268,7 +268,7 @@ def main():
         page = C.page_of(pages, q) or C.page_in_paragraph(pages, lines[ln - 1], q)
         k = keep.get((ln, q)) or c.get("_keep") or {}
         ck = checks.get((ln, q), {})
-        if (k.get("holds") or "").strip() == "yes" and not k.get("_unproved"):
+        if c["kind"] != "tell-gap" and (k.get("holds") or "").strip() == "yes" and not k.get("_unproved"):
             rejects.append({**{x: y for x, y in c.items() if not x.startswith("_")},
                             "rejected": "the case for keeping the page as it is holds: " + (k.get("keep_case") or "")[:400],
                             "keep_evidence": k.get("evidence", [])})

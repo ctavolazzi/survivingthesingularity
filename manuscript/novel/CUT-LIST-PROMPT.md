@@ -12,6 +12,12 @@ that list, row by row, and bring me a well-researched, well-reasoned cut list. C
 is 828, so about 30 pages, about 4,200 words (an estimate, at about 140 words a page). Regular print is 409 pages and
 fine. Length is the reason we look, not the measure of a cut.
 
+**The gap is bigger now.** Those numbers are from edit 494. Edits 495 to 501 added about 3,100 words (the book is about
+123,038 words at edit 501, measured from the built text, 2026-11-29; 119,947 at 494), which is about 22 more large print
+pages (an estimate, at the same 140 words a page). So the large print copy is about 880 pages, about 52 pages and about
+7,300 words over 828, not 30 pages and 4,200 words. Use these, say they are estimates, and recount from the built text.
+Build the large print copy only if I say.
+
 **Where things are.** Repos `ctavolazzi/survivingthesingularity` and `ctavolazzi/_workbench`. Work and push only on
 the branch `claude/singularity-publication-build-kparqk` in both. Never push to main. Never open or watch a pull
 request. The Google Docs are not touched. Read first, in this order: both `CLAUDE.md` files; `_workbench/STATE.md` and
@@ -19,6 +25,13 @@ the newest entry in `sessions/LOG.md`; then in `manuscript/novel/`: `REFERENCE.m
 text from the v5 Doc; every check row must pass; the next edit number is in `TODO.md`), `WRITING-INSTRUCTIONS.md` (all of it),
 `CT-RULINGS-2026-11-29.md`, `CUT-READ-PROMPT.md` (my rules for cutting, in my words; they all still hold), and
 `EDIT-LOGGING-PROCEDURE.md` ("Where things stand").
+Do not trash anything in Drive: mark old copies "OLD:" and move them to "Older builds". Other chats push to this branch
+too. If a push is rejected, fetch the branch and merge it (never force-push, never rebase), push again, and tell me.
+The sheets you check rows against are in `manuscript/novel/`: `plants-payoffs-2026-11-27.csv`,
+`knowledge-sheet-2026-11-27.csv` (who knows what), `objects-2026-11-27.csv`, `senses-2026-11-27.csv`,
+`calendar-2026-11-27.csv`, `scene-sheet-2026-11-27.csv` and `problem-scenes-2026-11-29.csv`. Each is also a tab in a
+Google Sheet in Drive; `sheets-bridge.json` says which tab is which file, and
+`python3 manuscript/tools/edits-v6/sheets_bridge.py status` says which edit each Drive sheet holds.
 
 **What the last chat left you. Read all of it before you judge a row.**
 - `CUT-LIST-2026-11-29.md`: the first list, 97 rows in book order. Each row is marked CUT (nothing later depends on
@@ -56,7 +69,9 @@ two repeats in the Afterword; four tiny trims. Check these too. Do not take them
    were made at edit 494, so their line numbers have moved and some passages have changed (edits 495 to 501
    rebuilt the second Sunday in Chapter 17 and I ruled on Curtis's Star Trek line in Chapter 34). Find every row
    again by its words, read those edits in `EDITS.md`, and drop or redo any row an edit has overtaken. Work from the built text, not from memory
-   and not from the sheets alone.
+   and not from the sheets alone. Then run `python3 manuscript/tools/edits-v6/sheets_bridge.py check OUT/v6.txt`
+   (OUT is where you built the text); it must end ALL PASS, which means the sheets, their links and the notes agree
+   with the book you are about to read.
 2. Go through all 97 rows. For each one, read the passage in place with the page before and after it, read the long
    note for it, and check it yourself against the plants sheet, the who-knows-what sheet, the objects sheet, the
    problem scenes list, my rulings and `EDITS.md`. Where two notes disagree (the Chapter 8 rows did), settle it from
@@ -74,7 +89,8 @@ two repeats in the Afterword; four tiny trims. Check these too. Do not take them
 6. Use readers (subagents) for judgment only. Give them the text and my rules, never your conclusion. Have at least
    one reader argue against each cut you plan to recommend. Check every quote they return against the built book.
 
-**What to bring me.** One list in book order. For each row: the page in my PDF; the first and last few words; how
+**What to bring me.** One list in book order. For each row: the page in my PDF; the scene # in the scene sheet (so
+the row ties to the other sheets); the first and last few words; how
 many words it saves; the kind of cut; what depends on it later; whose words (mine, Claude's, mixed and which part,
 or cannot tell); a note if it is in Chapters 0 to 10 (the published sample) or in Chapter 37 to the Epilogue; your
 call (cut, trim, or leave) with the reason in one plain sentence; and the joined sentences after the cut. Then
@@ -97,10 +113,13 @@ pages. Ask me this first, in one short question, before you spend time on it.
   a question. No em dashes or en dashes. Plain words.
 - When I rule, save it in my words the same turn in a file starting `CT-RULINGS-` and the date, and add what was
   learned to `WRITING-INSTRUCTIONS.md`. When I approve a cut, log it as its own edit the way the procedure says.
-- Do not raise unless I do: RVH Land and Bidwell's eleven companies; the Drive sheets at edit 488; the pronoun pass
-  on later chapters; a whole read of Chapter 37; the free sample, the Google Doc, the print price, the ISBN, the
-  merge to main.
+- Do not raise unless I do: RVH Land and Bidwell's eleven companies; the pronoun pass on later chapters; a whole
+  read of Chapter 37; the free sample, the Google Doc, the print price, the ISBN, the merge to main.
 
 **At the close.** Update `TODO.md`, `EDIT-LOGGING-PROCEDURE.md` ("Where things stand") and a checkpoint file; update
 `_workbench` `STATE.md` and add an entry to the top of `sessions/LOG.md`; commit and push both repos. A new PDF only
 on my go.
+If I approved a cut and you logged it as an edit, the sheets have changed: run the generators (the "Rebuilt by"
+commands in `REFERENCE.md` section 2), run `sheets_bridge.py status`, bring each Drive workbook it says is behind up to
+date by the recipe at the top of `sheets_bridge.py` (`REFERENCE.md` 4.7, step 4a), and make
+`sheets_bridge.py check OUT/v6.txt --regen` end ALL PASS before you commit. If I approved nothing, no sheet changes.

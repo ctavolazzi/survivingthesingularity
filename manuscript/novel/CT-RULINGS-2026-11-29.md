@@ -199,4 +199,22 @@ scholarships. Something like that, you know. She'd be like, I got lucky. My work
 would make sense, right?"
 Claude's pick, put to him: Central Washington University in Ellensburg, whose MFA in Art has a jewelry and
 metalsmithing concentration and competitive graduate assistantships that cover tuition and pay a stipend (the
-university's own pages, seen 29 Nov 2026). Waiting on his yes.
+university's own pages, seen 29 Nov 2026). CT: "Yeah, word. I agree with your pick of school."
+
+### How she came to the co-op: the lecture, and Lou in the audience (29 Nov)
+
+"And Elijah will ask, so how did you get connected with this whole co-op outfit? And she'll say, well, after they wrote
+that article about me there, a lot of people from my past reached out to me, including one of my old professors. Who
+invited me out to give a lecture. And I figured, why the hell not? So I did. And guess who was in the audience? And
+Elijah's like, who? Our fearless leader. Our fearless spiritual leader. That's better. Our fearless spiritual leader,
+Lou. The fearless leader of our spirit. Grace said, Lou. Elijah will say, no way. And she'll be, yep. He came up to me
+after. We had a great conversation. Told me he was putting together the legal structure for this co-op and asked if
+I'd be interested in a residency out here. She can say after like some sort of action motion beat of like something
+changed, something was moved, there was a smell, there was a sound, some sort of like context change. It should be
+like, she'll say, I thought, not the weirdest way someone's ever hit on me, but definitely original. And Elijah will
+start laughing. And then she'll keep going. And she's like, I figured if I was ever going to get axe murdered or
+locked in somebody's basement, hey. And then she'll like make a silly face. At least it'll be somewhere beautiful.
+And Elijah's laughing and like really enjoying himself. And then we can just like weave the context of that scene
+together and kind of finish this out."
+Against the page: nothing says how or when Grace joined. Chapter 33 has "Greg Holt, who started the place with Lou and
+then tried to run it, and left", which fits Lou "putting together the legal structure".

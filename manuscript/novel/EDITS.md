@@ -6661,7 +6661,7 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Germany." (the study behind Curtis's number is Hallmann and others, 2017: 76 percent of flying insect biomass over
      27 years in German nature reserves; Claude's recollection, not looked up in this chat). The two Klingon lines
      (first "tlhIngan Hol Dajatlh'a'?", Do you speak Klingon?; now "taH pagh taHbe'", To be or not to be) and "Qapla'!"
-     (Success!).
+     (Success!). CT took "taH pagh taHbe'" on 29 Nov (edit 500).
      **Collides with Chapter 34**, where Curtis says "I'm also a Trekkie" to "Blank faces, all the way down the
      plywood" and "Nobody's seen Star Trek around here?" If Grace can name his Klingon here, the faces there are not
      blank. Not changed. Recommendation: "Blank faces" becomes "Groans".
@@ -6800,6 +6800,12 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Advanced kit at $1,399.99 (robotshop.com); prices differ by kit.
      Out: "The robot was Tyler's idea." Tyler still has both machines on his phone and still says "It's solarpunk."
      Sets up Curtis's "Laser weeder. Watch." that fall.
+
+500. **Chapter 34: "Blank faces" is "Groans".** CT, 29 Nov: "Use taH pagh taHbe' and change Blank faces to Groans".
+     Grace names Curtis's Klingon at the Sunday table in Chapter 17 (edit 495), so the table knows he is a Trekkie.
+     Book now: "Blank faces, all the way down the plywood." Change to: "Groans, all the way down the plywood."
+     Curtis's next line stands: "Oh, come on. Star Trek? Really? Nobody's seen Star Trek around here?"
+     The same message rules on the Klingon in edit 495: "taH pagh taHbe'" (To be or not to be), already on the page.
 
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first

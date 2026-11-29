@@ -797,6 +797,12 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   and could not judge a third of the book. For a could-cut list, test the line (fact, setup, orientation, confusing,
   weight, and the page reading whole); note whose it is when the record says, but do not gate on it.
 
+- **Revising is more than cutting (CT, 29 Nov):** "I'm fine adding words or more importantly subbing words out,
+  removing ineffective phrases and replacing them, or better yet, streamlining scenes by combining things together to
+  reduce overhead when it's possible, relevant, and worth doing". This replaces his 27 Nov "I don't really want to
+  change or add anything" for the cut work. A pass may offer a cut, a swap or a combining; his words in a swap are
+  still his to write or approve.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

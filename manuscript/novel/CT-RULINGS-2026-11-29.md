@@ -313,3 +313,15 @@ Told that about a third of the book could not be judged in pass two because noth
 fine we don't really need it know whose words they are, we need to know if we can safely cut it or not".
 So a could-cut row is judged by whether it is safe to cut (nothing leans on it, the page reads whole), not by who
 wrote it. Still his: "My words stay my words. Never reword to shorten."
+
+### The next run: cuts, swaps and combining, with a show-don't-tell check (29 Nov, night)
+
+On the plan for another run: "As we're doing this pass, let's also do a \"show don't tell\" check with in the larger
+context of what we're working on".
+Asked whether he still wants places flagged where a beat may be missing, given his 27 Nov "I don't really want to
+change or add anything": "I'm fine adding words or more importantly subbing words out, removing ineffective phrases and
+replacing them, or better yet, streamlining scenes by combining things together to reduce overhead when it's possible,
+relevant, and worth doing".
+So the options a run may bring him are, in his order of preference: combine things to streamline a scene; swap an
+ineffective phrase for a better one; add words where needed. Still options for him to rule on; nothing changes in the
+book without his word.

@@ -70,6 +70,7 @@ import argparse
 import csv
 import hashlib
 import html
+import io
 import json
 import re
 import shutil
@@ -592,6 +593,13 @@ def pointer_cfgs(reg):
         yield cfg, w, t, rows, [str(h) for h in rows[0]]
 
 
+def as_int(v):
+    try:
+        return int(float(v))
+    except (TypeError, ValueError):
+        return None
+
+
 def col_letter(i):
     return a1(0, i)[:-1]
 
@@ -623,14 +631,19 @@ def check_pointers(reg, book):
                 if bad <= 2:
                     fails.append("%s, %s %s%d: line %d does not hold the line it sits beside" % (w["key"], t["name"], col_letter(li), ri, line))
         if bad:
-            fails.append("%s, %s: %d of %d `%s` pointers do not hold their line (`pointers --fix %s` moves them)" % (w["key"], t["name"], bad, n, cfg["lineCol"], "OUT/v6.txt"))
+            how = ("`pointers --fix OUT/v6.txt` moves them" if w["format"] == "xlsx" and "quoteCol" in cfg and w["key"] != "problems"
+                   else "regenerate it with problem_scenes.py" if w["key"] == "problems" else "fix the CSV by hand or regenerate it")
+            fails.append("%s, %s: %d of %d `%s` pointers do not hold their line (%s)" % (w["key"], t["name"], bad, n, cfg["lineCol"], how))
     sr = reg.get("sceneRange")
     if sr:
         w = wb_of(reg, sr["workbook"])
         t = [x for x in w["tabs"] if x["name"] == sr["tab"]][0]
         rows = expected(w, t)
         head = [str(h) for h in rows[0]]
-        rng = scene_ranges(book)
+        try:
+            rng = scene_ranges(book)
+        except ValueError as e:
+            return fails, notes + ["%s, %s: pointers into scenes not checked: %s" % (w["key"], t["name"], e)]
         ii, wi, ei = head.index(sr["idCol"]), head.index(sr["worstCol"]), head.index(sr["endCol"])
         total = wout = eout = 0
         for r in rows[1:]:
@@ -639,8 +652,9 @@ def check_pointers(reg, book):
                 continue
             a_, b_ = rng[rid]
             total += 1
-            wout += not (a_ <= int(float(r[wi])) <= b_)
-            eout += int(float(r[ei])) != b_
+            wv, ev = as_int(r[wi] if wi < len(r) else None), as_int(r[ei] if ei < len(r) else None)
+            wout += wv is None or not (a_ <= wv <= b_)
+            eout += ev is None or ev != b_
         if wout or eout:
             notes.append("%s, %s: `%s` is outside its own scene for %d of %d scenes and `%s` is not the scene's last line for %d "
                          "(numbers from an older build; no tool reads them, and nothing records the line to move them to)" % (
@@ -652,11 +666,16 @@ def sheet_xml_name(path, sheet_name):
     z = zipfile.ZipFile(path)
     wbx = z.read("xl/workbook.xml").decode("utf-8")
     rels = z.read("xl/_rels/workbook.xml.rels").decode("utf-8")
-    m = re.search(r'<sheet [^>]*name="%s"[^>]*r:id="([^"]+)"' % re.escape(html.escape(sheet_name, quote=True)), wbx)
+    m = None
+    for cand in re.finditer(r'<sheet [^>]*?name="([^"]*)"[^>]*?r:id="([^"]+)"', wbx):
+        if html.unescape(cand.group(1)) == sheet_name:
+            m = re.match(r"(.*)", cand.group(2)) and cand
+            break
     if not m:
         raise ValueError("no sheet %r in %s" % (sheet_name, path))
-    t = re.search(r'<Relationship [^>]*Id="%s"[^>]*Target="([^"]+)"' % re.escape(m.group(1)), rels) or \
-        re.search(r'<Relationship [^>]*Target="([^"]+)"[^>]*Id="%s"' % re.escape(m.group(1)), rels)
+    rid = m.group(2)
+    t = re.search(r'<Relationship [^>]*Id="%s"[^>]*Target="([^"]+)"' % re.escape(rid), rels) or \
+        re.search(r'<Relationship [^>]*Target="([^"]+)"[^>]*Id="%s"' % re.escape(rid), rels)
     return "xl/" + t.group(1).lstrip("/").replace("xl/", "")
 
 
@@ -673,17 +692,19 @@ def cmd_pointers(a, reg):
     for cfg, w, t, rows, head in pointer_cfgs(reg):
         if w["format"] != "xlsx" or "quoteCol" not in cfg:
             continue
+        if w["key"] == "problems":
+            continue                      # written by problem_scenes.py: regenerate it
         li, qi = head.index(cfg["lineCol"]), head.index(cfg["quoteCol"])
         edits = {}
         for ri, r in enumerate(rows[1:], 2):
-            if li >= len(r) or r[li] in (None, ""):
+            old = as_int(r[li] if li < len(r) else None)
+            if old is None:
                 continue
-            q = normq(str(r[qi] or "")).strip(" .,;:\"'…")
-            old = int(float(r[li]))
+            q = normq(str(r[qi] or "")).strip(" .,;:\"'\u2026")
             if q and not (0 < old <= len(lines) and q in lines[old - 1]):
                 hits = [i + 1 for i, l in enumerate(lines) if q in l]
                 if hits:
-                    edits["%s%d" % (col_letter(li), ri)] = min(hits, key=lambda h: abs(h - old))
+                    edits[ri] = min(hits, key=lambda h: abs(h - old))
         if not edits:
             continue
         name = sheet_xml_name(NOVEL / w["xlsx"], t["sheet"])
@@ -691,14 +712,31 @@ def cmd_pointers(a, reg):
         def one(fname, text, edits=edits, name=name):
             if fname != name:
                 return text
-            for ref, val in edits.items():
-                text, k = re.subn(r'(<c r="%s"[^>]*>\s*<v>)[^<]*(</v>)' % ref, r"\g<1>%d\g<2>" % val, text)
-                if k != 1:
-                    raise ValueError("cell %s of %s is not a plain number cell" % (ref, t["sheet"]))
+            for ri, val in edits.items():
+                ref = "%s%d" % (col_letter(li), ri)
+                m = re.search(r'<c r="%s"([^>]*)>\s*<v>[^<]*</v>' % ref, text)
+                if not m or re.search(r'\bt="(?!n")', m.group(1)):
+                    raise ValueError("cell %s of %s is not a plain number cell; that tab was not changed" % (ref, t["sheet"]))
+                text = text[:m.start()] + '<c r="%s"%s><v>%d</v>' % (ref, m.group(1), val) + text[m.end():]
             return text
-        patch_xlsx(NOVEL / w["xlsx"], one)
+        try:
+            patch_xlsx(NOVEL / w["xlsx"], one)
+        except ValueError as e:
+            print("FAIL  %s: %s" % (w["xlsx"], e))
+            return 1
         print("%s, %s: moved %d pointers" % (w["xlsx"], t["name"], len(edits)))
         fixed_total += len(edits)
+        # the CSV twin of this tab carries the same column and must move with it
+        for tw in reg.get("twins", []):
+            if tw["xlsx"] == w["xlsx"] and tw["sheet"] == t["sheet"]:
+                raw = (NOVEL / tw["csv"]).read_text(encoding="utf-8", newline="")
+                crows = list(csv.reader(io.StringIO(raw)))
+                for ri, val in edits.items():
+                    crows[ri - 1][li] = str(val)
+                buf = io.StringIO()
+                csv.writer(buf, lineterminator="\r\n" if "\r\n" in raw else "\n").writerows(crows)
+                (NOVEL / tw["csv"]).write_text(buf.getvalue(), encoding="utf-8", newline="")
+                print("%s: the same %d pointers moved" % (tw["csv"], len(edits)))
     f2, _ = check_pointers(reg, book)
     print("moved %d; %d pointer problems left." % (fixed_total, len(f2)))
     return 1 if f2 else 0
@@ -725,7 +763,7 @@ def twin_diffs(tw):
             if canon(a_) != canon(b_):
                 n += 1
                 if n <= 2:
-                    out.append("%s %s: csv %r, xlsx %r" % (tw["xlsx"], a1(ri, ci), canon(a_)[:40], canon(b_)[:40]))
+                    out.append("%s %s: csv %r, xlsx %r" % (tw["xlsx"], a1(ri, ci), canon(a_)[:90], canon(b_)[:90]))
     if n:
         out.append("%s and %s, tab %r: %d cells differ" % (tw["csv"], tw["xlsx"], tw["sheet"], n))
     return out, c, x
@@ -756,6 +794,8 @@ def cmd_twins(a, reg):
                     if ri > 1 and cell.value is None and ws.max_row >= 2 and not cell.has_style:
                         cell._style = copy(ws.cell(2, ci)._style)
                     cell.value = None if v in (None, "") else typed(v)
+                    if isinstance(cell.value, str):
+                        cell.data_type = "s"          # a text cell that starts with = stays text
             if ws.max_row > len(c):
                 ws.delete_rows(len(c) + 1, ws.max_row - len(c))
             wb.save(NOVEL / tw["xlsx"])

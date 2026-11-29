@@ -291,3 +291,10 @@ repeated without adding any new value. For example, if something is said twice, 
 in a new perspective, or if it's intentionally repeated for punch and the weight of the impact of the repeated
 phrasing, or other storytelling reasons, then repetition should stay for now. BUT if it's something that's just
 repeated without adding any new value?? that's a candidate for a cut." The instructions made from it: `REPEAT-PASS.md`.
+
+### The four repeat candidates, and the dataset (29 Nov, evening)
+
+Asked which of the four repeats in Chapters 17 to 26 to cut: "None". Then: "I'm trying to have you make a dataset of a
+cut list of things we COULD cut by repeating this process over the v10 edition of the book". So the repeat pass is a
+dataset of what could go, over the whole book at edit 501, not a list to cut from now. The four stay in the book and in
+the dataset.

@@ -1,0 +1,104 @@
+# CT's rulings and held beats, 29 Nov 2026 (after the spreadsheet pass)
+
+CT, 29 Nov: "I want you to be saving my judgments as part of like the editing notes, wherever that would be appropriate."
+This file holds his answers to the open questions (numbered as they were put to him), in his words, and the beats he
+has given that are not in the book yet. Logged edits are in `EDITS.md`; this file is for what is ruled but needs no
+edit, and for what is waiting. The book is at edit 474.
+
+## Rulings that changed the book (see EDITS.md)
+
+- White truffles: "if the white truffles are out of season, then we need to have black truffles." Edit 467.
+- Q3, Ch 26: "She *thought* she'd made it clearer than an alpine day". Edit 468.
+- The buyer in the driveway and Reuben's deed: "let's make it a little more clear why and how with just a halfass line"
+  ... "Both". Edit 469.
+- Reuben and the LLC: "It was Ruben who bought it" ... "Small damn world, (someone there) said." ... "And 'that's my
+  company' Vance said. 'One moment.'" ... "He comes back with a copy of the deed" ... "They're the same LLC. There's no
+  contradiction there. We just need to give it a name so they can mention it by name. And the 3 letters is fine. We
+  don't need to change that part when Elijah hears it. But when they list it later, it needs an actual name." ...
+  (the H) "Invent something". Edits 470 to 473.
+- Q15, Thursdays: "The Thursdays, it's got to be Thursdays, because otherwise why would they be in the bar on
+  Thanksgiving? We already solved that one." Edit 474.
+
+## Rulings that need no edit
+
+- **Names (a standing rule):** "Don't change the spelling of anybody's name unless I specifically tell you to.
+  Otherwise, leave it. Make sure it's consistent." Open under it: Ch 0 and the Appendix say "Gaelen", the Ch 39 text
+  says "Galen" (asked which; not answered yet).
+- **Q20, "wingnut" four times:** "20's fine. I agree." All four stay.
+- **Q21, "taken aback" twice (Ch 16 and Ch 27):** "21, it's probably fine. From 16 to 27 or only like one repetition of
+  that, that's probably acceptable." Both stay.
+- **Q23, the "been in the room" echo (Ch 33):** "23, that's fine." Left.
+- **Q24, he cries twice in Ch 37:** "24 is fine." Both stay.
+- **Q25, he cashes the co-op check though he has the payroll card (Ch 39):** "25. Yeah, okay." Stays.
+- **Q9 (Claude's idea that the route's labels are her handwork):** "The number 9 thing, that doesn't really enhance the
+  story." Dropped.
+- **Q7 (Claude's idea that Companion took her clients):** "I disagree with number 7 because it wouldn't take Grace's
+  clients. It doesn't make physical stuff. So that doesn't make sense. But she can have a problem with it as an artist,
+  right?"
+
+## Held beats: his words, not in the book yet
+
+### Grace the artist, the Claypot reveal, her room, "Why are men?" (29 Nov)
+
+> Dude, sounds like some realtor-ass motherfucker, right? Like some rich people, corporate glad hander. Like, dude sounds like he fucking sucks. We gotta have one character at least that just fucking sucks. Like, that dude sucks. Why is he here? Fucking white bread ass fucking boring piece of shit. Like, all these other people have accomplishments. Like, all these other people have done dope shit in their lives. Like, Grace is a festy girl who survived her fucking 20s and then got into farming as she got older, and then always did love, you know, building with Legos and, you know, computers when she was a teenager. But then her 20s were just kind of whack. And I don't even think we really go into that in the book. We might not even really need to. Like, it's kind of clear from some of the stuff that she does and things that happen. Like, we don't need her to, like, just expose her whole backstory. But, like, there could be a couple opportunities, I'm sure, in certain parts to, like, pepper in a little bit of her competence. Like, hey, she did this thing really good. And Elijah's like, okay, I notice you. I feel your shit. Okay. You good at stuff. Maybe she's like a really accomplished artist too. That would be fun. Ooh, there's a good wrinkle. Obviously. Pff, why did I fucking miss that? Obviously. She's an artist. And she was really affected by the clay pot fucking companion situation. Ooh, and that could be what sets up her big blow up, because like Elijah doesn't tell her that he worked for Claypot. Doesn't tell her that he worked on Companion until the scene where they're working on the microcontrollers. And that shit comes out. And like, yeah, they've watched the videos and Elijah's like kind of blindsided and a little annoyed too, kind of perplexed. He's like, you said you in your email you watched my videos. And Grace would be like, I mean, yeah, I watched the big one. I watched a few of the others. And Elijah would be like, I say that I'm from Claypot in the big video. And then he'll tease her, and that's like the start of their, like, ooh, yeah, I like that. They're like, that's a little layer of romance there. He's like, I say I worked for Claypot in the video, in the big one. And he'll be like, you didn't actually watch the videos, did you? And she stammers, I mean, I watched like some of them. And Curtis can just laugh and laugh and laugh and laugh. And then if there isn't a scene where he goes back to her room at some point, there fucking better be. Because that's how women flirt, is by making themselves available to be known. And they're testing you to see how you react to shit. So that's what she does. Yeah, you can come back to my room. Yeah, you can come hang out over here. Yeah, check it out. This is my bed. This is where I sleep. Here's my little nest that I created. Here's all my little artifacts of who I am and how cute it is and how cool I am. What do you think about this? And they will connect and get excited about a book. Oh, yeah, there's full circle moment. They'll connect and get excited about a book. We can make it a philosophy book. It could even be Ray Kurzweil's The Singularity Is Near, called out by name. Or we can make a fictionalized version if we're not allowed to do that under copyright. But he'll see some questionable material on the shelf as well, like How to Win Friends and Influence People. But then he thinks of his own copy of the 48 Laws of Power, and he's like, okay, well, I mean, which one am I, the pot or the kettle? And so then he sees her little sculptures, and that's how she got started doing a lot of the work that she does for the farm. She started making these articulated sculptures, and they move on a crank. And so you move a little crank, and it turns a little gear inside, and the gear turns stuff that makes the little robots move and, like, dance. And, like, pour tea on a loop forever, doing the same thing over and over and over again. And we can have a little philosophy of the story too, like trapped to repeat the same action for all time. This metal. Maybe that's her humor. She's like, yeah. He's like, wow, these are incredible. I've never seen anything like it. It's so intricate. All the little details that she made them have. And they're like maybe 3-4 inches tall, right? And she'll sit down next to him and like lean on him, and he'll feel her like collarbone pressing into his shoulder, into his back. He'll feel her collarbone pressing into his back. Oh, that's a classic I'm trying to bone flirt move. Because we're saying she's pressing her boobs on him without saying she's pressing her boobs on him. He'll feel her collarbone in his back. We can just say it like that. And then she'll say yes. And with an animated, like her face is animated. She's excited. Eyebrows moving up and down. Yes, she'll say. I took all these atoms of metal and trapped them in the form of a mouse. And then she'll like take the thing from his hands and like lift it up in the air. And she'll be like, and I dressed him in finery and cursed him, to repeat the same action over and over and over again for all of time. And she'll look at Elijah and she'll go, like marriage. And Elijah will laugh, a belly laugh, a good, honest laugh. And she smiles, and then he smiles, and their eyes linger for just a moment. They hold eye contact. For a solid moment, a beat, they share eye contact for a solid moment. She looks away first. Actually, he should look away first. Down to her nose and her top lip. Just briefly for a fraction of a second. But by the time he looked back up to catch her gaze, she'll be looking over at the bookshelf, which he's looking over at too. He follows her eyes over to the books on the shelf. And she'll get up and walk over there. And grab a copy of, I want to say the New York Times, but that also feels like a cliche. So like if there's another renowned magazine that her art would naturally make its way into, like Vogue maybe, or fucking CoverGirl. I don't know what magazines there even are anymore, or what publications there are that like would cover her art. But she's like, I made it in She'll be like, they wrote about me. I'm in this. And she'll hand him the page, which is already got a torn scrap of paper marking the spot. And he'll open it, and sure enough, it'll be an article written about her little characters in this magazine, printed out in his hand. And he'll marvel at it. He'll be like, wow, holy shit. Grace, this is crazy. And she'll be like, yeah, I know. And she'll sit down and she'll be like, who would have thought that a girl from wherever she's from. I mean, that's a cliche too, but like, who would have thunk that a girl with an absent mother and pilled out. Who would have known that a girl with an absent mother and a pilled out father would ever make it so far? And he'll look at her and she'll look at him. You know, this is clearly a test. And he'll just look back down at the article and not say a word about it. And he'll read the article, and then he'll start reading some passages out loud. Grace Lane's work. He'll say Lane's work. Lane's work, because they use a last name. Captures the whimsical essence of childhood fairy tales. And he'll look up at her, and she's kind of mouthing the words. It's not clear if she's reading or if she just has them memorized, and she's close enough to read it, handed it to him, sat down next to him while he's reading it. But she's mouthing the words right along with him as he's saying them out loud. Lane's work, blah, blah, blah. The essence of childhood fairy tales with the professional whimsy of an artist 3 times her age. And status in the art world. And her 3 times her age. Her newfound status in the art world comes from her talent with creating social media videos, creating videos on Instagram. So they have that in common, which we learned from the article. Posting to her nearly 45,000 followers, and she'll say, I'm actually up to about 60 now. And look at Elijah and be like, give or take. I'm actually up to about 60 now. She'll look at Elijah and she'll be like, I'm not super active anymore, but I did my time. Did my time, she says. And Elijah will notice that in some way. Did my time. Should he say it out loud? Yeah, I think he should. Oh, you did your time? You did your time. Did your time. Just did your time, he repeated. Not currently doing? Question mark? And she'll go, I mean, I dabble. She's like, the farm keeps me busy. And I like real life people more than internet ones. Elijah couldn't tell if this was a compliment or a dig. And then she'll reach her hand out for the magazine. She'll be like, are you done? And he'll say, no, not quite. And then he keeps reading and discovers that, and we can just say this with words, kept reading and discovered that not only was the article praising her work, it compared her to several names he recognized. Names he knew were expensive. He skimmed the rest of the article, then handed the magazine back to Grace, who returned it to its spot on the shelf. He'll stand up and take a look at some of the figurines. Admiring them, but also looking for a price. Grace will say out loud, if you're looking for a price, you won't find one. And setting up that he's a fucking liar, he'll immediately say, oh, no, I'm just admiring your work. And she'll go, I mean, everybody wants to know how much I sell them for. Once they find out that I was in the fucking, and then the name of the publication. And she'll go, I mean, I'd be lying if I said I wasn't curious. Which is, a setup because he was just fucking lying. This is how he talks. This is how he's trying to seem like he's, covering his tracks or whatever. And we don't need to say any of that, but that's implied. And then I want you to look up similar stuff online, and she'll say the price with and without gemstones. Without gemstones, I sell them for X. If I set them, I sell them for Y. And Elijah will actually cough. She'd be like, I use mostly rubies, but if I don't have rubies, garnets. I've done a few with emerald, a few with gold. She's like, once you learn how to do something like this, it's really only a hop, skip, and a jump to start working with other materials. And they all have their own idiosyncrasies and blah, blah, blah, blah, blah. And she'll pick one up and she'll turn it around and hand it to him. And it'll have these two beady red eyes and they're gemstones. And she'll say, I mostly do commissions. And she's like, it's how I fund my life. And he'll stare into the shimmering red eyes of this animatronic, mechatronic, whatever the word for it is, articulated rodent. And holding this incredible piece of art made by this incredible woman, he'll just say, you are so incredibly beautiful. And she'll like recoil, like crane her neck back and not say anything. And he'll just go on, because he's not done, and say, and it's one of the least interesting things about you. Hoo-yah, what a line, right? And her shoulders will relax, and she'll grin a little grin, smile a little smile, whatever the word for it is, smirk. But not a smirk, it's not smug. It's just a small, flirty little look. And she'll say, well, thank you. And she'll take the little thing back and say, Mr. Spreadsheet. And he won't know what else to say, so he'll be like, well, I should probably get going. And she'll say, yeah, you probably should. And like, that's part of why they don't date for a while, because he interprets that. And we don't need to say this either, but he interprets that as like, I shot my shot and she shot me down. And she interprets it as, wow, this went so well. When is he gonna propose? Like joking with herself about this, but like, he's like, well, that didn't work. She shot me down. So it surprises him when she kisses him later. He's like, I thought you didn't like me. And she's like, oh my God, why are men? And then maybe it's like a big, in that scene, a different scene. Oh my God, why are men? And then in that scene, she'll just like practically throw herself into him. She'll like throw up her hands like, why are men? And then she'll just wrap her arms around his neck, high, up high, above his shoulders, and give him like a big old smooch. Which is his answer to her question. A year, Elijah? Really? Like, you waited a whole year? Well, I have this thing about messing things up where I get my food. Blah, blah, blah, blah, blah, blah, blah. And besides, I thought you didn't like me. She'd be like, didn't like you? Didn't you thought I didn't like you? How? He'll be like, well, back in your room, when I said you were beautiful, you told me to get lost. And she'll be like, I did not tell you to, oh my God. And put her hand on her forehead and then just like shake her hands to the sky. Why are men? And then she'll throw her arms around his neck up high above his shoulders and then just lay a big old kiss on him. Which I like that. That's all really cute.
+
+### The reveal: "about fifty times" (29 Nov)
+
+"Yes, she was embarrassed because she didn't really watch his video all the way through. So he could even say, so like
+to the email, so you didn't really watch it 50 times. And she's like, well, Curtis did. And Priya too, but for a
+different reason. And that could give us an opportunity to have Elijah be like, Priya, watch my videos? He's like, I
+thought she didn't even like me. Grace could go, yeah, she has that effect on people."
+
+### Showing them solve problems (29 Nov)
+
+"I feel like we've missed an opportunity to show these people solving problems. Like, I want to, even if it's just like
+a couple of paragraphs here and there, but I'd rather have it be like a whole thing. I just feel like we're not really
+effectively showing them solving problems as much as we could. Like, coming up with an obstacle, getting over that
+obstacle, talking about it, learning from each other, changing because of those conversations. That's life."
+Claude's four places where a problem is solved in one sentence of summary (Ch 19 the boxes' first week and the third
+build weekend, Ch 23 Irene's trust, Ch 25 Frank's deal) were offered; he has not picked.
+
+### Her prices (29 Nov)
+
+"what I was really shooting for was like $7,000 to $12,000, and like a couple of gemstones as the eyes, sure, but like
+encrusted with a whole bunch of gemstones, or with gold inlays, like I said, I feel like they could fetch a higher
+price." Checked: Michel Bertrand automata sold at Theriault's for about $5,000 to $38,000; Brittany Nico Cox's unique
+silver automaton is listed at $165,000 (seen 29 Nov 2026). Q13 (does her money go to the route) he asked Claude to
+think more about; three options given, not picked.
+
+### Ruby's sandwich (Ch 8, 29 Nov)
+
+"$30 a byte? Is it really $30 a byte? That seems too cheap. I feel like the little club sandwiches, the little squares
+would be like $60 each. Just my intuition. And now it's not like more than a week's deliveries. But, you know, maybe
+Ruben could say some plates here run. Plates here can run hundreds to thousands. Because that's pretty standard for
+like fancy spots ... rich people will know what fancy food costs. And we need to make that part of the book more
+believable." (He means Ruby.) A version was offered; waiting on his yes.
+
+### The two kitchen doors (Q17, 29 Nov)
+
+"in my head, there's only one time where Ruby would do that. I don't know why we have two. If it needs to have two,
+that's fine, but I feel like we could reduce it to one." Offered: Ruby walks him into the Chapter 8 kitchen, and the
+Chapter 9 door stays. Waiting.
+
+### Grace's reply (Q18, 29 Nov)
+
+"$18, what would she reply with?" A trimmed reply was offered (the paragraph "We have a farm, and we'd like to have you
+on it" out). Waiting.
+
+### The wait is four or five months, not a year (Q26, 29 Nov)
+
+"Let's change that actually, 26, because this is a timeline thing. Look up the timeline and make sure that this works,
+but I don't want them to wait that long. I don't think they would. Like, he would wait almost as long as he was
+homeless, and I feel like that adds to the drama of it. But she over exaggerates to say a year, and he says it wasn't a
+year, it was like 4 or 5 months. And she's like, it was forever. You know, like, that makes sense to me. You waited
+like a year. He's like, I did. It was not a year. It was like 4 or 5 months. And she's like, my hairs are starting to
+gray. And he's like, oh, come on. She's like, I will never be able to bear children. Which would, like, this is her
+humor. I'll be a spinstress by the time you finally make up your mind. And then he starts tickling her or something,
+you know. They start play fighting. Cute shit."
+The timeline as the page has it: the pond kiss is the second week of November 2025; Grace leaves for the winter on 10
+December and is back by March 2026; they are together from "Pondwater", October 2026. That is eleven months, so "a
+year" is close to true now. Two ways to make four or five months true were put to him; waiting.
+
+### Q22
+
+"22, I'm not really sure what you're talking about." Explained again; waiting.

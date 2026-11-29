@@ -782,6 +782,16 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   joined with a newline and not `&&` (the procedure file already warns of this). The commit held only the new tool
   and was fixed in the next one.
 
+## 15k. Learned 29 November (pass two, Claude's connective words)
+
+- **A keep test needs answers that can be checked. [C]** "It orients the reader" and "it carries the weight of the
+  moment" can be said of nearly any line. In pass two a yes on either counts only when the reader names the exact
+  thing: what the reader would be lost about, or what weight the action alone does not carry (agreed by CT: "Ok
+  proceed").
+- **Whose words decides scope before the reading starts.** CT: "If you cannot tell whose a line is, it is not a
+  candidate." So the map of whose words each sentence is gets built by code from the record first, and a reader's
+  candidate the map does not show as Claude's is set aside.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

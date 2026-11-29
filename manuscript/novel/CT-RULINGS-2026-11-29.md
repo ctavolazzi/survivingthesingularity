@@ -298,3 +298,11 @@ Asked which of the four repeats in Chapters 17 to 26 to cut: "None". Then: "I'm 
 cut list of things we COULD cut by repeating this process over the v10 edition of the book". So the repeat pass is a
 dataset of what could go, over the whole book at edit 501, not a list to cut from now. The four stay in the book and in
 the dataset.
+
+### Pass two, Claude's connective words: the test (29 Nov, night)
+
+Shown the test in `CLAUDE-WORDS-PASS.md` and asked whether to run it, he asked "What do you think?" Claude's answer:
+ready, with one change, that a yes on orientation (question 3) or on the weight of a moment (question 5) counts only
+when the reader names the exact thing (what the reader would be lost about without the line, or what weight the action
+alone does not carry); and that the list will be short, because only lines the record proves are Claude's can be on
+it. CT: "Ok proceed".

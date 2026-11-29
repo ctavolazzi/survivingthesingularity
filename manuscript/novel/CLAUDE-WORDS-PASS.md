@@ -57,6 +57,10 @@ A line is Claude's only when the record says so. In order:
 
 A yes to any one means it stays, and it is not a candidate. If I cannot tell, it stays.
 
+A yes on question 3 or 5 counts only when the reader names the exact thing: what the reader would be lost about without
+the line, or what weight the action alone does not carry. A yes that names nothing is a no. (Claude's tightening,
+agreed by CT, 29 Nov: "Ok proceed".)
+
 Two more conditions for a row:
 
 - The page reads whole after the cut, the sentence before joined to the sentence after. If the join needs a word

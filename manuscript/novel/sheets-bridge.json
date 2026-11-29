@@ -41,7 +41,7 @@
       "title": "Surviving the Singularity: story checks",
       "titleTemplate": "{base} (edits 1 to {edit})",
       "id": "11zW0LizfKqEXEmFIrTQ5MpeuW7rLtg9C5mrqm1zjsf8",
-      "heldAt": 488,
+      "heldAt": 501,
       "mode": "in-place",
       "format": "csv",
       "tabs": [
@@ -147,8 +147,8 @@
       "key": "map",
       "title": "Surviving the Singularity: rising and falling action",
       "titleTemplate": "{base} (edits 1 to {edit})",
-      "id": "1Rjm26E81PlgfBPcKU9AYD3LICyjim71VMLuYZVeuUmY",
-      "heldAt": 488,
+      "id": "1mNgxzz2IpzwYrJ9waIxDGvu20x-ggIwDRQgJd6Z22ig",
+      "heldAt": 501,
       "mode": "remake",
       "format": "xlsx",
       "xlsx": "rising-falling-2026-11-29.xlsx",
@@ -156,37 +156,37 @@
       "tabs": [
         {
           "name": "Curve",
-          "gid": 1170923127,
+          "gid": 2105095133,
           "sheet": "Curve",
           "made": "formulas over the Scenes tab, with the line chart"
         },
         {
           "name": "Scenes",
-          "gid": 607909881,
+          "gid": 672480215,
           "sheet": "Scenes",
           "made": "rising-falling-2026-11-29.csv (scores are Claude's reading) plus a link to each scene's row here and in the Desires tab"
         },
         {
           "name": "Storylines",
-          "gid": 2135078909,
+          "gid": 1318861662,
           "sheet": "Storylines",
           "made": "by hand"
         },
         {
           "name": "People",
-          "gid": 1008723945,
+          "gid": 2021425148,
           "sheet": "People",
           "made": "by hand"
         },
         {
           "name": "Gaps",
-          "gid": 38432855,
+          "gid": 725867256,
           "sheet": "Gaps",
           "made": "by hand"
         },
         {
           "name": "The rule",
-          "gid": 1215594928,
+          "gid": 1580412032,
           "sheet": "The rule",
           "made": "by hand"
         }
@@ -197,7 +197,7 @@
       "title": "Surviving the Singularity: problems worked out on the page",
       "titleTemplate": "{base} (edits 1 to {edit})",
       "id": "1zFejDGjaLeWzrpsUSfVVUXtbUOXjYGcFtWPu9ACUX98",
-      "heldAt": 488,
+      "heldAt": 501,
       "mode": "in-place",
       "format": "xlsx",
       "xlsx": "problem-scenes-2026-11-29.xlsx",
@@ -217,7 +217,8 @@
           "paste": "normal",
           "made": "problem_scenes.py"
         }
-      ]
+      ],
+      "padRead": true
     },
     {
       "key": "ch17-sunday",
@@ -235,7 +236,8 @@
           "source": "ch17-sunday-pieces-2026-11-29.csv",
           "made": "pieces.py, then notes merged by hand"
         }
-      ]
+      ],
+      "padRead": true
     }
   ],
   "regen": [

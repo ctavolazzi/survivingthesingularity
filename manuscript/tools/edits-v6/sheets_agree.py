@@ -93,9 +93,8 @@ def main():
             if t not in T:
                 hard.append(f"4. scene {x}: thread {t!r} is not on the fixed list")
         if mp and x in mp:
-            for t in [t.strip() for t in mp[x]["Storylines that move"].split(";") if t.strip()]:
-                name = t.split(":")[0].strip()
-                if name not in T:
+            for name in re.findall(r"(?:^|; )([^:;]+?): (?:opens|up|down|steady|closes),", mp[x]["Storylines that move"]):
+                if name.strip() not in T:
                     hard.append(f"4. map scene {x}: thread {name!r} is not on the fixed list")
 
     # 5. desires quotes in their own scene; 6. people
@@ -138,7 +137,7 @@ def main():
             if x not in mp:
                 continue
             a = {t.strip() for t in r["Threads"].split(";") if t.strip()}
-            b = {t.split(":")[0].strip() for t in mp[x]["Storylines that move"].split(";") if t.strip()}
+            b = {n.strip() for n in re.findall(r"(?:^|; )([^:;]+?): (?:opens|up|down|steady|closes),", mp[x]["Storylines that move"])}
             if a != b:
                 soft.append(f"9. scene {x}: only the scene sheet has {sorted(a - b)}; only the map has {sorted(b - a)}")
 

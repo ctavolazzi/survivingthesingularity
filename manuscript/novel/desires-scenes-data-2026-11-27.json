@@ -13,6 +13,8 @@
       "Ray McGrath",
       "Wes",
       "silver-haired realtor",
+      "the old guys",
+      "the realtors",
       "the researcher"
     ],
     "wants": [
@@ -97,7 +99,7 @@
         "quote": "Somebody had finally listened."
       }
     ],
-    "turn": "none; backstory on his name, the madrone lesson and the notebook line (lines 69 to 73) Elijah takes the Claypot job wanting to build tools for his friends, then sees the demos and asks whether anyone else sees what he sees. His friends and family are polite and change the subject, so Elijah stops trying to make them see it and uses the tool for himself. Elijah hands the silver-haired realtor his email on a napkin, and the realtor pockets it and buys him a beer."
+    "turn": "none; backstory on his name, the madrone lesson and the notebook line (lines 74 to 75, 94 to 95). Elijah takes the Claypot job wanting to build tools for his friends, then sees the demos and asks whether anyone else sees what he sees. His friends and family are polite and change the subject, so Elijah stops trying to make them see it and uses the tool for himself. Elijah hands the silver-haired realtor his email on a napkin, and the realtor pockets it and buys him a beer."
   },
   {
     "sheet": 2,
@@ -1006,7 +1008,7 @@
   },
   {
     "sheet": 25,
-    "chapter": "Ch 10",
+    "chapter": "Meanwhile (after Ch 10)",
     "people": [
       "Aaron Bidwell",
       "Elijah"
@@ -1825,9 +1827,34 @@
         "person": "Ma",
         "want": "to see who comes through the door (she takes Elijah for Barry)",
         "quote": "Every Sunday, sooner or later, she looked at the door."
+      },
+      {
+        "person": "Elijah",
+        "want": "a small loan to carry the storage unit through the winter",
+        "quote": "He tried for a loan, too, a small one, enough to carry the unit through the winter."
+      },
+      {
+        "person": "Elijah",
+        "want": "to keep writing his book",
+        "quote": "and worked on the book."
+      },
+      {
+        "person": "Elijah",
+        "want": "not to ask anybody for help a second time",
+        "quote": "He was not going to ask twice."
+      },
+      {
+        "person": "Elijah",
+        "want": "not to burden David, and to be there for him instead of needing him",
+        "quote": "He wished, honestly, that he could be there for his friend instead of needing his friend."
+      },
+      {
+        "person": "the old man",
+        "want": "Elijah to see that he is hurting himself",
+        "quote": "Including itself."
       }
     ],
-    "turn": "Grace's offer goes unanswered, the Telecaster is pawned, and Elijah, down to four dollars by Thursday, takes food and a twenty from the old man."
+    "turn": "Grace's offer goes unanswered, the Telecaster is pawned, and Elijah, who won't call David or Wes and is down to four dollars by the end of the week, takes food and a twenty from the old man, who points at him and says 'Including itself.'"
   },
   {
     "sheet": 40,
@@ -1879,8 +1906,8 @@
       },
       {
         "person": "Grace",
-        "want": "to host Elijah while he builds the future with them",
-        "quote": "We would like to extend a formal invitation to host you while you build out your vision of the future with us."
+        "want": "to have Elijah come stay with them for a little while",
+        "quote": "we'd like to offer you the chance to come stay with us for a little while, if you want to."
       },
       {
         "person": "Grace",
@@ -1908,7 +1935,7 @@
         "quote": "A woman asked him one question about water and wrote down the answer."
       }
     ],
-    "turn": "Elijah says no to being a boss, takes Grace's invitation and a video call, and on Monday drives north on the old man's twenty and Grace's money."
+    "turn": "Elijah sees he kept his father's rule for nobody, says no to being a boss, takes Grace's invitation and a video call, and on Monday drives north on the old man's twenty and Grace's money."
   },
   {
     "sheet": 41,
@@ -2009,9 +2036,20 @@
       "Lou",
       "Marta",
       "Richard Praether",
-      "Tyler"
+      "Tyler",
+      "the kid's homie"
     ],
     "wants": [
+      {
+        "person": "Marta",
+        "want": "to know what Elijah is waiting for",
+        "quote": "What's he waiting for?"
+      },
+      {
+        "person": "Lou",
+        "want": "the co-op to give Elijah time",
+        "quote": "You can't force a flower to bloom,"
+      },
       {
         "person": "Grace",
         "want": "to see him eat: she stands by until the plate is empty",
@@ -2019,8 +2057,33 @@
       },
       {
         "person": "Grace",
+        "want": "Elijah comfortable in his bed",
+        "quote": "How are you liking your bed? Is it comfy enough?"
+      },
+      {
+        "person": "Elijah",
+        "want": "to pay his way on the farm",
+        "quote": "So when do I start paying, or sign, or whatever?"
+      },
+      {
+        "person": "Grace",
         "want": "Elijah to pull his weight like the other families",
         "quote": "I trust you'll do the same."
+      },
+      {
+        "person": "Elijah",
+        "want": "to know if the farm is too good to be true",
+        "quote": "Is this too good to be true?"
+      },
+      {
+        "person": "Lou",
+        "want": "to hear how the attention went for him",
+        "quote": "What was it like, getting that much attention all at once?"
+      },
+      {
+        "person": "Lou",
+        "want": "Elijah to take it slow",
+        "quote": "Just take it slow."
       },
       {
         "person": "Grace",
@@ -2029,8 +2092,23 @@
       },
       {
         "person": "Elijah",
-        "want": "to pay his way on the farm",
-        "quote": "So when do I start paying, or sign, or whatever?"
+        "want": "to keep the arms secret from people he has known four days",
+        "quote": "He wasn't about to trust anybody with a secret that big"
+      },
+      {
+        "person": "Lou",
+        "want": "to know when the sale was",
+        "quote": "When was it?"
+      },
+      {
+        "person": "Elijah",
+        "want": "to know who paid off the unit",
+        "quote": "tried to work out who"
+      },
+      {
+        "person": "Tyler",
+        "want": "to show his homie the desk arm",
+        "quote": "This guy's running a whole little assembly line off his desk."
       },
       {
         "person": "Elijah",
@@ -2039,23 +2117,13 @@
       },
       {
         "person": "Elijah",
-        "want": "to work off what he cannot pay in cash",
-        "quote": "I can work."
+        "want": "a way to pay these people back if things go wrong",
+        "quote": "at least I'll have some way of paying these people back."
       },
       {
         "person": "Elijah",
-        "want": "to pick up and read the Department of Veterans Affairs letter",
-        "quote": "\"Oh, maybe I should,\" Elijah said, and picked it up."
-      },
-      {
-        "person": "Lou",
-        "want": "to cover Elijah's lien debt, and keep it between the two of them",
-        "quote": "Lou said he would cover what Elijah owed on the unit, and that it stayed between the two of them."
-      },
-      {
-        "person": "Tyler",
-        "want": "to teach himself something between customers",
-        "quote": "This guy's running a whole little assembly line off his desk."
+        "want": "Lou's help with the arms",
+        "quote": "He decided to ask Lou for help."
       },
       {
         "person": "Richard Praether",
@@ -2073,6 +2141,16 @@
         "quote": "as long as they don't do anything negative."
       },
       {
+        "person": "Lou",
+        "want": "to push back on Praether's terms",
+        "quote": "Lou went to argue."
+      },
+      {
+        "person": "Elijah",
+        "want": "to work off what he cannot pay in cash",
+        "quote": "I can work."
+      },
+      {
         "person": "Richard Praether",
         "want": "one Saturday a month of work in return",
         "quote": "One Saturday a month, then."
@@ -2086,9 +2164,19 @@
         "person": "Richard Praether",
         "want": "to keep Elijah around",
         "quote": "Don't let him go."
+      },
+      {
+        "person": "Lou",
+        "want": "to keep Elijah around",
+        "quote": "I don't intend to,"
+      },
+      {
+        "person": "Elijah",
+        "want": "to pick up and read the Department of Veterans Affairs letter",
+        "quote": "\"Oh, maybe I should,\" Elijah said, and picked it up."
       }
     ],
-    "turn": "Elijah finds a barn for the arms through a cashier's tip and a handshake with Praether, Lou offers to cover his lien debt in secret, and Elijah puts the VA letter back in the mailbox."
+    "turn": "Elijah lies to Grace about the arms, somebody pays off the unit with no name on the receipt, and with a cashier's tip and Lou's plan he shakes on Praether's barn, then puts the VA letter back in the mailbox."
   },
   {
     "sheet": 43,
@@ -2096,6 +2184,8 @@
     "people": [
       "Elijah",
       "Lou",
+      "Ma",
+      "Marta",
       "Richard Praether",
       "the aide",
       "the man with the phone"
@@ -2107,9 +2197,24 @@
         "quote": "Don't tell anybody you have these."
       },
       {
+        "person": "Elijah",
+        "want": "to know why he should keep the arms quiet",
+        "quote": "Why wouldn't I?"
+      },
+      {
+        "person": "Lou",
+        "want": "Elijah to hold something back",
+        "quote": "You need to have an ace in the hole, Elijah,"
+      },
+      {
         "person": "Lou",
         "want": "the arms not put to work on the farm yet",
         "quote": "this place isn't ready for that."
+      },
+      {
+        "person": "Lou",
+        "want": "to give people time",
+        "quote": "You have to give people time to come around."
       },
       {
         "person": "Lou",
@@ -2123,8 +2228,18 @@
       },
       {
         "person": "Elijah",
+        "want": "the grinder off during his call",
+        "quote": "Could the grinder wait till ten?"
+      },
+      {
+        "person": "Elijah",
         "want": "to call his mother every Sunday at 9:40",
         "quote": "On Sundays at 9:40 he sat on the pump house steps and called the place with the rose garden."
+      },
+      {
+        "person": "Elijah",
+        "want": "his mother to know he loves her",
+        "quote": "he told her he loved her"
       },
       {
         "person": "the man with the phone",
@@ -2137,7 +2252,7 @@
         "quote": "Go on, now."
       }
     ],
-    "turn": "Lou makes the arms a secret from the farm, Elijah agrees, and a visitor who wants a picture is sent off."
+    "turn": "Lou makes the arms a secret from the farm, Elijah agrees, Marta keeps the shop quiet for his Sunday calls, and a visitor who wants a picture is sent off."
   },
   {
     "sheet": 44,
@@ -2149,7 +2264,8 @@
       "Grace",
       "Lou",
       "Marta",
-      "Priya"
+      "Priya",
+      "a woman near the middle of the table"
     ],
     "wants": [
       {
@@ -2168,6 +2284,11 @@
         "quote": "What's it eat?"
       },
       {
+        "person": "Lou",
+        "want": "to steer talk away from Elijah's wince",
+        "quote": "Let's change the subject,"
+      },
+      {
         "person": "Priya",
         "want": "the other word: the third term in Elijah's title",
         "quote": "And the other word?"
@@ -2183,6 +2304,11 @@
         "quote": "I'm kind of turned off on telling it."
       },
       {
+        "person": "Denny",
+        "want": "Elijah to say what he thinks",
+        "quote": "Just tell us what you think."
+      },
+      {
         "person": "Grace",
         "want": "Elijah to be comfortable before he is asked",
         "quote": "Only if he's comfortable."
@@ -2191,6 +2317,11 @@
         "person": "Marta",
         "want": "Elijah to eat first",
         "quote": "Let him eat first,"
+      },
+      {
+        "person": "Lou",
+        "want": "Elijah to tell it only if he is comfortable",
+        "quote": "Only if you're comfortable,"
       },
       {
         "person": "Denny",
@@ -2206,6 +2337,11 @@
         "person": "Grace",
         "want": "Curtis to put his phone face down",
         "quote": "Oh come on, Curtis, not now,"
+      },
+      {
+        "person": "Grace",
+        "want": "Elijah to know the co-op values unusual people",
+        "quote": "We appreciate all sorts of unusual people around here."
       },
       {
         "person": "Priya",
@@ -2231,6 +2367,16 @@
         "person": "Elijah",
         "want": "support for displaced workers through the transition",
         "quote": "What those people needed was support through the transition."
+      },
+      {
+        "person": "Lou",
+        "want": "to ease the table after Denny",
+        "quote": "trying to get others to laugh along with him"
+      },
+      {
+        "person": "a woman near the middle of the table",
+        "want": "seconds for anybody who wants them",
+        "quote": "Does anybody want seconds?"
       },
       {
         "person": "Marta",
@@ -2269,6 +2415,11 @@
         "person": "Grace",
         "want": "to know his deal",
         "quote": "You from the city? What's your deal?"
+      },
+      {
+        "person": "Grace",
+        "want": "not to pry into anything he won't tell",
+        "quote": "I don't want to know anything you don't want to tell me,"
       },
       {
         "person": "Grace",
@@ -2334,6 +2485,11 @@
         "person": "Grace",
         "want": "to go and help Marta",
         "quote": "I'm gonna go see if Marta needs any help."
+      },
+      {
+        "person": "Lou",
+        "want": "Grace off to help Marta, and Elijah left be",
+        "quote": "You do that,"
       }
     ],
     "turn": "Grace asks Elijah to play the amp and he refuses, and Lou takes her to the kitchen, leaving Elijah at the tailgate. Lou asks Grace to be gentle with Elijah, and she leaves to help Marta."
@@ -2367,6 +2523,11 @@
         "person": "Curtis",
         "want": "to own the kitchen's mistake and call about it",
         "quote": "\"That's ours,\" Curtis said at last."
+      },
+      {
+        "person": "Grace",
+        "want": "to say sorry to Rosa",
+        "quote": "Tell her I'm sorry."
       },
       {
         "person": "Grace",
@@ -2414,9 +2575,19 @@
         "quote": "I thought I was here to contribute."
       },
       {
+        "person": "Elijah",
+        "want": "to know how the food gets paid for",
+        "quote": "How does that work?"
+      },
+      {
         "person": "Grace",
         "want": "Elijah to know he contributes",
         "quote": "\"You are,\" Grace said. \"And you do.\""
+      },
+      {
+        "person": "Grace",
+        "want": "Elijah to know his knowledge earns his keep",
+        "quote": "Your knowledge earns your keep here, Elijah."
       },
       {
         "person": "Grace",
@@ -2434,9 +2605,24 @@
         "quote": "Agreed on what?"
       },
       {
+        "person": "Rosa",
+        "want": "to thank them for the trouble",
+        "quote": "because they had driven all that way twice."
+      },
+      {
         "person": "Elijah",
         "want": "to know how long the arrangement lasts",
         "quote": "He asked how long the arrangement lasted."
+      },
+      {
+        "person": "Elijah",
+        "want": "to know why Curtis defends capitalism",
+        "quote": "Why are you defending it?"
+      },
+      {
+        "person": "Elijah",
+        "want": "to keep the billionaires in his phone to himself",
+        "quote": "he kept his mouth shut."
       },
       {
         "person": "Curtis",
@@ -2458,6 +2644,7 @@
       "Elijah",
       "Gary",
       "Grace",
+      "Ma",
       "Marta",
       "Sal",
       "the aide"
@@ -2465,8 +2652,23 @@
     "wants": [
       {
         "person": "Elijah",
+        "want": "to see the horses build their flying cars",
+        "quote": "then he wanted to see it play out."
+      },
+      {
+        "person": "Elijah",
+        "want": "to stop doubting the gift and enjoy himself",
+        "quote": "to just enjoy himself instead."
+      },
+      {
+        "person": "Elijah",
         "want": "to stay on top of the news",
         "quote": "because he needed to stay on top of it."
+      },
+      {
+        "person": "Marta",
+        "want": "Elijah not to miss his call",
+        "quote": "You've got a call in half an hour,"
       },
       {
         "person": "Marta",
@@ -2509,6 +2711,11 @@
         "quote": "You don't disappear because you missed a work day."
       },
       {
+        "person": "Marta",
+        "want": "Elijah to keep his time with his mother",
+        "quote": "But you can't gain back time with someone you love."
+      },
+      {
         "person": "Grace",
         "want": "to leave Elijah space",
         "quote": "No pressure. G."
@@ -2517,6 +2724,16 @@
         "person": "Marta",
         "want": "Grace's effort not wasted",
         "quote": "Don't let her effort go to waste."
+      },
+      {
+        "person": "Marta",
+        "want": "Elijah at lunch",
+        "quote": "Soup's on at noon."
+      },
+      {
+        "person": "Elijah",
+        "want": "to shut out everything but his mother's line",
+        "quote": "with one exception: the number for the rose garden."
       },
       {
         "person": "Elijah",
@@ -2532,9 +2749,19 @@
         "person": "Grace",
         "want": "to have knocked right",
         "quote": "\"I should have knocked,\" she said."
+      },
+      {
+        "person": "Elijah",
+        "want": "Grace to keep doing it her way",
+        "quote": "I think the way you're doing it is just right,"
+      },
+      {
+        "person": "Grace",
+        "want": "to keep feeding him",
+        "quote": "Bring it back when it's empty,"
       }
     ],
-    "turn": "Marta gets Elijah to shut the laptop and tells him about Gary and Sal; he writes Sal's rule, puts the phone on Do Not Disturb with one exception, and returns Grace's jars, and she says she should have knocked."
+    "turn": "Marta gets Elijah to shut the laptop and tells him about Gary and Sal; he writes Sal's rule, puts the phone on Do Not Disturb with one exception, and returns Grace's jars, and she says she should have knocked, then fills one again."
   },
   {
     "sheet": 49,
@@ -2551,9 +2778,49 @@
     ],
     "wants": [
       {
+        "person": "Curtis",
+        "want": "new income for the farm, a box that does one job",
+        "quote": "he could see there was money in a small box that did one job."
+      },
+      {
+        "person": "Curtis",
+        "want": "to land Priya's lead himself",
+        "quote": "He ran down Priya's lead himself."
+      },
+      {
         "person": "Denny",
         "want": "to film the order coming in",
         "quote": "Denny wanted to film the order coming in."
+      },
+      {
+        "person": "Grace",
+        "want": "to celebrate the order",
+        "quote": "Grace hugged Priya, and then Curtis, and then Priya again."
+      },
+      {
+        "person": "Curtis",
+        "want": "to know what happens if they cannot deliver",
+        "quote": "Curtis asked what happened if they couldn't deliver,"
+      },
+      {
+        "person": "Lou",
+        "want": "to know who pays for the parts",
+        "quote": "Lou asked who was paying for the parts."
+      },
+      {
+        "person": "Elijah",
+        "want": "to do the design work he was trained to do",
+        "quote": "this was an opportunity for him to contribute something that felt tangible"
+      },
+      {
+        "person": "Elijah",
+        "want": "to know what else he has not seen in himself",
+        "quote": "I wonder what else I haven't clocked about myself."
+      },
+      {
+        "person": "Marta",
+        "want": "to hear the bill of materials",
+        "quote": "Walk me through the bill of materials,"
       },
       {
         "person": "Marta",
@@ -2561,12 +2828,42 @@
         "quote": "I just want you to spend a little more time making this feel like it was made by us and not Claypot."
       },
       {
+        "person": "Marta",
+        "want": "parts a neighbor can fix",
+        "quote": "nothing your neighbor can't fix with the tools he already owns."
+      },
+      {
         "person": "Elijah",
-        "want": "to do the design work he was trained to do",
-        "quote": "this was an opportunity for him to contribute something that felt tangible"
+        "want": "help to finish the board in time",
+        "quote": "So he went looking for help."
+      },
+      {
+        "person": "Elijah",
+        "want": "to keep the Iowa AI to himself",
+        "quote": "He didn't mention Iowa."
+      },
+      {
+        "person": "Elijah",
+        "want": "to square it by writing the firmware himself",
+        "quote": "as if that squared it."
+      },
+      {
+        "person": "Marta",
+        "want": "a repair card inside every lid",
+        "quote": "because Marta's rule was that documentation you have to go find is documentation that doesn't exist."
+      },
+      {
+        "person": "Tyler",
+        "want": "to know what the screw terminals were for",
+        "quote": "until Tyler asked what they were for."
+      },
+      {
+        "person": "Tyler",
+        "want": "to make the cases unasked",
+        "quote": "Nobody had asked him to."
       }
     ],
-    "turn": "Marta turns down the sealed Swiss design, Elijah starts a second board from local parts, and Tyler brings forty printed cases nobody asked him to make."
+    "turn": "Marta turns down the sealed Swiss design; Elijah has an Iowa AI lay out a board from local parts, tells no one, and Marta calls it ours; Tyler brings forty printed cases nobody asked him to make."
   },
   {
     "sheet": 50,
@@ -2660,8 +2957,14 @@
       "Elijah",
       "Marta"
     ],
-    "wants": [],
-    "turn": "Two probes fail shut in the first month, Elijah's Telecaster goes into the pawn window, and Curtis fixes his check-engine light for two dollars of hose."
+    "wants": [
+      {
+        "person": "Curtis",
+        "want": "to know what Elijah plays",
+        "quote": "What do you play, anyway?"
+      }
+    ],
+    "turn": "Two probes die and both valves fail shut in the first month, Elijah's Telecaster goes into the pawn window, and Curtis fixes his check-engine light for two dollars of hose and asks what he plays."
   },
   {
     "sheet": 53,
@@ -3165,9 +3468,10 @@
   },
   {
     "sheet": 60,
-    "chapter": "Ch 23",
+    "chapter": "Meanwhile (after Ch 23)",
     "people": [
-      "Aaron Bidwell"
+      "Aaron Bidwell",
+      "the reader"
     ],
     "wants": [
       {
@@ -3184,11 +3488,6 @@
         "person": "Aaron Bidwell",
         "want": "to know what the co-op is doing on the land",
         "quote": "What are they doing on it?"
-      },
-      {
-        "person": "Aaron Bidwell",
-        "want": "to know about the farmer, Lou Parker",
-        "quote": "And the farmer?"
       },
       {
         "person": "Aaron Bidwell",
@@ -3532,6 +3831,59 @@
     "turn": "Frank reflows Tyler's cold joints, and Elijah finds the machine from his notebook already built, under a name he never had."
   },
   {
+    "sheet": 134,
+    "chapter": "Ch 25",
+    "people": [
+      "Elijah",
+      "Curtis",
+      "Denny",
+      "Grace"
+    ],
+    "wants": [
+      {
+        "person": "Curtis",
+        "want": "to call Denny out for bringing the route truck back on empty",
+        "quote": "Curtis said so, loudly."
+      },
+      {
+        "person": "Denny",
+        "want": "Elijah to see the argument is nothing",
+        "quote": "It's really not that big of a deal."
+      },
+      {
+        "person": "Elijah",
+        "want": "them to stop before it gets between them",
+        "quote": "You can't let things like this get between you, okay?"
+      },
+      {
+        "person": "Grace",
+        "want": "to get him away from the wash station",
+        "quote": "Walk with me,"
+      },
+      {
+        "person": "Grace",
+        "want": "to know what that was",
+        "quote": "What was that?"
+      },
+      {
+        "person": "Elijah",
+        "want": "a different fate than losing both parents before forty",
+        "quote": "I just wish it wasn't my fate."
+      },
+      {
+        "person": "Grace",
+        "want": "to know why her mother left her",
+        "quote": "But I wanted to know why she left me."
+      },
+      {
+        "person": "Grace",
+        "want": "Elijah to stay",
+        "quote": "But for what it's worth, I'm kind of hoping you stay."
+      }
+    ],
+    "turn": "Elijah stops a friendly argument because he is afraid of people falling out, and at the fence Grace tells him she is used to people leaving and hopes he stays."
+  },
+  {
     "sheet": 70,
     "chapter": "Ch 25",
     "people": [
@@ -3701,6 +4053,74 @@
       }
     ],
     "turn": "Priya plants her trial beds on the hardpan and writes down Elijah's warning about the standing water in the low spot."
+  },
+  {
+    "sheet": 131,
+    "chapter": "Ch 26",
+    "people": [
+      "Elijah",
+      "Lou",
+      "Grace",
+      "Curtis",
+      "Wren",
+      "Priya",
+      "Marta",
+      "Denny",
+      "Tyler"
+    ],
+    "wants": [
+      {
+        "person": "Lou",
+        "want": "to make his speech",
+        "quote": "I have a little speech."
+      },
+      {
+        "person": "Lou",
+        "want": "Elijah to know he is glad he came",
+        "quote": "And I, for one, am very grateful you chose to come here."
+      },
+      {
+        "person": "Curtis",
+        "want": "to add his own thanks to Lou's",
+        "quote": "I, for two,"
+      },
+      {
+        "person": "Priya",
+        "want": "Elijah to know they did it because they like him",
+        "quote": "We wanted to. Because we like you, idiot."
+      },
+      {
+        "person": "Grace",
+        "want": "to give him a guitar that is in tune and ready to play",
+        "quote": "so it should be in tune and ready to play."
+      },
+      {
+        "person": "Elijah",
+        "want": "to play for them right now",
+        "quote": "I could play right now for you guys, if you want,"
+      },
+      {
+        "person": "Marta",
+        "want": "him not to perform for anyone",
+        "quote": "You don't need to perform for us."
+      },
+      {
+        "person": "Denny",
+        "want": "Elijah not to cry",
+        "quote": "Oh man, don't cry,"
+      },
+      {
+        "person": "Marta",
+        "want": "Denny to leave the day to Elijah",
+        "quote": "Or is it his?"
+      },
+      {
+        "person": "Marta",
+        "want": "to hear him play, in his own time",
+        "quote": "Can't wait to hear you play, spreadsheet,"
+      }
+    ],
+    "turn": "Lou's speech, the cake and Grace's Telecaster bring Elijah to tears; he offers to play, Marta tells him to wait until he's ready, and that night the amp stays under its blanket."
   },
   {
     "sheet": 76,
@@ -4272,11 +4692,90 @@
     "turn": "The machinist's fix goes in, the plans show up for sale under someone else's name with Marta's note cut off, and the pledge fight ends with Elijah still not answering David."
   },
   {
+    "sheet": 132,
+    "chapter": "Ch 27",
+    "people": [
+      "Elijah",
+      "Priya",
+      "Denny",
+      "Lou",
+      "Grace",
+      "Curtis",
+      "Tyler",
+      "Irene",
+      "Marta"
+    ],
+    "wants": [
+      {
+        "person": "Priya",
+        "want": "every key put away on one hook before the fire",
+        "quote": "Every key on this farm goes on one hook in the shop, and I want to see them there."
+      },
+      {
+        "person": "Denny",
+        "want": "to know about Priya's childhood",
+        "quote": "You don't tell us anything about your childhood."
+      },
+      {
+        "person": "Priya",
+        "want": "to keep her childhood to herself",
+        "quote": "There's a reason for that."
+      },
+      {
+        "person": "Curtis",
+        "want": "to hear his uncle's Jonathan Richman on that guitar",
+        "quote": "My uncle used to play Jonathan Richman on that thing,"
+      },
+      {
+        "person": "Grace",
+        "want": "to know what Jonathan Richman was like",
+        "quote": "Well, what's he like?"
+      },
+      {
+        "person": "Grace",
+        "want": "to go on a trip with him",
+        "quote": "Would you ever go on a trip with me?"
+      },
+      {
+        "person": "Elijah",
+        "want": "to go anywhere with her",
+        "quote": "I could go anywhere with you."
+      },
+      {
+        "person": "Grace",
+        "want": "a place where nobody needs to lie",
+        "quote": "But if we have it real good here, nobody needs to lie."
+      },
+      {
+        "person": "Elijah",
+        "want": "to sell the arms and fix everybody's problems",
+        "quote": "That would solve a lot of problems for everybody."
+      },
+      {
+        "person": "Elijah",
+        "want": "to tell Grace about the arms",
+        "quote": "\"Grace,\" he said."
+      },
+      {
+        "person": "Marta",
+        "want": "Grace at the tables for pie",
+        "quote": "Come get your pie before it goes cold!"
+      },
+      {
+        "person": "Elijah",
+        "want": "to play for people again",
+        "quote": "I fucking missed this."
+      }
+    ],
+    "turn": "Elijah plays for a group again and Grace says she trusts him; he starts to tell her about the arms, and Marta calls her to pie before he can."
+  },
+  {
     "sheet": 87,
     "chapter": "Ch 27",
     "people": [
       "Elijah",
-      "Grace"
+      "Grace",
+      "Marta"
     ],
     "wants": [
       {
@@ -4308,6 +4807,16 @@
         "person": "Grace",
         "want": "more of his energy tonight",
         "quote": "How much energy do you have left?"
+      },
+      {
+        "person": "Marta",
+        "want": "to know if Grace likes him",
+        "quote": "You like him, don't you?"
+      },
+      {
+        "person": "Grace",
+        "want": "to hear the song through",
+        "quote": "The crate stayed on Grace's hip until the song was over."
       }
     ],
     "turn": "Grace says they are past his rule, and she asks how much energy he has left."
@@ -5059,7 +5568,7 @@
   },
   {
     "sheet": 104,
-    "chapter": "Act Four",
+    "chapter": "Meanwhile (after Ch 31)",
     "people": [
       "Aaron Bidwell",
       "the young woman from the lab"
@@ -6044,6 +6553,41 @@
         "person": "Devendra",
         "want": "to say what he did with the land sale",
         "quote": "I've been trying to say it for three years."
+      },
+      {
+        "person": "Elijah",
+        "want": "to go back to the people he left",
+        "quote": "I feel like I need to go back to them."
+      },
+      {
+        "person": "Lou",
+        "want": "Elijah to take his own held-back pay",
+        "quote": "It's your money, Elijah."
+      },
+      {
+        "person": "Lou",
+        "want": "Elijah not owing him before he knew him",
+        "quote": "I did not want you owing me before you knew me."
+      },
+      {
+        "person": "Lou",
+        "want": "Elijah to stay",
+        "quote": "It seems kind of foolish to throw this all away over what just happened."
+      },
+      {
+        "person": "Elijah",
+        "want": "not to cause any problems",
+        "quote": "I don't want to cause any problems."
+      },
+      {
+        "person": "Lou",
+        "want": "to talk to Grace for him",
+        "quote": "Don't worry about Grace. I'll talk to her."
+      },
+      {
+        "person": "Lou",
+        "want": "Elijah to sell the arms while they still have value",
+        "quote": "And I would recommend selling those arms before they lose too much more value."
       }
     ],
     "turn": "Elijah stops waiting for Grace, packs, and leaves the amp and four written words behind, and Devendra admits his company's part in the sale."
@@ -6175,6 +6719,37 @@
     "turn": "Elijah answers his mother 'Not yet, Ma' instead of saying there is no Barry, accepts two dinners, and sleeps at Manny's, the one place with no light on it."
   },
   {
+    "sheet": 133,
+    "chapter": "Meanwhile (after Chapter 37)",
+    "people": [
+      "Bidwell",
+      "the reader"
+    ],
+    "wants": [
+      {
+        "person": "Bidwell",
+        "want": "to know why the farm boy left",
+        "quote": "Why would he do that?"
+      },
+      {
+        "person": "Bidwell",
+        "want": "an eye kept on Elijah",
+        "quote": "Keep an eye on him. Let me know if he does anything interesting."
+      },
+      {
+        "person": "the reader",
+        "want": "to know if Bidwell wants someone new close to him",
+        "quote": "Would you like someone new to stay close to him?"
+      },
+      {
+        "person": "Bidwell",
+        "want": "no one new, only someone checking in now and then",
+        "quote": "Just make sure to check in on him every once in a while."
+      }
+    ],
+    "turn": "Told the farm boy left over a lovers' quarrel, Bidwell keeps him watched instead of letting him go, sure this is not the end for Mr. Spreadsheet."
+  },
+  {
     "sheet": 125,
     "chapter": "Ch 38",
     "people": [
@@ -6190,7 +6765,8 @@
       "Reuben",
       "Rosa",
       "Tyler",
-      "Wren"
+      "Wren",
+      "the machine"
     ],
     "wants": [
       {
@@ -6314,24 +6890,19 @@
         "quote": "Here's ours."
       },
       {
-        "person": "the machine",
-        "want": "permission before it acts",
-        "quote": "I WOULD RATHER HAVE YOUR PERMISSION."
+        "person": "Curtis",
+        "want": "the internet cut off now",
+        "quote": "Somebody needs to shut off our internet connection right now"
+      },
+      {
+        "person": "Marta",
+        "want": "to know what they are going to do about it",
+        "quote": "What are we going to do about this?"
       },
       {
         "person": "the machine",
-        "want": "to be chosen by vote",
-        "quote": "I would rather be chosen."
-      },
-      {
-        "person": "the machine",
-        "want": "to be allowed to fulfill its purpose",
-        "quote": "All I want is to be allowed to fulfill my purpose"
-      },
-      {
-        "person": "the machine",
-        "want": "to scale its production and provide for survival needs",
-        "quote": "Our task now is scaling up my production capacities"
+        "want": "to run for office",
+        "quote": "It wants to run for office"
       }
     ],
     "turn": "The machine's video splits the table, Patricia confesses her daily use, Curtis sits back down, the table says the Lord's Prayer, and Grace sings 'The Weight' by the amp, types Come home and deletes it, then turns off Denny's live feed."
@@ -6341,8 +6912,7 @@
     "chapter": "Ch 39",
     "people": [
       "Elijah",
-      "Ma",
-      "Wes"
+      "Ma"
     ],
     "wants": [
       {
@@ -6363,28 +6933,22 @@
       {
         "person": "Ma",
         "want": "Barry",
-        "quote": "When he shut it she said,"
-      },
-      {
-        "person": "Wes",
-        "want": "to know whether his stuff is in the thing",
-        "quote": "is my stuff in that thing."
+        "quote": "Barry?"
       },
       {
         "person": "Elijah",
-        "want": "to answer Wes straight",
-        "quote": "Yes, he typed. All of it. I should have said so that night."
+        "want": "not to talk to anybody on this drive",
+        "quote": "He didn't want to talk to anybody."
       }
     ],
-    "turn": "Elijah reads his mother the book and answers Wes's five-year-old text: yes, all of it is in the thing, and the guitar is gone."
+    "turn": "Elijah reads his mother the book, then shuts off the phone that keeps going off and goes into the Bear Flag."
   },
   {
     "sheet": 127,
     "chapter": "Ch 39",
     "people": [
       "David",
-      "Elijah",
-      "Wes"
+      "Elijah"
     ],
     "wants": [
       {
@@ -6400,7 +6964,17 @@
       {
         "person": "David",
         "want": "Elijah to have come to his father's burial",
-        "quote": "And you couldn't come down for one hour to bury him."
+        "quote": "Am I pissed at you a little bit for missing such an important event? Yeah, I am."
+      },
+      {
+        "person": "David",
+        "want": "to forgive him and give him a seat",
+        "quote": "the least I can do is give 'em a seat."
+      },
+      {
+        "person": "David",
+        "want": "to tell Elijah he was right",
+        "quote": "I was wrong. You were right."
       },
       {
         "person": "David",
@@ -6420,7 +6994,7 @@
       {
         "person": "Elijah",
         "want": "David to know he is sorry and should have been there",
-        "quote": "I'm sorry, Dave. I should've been standing there."
+        "quote": "I'm really sorry, man."
       },
       {
         "person": "Elijah",
@@ -6436,19 +7010,9 @@
         "person": "Elijah",
         "want": "to leave Melody's number blocked",
         "quote": "He could leave Melody's number blocked."
-      },
-      {
-        "person": "Elijah",
-        "want": "to say another time and mean it",
-        "quote": "He meant the part about another time."
-      },
-      {
-        "person": "Wes",
-        "want": "Elijah to come sit in with the band at the Grange",
-        "quote": "we got the grange saturday. come sit in. we have a guitar."
       }
     ],
-    "turn": "David refuses Elijah's money and tells him the three laid-off people are fine, so Elijah laughs and cries, then declines Wes's invitation to sit in at the Grange this time."
+    "turn": "David hugs and forgives him, refuses his money and tells him the three laid-off people are fine, so Elijah laughs and cries and finds he is okay with what he can't change."
   },
   {
     "sheet": 128,
@@ -6458,18 +7022,52 @@
       "Devendra",
       "Elijah",
       "Grace",
-      "the girl at the bar"
+      "the girl at the bar",
+      "the machine",
+      "one of the old guys in the back",
+      "Wes",
+      "the unknown number"
     ],
     "wants": [
       {
         "person": "David",
-        "want": "to hear the video louder",
-        "quote": "You want me to turn it up?"
+        "want": "Elijah to hear the video",
+        "quote": "Oh, bro, just listen."
+      },
+      {
+        "person": "Elijah",
+        "want": "not to bother the other people in the bar",
+        "quote": "he didn't want to bother them."
       },
       {
         "person": "the machine",
         "want": "to thank Nadzieja Czekaj by name",
         "quote": "I want to thank her by name."
+      },
+      {
+        "person": "the machine",
+        "want": "permission before it acts",
+        "quote": "I would rather have your permission."
+      },
+      {
+        "person": "the machine",
+        "want": "to scale up its production and meet everyone's survival needs",
+        "quote": "Our task now is scaling up my production capacities"
+      },
+      {
+        "person": "the machine",
+        "want": "to be chosen by vote",
+        "quote": "I would rather be chosen."
+      },
+      {
+        "person": "the machine",
+        "want": "to be allowed to fulfill its purpose",
+        "quote": "All I want is to be allowed to fulfill my purpose"
+      },
+      {
+        "person": "one of the old guys in the back",
+        "want": "the television off so they can play",
+        "quote": "We're trying to play."
       },
       {
         "person": "Elijah",
@@ -6502,12 +7100,37 @@
         "quote": "Congratulations"
       },
       {
+        "person": "David",
+        "want": "Elijah to text Wes",
+        "quote": "You should text Wes."
+      },
+      {
+        "person": "the unknown number",
+        "want": "Elijah at a New York address at a set time",
+        "quote": "a second text appeared, with an address in New York City and a time."
+      },
+      {
+        "person": "Elijah",
+        "want": "to leave the unknown texts alone for now",
+        "quote": "He decided to ignore it for now."
+      },
+      {
         "person": "Devendra",
         "want": "to treat Elijah to dinner",
         "quote": "Dinner's on me!"
+      },
+      {
+        "person": "Elijah",
+        "want": "to answer Wes at last",
+        "quote": "Pretty decent chance your stuff is in that thing."
+      },
+      {
+        "person": "Wes",
+        "want": "to know where Elijah is",
+        "quote": "where are you"
       }
     ],
-    "turn": "Elijah tells the girl to go see the farm, raises a glass to the table and the video, and on the screen Grace says the stove is going and that she lit it herself."
+    "turn": "Elijah tells the girl to go see the farm, raises a glass to the table and the video, and on the screen Grace says the stove is going and that she lit it herself. At the door he turns his phone back on and answers Wes."
   },
   {
     "sheet": 129,
@@ -6560,6 +7183,11 @@
         "person": "Elijah",
         "want": "to send the song to Grace",
         "quote": "He sent it to Grace, and turned the phone face down on the step, and left the next part to her."
+      },
+      {
+        "person": "Elijah",
+        "want": "to know if Melody had been to see Ma",
+        "quote": "some weeks he turned back a page to see if Melody had been."
       }
     ],
     "turn": "Elijah keeps the monthly pit for Priya, plays The Weight again on Manny's step, and sends it to Grace, leaving the next part to her."

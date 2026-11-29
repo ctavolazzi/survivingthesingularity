@@ -37,9 +37,9 @@ NUM = r"(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirte
 TIME = re.compile(r"(?i)\b(20[12]\d|January|February|March|April|May\b(?! be)|June|July|August|September|October|November|December|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|spring|summer|fall\b|winter|Thanksgiving|Christmas|midterms|" + NUM + r"[ -](?:days?|weeks?|months?|years?)\b(?: (?:ago|later|after|before|back|old|out))?|thirty-\w+ years old|first of the month)")
 
 WHEN = """
-1|2022-11-10|November 2022, the night he shows the realtors, with his back story (scenes merged by edit 255)|worked
+1|2022-11-10|November 2022, a Thursday (the old guys' game in the back, edit 459): the night he shows the realtors, with his back story (scenes merged by edit 255)|worked
 2|2022-11-17|A week later, a Thursday (the old guys' night, edit 459): the toast|worked
-3|2022-11-15|That night, 12:30 a.m.|stated
+3|2022-11-17|That night, 12:30 a.m.|stated
 4|2022-11-21|The Monday after the toast: the bet|stated
 5|2022-11-21|The same Monday, at the Bear Flag|stated
 6|2022-11-21|That night: the tower|stated
@@ -78,8 +78,8 @@ WHEN = """
 39|2024-09-14|Five months, September 2024 to the last week of February 2025 (Tuesday to Friday)|stated
 40|2025-03-01|Saturday 1 March to Monday 3 March 2025; he drives north|worked
 41|2025-03-04|Tuesday 4 March 2025: the broom; then the same evening|worked
-42|2025-03-05|His first days: the fourth day is Friday 7 March; Praether; the arms come Wednesday 12 March|worked
-43|2025-03-12|March 2025: the barn; his first Sundays|worked
+42|2025-03-05|His first days: the fourth day is Friday 7 March; the paid receipt Sunday 9 March (edit 453); Praether; the arms come Wednesday 12 March|worked
+43|2025-03-12|March 2025: the barn; his first Saturday (8 March), Marta and the grinder (edit 420); his first Sundays|worked
 44|2025-03-28|Friday 28 March 2025, three weeks after the broom: his first dinner; then the same dinner|worked
 45|2025-03-30|That Sunday; then the same day|stated
 46|2025-04-01|Two days later (after the Sunday of the truck; 'The following Tuesday' until edit 410)|worked
@@ -125,7 +125,7 @@ WHEN = """
 86|2026-10|October 2026: the first fire video; a week later|worked
 87|2026-10|The same morning, and that Friday|stated
 88|2026-10|To Friday 6 November 2026, after the midterms|stated
-89|2026-10-31|The end of October 2026: the harvest fire (edit 441)|stated
+89|2026-10-31|The end of October 2026, two weeks after the pond: the harvest fire (edit 441)|stated
 90|2026-11-10|October to November 2026: the weeks after the pond; the morning in his T-shirt|stated
 91|2026-11-10|That afternoon, in the shop: Marta's look|stated
 92|2026-11-20|Friday 20 November 2026; Thanksgiving is the 26th|stated
@@ -166,12 +166,12 @@ WHEN = """
 127|2027-11-09|Two days south; the rose garden; Manny's|stated
 128|2027-11-15|Mid November 2027: Bidwell hears he left (edit 442)|worked
 129|2027-11-25|Thursday 25 November 2027|stated
-130|2027-11-23|Tuesday 23 to Thursday 25 November 2027|stated
+130|2027-11-23|Tuesday 23 to Thursday 25 November 2027; at six on Thanksgiving he drives to the Bear Flag with the phone off (edits 454, 462)|stated
 131|2027-11-25|Thanksgiving night, the Bear Flag|stated
 132|2027-11-25|The same night|stated
 133|2027-12|December 2027 to April 2028|stated
 """
-BACK_ON_PURPOSE = {36, 48, 52, 55, 64, 65, 81, 129}  # renumbered after edit 267 merged thirteen scenes  # scenes the book tells out of order
+BACK_ON_PURPOSE = {36, 48, 52, 56, 65, 66, 82, 130}  # book order as it stands at edit 463 (was keyed to an older count)  # scenes the book tells out of order
 
 
 def D(y, m, d):
@@ -205,8 +205,8 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
      lambda: ((D(2025, 2, 26) + dt.timedelta(11)).weekday() == 6, f"Wednesday 26 February 2025 plus eleven days is {day(D(2025, 2, 26) + dt.timedelta(11))} 9 March; he says it on Friday 7 March")),
     ("He arrives on a Tuesday, a route day, after leaving on Monday and 'two days of driving'", ["On Monday he drove to the gas station", "It's two days of driving", "She's on the route. It's Tuesday."],
      lambda: (True, "Monday 3 March to Tuesday 4 March 2025 is one night on the road: 'two days' holds if he arrives the second day")),
-    ("The late April crisis is 'seven weeks after he'd walked into the shop'", ["found him in late April, seven weeks after he'd walked into the shop", "Claypot shipped Companion 2.0 on a Thursday afternoon"],
-     lambda: (abs((D(2025, 4, 24) - D(2025, 3, 4)).days - 49) <= 3, f"4 March to Thursday 24 April 2025 is {(D(2025, 4, 24) - D(2025, 3, 4)).days} days")),
+    ("The late April crisis is 'seven weeks after he'd walked into the shop' and 'almost two full months in'", ["found him in late April, seven weeks after he'd walked into the shop", "Claypot shipped Companion 2.0 on a Thursday afternoon", "Almost two full months in, Elijah was settling into a routine."],
+     lambda: (abs((D(2025, 4, 24) - D(2025, 3, 4)).days - 49) <= 3, f"4 March to Thursday 24 April 2025 is {(D(2025, 4, 24) - D(2025, 3, 4)).days} days: seven weeks and two days, 'almost two full months' (edit 417)")),
     ("He leaves on a Tuesday while Grace is on the route", ["On Tuesday he packed.", "She was on the route. It was Tuesday."], lambda: (True, "both say Tuesday")),
     ("The laid-off video is four years before Thanksgiving 2027 and eleven months after the toast", ["Elijah got laid off eleven months after the toast.", "That's four years.", "She had watched it in October, the morning after he posted"],
      lambda: (True, "toast November 2022, layoff October 2023, four years and a month to November 2027")),
@@ -224,10 +224,34 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
      lambda: (abs(((2027 - 2024) * 12 + (2 - 9)) - 30) <= 2, f"{(2027 - 2024) * 12 + (2 - 9)} months")),
     ("Reuben has had the deed 'a year and a half' in January 2027", ["I've had this a year and a half."],
      lambda: (abs(((2027 - 2025) * 12 + (1 - 7)) - 18) <= 2, "from July 2025: 18 months")),
-    ("Elijah's age: thirty-five in January 2024, thirty-six in early March 2025, thirty-seven in May 2025", ["He was thirty-five years old", '"I\'m thirty-six," Elijah said.', "He was thirty-seven years old and he had never been so tired"],
-     lambda: (True, "All three hold if his birthday falls between about 3 March and mid May. That is the window for the birthday scene.")),
+    ("Elijah's age: thirty-five in January 2024, thirty-six at the end of February 2025, thirty-seven in May 2025, thirty-eight in the middle of March 2026", ["He was thirty-five years old", '"I\'m thirty-six," Elijah said.', "He was thirty-seven years old and he had never been so tired", "Elijah turned thirty-eight in the middle of March.", "The year before, the day had come and gone two weeks after he got there", "lose both their parents before they even hit forty"],
+     lambda: (D(2025, 3, 4) + dt.timedelta(14) == D(2025, 3, 18), "All hold with a birthday in the middle of March 1988 (edit 435): two weeks after he got there (4 March 2025) is 18 March. He is 36 on the curb in Santa Rosa, 37 by May 2025, 37 at the fence in November 2025, short of forty, and 38 in March 2026.")),
     ("Tyler's age: nineteen in spring and fall 2025, twenty in June 2026, twenty-one in January and November 2027", ["The kid was nineteen, and he was the Tyler who had found", "He was twenty. He just put it away.", "She looked at Tyler, twenty-one years old", "Tyler stood there, twenty-one years old"],
      lambda: (True, "All hold if his birthday falls between about 10 November and the January meeting.")),
+    ("The old guys' night is Thursday: the demo and the toast a week apart, the Thursday in January 2024, and Thanksgiving 2027", ["Same night every week for twenty-five years, rain or shine, holidays or not.", "One week later, almost to the hour", "He went to the Bear Flag on a Thursday in January", "It was the old guys' night in the back, but they never came in before seven.", "It was their night, holiday or not.", "It was Thursday, November 25, 2027."],
+     lambda: (day(D(2022, 11, 10)) == day(D(2022, 11, 17)) == day(D(2027, 11, 25)) == "Thursday", "Chapter 7's night is a Thursday and so is Thanksgiving, so the game is on Thursdays (edit 459), and the demo (10 November 2022) and the toast a week later (17 November) are Thursdays too. Chapter 0 names no day.")),
+    ("He has known them 'for all of four days' when he lies about the arms, and Lou says the same at the goodbye; 'for a month' at the kitchen pass", ["On the fourth day Grace asked about the arms.", "he had known these people for all of four days", "You had known us four days.", "I've been eating your food for a month"],
+     lambda: ((D(2025, 3, 7) - D(2025, 3, 4)).days + 1 == 4 and (D(2025, 4, 1) - D(2025, 3, 4)).days == 28, "Tuesday 4 March to Friday 7 March 2025 is his fourth day, the day Grace asks (edit 394); Lou's 'four days' in Chapter 37 (edit 453) is the same count; Tuesday 1 April is four weeks in (edit 418).")),
+    ("TIGHT, NOT BROKEN: the storage receipt comes 'two days later', on the day of the sale", ['"Sunday," he said. "This Sunday."', "Lou asked nothing else.", "Two days later the storage place emailed him a receipt.", "the lien sale was off"],
+     lambda: (None, f"He tells Lou on the evening of Friday 7 March 2025; two days later is {day(D(2025, 3, 9))} 9 March, the day of the sale. It holds if the card went in before the sale and the receipt came that day. The page does not say when the card went in (edit 453).")),
+    ("Marta keeps the grinder off 'seven Sundays running' before the Sunday she lets herself in", ["His first Saturday he found Marta at the plasma table.", "Marta had left him alone for three days", "she had kept her grinder off for his call seven Sundays running", "But it was ten past nine on a Sunday", "You've got a call in half an hour,"],
+     lambda: (len([i for i in range(10) if D(2025, 3, 9) + dt.timedelta(7 * i) < D(2025, 4, 27)]) == 7 and (D(2025, 4, 27) - D(2025, 4, 24)).days == 3, "His first Saturday is 8 March 2025. The Sundays from 9 March to 20 April are seven, and the Sunday she lets herself in is 27 April, three days after Companion 2.0 ships on Thursday 24 April. Ten past nine and half an hour is 9:40, his call (edit 420).")),
+    ("At the birthday (the middle of March 2026) he came 'a year ago' and has not had a guitar in his hands for 'more than a year'", ['"A year ago, you came to us," Lou said', "More than a year had gone by since his hands were on a guitar", "In the fourth month he took the Telecaster out from behind the seat."],
+     lambda: ((D(2026, 3, 17) - D(2025, 3, 4)).days >= 365, "He came on 4 March 2025. The pawnshop was the fourth month in the truck, about January 2025, so March 2026 is more than a year without a guitar (edit 435).")),
+    ("TIGHT, NOT BROKEN: Reuben has his date of birth 'on a payroll form' in March 2026, four months before the vote that starts his pay", ["This time Reuben had his date of birth on a payroll form, and Reuben told Grace.", "so it waited for a vote until July, more than a year after he came.", "Reuben cut the first check that week.", "Reuben set it up off the forms you filled out for the checks."],
+     lambda: (None, "Grace brings his pay to the table the Friday after Thanksgiving 2025, and the vote is in July 2026, when the first check is cut. A payroll form in the middle of March 2026 holds only if he filled it out when the pay was first brought to the table, which the page does not say (edit 435).")),
+    ("The harvest fire, 'at the end of October, two weeks after the pond', is Saturday 31 October 2026", ["The harvest fire came at the end of October, two weeks after the pond.", '"Safety," Priya said, at the table the night before.'],
+     lambda: (day(D(2026, 10, 31)) == "Saturday", "31 October 2026 is a Saturday, so 'the table the night before' is a Friday dinner, and the pond is about 17 October. The scene before it in the book runs to Friday 6 November, so the book steps back a week here (edit 441).")),
+    ("His father is 'ten years gone' in September 2024, late February 2025 and November 2025", ["His father was ten years gone.", "My dad's been gone ten years.", "Elijah had signed a page at twenty-six"],
+     lambda: (True, "He signed the trust after the funeral, at twenty-six (March 2014 to March 2015, with a mid March 1988 birthday). A death in late 2014 or early 2015 is about ten years before all three: Chapter 13, Chapter 15 (edit 434) and the fence (edit 458).")),
+    ("Thanksgiving night 2027: the video reaches the farm and Elijah's truck at once, and the old guys at the Bear Flag saw it 'an hour ago'", ["At six he tucked a copy in his jacket and took the truck.", "The phone started going off on the seat before he was out of the lot.", "They all went at once.", "While they bickered and argued on the farm about what to do", "They had seen it an hour ago, the same as everybody"],
+     lambda: (True, "Washington and California keep the same clock. The video lands a little after six, on every phone at the farm's table and on his seat; edit 462 ties the two. He drives the long way and talks with David first, so he watches it about an hour later, when the old guys, who never come in before seven, are at their game.")),
+    ("A machine beat one of the best Go players 'eleven years back' from Thanksgiving 2027", ["A machine had beaten one of the best Go players alive eleven years back"],
+     lambda: (2027 - 2016 == 11, "AlphaGo beat Lee Sedol in March 2016 (edit 457); November 2027 is eleven years and eight months on. The page names neither.")),
+    ("Wes's 'is my stuff in that thing' is 'five years' back on Thanksgiving night 2027", ["In the band chat he scrolled back five years, to a text from Wes he had never really answered.", "Above the box, still, was Wes. is my stuff in that thing."],
+     lambda: (abs(((2027 - 2023) * 12 + (11 - 2)) - 60) <= 3, "Wes sent it the night of the all-hands, early 2023; to November 2027 is about four years and nine months (edit 454).")),
+    ("OPEN ON PURPOSE: the unknown number's text names 11:59 PM, 31 December 2027", ["11:59 PM. 12/31/2027.", "He decided to ignore it for now.", "December twenty-eighth is the last box she gets."],
+     lambda: (None, f"{(D(2027, 12, 31) - D(2027, 11, 25)).days} days after Thanksgiving, a {day(D(2027, 12, 31))}, three days after the last route box. The Epilogue runs through it (December 2027 to April 2028) and never comes back to it; it is left open on the plants sheet (edit 463).")),
     ("NOT ON THE CALENDAR'S SIDE: 'They've been there since my first week'", ["They've been there since my first week.", "They'll be here on Wednesday."],
      lambda: (False, "He arrives Tuesday 4 March; the arms come the Wednesday after the Sunday lien sale, 12 March: his second week. (Already in the scene sheet audit.)")),
     ("NOT ON THE CALENDAR'S SIDE: the squash", ["But the squash has to come in this week.", "The winter squash had to come in.", "We'd have the squash in by Wednesday."],
@@ -478,7 +502,7 @@ def cite(b, q, nth=1):
 DESIRES = [
     ("Elijah", r"\bElijah\b", "for people to see what is coming", "I just want people to see what's coming.",
      "to be some use with what he can change: the pit, the truth when asked, the song to Grace", "He sent it to Grace, and turned the phone face down on the step, and left the next part to her.",
-     "Lou tells him he can't change anyone's mind", "You can't change anyone's mind.",
+     "Lou tells him he can't change anyone's mind; at the festival fire he sees that keeping things to himself chose for the table too", "Each time he had kept something to himself, he had chosen what the table got to know.",
      "partly: they saw, and he'd rather have been wrong", "\"I'd rather have been wrong,\" he said."),
     ("Ma (Linda Madrone)", r"\b[Hh]is mother\b", "Elijah safe in a county job, and playing again", "You'd sleep better if you'd taken that job at the county like I told you.",
      "Barry, her Sunday company, the radio", "She patted the cover.",
@@ -486,8 +510,8 @@ DESIRES = [
      "partly: he plays again, after she can no longer hear it from him", "He played the opening of \"The Weight.\" He missed the change into the chorus"),
     ("David McGrath", r"\bDavid\b", "to keep Mad the way he was: at the bar, in his lane, playing", "Why don't you just stick to music?",
      "for Mad to stop carrying what isn't his", "You're not that powerful, Mad,",
-     "he gives him the beer and says he's good", "\"No, man,\" he said. \"You're good.\"",
-     "yes: David says he forgave him a while ago (edit 445)", "I love you. I already forgave you a while ago."),
+     "he admits Mad was right, not about everything, and gives him the beer", "I was wrong. You were right.",
+     "yes: David says he forgave him a while ago", "I love you. I already forgave you a while ago."),
     ("Ray McGrath", r"David's father|\bRay\b", "to spare his family his sins", "You and your mother shouldn't have to pay the interest on my sins.",
      "someone at Ma's side on Sundays", "He said somebody ought to.",
      "(off the page) he starts visiting Ma", "She asked Dad the first week and he about fell off the chair.",
@@ -498,8 +522,8 @@ DESIRES = [
      "yes: he cooks", "Dinner's on me!"),
     ("Wes", r"\bWes\b", "to know if his work is in the machine", "is my stuff in that thing",
      "to know where Elijah is", "yeah i kind of figured. where are you",
-     "Elijah answers him, five years late", "Pretty decent chance your stuff is in that thing.",
-     "yes, answered", "Wes wrote back almost immediately."),
+     "David says Wes has been asking; Elijah answers him, five years late", "Pretty decent chance your stuff is in that thing.",
+     "partly: his 'where are you' gets no answer on the page; Wes keeps texting dates", "Wes kept texting dates."),
     ("Nate", r"\bNate\b", "a friend's paperback passed on; later, the band's name off Elijah's page", "Take the band's name off that page.",
      "(nothing more on the page)", "",
      "", "",
@@ -514,7 +538,7 @@ DESIRES = [
      "the same", "It asked.",
      "", "", "yes", "She is the one who taught me to ask first."),
     ("Aaron Bidwell", r"\bAaron\b|\bBidwell\b", "farmland's records, and the dirt", "Find out what their dirt costs,",
-     "the hole in his map, and to own the machine", "Does it know it's mine?",
+     "the hole in his map and to own the machine; last, an eye kept on Elijah", "Keep an eye on him.",
      "the machine asks before taking the hole", "I can. Before I do, may I ask the people who live there?",
      "no", "Somebody owns everything,"),
     ("Gus", r"\bGus\b", "to do a show with Elijah, and not drive alone", "Let's do a show together.",
@@ -529,7 +553,7 @@ DESIRES = [
      "", "", "", "", "yes", "It turned out the offer was still good."),
     ("Grace", r"\bGrace\b", "to do more for regular people, with Elijah", "But now I see that you want to do more for regular people, and that's what I want to do too.",
      "the machine to stop asking and feed people; Elijah home (typed and deleted)", "Why is it standing on the step? Who told it to do that? Just do it.",
-     "the fire: she can't make anyone choose, and hates it", "I wish I could choose not to care like you.",
+     "the festival fire: she can't make anyone choose, and hates it", "I wish I could choose not to care like you.",
      "not yet: the route stops in five weeks", "\"There's no money for the route after December,\" Grace said."),
     ("Marta", r"\bMarta\b", "to make what people need; no apps", "You need something made?",
      "a welder for the gap, and to know if the machine became the steel", "\"Did it become the steel,\" Marta said, \"or is it sitting on top of it?\"",
@@ -537,14 +561,14 @@ DESIRES = [
      "partly: the weld holds, and he goes", "\"Go on, Elijah,\" she said."),
     ("Lou", r"\bLou\b", "Elijah welcomed and staying", "He'll be staying with us for a while.",
      "everybody eats, and Elijah's place kept", "Thanksgiving, there's a place at that table with your name on it, whether you sit in it or not.",
-     "", "",
+     "the goodbye: he owns up to the storage unit, and lets him go", "And that storage unit, down in California. That was me.",
      "no: he lays the place and Elijah doesn't come", "\"I know he's not coming.\" Lou squared the fork."),
     ("Denny", r"\bDenny\b", "the plain version, from the horse", "I want to hear it from the horse. And say it like I'm on my couch.",
      "not to be scared on a Tuesday; the table filmed as it is", "I wanted not to be scared on a Tuesday.",
      "he leaves for Spokane, and comes back", "Is Friday still Friday?",
      "yes, for now", "\"It's Thanksgiving,\" he said to it. \"Here's ours.\""),
     ("Curtis", r"\bCurtis\b", "a fence against the unprepared", "That's who you plan for. That's who you fence out.",
-     "to know who holds the plug", "I just want to know who's holding the plug.",
+     "to know who holds the plug; at the end, the internet cut", "Somebody needs to shut off our internet connection right now",
      "on the ridge, Elijah is on his side of the fence", "You're just on this side of it.",
      "no: it is in the walls", "It's in the walls. He put it in the walls."),
     ("Priya", r"\bPriya\b", "the measurement, not the picture", "What would you measure?",
@@ -629,7 +653,7 @@ CONVERSATIONS2 = [
      "pays off Ch 13: the barn of buckets and her copy of his list", "Elijah is worried about the computers. Be nice about it."),
     ("Elijah", "David", "Have you talked to, like, a mental health professional lately?",
      "for David to say holy shit, Mad", "for Mad to sleep and come back to himself", "the friend who always looked at him looks at the twenty",
-     "pays off Ch 39: the same line, looking at him", "He was looking at Elijah when he said it."),
+     "pays off Ch 39: the same line, looking at him, and 'I was wrong. You were right.'", "He was looking at Elijah when he said it."),
     ("Elijah", "Ruby", "Does it work on you?",
      "something he can't name, then nothing", "to collect him", "Elijah's question stops Ruby for one breath; the million is refused",
      "pays off Ch 37: Ruby's lamp keeps Ma company", "You must be Barry. She asks for you."),
@@ -640,8 +664,8 @@ CONVERSATIONS2 = [
      "to be believed that he kept nothing", "the money; under it, whether to come", "he blocks her",
      "pays off Ch 37: she has been visiting", "M. Madrone, in round, careful letters."),
     ("Elijah", "the old man", "Somebody did this for me.",
-     "to know why people won't help", "to pass on what was done for him", "Elijah takes the twenty",
-     "pays off Ch 39: the same advice on David's wall", "God, grant me the serenity to accept the things I cannot change"),
+     "to know why people won't help", "to pass on what was done for him, and for Elijah to stop hurting himself", "Elijah takes the twenty",
+     "pays off Ch 35 and 39: he says the horse line back to Lou; the same advice on David's wall", "The old man in Santa Rosa told me that once,"),
     ("Elijah", "Marta", "Swarf goes in the red bin.",
      "to be useful; first, to pitch", "to see if he finishes the job", "the pitch dies and the broom starts",
      "pays off Ch 37: she calls him Elijah", "\"Go on, Elijah,\" she said."),
@@ -650,9 +674,9 @@ CONVERSATIONS2 = [
      "pays off Pondwater: the smell, said to Marta", "\"Pheromones,\" Marta said. \"You two have chemistry.\""),
     ("Lou", "Grace", "He will play when he's ready. We cannot force the music out of him.",
      "for her to be gentle with their guest", "for Elijah to play", "she goes to Marta instead of back to the truck",
-     "pays off Ch 38: she sings at the amp he left", "She started to sing. It was \"The Weight.\""),
+     "pays off Ch 27: he plays the Telecaster she gave him, and she hears it; Ch 38: she sings at the amp he left", "He's still really good."),
     ("Lou", "Elijah", "Then let her think it,",
-     "the arms kept from Grace", "to help", "Elijah keeps a secret from Grace on Lou's word",
+     "the arms kept from Grace, till people come around", "to help", "Elijah keeps a secret from Grace on Lou's word",
      "pays off Ch 34: Lou owns it at the table", "I told our friend Elijah to keep the arms a secret."),
     ("Grace", "Elijah", "You picked nothing.",
      "for him to take a side", "not to pick", "the first time she is angry at him",
@@ -660,12 +684,24 @@ CONVERSATIONS2 = [
     ("Grace", "Elijah", "That's what the tape is. Somebody checked.",
      "to be understood without being fixed", "to tell her about the realtors and the sale", "they trade the two stories they've told nobody",
      "pays off Ch 36 and 37: the gate, and the new tape", "Next to it there was a new one."),
+    ("Grace", "Elijah", "But for what it's worth, I'm kind of hoping you stay.",
+     "to know what that was, and for him to stay", "to know if she found her mother", "she tells him about her mother and Florida, and puts her head on his shoulder",
+     "pays off Ch 25: at the pond, the same wish said harder", "I really hope you stay."),
+    ("Grace", "Elijah", "But for what it's worth, I'm kind of hoping you stay.",
+     "to know what that was, and for him to stay", "to know if she found her mother", "she tells him about her mother and Florida, and puts her head on his shoulder",
+     "pays off Ch 25: at the pond, the same wish said harder", "I really hope you stay."),
     ("Lou", "Grace", "I would hate for you to miss out on something grand because you settled for good enough.",
      "for her to give Elijah a chance", "her freedom, and her tradition", "she goes away for the winter, and in October skips her festival",
      "pays off Ch 34: she turns on Lou and gets one word", "\"Yeah. I helped him move the arms over there.\""),
     ("Grace", "Elijah", "Elijah, do you personally know a billionaire?",
      "the truth about where he came from", "to keep it light", "he skips off to dinner",
      "pays off Ch 34: 'I know a guy', to the table, not to her", "I know a guy who'd ship a few more up."),
+    ("Grace", "Elijah", "I trust you.",
+     "a trip with him, and to trust him", "to go anywhere with her, and to keep the arms as Lou told him", "she trusts him with the arms still hidden; he starts to answer, and Marta's pie call cuts him off",
+     "pays off Ch 34 and 36: the arms come out, and the fight", "The Iowa board, Frank's chart, the arms in Praether's barn."),
+    ("Grace", "Elijah", "I trust you.",
+     "a trip with him, and to trust him", "to go anywhere with her, and to keep the arms as Lou told him", "she trusts him with the arms still hidden; he starts to answer, and Marta's pie call cuts him off",
+     "pays off Ch 34 and 36: the arms come out, and the fight", "The Iowa board, Frank's chart, the arms in Praether's barn."),
     ("Reuben", "Elijah", "I'm asking why I had to go and look.",
      "to be told, not to find out", "to keep the deed quiet", "Elijah deletes the row about himself",
      "pays off Ch 33: he tells the table", "I sold it to them. My mother's place."),
@@ -679,13 +715,13 @@ CONVERSATIONS2 = [
      "for him to see his own impact", "to know why they said no", "he lets the arms go",
      "pays off Ch 36: he says it to Grace, and it breaks them", "\"I'm saying that it's not our responsibility to choose for them.\""),
     ("Grace", "Elijah", "That's not a principle, Elijah. That's your mother.",
-     "for him to act for Mrs. Delgado", "for her to let people choose", "each uses the thing the other told them in trust",
+     "for him to act for Mrs. Delgado", "for her to let people choose", "each uses the thing the other told them in trust; he sees that keeping things to himself chose for the table too",
      "pays off Ch 37 and 38: the note in the pouch, and the tape", "I love you too"),
     ("Devendra", "Elijah", "The three letters. That was us.",
      "to be forgiven for helping", "to have been told", "the sale he hated was done by a friend, to save the room",
      "pays off Ch 13: the paper eighteen days on the door", "The paper had been out there eighteen days with the sale date on it, facing the road."),
     ("David", "Elijah", "There's a Barry.",
-     "for Mad to stop carrying it", "to know about Ma and the three", "Barry is real, and the three ate",
+     "for Mad to stop carrying it, and to text Wes", "to be forgiven, and to know about Ma and the three", "David forgives him; Barry is real, and the three ate",
      "pays off Ch 13 onward: 'There isn't any Barry.'", "There isn't any Barry."),
 ]
 
@@ -714,25 +750,29 @@ MONEY_CHECKS = [
      "holds", "The down payment takes the channel's first surplus (Ch 23); the monthly check rides on the channel; the channel falls after Denny leaves (February 2027) and the April check comes up short; one month late, never three; the channel comes back with Denny and by October there is a surplus. No amounts are given and none are needed."),
     ("His half pay and the checks he never cashes", ["It passed,", "Half of what I told you.", "Reuben cut the first check that week. Elijah put it in the back of a notebook and did not cash it.", "You'd be paying Irene with Irene's money.", "for sixteen months he had put them in the back of a notebook. For this he cashed the newest one."],
      "holds", "Vote in July 2026, a check a month, sixteen checks to November 2027 (the calendar sheet counts it). The co-op's books carry a debt to him that is never drawn, which is why Grace can say his checks and Irene's come out of the same account. What Grace first offered is never given as a number."),
-    ("The storage unit and the lien sale", ["ten by thirty, three hundred and forty dollars a month. The first month went on a credit card.", "On a good day he cleared thirty. The truck ate twenty of it.", "In the fifth month the storage place sent him a photo of a notice", "The unit was paid through the end of the month, late fees and all, and the lien sale was off.", "And that storage unit, down in California. That was me."],
-     "holds", "Ten dollars a day on a good day cannot carry $340 a month; the unit falls behind and goes to a lien notice in the fifth month (February 2025); somebody pays it (Ch 17), and Lou says it was him (Ch 37, edit 453); the U-Store's ninety a month and Praether's free barn are the cheaper places that follow."),
+    ("The storage unit and the lien sale", ["ten by thirty, three hundred and forty dollars a month. The first month went on a credit card.", "On a good day he cleared thirty. The truck ate twenty of it.", "He tried for a loan, too, a small one, enough to carry the unit through the winter.", "In the fifth month the storage place sent him a photo of a notice", "The unit was paid through the end of the month, late fees and all, and the lien sale was off.", "And that storage unit, down in California. That was me."],
+     "holds", "Ten dollars a day on a good day cannot carry $340 a month, and a small loan to carry it through the winter is turned down for want of an employer and an address (Ch 15, edit 452); the unit falls behind and goes to a lien notice in the fifth month (February 2025); somebody pays it (Ch 17), and Lou says it was him (Ch 37, edit 453); the U-Store's ninety a month and Praether's free barn are the cheaper places that follow."),
     ("What the arms are worth", ["Two million dollars,", "About three-thirty apiece, installed. I got them for a lot less.", "Two industrial robot arms, low hours, local pickup only. A week went by. No bids.",
-      "A scrap yard in Lodi offered to take both for the weight, and the weight came to less than two months of the unit.", "It costs like a few thousand."],
-     "holds", "Six at about $330,000 installed is about $2 million, as Gus says. Installed price is not resale price: Gus bought them as salvage, nobody bids on eBay, and scrap is under $680. Elijah's 'a few thousand' at the table is a used price list, which fits Gus buying for a lot less."),
+      "A scrap yard in Lodi offered to take both for the weight, and the weight came to less than two months of the unit.", "at least I'll have some way of paying these people back.",
+      "A few hundred thousand dollars' worth of robot arms, if he could find a buyer, and by now he was pretty sure he could.", "It costs like a few thousand.", "And I would recommend selling those arms before they lose too much more value."],
+     "holds", "Six at about $330,000 installed is about $2 million, as Gus says. Installed price is not resale price: Gus bought them as salvage, nobody bids on eBay, and scrap is under $680. Still he counts them as a way to pay the farm back (Ch 17, edit 396), and in October 2026 he puts the two at 'a few hundred thousand dollars' worth' if he could find a buyer (Ch 27, edit 450): under the $660,000 the pair cost installed, and a guess, since he never asks anyone. A year later his 'a few thousand' at the table is what arms that do the work cost by then, and Lou says his are losing value to cheap new models (Ch 37). The figures fall in order; none of them is a sale."),
     ("Where Elijah's pocket money comes from on the farm", ["Nine people here don't get paid,", "Elijah started to say he would cover it himself, and stopped. He didn't have it.",
       "He had enough money for gas there and back and for food.", "He meant to drive down, and he had the Ranger's oil changed for it.", "He had the picture printed at the drugstore in Ardell and mailed it"],
      "does not hold", "From March 2025 to November 2027 the page names no income for him: no pay until the July 2026 vote, and those checks go uncashed until the book is printed. Yet he buys gas for 200 miles at Thanksgiving 2025, an oil change, prints, flowers for Ray's funeral and the drive south in 2027. The only income ever named is the app's forty or sixty dollars every couple of weeks, in Santa Rosa (Ch 15)."),
     ("Grace's 'why did you pretend to be poor', tested against what he had", ["Nobody had ever bid on the arms.", "He had seventeen dollars, and the lien sale was eleven days out.",
-      "He gave him a hundred and ten dollars and a yellow ticket.", "He did not keep any.", "You've been lying to me this whole time?"],
-     "holds (he was poor)", "On the page he had: the farm money, in Ma's name, paying her room, none of it taken; two arms nobody would buy; a guitar pawned for $110 and lost; seventeen dollars, then four. He turned down Ruby's million, which Grace never learns. What he hid was an asset with no buyer. The line is not in the book; if it goes in, the page gives Elijah his answer, one Grace does not have (knowledge sheet A5: she never learns nobody bid)."),
-    ("The power bill", ["forty-something dollars, autopay", "the number at the bottom said $2,011.46.", "Nearly two thousand dollars of difference"],
-     "holds", "$2,011.46 less a usual forty-something is just under $1,970: 'nearly two thousand'."),
+      "He gave him a hundred and ten dollars and a yellow ticket.", "He did not keep any.", "He tried for a loan, too, a small one, enough to carry the unit through the winter.", "A few hundred thousand dollars' worth of robot arms, if he could find a buyer", "You've been lying to me this whole time?"],
+     "holds (he was poor)", "On the page he had: the farm money, in Ma's name, paying her room, none of it taken; two arms nobody would buy; a guitar pawned for $110 and lost; seventeen dollars, then four; no loan, for want of an employer and an address (Ch 15, edit 452). Lou paid the unit, not Elijah (Ch 17, Ch 37, edit 453). He turned down Ruby's million, which Grace never learns. What he hid was an asset with no buyer, which by October 2026 he was 'pretty sure' he could sell for a few hundred thousand dollars (Ch 27, edit 450); he never tried, and nobody ever bid (Ch 37). The Telecaster he takes south was a gift (Ch 26). The line is not in the book; if it goes in, the page gives Elijah his answer, one Grace does not have (knowledge sheet A5: she never learns nobody bid)."),
+    ("The power bill", ["forty-something dollars, autopay", "the number at the bottom said $2,011.46.", "Nearly two thousand dollars of difference", "Elijah remembered his own tower computer and the $2,000 electrical bill, and winced."],
+     "holds", "$2,011.46 less a usual forty-something is just under $1,970: 'nearly two thousand'. At the first dinner he remembers it as 'the $2,000 electrical bill' (Ch 17, edit 402): the same bill, rounded."),
     ("Ruby's offer", ["\"I don't know. One-forty. With the bonus.\"", "I'll triple it.", "\"How about half a mill?\"", "\"The full million?\""],
      "holds", "$140,000 tripled is $420,000; half a million; a million. Each offer goes up."),
     ("The two tractor repairs", ["\"Sixty,\" Marta said. \"It was the fuel line, not the pump. Dealer wanted nine hundred.\"", "She fixed the husband's tractor for sixty dollars", "Marta got that running for sixty bucks once,"],
      "holds", "Sixty dollars all three times, in three mouths."),
     ("The hose", ["A dealership had quoted him twelve hundred dollars and a week.", "Two dollars of hose.", "The light could mean two dollars of hose or twelve hundred dollars and a week at a dealer."],
      "holds", "The same two numbers at the shop and at the truck stop."),
+    ("How the farm pays for the food", ["Rosa doesn't pay for any of this.", "One year we got over a quarter million to set up the high tunnels and a greenhouse.", "Nine people here don't get paid,",
+      "The co-op lived on four things: the CSA boxes, what Patricia's network bought, a stall at the farmers market in Ardell, and lately the channel.", "Since the first deliveries, the route had limped along on one short grant after another."],
+     "holds", "Grace's answer (Ch 17, edit 418): grants, mostly, which Marta writes, and lettuce at the farmers market. The quarter million was one year's grant for the tunnels and a greenhouse, not the route, which lives on one short grant after another (Ch 27, Ch 29). Lou's answer (Ch 20) is the other half: nine people unpaid and his wife's pension. The co-op's own four incomes (Ch 27) include the market stall Grace names. No figure disagrees."),
 ]
 
 
@@ -772,14 +812,17 @@ OBJECTS = [
         ("She had the amp out on the tailgate, turning it to the light", "the Ranger's tailgate"),
         ("Elijah putting the blanket back over the amp and tucking in the corners, like something asleep.", "the Ranger, under the blanket again"),
         ("The duffel went in the Ranger, and the notebooks, and the amp.", "packed in the Ranger (he stays)"),
+        ("Late that night, in the shouse, the case stood in the corner beside the amp.", "the shouse, under its blanket, the new guitar's case beside it in the corner (his birthday)"),
         ("The amp had been sitting by the shouse door since he moved in, still under its blanket.", "the shouse, by the door"),
         ("drove it down past the pump house to the pond and set it on the tailgate, facing the water.", "the Ranger's tailgate, at the pond"),
+        ("One evening in those weeks the sound of an electric guitar came down from the shouse and across the gravel.", "the shouse, the Telecaster plugged into it (edit 437)"),
         ("He took it out and pulled the blanket off the amp and plugged in", "the shouse"),
         ("He carried it back and set it down on the floor by the stove.", "the shouse, by the stove: left behind"),
         ("put it in the leather pouch on the side of the amp, under the picks.", "the pouch: his note goes in under the picks"),
         ("where the amp sat on the floor under its blanket, just as Elijah had left it.", "the shouse, by the stove"),
         ("Picks. A capo. A set list folded in quarters, except it wasn't a set list.", "the pouch: picks, capo, one folded page (his note)"),
         ("and the amp on the floor with its blanket off.", "the shouse, on Denny's stream"),
+        ("and the amp was up north on the floor by the stove.", "the shouse, by the stove, while he is at Manny's (edit 463)"),
     ]),
     ("Ma's pot", [
         ("the clank of the pot she never let anyone else wash.", "Ma's kitchen"),
@@ -808,8 +851,31 @@ OBJECTS = [
         ("Elijah slipped the ticket into the notebook, behind a gas receipt with a phone number on it.", "pawned on Fourth Street; the ticket in the notebook"),
         ("He got the notebook out from under the seat before she did, with the yellow ticket still in it behind the gas receipt", "the ticket in the notebook, under the seat"),
         ("The four months on the pawn ticket had run out in May while he was under a sink.", "in the pawnshop window"),
-        ("His Telecaster was still in a pawnshop window on Fourth Street", "in the window, Fourth Street"),
         ("It's in a pawnshop window in Santa Rosa.", "in the window; he tells Curtis (edit 451)"),
+        ("His Telecaster was still in a pawnshop window on Fourth Street", "in the window, Fourth Street"),
+        ("His face went as red as the Telecaster he'd pawned.", "the old one, red, the one he pawned (he has the new one by then)"),
+    ]),
+    ("The birthday Telecaster (edit 435)", [
+        ("Inside was a Telecaster, a sunburst one, its maple neck worn pale at the first few frets.", "the kitchen trailer, in its case on the plywood: an American Standard, from Grace and the table"),
+        ("Late that night, in the shouse, the case stood in the corner beside the amp.", "the shouse, in its case in the corner, not played"),
+        ("And up in the shouse, in its case, was the guitar she had given him.", "the shouse, in its case (the harvest fire)"),
+        ("It was the Telecaster, plugged in at last.", "the shouse, plugged into the amp (edit 437)"),
+        ("The Telecaster was in its case in the corner.", "the shouse, in its case in the corner: he plays 'The Weight' on it"),
+        ("Afterward he laid the Telecaster back in its case and carried it out to the Ranger.", "then the Ranger: he takes it south"),
+        ("The Telecaster was no use without the amp", "at Manny's with him, not played: no amp (edit 463)"),
+    ]),
+    ("Curtis's uncle's guitar (the campfire guitar)", [
+        ("My uncle played. Nylon strings, his whole life.", "planted: Curtis's uncle played nylon strings (edit 451)"),
+        ("There was a guitar going around, a classical with nylon strings.", "the harvest fire, the east field, going around (edit 441)"),
+        ("\"That was my uncle's,\" Curtis said, when it came to Elijah.", "in Elijah's hands: Curtis's uncle's, nearly forty years in the family"),
+        ("Elijah leaned the guitar against a bale and walked out to where Grace was sitting.", "against a hay bale by the fire"),
+        ("Curtis's uncle's guitar went around.", "the festival fire, 2027, going around"),
+    ]),
+    ("The old guys' game in the back of the Bear Flag", [
+        ("In the back, where Elijah's band used to set up, the old guys had their game going.", "the back of the Bear Flag, where the band set up: not named (edit 459)"),
+        ("It was the old guys' night in the back, but they never came in before seven.", "not out yet: a Thursday, before seven"),
+        ("It was one of the regulars, one of the old guys in the back", "the back of the Bear Flag, Thanksgiving night"),
+        ("It was a Go board, black stones and white.", "the back of the Bear Flag: a Go board, named at last (edit 457)"),
     ]),
     ("The orange tape", [
         ("Out by the road there was a gatepost with a strip of orange flagging tape tied around it", "the co-op gatepost, faded to pink"),
@@ -846,9 +912,13 @@ OBJECTS = [
         ("The two arms Trent owed him, still crated on the cannery dock", "crated, the cannery dock"),
         ("A guy from the crew moved them on a flatbed for fifty dollars, to a storage place off Highway 99", "storage unit, off Highway 99"),
         ("He told her they were gone.", "(his lie to Grace: gone at a lien sale)"),
+        ("Two days later the storage place emailed him a receipt.", "storage unit, paid up by a card with no name on it; the lien sale off (edit 453)"),
+        ("They came north with the baler and were dropped where the baler was going, a place on the other side of Ardell.", "north with a baler, dropped past Ardell, then the flatbed to Praether's (edit 397)"),
         ("Lou had the first crate up on the forks", "Praether's pole barn"),
         ("same as he had once a month since the arms went into the barn.", "Praether's pole barn"),
+        ("Two crates sat under a tarp in Praether's barn.", "Praether's pole barn, under a tarp (the harvest fire, edit 450)"),
         ("They're in Richard Praether's pole barn, out past the grange.", "Praether's pole barn (said at the table)"),
+        ("The Iowa board, Frank's chart, the arms in Praether's barn.", "Praether's pole barn (his hiding, the bonfire fight, edit 430)"),
         ("All that was left were two robot arms in Richard Praether's pole barn.", "Praether's pole barn, left there"),
     ]),
 ]
@@ -880,7 +950,7 @@ def objects(book, outdir, date):
 PLANTS = {
     "Will he stay?": ("paid", "Once the truck was gone, Elijah packed his duffel."),
     "How does Bidwell know the name Mr. Spreadsheet?": ("left open (CT, 27 Nov)", "I have a feeling this isn't the end for Mr. Spreadsheet."),
-    "When will he play it?": ("paid", "He played the opening of \"The Weight,\" and missed the change into the chorus"),
+    "When will he play it?": ("paid", "It was the Telecaster, plugged in at last."),
     "What will the realtors do with his offer?": ("paid", "Then Donna spent a weekend with it."),
     "Who is Aaron?": ("paid", "Aaron Bidwell did not read. He had a person for that."),
     "Will it leave?": ("paid", "It hadn't left. It was standing on his mother's ground, drinking her well."),
@@ -907,7 +977,7 @@ PLANTS = {
     "Who bought the Hollis land?": ("paid", "It was the same people who had bought the Hollis place."),
     "Is there a small machine worth owning?": ("paid", "Here it was in an ammo can, and a nineteen-year-old had the name."),
     "Is the notebook Elijah's version of the horses?": ("paid", "I watched my dad go like this for ten years, with the horses."),
-    "Will he play the amp again?": ("paid", "He played the opening of \"The Weight,\" and missed the change into the chorus, and went back and got it."),
+    "Will he play the amp again?": ("paid", "It was the Telecaster, plugged in at last."),
     "What will Elijah do without the job?": ("paid", "He pushed record before he could think about his hair."),
     "How will people react to the video?": ("paid", "The first comment from a stranger, under the video, came from a woman in Tulsa."),
     "Why is the phone buzzing all night?": ("paid", "I thought I was the only one, she wrote."),
@@ -942,7 +1012,7 @@ PLANTS = {
     "Will the table approve his pay?": ("paid", "\"It passed,\" she said. \"At half.\""),
     "What is in the VA letter?": ("paid", "Richard went over to the Gulf in ninety-one,"),
     "When does Grace find out the arms are not gone?": ("paid", "You've been lying to me this whole time?"),
-    "Why must the arms stay secret?": ("paid", "I thought it best if we didn't set up too much of a power differential"),
+    "Why must the arms stay secret?": ("same scene", "You have to give people time to come around."),
     "What would you measure? (Priya on the third word)": ("paid", "DEPTH OF SENSOR: 1 cm. DEPTH OF ROOT: 30."),
     "Where do Denny and his daughter stand for six months?": ("paid", "So we built something. Here's ours. Come see it. Bring your kid."),
     "Why won't Elijah play?": ("paid", "It was the first music out of that amp in three years."),
@@ -957,7 +1027,7 @@ PLANTS = {
     "What goes wrong after five weeks?": ("same scene", "He didn't put it back."),
     "How will the co-op answer the leak, and will he make the funeral?": ("paid", "At St. Rose they would be standing up for the first hymn. He kept reading."),
     "Who decides when the machine is better than we are?": ("same scene", "\"A person decides that,\" Lou said."),
-    "Will David forgive him?": ("paid", "\"No, man,\" he said. \"You're good.\""),
+    "Will David forgive him?": ("paid", "I love you. I already forgave you a while ago."),
     "Who is behind the eleven companies?": ("paid", "I have eleven companies up there."),
     "Who near Elijah is reporting to Bidwell?": ("open on purpose", "There is somebody near him. Close enough to eat with."),
     "Will Elijah ever weld a structural bead?": ("paid", "It became the steel."),
@@ -1014,6 +1084,16 @@ PLANTS = {
     "What did Grace say into Denny's stream?": ("paid", "\"Stove's going. I lit it myself,\" she said."),
     "What is the machine now? Nobody knows yet": ("open on purpose", "Nobody knew what yet. Not him either."),
     "Will Grace answer the song?": ("open on purpose", "and left the next part to her."),
+    "What are the old guys playing?": ("paid", "It was a Go board, black stones and white."),
+    "Does the book get finished?": ("paid", "The proofs came back the Tuesday before Thanksgiving."),
+    "Who paid off the storage unit?": ("paid", "And that storage unit, down in California. That was me."),
+    "What will Curtis find for the co-op to sell?": ("paid", "It was Curtis who had landed it."),
+    "What fills the empty line under Curtis's name?": ("paid", "Lou: enough to exist, he wrote. Ours."),
+    "Will they go to the coast together?": ("never", "coast|on a trip|ocean"),
+    "Why won't Priya talk about growing up in Fresno?": ("never", "Fresno|childhood|grew up"),
+    "What did the machine say?": ("paid", '"Hello," the voice said, under the bar noise.'),
+    "Who sent the text with his full name?": ("open on purpose", "He decided to ignore it for now."),
+    "What is at the New York address at 11:59 PM, 12/31/2027?": ("open on purpose", "He decided to ignore it for now."),
 }
 
 

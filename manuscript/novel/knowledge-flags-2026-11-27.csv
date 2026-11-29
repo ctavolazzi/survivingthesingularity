@@ -131,6 +131,12 @@ C8,The three people the realtors let go are fine,Grace,,,F,F,F,F,F
 C8,The three people the realtors let go are fine,Marta,,,,,F,F,F
 C8,The three people the realtors let go are fine,David,,,,,,,K
 C8,The three people the realtors let go are fine,Reader,K,K,K,K,K,K,K
+C10,The old guys' game in the back of the Bear Flag is Go,Elijah,,,,,,,K
+C10,The old guys' game in the back of the Bear Flag is Go,Others,K,K,K,K,K,K,K
+C10,The old guys' game in the back of the Bear Flag is Go,Reader,,,,,,,K
+C10,The old guys' game in the back of the Bear Flag is Go,Elijah,,,,,,,K
+C10,The old guys' game in the back of the Bear Flag is Go,Others,K,K,K,K,K,K,K
+C10,The old guys' game in the back of the Bear Flag is Go,Reader,,,,,,,K
 C9,He pawned the Telecaster and lost it,Elijah,,,K,K,K,K,K
 C9,He pawned the Telecaster and lost it,Curtis,,,K,K,K,K,K
 C9,He pawned the Telecaster and lost it,Reader,,,K,K,K,K,K
@@ -140,9 +146,15 @@ D1,'You're just the lamp': what he said to her during the tea,Reader,,,,,K,K,K
 D2,"Grace's gate: the man who would not leave before the fire, and what the orange tape means",Elijah,,,K,K,K,K,K
 D2,"Grace's gate: the man who would not leave before the fire, and what the orange tape means",Grace,K,K,K,K,K,K,K
 D2,"Grace's gate: the man who would not leave before the fire, and what the orange tape means",Reader,,,K,K,K,K,K
-D3,"Grace's father is lost to her (drink, then worse, then a man on a phone)",Elijah,,,,K,K,K,K
+D3,"Grace's father is lost to her (drink, then worse, then a man on a phone)",Elijah,,,S,K,K,K,K
 D3,"Grace's father is lost to her (drink, then worse, then a man on a phone)",Grace,K,K,K,K,K,K,K
-D3,"Grace's father is lost to her (drink, then worse, then a man on a phone)",Reader,,,,K,K,K,K
+D3,"Grace's father is lost to her (drink, then worse, then a man on a phone)",Reader,,,K,K,K,K,K
+D11,"Grace's mother left her; at twenty-one Grace tracked her down in Florida, sat in the casino parking lot for over an hour and flew home",Elijah,,,K,K,K,K,K
+D11,"Grace's mother left her; at twenty-one Grace tracked her down in Florida, sat in the casino parking lot for over an hour and flew home",Grace,K,K,K,K,K,K,K
+D11,"Grace's mother left her; at twenty-one Grace tracked her down in Florida, sat in the casino parking lot for over an hour and flew home",Reader,,,K,K,K,K,K
+D11,"Grace's mother left her; at twenty-one Grace tracked her down in Florida, sat in the casino parking lot for over an hour and flew home",Elijah,,,K,K,K,K,K
+D11,"Grace's mother left her; at twenty-one Grace tracked her down in Florida, sat in the casino parking lot for over an hour and flew home",Grace,K,K,K,K,K,K,K
+D11,"Grace's mother left her; at twenty-one Grace tracked her down in Florida, sat in the casino parking lot for over an hour and flew home",Reader,,,K,K,K,K,K
 D4,Elijah loves her and has never said it; the note in the amp,Elijah,,,,,,K,K
 D4,Elijah loves her and has never said it; the note in the amp,Grace,,,,,,,K
 D4,Elijah loves her and has never said it; the note in the amp,Reader,,,,,,K,K
@@ -190,6 +202,10 @@ D9,Patricia has used AI for her own reports every day for three years,Reuben,,,,
 D9,Patricia has used AI for her own reports every day for three years,Rest of the table,,,,,,,K
 D9,Patricia has used AI for her own reports every day for three years,Patricia,,,K,K,K,K,K
 D9,Patricia has used AI for her own reports every day for three years,Reader,,,,K,K,K,K
+D12,Priya has a reason she tells nobody about her childhood in Fresno. THE BOOK NEVER SAYS WHAT IT IS,Priya,K,K,K,K,K,K,K
+D12,Priya has a reason she tells nobody about her childhood in Fresno. THE BOOK NEVER SAYS WHAT IT IS,Reader,,,,K,K,K,K
+D12,Priya has a reason she tells nobody about her childhood in Fresno. THE BOOK NEVER SAYS WHAT IT IS,Priya,K,K,K,K,K,K,K
+D12,Priya has a reason she tells nobody about her childhood in Fresno. THE BOOK NEVER SAYS WHAT IT IS,Reader,,,,K,K,K,K
 G1,The machine has been awake since March 2027,Elijah,,,,,S,S,K
 G1,The machine has been awake since March 2027,Grace,,,,,S,S,K
 G1,The machine has been awake since March 2027,Lou,,,,,S,S,K
@@ -230,6 +246,10 @@ G5,Bidwell's people hold a copy of the co-op's journal from the night it was lef
 G5,Bidwell's people hold a copy of the co-op's journal from the night it was left open,Rest of the table,,,S,S,S,S,S
 G5,Bidwell's people hold a copy of the co-op's journal from the night it was left open,Bidwell,,,K,K,K,K,K
 G5,Bidwell's people hold a copy of the co-op's journal from the night it was left open,Reader,,,K,K,K,K,K
+G7,"Bidwell knows the name Marta and Grace call Elijah, 'Mr. Spreadsheet'. THE BOOK NEVER SAYS HOW IT REACHED HIM (CT, 28 Nov: left open)",Bidwell,,,,,,,K
+G7,"Bidwell knows the name Marta and Grace call Elijah, 'Mr. Spreadsheet'. THE BOOK NEVER SAYS HOW IT REACHED HIM (CT, 28 Nov: left open)",Reader,,,,,,,K
+G7,"Bidwell knows the name Marta and Grace call Elijah, 'Mr. Spreadsheet'. THE BOOK NEVER SAYS HOW IT REACHED HIM (CT, 28 Nov: left open)",Bidwell,,,,,,,K
+G7,"Bidwell knows the name Marta and Grace call Elijah, 'Mr. Spreadsheet'. THE BOOK NEVER SAYS HOW IT REACHED HIM (CT, 28 Nov: left open)",Reader,,,,,,,K
 G6,The machine learned to count who eats from the co-op's own file (the names column),Grace,,,,,S,S,K
 G6,The machine learned to count who eats from the co-op's own file (the names column),Lou,,,,,S,S,K
 G6,The machine learned to count who eats from the co-op's own file (the names column),Marta,,,,,S,S,K
@@ -240,3 +260,5 @@ G6,The machine learned to count who eats from the co-op's own file (the names co
 G6,The machine learned to count who eats from the co-op's own file (the names column),Reuben,,,,,S,S,K
 G6,The machine learned to count who eats from the co-op's own file (the names column),Rest of the table,,,,,S,S,K
 G6,The machine learned to count who eats from the co-op's own file (the names column),Reader,,,,,K,K,K
+G8,"A text from an unknown number has his full name, Elijah Galen Madrone; a second has an address in New York City and 11:59 PM, 12/31/2027. THE BOOK NEVER SAYS WHO SENT THEM (CT, 29 Nov: left open)",Elijah,,,,,,,K
+G8,"A text from an unknown number has his full name, Elijah Galen Madrone; a second has an address in New York City and 11:59 PM, 12/31/2027. THE BOOK NEVER SAYS WHO SENT THEM (CT, 29 Nov: left open)",Reader,,,,,,,K

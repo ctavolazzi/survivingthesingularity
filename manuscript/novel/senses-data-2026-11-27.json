@@ -1252,9 +1252,7 @@
  },
  {
   "scene": 60,
-  "sound": [
-   "Aaron had heard it once, at nine years old, through a kitchen door."
-  ],
+  "sound": [],
   "touch": [
    "put one finger on the hole, lightly"
   ],
@@ -2733,7 +2731,6 @@
   ],
   "touch": [
    "It had the same sticky wood and the same neon bear",
-   "His phone buzzed once against his leg",
    "He turned the glass a quarter turn on the wood"
   ],
   "smell": [],
@@ -2758,8 +2755,7 @@
   ],
   "touch": [
    "the cold got into his collar",
-   "It was brisk, and it went all the way down, and he felt alive",
-   "His phone buzzed against his leg"
+   "It was brisk, and it went all the way down, and he felt alive"
   ],
   "smell": [],
   "taste": [],

@@ -53,6 +53,8 @@ FACTS = [
     ]),
     ("A2", "The arms", "The arms were never sold. They are in Richard Praether's pole barn", [
         E("Grace", "F", "He told her they were gone.", note="believes they went at a lien sale"),
+        E("Grace", "F", "I trust everyone out here.", note="says 'I trust you' at the harvest fire (edit 441)"),
+        E("Grace", "F", "I trust everyone out here.", note="says 'I trust you' at the harvest fire (edit 441)"),
         E("Tyler", "S", "Or old Praether, out past the grange.", note="sent him there for 'a couple of big crates'; never told what was in them"),
         E("Others", "K", "Lou here tells me you want to store some robot arms out in my old barn", note="Praether"),
         E("Elijah", "K", "Elijah and Lou put them on the flatbed and took them out to Praether's barn."),
@@ -68,7 +70,7 @@ FACTS = [
     ("A4", "The arms", "Lou paid what Elijah owed on the storage unit", [
         E("Elijah", "F", "It could have been one of the two billionaires in his phone.", note="guesses a billionaire or a stranger (edit 453)"),
         E("Elijah", "K", "That was you?"),
-        E("Lou", "K", "Lou asked nothing else."),
+        E("Lou", "K", "And that storage unit, down in California. That was me.", as_of="Chapter 17", note="tells Elijah at his goodbye (edit 453)"),
     ]),
     ("A5", "The arms", "Elijah tried to sell the arms and nobody would buy them", [
         E("Elijah", "K", "A week went by. No bids."),
@@ -153,6 +155,14 @@ FACTS = [
         E("David", "K", "They're fine. They were fine by that spring.", note="when he learned it is not on the page"),
         E("Elijah", "K", "They're fine. They were fine by that spring."),
     ]),
+    ("C10", "The Bear Flag", "The old guys' game in the back of the Bear Flag is Go", [
+        E("Others", "K", "We're trying to play.", before=True, note="the old guys in the back; same night every week for twenty-five years"),
+        E("Elijah", "K", "It was a Go board, black stones and white.", note="in Ch 0 he had never looked to see what they were playing (edits 457, 459)"),
+    ]),
+    ("C10", "The Bear Flag", "The old guys' game in the back of the Bear Flag is Go", [
+        E("Others", "K", "We're trying to play.", before=True, note="the old guys in the back; same night every week for twenty-five years"),
+        E("Elijah", "K", "It was a Go board, black stones and white.", note="in Ch 0 he had never looked to see what they were playing (edits 457, 459)"),
+    ]),
     ("C9", "His things", "He pawned the Telecaster and lost it", [
         E("Elijah", "K", "By the time he remembered, his Telecaster was in the window on Fourth Street."),
         E("Curtis", "K", "It's in a pawnshop window in Santa Rosa.", note="he tells Curtis (edit 451); in Ch 17 he hides the ticket from Grace"),
@@ -169,7 +179,17 @@ FACTS = [
     ]),
     ("D3", "Grace and Elijah", "Grace's father is lost to her (drink, then worse, then a man on a phone)", [
         E("Grace", "K", "He started drinking when I was in high school.", before=True),
+        E("Elijah", "S", "My dad's still alive, and he chose being numb over everything he had.", note="at the fence she says only that; the drink and the rest come in Pondwater (edit 458)"),
+        E("Elijah", "S", "My dad's still alive, and he chose being numb over everything he had.", note="at the fence she says only that; the drink and the rest come in Pondwater (edit 458)"),
         E("Elijah", "K", "He started drinking when I was in high school."),
+    ]),
+    ("D11", "Grace and Elijah", "Grace's mother left her; at twenty-one Grace tracked her down in Florida, sat in the casino parking lot for over an hour and flew home", [
+        E("Grace", "K", "I got all the way up to the casino where she worked and just sat there in the parking lot for over an hour, and then flew back home.", before=True),
+        E("Elijah", "K", "I got all the way up to the casino where she worked and just sat there in the parking lot for over an hour, and then flew back home.", note="at the fence (edit 458)"),
+    ]),
+    ("D11", "Grace and Elijah", "Grace's mother left her; at twenty-one Grace tracked her down in Florida, sat in the casino parking lot for over an hour and flew home", [
+        E("Grace", "K", "I got all the way up to the casino where she worked and just sat there in the parking lot for over an hour, and then flew back home.", before=True),
+        E("Elijah", "K", "I got all the way up to the casino where she worked and just sat there in the parking lot for over an hour, and then flew back home.", note="at the fence (edit 458)"),
     ]),
     ("D4", "Grace and Elijah", "Elijah loves her and has never said it; the note in the amp", [
         E("Elijah", "K", "He loved her. He had not said it to her yet"),
@@ -205,6 +225,12 @@ FACTS = [
         E("Tyler", "K", "He never said a word about what he'd figured out."),
         E("Table", "K", "I've used it every day for three years,"),
     ]),
+    ("D12", "Priya", "Priya has a reason she tells nobody about her childhood in Fresno. THE BOOK NEVER SAYS WHAT IT IS", [
+        E("Priya", "K", "Yeah. There's a reason for that.", before=True, note="at the harvest fire (edit 441)"),
+    ]),
+    ("D12", "Priya", "Priya has a reason she tells nobody about her childhood in Fresno. THE BOOK NEVER SAYS WHAT IT IS", [
+        E("Priya", "K", "Yeah. There's a reason for that.", before=True, note="at the harvest fire (edit 441)"),
+    ]),
     # ---- the world
     ("G1", "The machine", "The machine has been awake since March 2027", [
         E("Bidwell", "K", "It's been running nine days,"),
@@ -231,9 +257,18 @@ FACTS = [
         E("Table", "S", "and read them the timestamps.", note="know it was copied, not by whom"),
         E("Bidwell", "K", "We have a copy from the summer."),
     ]),
+    ("G7", "Bidwell", "Bidwell knows the name Marta and Grace call Elijah, 'Mr. Spreadsheet'. THE BOOK NEVER SAYS HOW IT REACHED HIM (CT, 28 Nov: left open)", [
+        E("Bidwell", "K", "I have a feeling this isn't the end for Mr. Spreadsheet.", note="after Elijah leaves the farm; he wants him checked on 'every once in a while' (edit 442)"),
+    ]),
+    ("G7", "Bidwell", "Bidwell knows the name Marta and Grace call Elijah, 'Mr. Spreadsheet'. THE BOOK NEVER SAYS HOW IT REACHED HIM (CT, 28 Nov: left open)", [
+        E("Bidwell", "K", "I have a feeling this isn't the end for Mr. Spreadsheet.", note="after Elijah leaves the farm; he wants him checked on 'every once in a while' (edit 442)"),
+    ]),
     ("G6", "The machine", "The machine learned to count who eats from the co-op's own file (the names column)", [
         E("Table", "S", "Not a person?", note="one address takes every file at three in the morning"),
         E("Table", "K", "That's ours. That's the names column."),
+    ]),
+    ("G8", "The unknown number", "A text from an unknown number has his full name, Elijah Galen Madrone; a second has an address in New York City and 11:59 PM, 12/31/2027. THE BOOK NEVER SAYS WHO SENT THEM (CT, 29 Nov: left open)", [
+        E("Elijah", "K", "The phone was dry except for a single text from an unknown number, with his full name.", note="he decides to ignore it for now (edit 454)"),
     ]),
 ]
 

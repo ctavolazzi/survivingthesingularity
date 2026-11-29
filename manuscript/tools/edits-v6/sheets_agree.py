@@ -123,11 +123,12 @@ def main():
             soft.append(f"7. scene {x}: calendar year {y}; the scene sheet's When says {r['When'][:60]!r}")
 
     # 8. character lines' anchors
-    allt = norm(open(book).read())
+    bare = lambda s: re.sub(r"[\"']", "", norm(s))
+    allt = bare(open(book).read())
     for r in csv.DictReader(open(os.path.join(nov, "character-lines-2026-11-28.csv"), newline="")):
         a = norm(r["Goes right after (on the page now)"]).strip('"')
         for piece in re.findall(r'"([^"]{12,})"', r["Goes right after (on the page now)"]) or [a]:
-            piece = norm(piece).rstrip(".")
+            piece = bare(piece).strip(". ")
             if piece and piece[:60] not in allt:
                 hard.append(f"8. character line {r['#']}: anchor not on the page: {piece[:70]!r}")
 

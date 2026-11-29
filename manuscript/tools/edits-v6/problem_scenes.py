@@ -90,7 +90,9 @@ for rw in ws.iter_rows(min_row=2):
     for c in rw: c.alignment=Alignment(wrap_text=True,vertical='top'); c.font=Font(name='Arial')
 ws.freeze_panes='B2'
 w2=wb.create_sheet('Read me')
-for t in ['Scenes from Chapter 16 on where people hit an obstacle and work it out on the page: %d of the 95 scenes in those chapters.' % (len(out)-1),
+i16=next(k for k,r in enumerate(sheet) if r['Chapter'].startswith('Chapter 16'))
+n16=sum(1 for r in sheet[i16:] if r['Opens with']!='(cut)')     # live scenes from Chapter 16 on (the cut row is not a scene)
+for t in ['Scenes from Chapter 16 on where people hit an obstacle and work it out on the page: %d of the %d scenes in those chapters.' % (len(out)-1, n16),
  'Counted by Claude from the scene sheet on 29 Nov 2026; this build is at edit %s. Each # opens that scene\'s row in the scene sheet.' % EDIT,
  'Kind: "Argued and settled" is a disagreement talked through to a decision. "Taught" is one person showing another. "Fixed by hand" or "by asking" is a fix with little talk.',
  'Size: Small is a few lines inside a larger scene. Full is most of a scene.',

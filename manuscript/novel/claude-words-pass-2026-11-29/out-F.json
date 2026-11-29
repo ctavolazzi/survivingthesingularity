@@ -1,0 +1,122 @@
+[
+ {
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "line": 3235,
+  "cut": ", where her note had been",
+  "kind": "explanation",
+  "shown_by": "\"They cut my note off,\" she said, and went back to her plate.",
+  "test": {
+   "fact": "no: that the knockoff cut her note off is given at line 3232 (\"Whoever it was had cut Marta's note off the drawings.\") and in her own words in the next sentence; where she looks, \"the bottom corner of the drawing\", stays",
+   "setup": "no: searched 'where her note', 'her note', 'note off', 'Marta's note', 'bottom corner' in the book; only line 3232 and this line; nothing in plants-payoffs, knowledge-evidence or objects",
+   "orientation": "no: she is still looking at the drawing Tyler threw up on the big screen; who and where do not change",
+   "confusing": "no: why she looks at that corner is answered by her next words, in the same paragraph",
+   "weight": "no: her flat \"They cut my note off,\" and going back to her plate carry the hurt; the clause says it first and takes the punch off her line"
+  },
+  "why": "It tells the reader what Marta is looking at one beat before she says it herself, the third telling in four lines (weak: it could be counted as a repeat, which the repeat pass already covered and did not list).",
+  "after": "\"He'll sell ten,\" Frank said. \"Then the eleventh guy calls Marta.\"\nMarta was looking at the bottom corner of the drawing. \"They cut my note off,\" she said, and went back to her plate.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "edit 206: not quoted as his; the entry says 'written by Claude' (EDITS.md 206: \"written by Claude on CT's \"Do it\"\")",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "line": 3337,
+  "cut": "Nobody had brought an argument.",
+  "kind": "explanation",
+  "shown_by": "Dinner on the Friday before Thanksgiving was just dinner.",
+  "test": {
+   "fact": "no: that this Friday was ordinary is said by \"was just dinner\" before it and \"it was a normal day\" after it",
+   "setup": "no: searched 'brought an argument', 'argument', 'just dinner', 'normal day'; it looks back to \"The argument came to the table anyway.\" (line 3237), but no later line leans on it; nothing in the three sheets",
+   "orientation": "no: the day, the table and Curtis standing up with his phone are in the sentences that stay",
+   "confusing": "no: no term or mechanism",
+   "weight": "no: the turn from an ordinary dinner is carried by \"right up until Curtis stood up with his phone in his hand\""
+  },
+  "why": "It explains \"just dinner\" between two lines that already say the dinner was ordinary; CT's beat (\"It's a normal day\") stays (weak: it is a small callback to the pledge Friday).",
+  "after": "Dinner on the Friday before Thanksgiving was just dinner. People were eating, and it was a normal day, right up until Curtis stood up with his phone in his hand.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "CHECK line (edit 229). EDITS.md entry 229: \"Claude's wording: the opening paragraph;\". The scene's opening paragraph, as manuscript/novel/drafts/edit-229-riemann.md gives it, is \"Dinner on the Friday before Thanksgiving was just dinner. Nobody had brought an argument. People were eating, and it was a normal day, right up until Curtis stood up with his phone in his hand.\"",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "line": 3352,
+  "cut": ", and the table had learned to eat through his headlines",
+  "kind": "explanation",
+  "shown_by": "\"Oh my God, Curtis, come on,\" Priya said. \"Not another one. Can't you see we're eating?\"",
+  "test": {
+   "fact": "no: that the table is used to Curtis's alarms is on the page in Priya's \"Not another one. Can't you see we're eating?\" (line 3339), and earlier he reads the robotaxi fires to the table (line 1909)",
+   "setup": "no: searched 'headlines', 'eat through', 'forks'; \"The forks stopped.\" still plays against \"People were eating\" and \"Can't you see we're eating?\"; nothing in the three sheets",
+   "orientation": "no: the table, the speakers and Marta's unfinished line are unchanged",
+   "confusing": "no: \"wingnut\" is CT's word and stays; his own pair, \"Curtis was a wingnut. But Marta was shaken.\", reads whole",
+   "weight": "no: the weight is Marta stopping mid-sentence, \"Sentences didn't get left unfinished when they were hers.\" and \"The forks stopped.\", which all stay"
+  },
+  "why": "It explains why the table tunes Curtis out, which Priya's \"Not another one\" has just shown, and the cut leaves CT's dictated pair standing; it keeps \"Curtis was a wingnut\" (his ruling Q20: all four \"wingnut\" stay) (weak: \"The forks stopped\" answers \"eat through\").",
+  "after": "\"If AI is solving that caliber of math…\" Marta said, and she stopped there.\nCurtis was a wingnut. But Marta was shaken. Sentences didn't get left unfinished when they were hers. The forks stopped.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "CHECK line (edit 229). EDITS.md entry 229: \"Claude's wording: ... \"and the table had learned to eat through his headlines\";\" and, for the words that stay, \"His words: ... \"Curtis was a wingnut\"; \"Marta was shaken\"\"",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "line": 3442,
+  "cut": "He didn't have to be asked.",
+  "kind": "explanation",
+  "shown_by": "He came back the first Saturday in January, and February, and March.",
+  "test": {
+   "fact": "no: that he kept the readings going is shown by \"He came back the first Saturday in January, and February, and March.\"; Priya had already set the schedule (\"You come back the same day every month\", line 3438)",
+   "setup": "no: searched 'to be asked', 'be asked', 'towels', 'first Saturday', 'chalk', 'pump house'; nothing later leans on it (the later pump house lines, 4026 and 4143, are other matters); nothing in the three sheets",
+   "orientation": "no: \"He\" in the sentence after Irene's is still Tyler, the last man named (\"Tyler looked at the blue on his palm.\"); the place and the months stay",
+   "confusing": "no: no term or mechanism",
+   "weight": "no: Tyler's turn is carried by \"He put the phone in his pocket.\" and three months of readings; the line only names what they show"
+  },
+  "why": "It tells the reader Tyler kept at it on his own one sentence before the months show him doing it, the shape of the \"Lou noticed.\" CT cut, and it sits oddly after Priya did ask him to come back every month.",
+  "after": "Tyler looked at the blue on his palm. He put the phone in his pocket.\nIrene ran her towels on Sunday. He came back the first Saturday in January, and February, and March.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "edit 206: not quoted as his; the entry says 'written by Claude' (EDITS.md 206: \"written by Claude on CT's \"Do it\"\")",
+  "strength": "clear"
+ },
+ {
+  "chapter": "Chapter 29: Ink and Pencil",
+  "line": 3517,
+  "cut": "She didn't say who.",
+  "kind": "explanation",
+  "shown_by": "Beside her, Hector was looking at the floor.",
+  "test": {
+   "fact": "no: \"Somebody quits\" already names no one, and Hector looking at the floor carries who she may mean",
+   "setup": "no: searched 'say who', 'quits', 'Somebody quits', 'Hector'; the Ochoas leaving (line 4378, \"The Ochoas left the Saturday before the festival.\") leans on \"Somebody quits\" and on Hector's look, which both stay; \"He didn't say who.\" at line 4254 is another scene; nothing in the three sheets",
+   "orientation": "no: who speaks (Lupe Ochoa, from the back) and who sits beside her (Hector) stay",
+   "confusing": "no: no term or mechanism",
+   "weight": "no: Hector's eyes on the floor carry the hint without help"
+  },
+  "why": "\"Somebody quits\" already does not say who and Hector's look says who it might be, so the line explains the gap between them; it also repeats the shape of Reuben's \"He didn't name anyone.\" three lines up.",
+  "after": "Somebody quits, said Lupe Ochoa, from the back. Beside her, Hector was looking at the floor.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "edit 208: not quoted as his; the entry says 'written by Claude' (EDITS.md 208: \"written by Claude (Book now and Change to in manuscript/novel/drafts/chapter-29.md)\")",
+  "strength": "clear"
+ },
+ {
+  "chapter": "Chapter 30: Item Seven",
+  "line": 3575,
+  "cut": "Priya thought about that.",
+  "kind": "explanation",
+  "shown_by": "\"Then one name,\" she said. \"Then the number. Then stop.\"",
+  "test": {
+   "fact": "no: nothing happens in it; her changed advice is the next sentence",
+   "setup": "no: searched 'thought about that', 'one name', 'back of her hand'; the payoff (\"The name on the back of her hand was Rosa's.\", line 3593) leans on Grace's \"You open with who\" and the name she writes, which stay; nothing in the three sheets",
+   "orientation": "no, with the fix: \"she said\" becomes \"Priya said\", so the speaker is named",
+   "confusing": "no: no term or mechanism",
+   "weight": "no: Priya taking Grace's point is shown by her new order, a name before the number"
+  },
+  "why": "It says Priya weighed Grace's point just before her changed advice shows she did; CT's ask to show people learning from each other (CT-RULINGS, \"Showing them solve problems\") is still met by the advice itself (weak: the pause is also a beat of rhythm).",
+  "after": "\"I've stood on a lot of porches with three minutes,\" Grace said. \"Telling people why they had to leave. You don't open with a number. You open with who.\"\n\"Then one name,\" Priya said. \"Then the number. Then stop.\"",
+  "fix": "'she' becomes 'Priya' in '\"Then one name,\" she said.' (Claude's sentence, edit 209)",
+  "whose": "Claude",
+  "whose_evidence": "edit 209: not quoted as his; the entry says 'written by Claude' (EDITS.md 209: \"written by Claude (Book now and Change to in manuscript/novel/drafts/chapter-30.md)\")",
+  "strength": "weak"
+ }
+]

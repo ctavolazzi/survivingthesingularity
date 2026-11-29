@@ -1,0 +1,82 @@
+[
+ {
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "line": 2138,
+  "cut": "He had done that arithmetic at the whiteboard, and then he had kept going.",
+  "kind": "summary",
+  "shown_by": "One company made the thing that had drawn his board. Zero people in the valley could say why it had put a trace where it did, and he was one of the zero. (L2077); He didn't mention Iowa. (L2080)",
+  "test": {
+   "fact": "no: that he knew the numbers and went ahead anyway is on the page at L2077 (\"he was one of the zero\") and L2080 (\"He didn't mention Iowa.\")",
+   "setup": "no: searched 'arithmetic', 'kept going', 'whiteboard', 'Iowa'; the other 'arithmetic' lines (2652, 3225, 3900) are other sums; the confession at L2382 and the sheets (plants #49 paid at L2382; knowledge B1 at 2079, 2080, 2158, 2382) lean on L2077 and L2080, not on this line",
+   "orientation": "no: the line before, \"One company. Zero people who could read it.\", already points the reader back to the whiteboard",
+   "confusing": "no: \"But the real reason was the board, where he had used one himself, at midnight, and told no one.\" already gives the reason he stays quiet",
+   "weight": "no: his guilt is carried by \"That was his excuse.\" and \"the real reason was the board\"; this line adds no weight they lack"
+  },
+  "why": "It recaps the whiteboard scene the reader saw sixty lines earlier, right after the sentence that already names the board as the reason he says nothing.",
+  "after": "Zero people who could read it. Now a nineteen-year-old had done the same thing out loud.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "edit 133: quoted in the entry after the mark '[Claude' (\"Change to [Claude's wording; only the openings and joins change, plus edit 132; every fact and name stays]\")",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "line": 2174,
+  "cut": "The last number on her whiteboard was still a zero. Nobody in the valley could read what was inside those boxes, including the two people who had put it there.",
+  "kind": "summary",
+  "shown_by": "Neither of them could have said where the answer was in the code, so they tested it. (L2171); Nobody could have told you why the four lines worked, and Elijah was in no position to complain about that. (L2173)",
+  "test": {
+   "fact": "no: that neither Tyler nor Elijah can read what is in the boxes is given at L2171 and L2173",
+   "setup": "no: searched 'zero', 'still a zero', 'read what', 'put it there', 'whiteboard', 'three numbers'; the later whiteboard lines (2305, 3670) lean on Marta's numbers at L2064 and L2077; Patricia's \"The one nobody can read.\" (L2331) answers her own L2133; Tyler's \"I can't read it\" (L2953) answers his L2134. Plants sheet #51 (\"Can anyone read what's inside the boxes?\", same scene) names this line as the payoff, but L2171 and L2173 pay the same question",
+   "orientation": "no: nobody moves and no time passes in it",
+   "confusing": "no: the test and the four lines nobody can explain already show what the zero means",
+   "weight": "no: the danger is carried by \"On the coldest night of the year, it would have stayed open all night.\" and by the fix nobody can explain"
+  },
+  "why": "It sums up a scene the two lines before already close; weak because edit 136 put it in as the moral CT asked for (\"come up with something that helps tie things together\") and the plants sheet lists it as #51's payoff.",
+  "after": "In the morning Marta read it, and ran the card through the laminator herself. The forty units shipped in May.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "edit 136: quoted in the entry after the mark 'Claude's' (\"Claude's wording throughout.\"); the scene break after it stays",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 21: Forty-One Views",
+  "line": 2308,
+  "cut": "He liked it a lot more than he had expected to like a drawing of two boxes.",
+  "kind": "explanation",
+  "shown_by": "Elijah forgot about the crimper. (L2308); \"Wait. No, this is really cool,\" he said. (L2309)",
+  "test": {
+   "fact": "no: what the drawing shows is in L2305 and Marta's line at L2307",
+   "setup": "no: searched 'drawing of two boxes', 'expected to like', 'liked it', 'two boxes'; nothing later leans on it; nothing in the three sheets",
+   "orientation": "no: he is still at the whiteboard, and the next line is his",
+   "confusing": "no: Marta's \"A shop that's set up to keep the person running it alive.\" and the bench-and-bed sentence before it explain the shouse",
+   "weight": "no: CT's beat for the scene (\"he marvels at it\", edit 296) is carried by his own \"this is really cool\" and by the rafters paragraph"
+  },
+  "why": "The narration names the feeling that his next line says out loud, and \"Wait. No\" already carries the change from \"What the fuck is a shouse?\".",
+  "after": "A person could weld a bracket at that bench and sleep at the other end of the same room, with the stove going. \"Wait. No, this is really cool,\" he said.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "edit 296: not quoted as his; the entry says 'everything else' (\"**Claude's wording:** everything else.\")",
+  "strength": "clear"
+ },
+ {
+  "chapter": "Chapter 24: A Chair a Foot Closer",
+  "line": 2537,
+  "cut": ", and Elijah did the part he knew",
+  "kind": "join",
+  "shown_by": "Before the insulation went in, he laced the walls with temperature sensors, so the shell could report on itself for the rest of its life.",
+  "test": {
+   "fact": "no: what he did is the next two sentences, the sensors and the dashboard",
+   "setup": "no: searched 'part he knew', 'did the part', 'his lane'; nothing later; nothing in the three sheets",
+   "orientation": "no: \"his house\" keeps Elijah in the sentence, so the next sentence's \"he\" can only be him",
+   "confusing": "no",
+   "weight": "no: his comedown after the broken coupon is carried by \"He kept the two halves.\" and the coupon a month"
+  },
+  "why": "The clause announces the sensor work that the next sentence shows.",
+  "after": "So Marta welded the spine of his house. Before the insulation went in, he laced the walls with temperature sensors, so the shell could report on itself for the rest of its life.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "CHECK, edit 227. The entry: \"20 places fixed (21 ops rows), all Claude's wording, none of CT's dictated lines: ... Ch 24 (\"went to his lane\")\". Its draft (drafts/polish-2026-11-26.md): \"Book now: So Marta welded the spine of his house, and Elijah went to his lane.\" / \"Change to: So Marta welded the spine of his house, and Elijah did the part he knew.\" Only the clause is listed: \"So Marta welded the spine of his house\" is in his 19 Nov Doc.",
+  "strength": "clear"
+ }
+]

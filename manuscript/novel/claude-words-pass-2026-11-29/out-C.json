@@ -1,0 +1,62 @@
+[
+  {
+    "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+    "line": 1292,
+    "cut": ", and the quiet let everything else in",
+    "kind": "join",
+    "shown_by": "Some part of him had decided it was time, finally, to go through thirty years of things he had put away.",
+    "test": {
+      "fact": "no: that the texts have stopped stays (The phone was quiet), and that the memories come now is the next sentence's job",
+      "setup": "no: searched 'quiet let', 'let everything', 'everything else in' in book.txt (only line 1292; line 2980 is a different room) and the plants-payoffs, knowledge-evidence and objects sheets; nothing leans on it",
+      "orientation": "no: The phone was quiet still says the calls and texts have stopped, and the next sentence says that what follows is thirty years of things he had put away",
+      "confusing": "no: the next sentence gives why the memories come now (CT's beat in edit 94, his subconscious deciding it is time)",
+      "weight": "no: the weight is carried by the list of insults that follows and by the meltdown after it, not by this clause"
+    },
+    "why": "It joins the blocked phone to the memories, and the next sentence already makes that move.",
+    "after": "The phone was quiet. Some part of him had decided it was time, finally, to go through thirty years of things he had put away.",
+    "fix": "",
+    "whose": "Claude",
+    "whose_evidence": "Edit 94 entry: the line \"The phone was quiet.\" becomes the quoted block that opens \"The phone was quiet, and the quiet let everything else in\", and the note after the block reads: [CT's beats. Claude's wording. Every insult is one the book already gives him. The clause is the addition; The phone was quiet is the older line (in the 19 Nov Doc) and stays.",
+    "strength": "weak"
+  },
+  {
+    "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+    "line": 1292,
+    "cut": "Everything he had ever done to be liked, he had done to be anything but that.",
+    "kind": "summary",
+    "shown_by": "he had spent his whole life trying to prove them wrong",
+    "test": {
+      "fact": "no: the motive is already in the same paragraph (he had spent his whole life trying to prove them wrong), the list before it shows what he did (the bigger piece, the tab, every wedding), and Ch 12 line 1023 has it too (he had spent so many years making it untrue that it had become part of his personality)",
+      "setup": "no: searched 'to be liked', 'be liked', 'anything but that', 'make it like him' in book.txt (only line 1292) and the three sheets; the later 'greedy little grub' callbacks (lines 2429, 3067, 3077) lean on Melody's insult, not on this line",
+      "orientation": "no: it says nothing about where or when; the next paragraph, His face was hot now, the same as on the bus, brings the reader back to the cab",
+      "confusing": "no: the list it closes already reads as what he did to prove them wrong, so nothing is left unexplained",
+      "weight": "no: the weight lands in the next paragraph, his sister calling him a greedy little piece of shit, and the bark of a laugh after it"
+    },
+    "why": "It is the paragraph summing itself up: the sentence about proving them wrong and the list before it already say it.",
+    "after": "Every wedding got played and every request got a sure, and along the way he learned to read a room and make it like him. / His face was hot now, the same as on the bus.",
+    "fix": "",
+    "whose": "Claude",
+    "whose_evidence": "Edit 94 entry: its quoted block ends \"Everything he had ever done to be liked, he had done to be anything but that.\" and the note after the block reads: [CT's beats. Claude's wording. Every insult is one the book already gives him. Edit 384, which reworded the lines before it, notes for this sentence: Kept exactly.",
+    "strength": "clear"
+  },
+  {
+    "chapter": "Chapter 16: The Red Bin",
+    "line": 1570,
+    "cut": "Going off wasn't the plan.",
+    "kind": "join",
+    "shown_by": "All he'd meant to say was hello.",
+    "test": {
+      "fact": "no: that he never meant to go off is the next sentence, All he'd meant to say was hello",
+      "setup": "no: searched 'wasn't the plan', 'going off', 'went off', 'meant to say hello' in book.txt and the three sheets; line 125 (Ch 1, He went off.) is echoed by And Elijah went off., which stays; nothing leans on this sentence",
+      "orientation": "no: who and where are set by the shed scene before it, and the sentence after it keeps Elijah as the subject",
+      "confusing": "no: why he goes off is the next three sentences (a year of being told he'd calibrate, a stranger who fixes things for her neighbors)",
+      "weight": "no: the weight is in the reasons that follow, not in this opener"
+    },
+    "why": "It says what the next sentence says; edit 160 wrote it to vary the openers, rewording the 19 Nov Doc's He hadn't meant to, so his beat stays carried by All he'd meant to say was hello.",
+    "after": "And Elijah went off. / All he'd meant to say was hello.",
+    "fix": "",
+    "whose": "Claude",
+    "whose_evidence": "edit 160 entry: \"Change to [Claude's wording; only the openings and joins change, every fact and the italics stay]\". It replaced the older first sentence there, from the 19 Nov Doc (FINAL-StS-Manuscript.md line 3150). The map also shows this sentence as Claude (quoted in the entry after the mark [Claude).",
+    "strength": "weak"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "chapter": "Chapter 32: The Rubber Band",
+    "line": 3870,
+    "cut": "His hands hadn't hurried once.",
+    "kind": "summary",
+    "shown_by": "He opened the kit and went through it with one hand.",
+    "test": {
+      "fact": "no: the time stays in 'It had taken about two minutes.'; how he worked is told step by step in the splint paragraph (one hand, without looking, flat knots)",
+      "setup": "no: searched 'hurried', 'hurry', 'hadn't hurried'; nothing later leans on it; not in plants-payoffs, knowledge-evidence or objects sheets",
+      "orientation": "no: nobody moves in it; who and where are already set",
+      "confusing": "no: it explains no term or mechanism; the splinting is shown",
+      "weight": "no: the calm is carried by 'went through it with one hand', 'rolled them into long strips without looking, the way he cracked walnuts', the flat knots, and by 'He didn't run. He was there very fast.'; 'Combat.' pays it off either way"
+    },
+    "why": "It sums up the splint paragraph, which already shows his hands working slow and sure, and 'two minutes' stays for the speed.",
+    "after": "It had taken about two minutes. Marta had the truck backed down the path by then, with the passenger door open.",
+    "fix": "",
+    "whose": "Claude",
+    "whose_evidence": "edit 286, the entry: \"drafted by Claude and called\" (the scene is from CT, his words are in next-version-scenes-2026-11-26.md section 3); this line is not in his words there, only in the draft",
+    "strength": "weak"
+  },
+  {
+    "chapter": "Chapter 32: The Rubber Band",
+    "line": 3925,
+    "cut": "Nobody let him have all of it.",
+    "kind": "summary",
+    "shown_by": "Curtis said he'd drive the route himself, list or no list. Priya wanted the shortfall to the dollar. Lou got up, came back from the kitchen trailer with the coffee can they kept the change in, and set it on the plywood, and it went around the table.",
+    "test": {
+      "fact": "no: what each person did is in the three sentences right after it",
+      "setup": "no: searched 'have all of it', 'all of it', 'let him have'; nothing later leans on it; not in plants-payoffs, knowledge-evidence or objects sheets (the coffee can line there is Ch 32's order slips, a different line)",
+      "orientation": "no: the table and the day are in 'That Friday he brought the ledger to the table himself.'",
+      "confusing": "no: nothing in the paragraph needs it to be understood",
+      "weight": "no: the table taking a share of what he claimed as 'his doing' is carried by Curtis taking the route, Priya asking for the number and the change can going around the table"
+    },
+    "why": "It sums up, ahead of time, the three things the table then does to share what he called his doing; it sits in problem scene 108 ('The table shares it.'), and CT's ruling on showing problems solved is still met because the sharing stays on the page as action.",
+    "after": "He told them the payment was short and that he thought it was his doing: the plan, and Denny, and the channel. Curtis said he'd drive the route himself, list or no list.",
+    "fix": "",
+    "whose": "Claude",
+    "whose_evidence": "map: CLAUDE, edit 211: not quoted as his; the entry says 'written by Claude'. drafts/chapter-32.md: 'No new words of CT's on the page. Everything new is Claude's.'",
+    "strength": "weak"
+  },
+  {
+    "chapter": "Chapter 35: Two Walnuts in One Fist",
+    "line": 4360,
+    "cut": "and let it go",
+    "kind": "explanation",
+    "shown_by": "He cracked two walnuts in one fist and looked at the fire, not at him. \"You've heard of mutually assured destruction, Elijah.\"",
+    "test": {
+      "fact": "no: that Lou drops Grace is shown by the nod and the change of subject in the next sentences",
+      "setup": "no: searched 'let it go', 'let it drop', 'Lou let', 'turned on the water'; the fire (Ch 36) and Ch 37 carry no line that leans on Lou letting Grace drop; not in the three sheets",
+      "orientation": "no: who is there and where is set by the stove and the lawn chair",
+      "confusing": "no: the move from Grace to the bomb is plain without it",
+      "weight": "no: the beat edit 214 planned (Lou has the question and drops it) is still on the page in 'Lou nodded.' and his turn to the fire and the walnuts, 'not at him'"
+    },
+    "why": "It names what the next sentence already shows, Lou moving off Grace, the same shape as the 'Lou noticed.' CT cut on 28 Nov.",
+    "after": "Lou nodded. He cracked two walnuts in one fist and looked at the fire, not at him.",
+    "fix": "",
+    "whose": "Claude",
+    "whose_evidence": "map: CLAUDE, edit 214: not quoted as his; the entry says 'written by Claude'. Entry 214: 'Lou lets Grace drop'; drafts/chapter-35.md notes: 'New: Lou asks ... He lets it go.'",
+    "strength": "weak"
+  }
+]

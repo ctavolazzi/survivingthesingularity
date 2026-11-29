@@ -1,0 +1,22 @@
+[
+  {
+    "chapter": "Chapter 7: You're Early",
+    "line": 553,
+    "cut": "David didn't say anything to that.",
+    "kind": "explanation",
+    "shown_by": "He let his eyes drop to his beer and kept them there.",
+    "test": {
+      "fact": "no: that David does not answer is carried by the next sentence (eyes down and kept there) and by the next paragraph, 'So Elijah showed him the last thing he had.'; David's next words come only after he reads the phone",
+      "setup": "no: searched 'didn't say anything to that', 'helped create', 'eyes drop', 'kept them there', 'Stay in your lane' in the book; nothing later leans on it; nothing in plants-payoffs, knowledge-evidence or objects sheets for it",
+      "orientation": "no: with the pronoun fix the actor stays David; the scene, the room and the people do not change",
+      "confusing": "no: no term or mechanism; David's turn comes later in the scene, on the page",
+      "weight": "no: the eyes dropping to the beer and staying there, right after Elijah's 'I kind of helped create it.', already carry David's refusal to answer; the sentence names nothing the action does not"
+    },
+    "why": "It says David stayed silent just before the sentence that shows him go silent, the same shape as the 'Lou noticed.' CT cut.",
+    "after": "\"I mean, as much as I'd like to, we're living through historic times, Dave. This is an unprecedented moment, and I kind of helped create it.\" David let his eyes drop to his beer and kept them there. So Elijah showed him the last thing he had.",
+    "fix": "'He' becomes 'David' at the start of 'He let his eyes drop to his beer and kept them there.' (who wrote that sentence is not on record; it was in the Book now of edit 155)",
+    "whose": "Claude",
+    "whose_evidence": "CHECK line; EDITS.md entry 155: \"[CT's lines; the joins, \"Wes isn't really answering me\" kept from the book, \"Dave\", and \"David didn't say anything to that\" are Claude's]\"",
+    "strength": "clear"
+  }
+]

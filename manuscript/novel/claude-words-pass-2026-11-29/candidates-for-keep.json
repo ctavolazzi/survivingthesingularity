@@ -1,0 +1,342 @@
+[
+ {
+  "line": 553,
+  "chapter": "Chapter 7: You're Early",
+  "cut": "David didn't say anything to that.",
+  "kind": "explanation",
+  "shown_by": "He let his eyes drop to his beer and kept them there.",
+  "first_reader_why": "It says David stayed silent just before the sentence that shows him go silent, the same shape as the 'Lou noticed.' CT cut.",
+  "first_reader_test": {
+   "fact": "no: that David does not answer is carried by the next sentence (eyes down and kept there) and by the next paragraph, 'So Elijah showed him the last thing he had.'; David's next words come only after he reads the phone",
+   "setup": "no: searched 'didn't say anything to that', 'helped create', 'eyes drop', 'kept them there', 'Stay in your lane' in the book; nothing later leans on it; nothing in plants-payoffs, knowledge-evidence or objects sheets for it",
+   "orientation": "no: with the pronoun fix the actor stays David; the scene, the room and the people do not change",
+   "confusing": "no: no term or mechanism; David's turn comes later in the scene, on the page",
+   "weight": "no: the eyes dropping to the beer and staying there, right after Elijah's 'I kind of helped create it.', already carry David's refusal to answer; the sentence names nothing the action does not"
+  },
+  "page_after_cut": "He let his eyes drop to his beer and kept them there.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 1292,
+  "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+  "cut": ", and the quiet let everything else in",
+  "kind": "join",
+  "shown_by": "Some part of him had decided it was time, finally, to go through thirty years of things he had put away.",
+  "first_reader_why": "It joins the blocked phone to the memories, and the next sentence already makes that move.",
+  "first_reader_test": {
+   "fact": "no: that the texts have stopped stays (The phone was quiet), and that the memories come now is the next sentence's job",
+   "setup": "no: searched 'quiet let', 'let everything', 'everything else in' in book.txt (only line 1292; line 2980 is a different room) and the plants-payoffs, knowledge-evidence and objects sheets; nothing leans on it",
+   "orientation": "no: The phone was quiet still says the calls and texts have stopped, and the next sentence says that what follows is thirty years of things he had put away",
+   "confusing": "no: the next sentence gives why the memories come now (CT's beat in edit 94, his subconscious deciding it is time)",
+   "weight": "no: the weight is carried by the list of insults that follows and by the meltdown after it, not by this clause"
+  },
+  "page_after_cut": "The phone was quiet .",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 1292,
+  "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+  "cut": "Everything he had ever done to be liked, he had done to be anything but that.",
+  "kind": "summary",
+  "shown_by": "he had spent his whole life trying to prove them wrong",
+  "first_reader_why": "It is the paragraph summing itself up: the sentence about proving them wrong and the list before it already say it.",
+  "first_reader_test": {
+   "fact": "no: the motive is already in the same paragraph (he had spent his whole life trying to prove them wrong), the list before it shows what he did (the bigger piece, the tab, every wedding), and Ch 12 line 1023 has it too (he had spent so many years making it untrue that it had become part of his personality)",
+   "setup": "no: searched 'to be liked', 'be liked', 'anything but that', 'make it like him' in book.txt (only line 1292) and the three sheets; the later 'greedy little grub' callbacks (lines 2429, 3067, 3077) lean on Melody's insult, not on this line",
+   "orientation": "no: it says nothing about where or when; the next paragraph, His face was hot now, the same as on the bus, brings the reader back to the cab",
+   "confusing": "no: the list it closes already reads as what he did to prove them wrong, so nothing is left unexplained",
+   "weight": "no: the weight lands in the next paragraph, his sister calling him a greedy little piece of shit, and the bark of a laugh after it"
+  },
+  "page_after_cut": "Every wedding got played and every request got a sure, and along the way he learned to read a room and make it like him.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 1570,
+  "chapter": "Chapter 16: The Red Bin",
+  "cut": "Going off wasn't the plan.",
+  "kind": "join",
+  "shown_by": "All he'd meant to say was hello.",
+  "first_reader_why": "It says what the next sentence says; edit 160 wrote it to vary the openers, rewording the 19 Nov Doc's He hadn't meant to, so his beat stays carried by All he'd meant to say was hello.",
+  "first_reader_test": {
+   "fact": "no: that he never meant to go off is the next sentence, All he'd meant to say was hello",
+   "setup": "no: searched 'wasn't the plan', 'going off', 'went off', 'meant to say hello' in book.txt and the three sheets; line 125 (Ch 1, He went off.) is echoed by And Elijah went off., which stays; nothing leans on this sentence",
+   "orientation": "no: who and where are set by the shed scene before it, and the sentence after it keeps Elijah as the subject",
+   "confusing": "no: why he goes off is the next three sentences (a year of being told he'd calibrate, a stranger who fixes things for her neighbors)",
+   "weight": "no: the weight is in the reasons that follow, not in this opener"
+  },
+  "page_after_cut": "All he'd meant to say was hello.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 2138,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "cut": "He had done that arithmetic at the whiteboard, and then he had kept going.",
+  "kind": "summary",
+  "shown_by": "One company made the thing that had drawn his board. Zero people in the valley could say why it had put a trace where it did, and he was one of the zero. (L2077); He didn't mention Iowa. (L2080)",
+  "first_reader_why": "It recaps the whiteboard scene the reader saw sixty lines earlier, right after the sentence that already names the board as the reason he says nothing.",
+  "first_reader_test": {
+   "fact": "no: that he knew the numbers and went ahead anyway is on the page at L2077 (\"he was one of the zero\") and L2080 (\"He didn't mention Iowa.\")",
+   "setup": "no: searched 'arithmetic', 'kept going', 'whiteboard', 'Iowa'; the other 'arithmetic' lines (2652, 3225, 3900) are other sums; the confession at L2382 and the sheets (plants #49 paid at L2382; knowledge B1 at 2079, 2080, 2158, 2382) lean on L2077 and L2080, not on this line",
+   "orientation": "no: the line before, \"One company. Zero people who could read it.\", already points the reader back to the whiteboard",
+   "confusing": "no: \"But the real reason was the board, where he had used one himself, at midnight, and told no one.\" already gives the reason he stays quiet",
+   "weight": "no: his guilt is carried by \"That was his excuse.\" and \"the real reason was the board\"; this line adds no weight they lack"
+  },
+  "page_after_cut": "Zero people who could read it. Now a nineteen-year-old had done the same thing out loud.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 2174,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "cut": "The last number on her whiteboard was still a zero. Nobody in the valley could read what was inside those boxes, including the two people who had put it there.",
+  "kind": "summary",
+  "shown_by": "Neither of them could have said where the answer was in the code, so they tested it. (L2171); Nobody could have told you why the four lines worked, and Elijah was in no position to complain about that. (L2173)",
+  "first_reader_why": "It sums up a scene the two lines before already close; weak because edit 136 put it in as the moral CT asked for (\"come up with something that helps tie things together\") and the plants sheet lists it as #51's payoff.",
+  "first_reader_test": {
+   "fact": "no: that neither Tyler nor Elijah can read what is in the boxes is given at L2171 and L2173",
+   "setup": "no: searched 'zero', 'still a zero', 'read what', 'put it there', 'whiteboard', 'three numbers'; the later whiteboard lines (2305, 3670) lean on Marta's numbers at L2064 and L2077; Patricia's \"The one nobody can read.\" (L2331) answers her own L2133; Tyler's \"I can't read it\" (L2953) answers his L2134. Plants sheet #51 (\"Can anyone read what's inside the boxes?\", same scene) names this line as the payoff, but L2171 and L2173 pay the same question",
+   "orientation": "no: nobody moves and no time passes in it",
+   "confusing": "no: the test and the four lines nobody can explain already show what the zero means",
+   "weight": "no: the danger is carried by \"On the coldest night of the year, it would have stayed open all night.\" and by the fix nobody can explain"
+  },
+  "page_after_cut": "In the morning Marta read it, and ran the card through the laminator herself. / The forty units shipped in May.",
+  "sheets_that_quote_it": "plants-payoffs: Can anyone read what's inside the boxes?"
+ },
+ {
+  "line": 2308,
+  "chapter": "Chapter 21: Forty-One Views",
+  "cut": "He liked it a lot more than he had expected to like a drawing of two boxes.",
+  "kind": "explanation",
+  "shown_by": "Elijah forgot about the crimper. (L2308); \"Wait. No, this is really cool,\" he said. (L2309)",
+  "first_reader_why": "The narration names the feeling that his next line says out loud, and \"Wait. No\" already carries the change from \"What the fuck is a shouse?\".",
+  "first_reader_test": {
+   "fact": "no: what the drawing shows is in L2305 and Marta's line at L2307",
+   "setup": "no: searched 'drawing of two boxes', 'expected to like', 'liked it', 'two boxes'; nothing later leans on it; nothing in the three sheets",
+   "orientation": "no: he is still at the whiteboard, and the next line is his",
+   "confusing": "no: Marta's \"A shop that's set up to keep the person running it alive.\" and the bench-and-bed sentence before it explain the shouse",
+   "weight": "no: CT's beat for the scene (\"he marvels at it\", edit 296) is carried by his own \"this is really cool\" and by the rafters paragraph"
+  },
+  "page_after_cut": "A person could weld a bracket at that bench and sleep at the other end of the same room, with the stove going.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 2537,
+  "chapter": "Chapter 24: A Chair a Foot Closer",
+  "cut": ", and Elijah did the part he knew",
+  "kind": "join",
+  "shown_by": "Before the insulation went in, he laced the walls with temperature sensors, so the shell could report on itself for the rest of its life.",
+  "first_reader_why": "The clause announces the sensor work that the next sentence shows.",
+  "first_reader_test": {
+   "fact": "no: what he did is the next two sentences, the sensors and the dashboard",
+   "setup": "no: searched 'part he knew', 'did the part', 'his lane'; nothing later; nothing in the three sheets",
+   "orientation": "no: \"his house\" keeps Elijah in the sentence, so the next sentence's \"he\" can only be him",
+   "confusing": "no",
+   "weight": "no: his comedown after the broken coupon is carried by \"He kept the two halves.\" and the coupon a month"
+  },
+  "page_after_cut": "So Marta welded the spine of his house .",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 2828,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "cut": "She touched the low string with one finger.",
+  "kind": "join",
+  "shown_by": "",
+  "first_reader_why": "It is a small gesture that only bridges two parts of one speech of hers, and her words run on without it.",
+  "first_reader_test": {
+   "fact": "no: touching a string gives no fact; the strings themselves are named in her next sentence, which stays",
+   "setup": "no: searched 'low string', 'one finger', 'touched the', 'flat wound' in the whole book; nothing later leans on the touch, and the plants, knowledge and objects sheets do not quote it (the objects sheet quotes lines 2824 and 2839 for the birthday Telecaster, not this one)",
+   "orientation": "no: she has just laid the case in front of him and is the only one speaking; the touch places nobody and moves nobody",
+   "confusing": "no: the turn from her father's guitar to the strings is plain from her own words",
+   "weight": "no: the weight of the gift is in 'It's the same one my dad used to play' and 'so I know it's good', which stay; the touch names no weight the words do not carry"
+  },
+  "page_after_cut": "But this is the one he used to play, so I know it's good.\" \"Curtis said you like flat wound strings, so we got you those too.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 3028,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "cut": "She ran a finger along the shelf.",
+  "kind": "join",
+  "shown_by": "",
+  "first_reader_why": "It is a small gesture that only bridges two parts of one speech of hers about her work.",
+  "first_reader_test": {
+   "fact": "no: her finger on the shelf gives no fact; the stones are in her next words and the red-eyed mouse in the next paragraph",
+   "setup": "no: searched 'ran a finger', 'along the shelf', 'the shelf', 'picked one up' in the whole book; the next line, 'She picked one up, turned it around and handed it to him. It was another mouse', still reads from 'these little guys' two lines up and the figures he stood to look at; the sheets do not quote it",
+   "orientation": "no: she is already at the shelf (she 'returned it to its spot on the shelf' at line 3018) and the next sentence has her pick a figure up; nobody is placed or moved by it",
+   "confusing": "no: the turn from how long it took to what stones she uses is plain from her own words",
+   "weight": "no: the month of work and the twelve thousand dollars carry the moment, and they stay"
+  },
+  "page_after_cut": "Could have probably got it done in a couple weeks, but I decided to take my time and really do it right.\" \"I use mostly rubies, but if I don't have rubies, garnets.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 3235,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "cut": ", where her note had been",
+  "kind": "explanation",
+  "shown_by": "\"They cut my note off,\" she said, and went back to her plate.",
+  "first_reader_why": "It tells the reader what Marta is looking at one beat before she says it herself, the third telling in four lines (weak: it could be counted as a repeat, which the repeat pass already covered and did not list).",
+  "first_reader_test": {
+   "fact": "no: that the knockoff cut her note off is given at line 3232 (\"Whoever it was had cut Marta's note off the drawings.\") and in her own words in the next sentence; where she looks, \"the bottom corner of the drawing\", stays",
+   "setup": "no: searched 'where her note', 'her note', 'note off', 'Marta's note', 'bottom corner' in the book; only line 3232 and this line; nothing in plants-payoffs, knowledge-evidence or objects",
+   "orientation": "no: she is still looking at the drawing Tyler threw up on the big screen; who and where do not change",
+   "confusing": "no: why she looks at that corner is answered by her next words, in the same paragraph",
+   "weight": "no: her flat \"They cut my note off,\" and going back to her plate carry the hurt; the clause says it first and takes the punch off her line"
+  },
+  "page_after_cut": "Marta was looking at the bottom corner of the drawing .",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 3337,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "cut": "Nobody had brought an argument.",
+  "kind": "explanation",
+  "shown_by": "Dinner on the Friday before Thanksgiving was just dinner.",
+  "first_reader_why": "It explains \"just dinner\" between two lines that already say the dinner was ordinary; CT's beat (\"It's a normal day\") stays (weak: it is a small callback to the pledge Friday).",
+  "first_reader_test": {
+   "fact": "no: that this Friday was ordinary is said by \"was just dinner\" before it and \"it was a normal day\" after it",
+   "setup": "no: searched 'brought an argument', 'argument', 'just dinner', 'normal day'; it looks back to \"The argument came to the table anyway.\" (line 3237), but no later line leans on it; nothing in the three sheets",
+   "orientation": "no: the day, the table and Curtis standing up with his phone are in the sentences that stay",
+   "confusing": "no: no term or mechanism",
+   "weight": "no: the turn from an ordinary dinner is carried by \"right up until Curtis stood up with his phone in his hand\""
+  },
+  "page_after_cut": "Dinner on the Friday before Thanksgiving was just dinner. People were eating, and it was a normal day, right up until Curtis stood up with his phone in his hand.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 3352,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "cut": ", and the table had learned to eat through his headlines",
+  "kind": "explanation",
+  "shown_by": "\"Oh my God, Curtis, come on,\" Priya said. \"Not another one. Can't you see we're eating?\"",
+  "first_reader_why": "It explains why the table tunes Curtis out, which Priya's \"Not another one\" has just shown, and the cut leaves CT's dictated pair standing; it keeps \"Curtis was a wingnut\" (his ruling Q20: all four \"wingnut\" stay) (weak: \"The forks stopped\" answers \"eat through\").",
+  "first_reader_test": {
+   "fact": "no: that the table is used to Curtis's alarms is on the page in Priya's \"Not another one. Can't you see we're eating?\" (line 3339), and earlier he reads the robotaxi fires to the table (line 1909)",
+   "setup": "no: searched 'headlines', 'eat through', 'forks'; \"The forks stopped.\" still plays against \"People were eating\" and \"Can't you see we're eating?\"; nothing in the three sheets",
+   "orientation": "no: the table, the speakers and Marta's unfinished line are unchanged",
+   "confusing": "no: \"wingnut\" is CT's word and stays; his own pair, \"Curtis was a wingnut. But Marta was shaken.\", reads whole",
+   "weight": "no: the weight is Marta stopping mid-sentence, \"Sentences didn't get left unfinished when they were hers.\" and \"The forks stopped.\", which all stay"
+  },
+  "page_after_cut": "Curtis was a wingnut .",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 3442,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "cut": "He didn't have to be asked.",
+  "kind": "explanation",
+  "shown_by": "He came back the first Saturday in January, and February, and March.",
+  "first_reader_why": "It tells the reader Tyler kept at it on his own one sentence before the months show him doing it, the shape of the \"Lou noticed.\" CT cut, and it sits oddly after Priya did ask him to come back every month.",
+  "first_reader_test": {
+   "fact": "no: that he kept the readings going is shown by \"He came back the first Saturday in January, and February, and March.\"; Priya had already set the schedule (\"You come back the same day every month\", line 3438)",
+   "setup": "no: searched 'to be asked', 'be asked', 'towels', 'first Saturday', 'chalk', 'pump house'; nothing later leans on it (the later pump house lines, 4026 and 4143, are other matters); nothing in the three sheets",
+   "orientation": "no: \"He\" in the sentence after Irene's is still Tyler, the last man named (\"Tyler looked at the blue on his palm.\"); the place and the months stay",
+   "confusing": "no: no term or mechanism",
+   "weight": "no: Tyler's turn is carried by \"He put the phone in his pocket.\" and three months of readings; the line only names what they show"
+  },
+  "page_after_cut": "Irene ran her towels on Sunday.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 3517,
+  "chapter": "Chapter 29: Ink and Pencil",
+  "cut": "She didn't say who.",
+  "kind": "explanation",
+  "shown_by": "Beside her, Hector was looking at the floor.",
+  "first_reader_why": "\"Somebody quits\" already does not say who and Hector's look says who it might be, so the line explains the gap between them; it also repeats the shape of Reuben's \"He didn't name anyone.\" three lines up.",
+  "first_reader_test": {
+   "fact": "no: \"Somebody quits\" already names no one, and Hector looking at the floor carries who she may mean",
+   "setup": "no: searched 'say who', 'quits', 'Somebody quits', 'Hector'; the Ochoas leaving (line 4378, \"The Ochoas left the Saturday before the festival.\") leans on \"Somebody quits\" and on Hector's look, which both stay; \"He didn't say who.\" at line 4254 is another scene; nothing in the three sheets",
+   "orientation": "no: who speaks (Lupe Ochoa, from the back) and who sits beside her (Hector) stay",
+   "confusing": "no: no term or mechanism",
+   "weight": "no: Hector's eyes on the floor carry the hint without help"
+  },
+  "page_after_cut": "Somebody quits, said Lupe Ochoa, from the back. Beside her, Hector was looking at the floor.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 3575,
+  "chapter": "Chapter 30: Item Seven",
+  "cut": "Priya thought about that.",
+  "kind": "explanation",
+  "shown_by": "\"Then one name,\" she said. \"Then the number. Then stop.\"",
+  "first_reader_why": "It says Priya weighed Grace's point just before her changed advice shows she did; CT's ask to show people learning from each other (CT-RULINGS, \"Showing them solve problems\") is still met by the advice itself (weak: the pause is also a beat of rhythm).",
+  "first_reader_test": {
+   "fact": "no: nothing happens in it; her changed advice is the next sentence",
+   "setup": "no: searched 'thought about that', 'one name', 'back of her hand'; the payoff (\"The name on the back of her hand was Rosa's.\", line 3593) leans on Grace's \"You open with who\" and the name she writes, which stay; nothing in the three sheets",
+   "orientation": "no, with the fix: \"she said\" becomes \"Priya said\", so the speaker is named",
+   "confusing": "no: no term or mechanism",
+   "weight": "no: Priya taking Grace's point is shown by her new order, a name before the number"
+  },
+  "page_after_cut": "\"Then one name,\" she said.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 3870,
+  "chapter": "Chapter 32: The Rubber Band",
+  "cut": "His hands hadn't hurried once.",
+  "kind": "summary",
+  "shown_by": "He opened the kit and went through it with one hand.",
+  "first_reader_why": "It sums up the splint paragraph, which already shows his hands working slow and sure, and 'two minutes' stays for the speed.",
+  "first_reader_test": {
+   "fact": "no: the time stays in 'It had taken about two minutes.'; how he worked is told step by step in the splint paragraph (one hand, without looking, flat knots)",
+   "setup": "no: searched 'hurried', 'hurry', 'hadn't hurried'; nothing later leans on it; not in plants-payoffs, knowledge-evidence or objects sheets",
+   "orientation": "no: nobody moves in it; who and where are already set",
+   "confusing": "no: it explains no term or mechanism; the splinting is shown",
+   "weight": "no: the calm is carried by 'went through it with one hand', 'rolled them into long strips without looking, the way he cracked walnuts', the flat knots, and by 'He didn't run. He was there very fast.'; 'Combat.' pays it off either way"
+  },
+  "page_after_cut": "It had taken about two minutes.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 3925,
+  "chapter": "Chapter 32: The Rubber Band",
+  "cut": "Nobody let him have all of it.",
+  "kind": "summary",
+  "shown_by": "Curtis said he'd drive the route himself, list or no list. Priya wanted the shortfall to the dollar. Lou got up, came back from the kitchen trailer with the coffee can they kept the change in, and set it on the plywood, and it went around the table.",
+  "first_reader_why": "It sums up, ahead of time, the three things the table then does to share what he called his doing; it sits in problem scene 108 ('The table shares it.'), and CT's ruling on showing problems solved is still met because the sharing stays on the page as action.",
+  "first_reader_test": {
+   "fact": "no: what each person did is in the three sentences right after it",
+   "setup": "no: searched 'have all of it', 'all of it', 'let him have'; nothing later leans on it; not in plants-payoffs, knowledge-evidence or objects sheets (the coffee can line there is Ch 32's order slips, a different line)",
+   "orientation": "no: the table and the day are in 'That Friday he brought the ledger to the table himself.'",
+   "confusing": "no: nothing in the paragraph needs it to be understood",
+   "weight": "no: the table taking a share of what he claimed as 'his doing' is carried by Curtis taking the route, Priya asking for the number and the change can going around the table"
+  },
+  "page_after_cut": "He told them the payment was short and that he thought it was his doing: the plan, and Denny, and the channel. Curtis said he'd drive the route himself, list or no list.",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 4360,
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "cut": "and let it go",
+  "kind": "explanation",
+  "shown_by": "He cracked two walnuts in one fist and looked at the fire, not at him. \"You've heard of mutually assured destruction, Elijah.\"",
+  "first_reader_why": "It names what the next sentence already shows, Lou moving off Grace, the same shape as the 'Lou noticed.' CT cut on 28 Nov.",
+  "first_reader_test": {
+   "fact": "no: that Lou drops Grace is shown by the nod and the change of subject in the next sentences",
+   "setup": "no: searched 'let it go', 'let it drop', 'Lou let', 'turned on the water'; the fire (Ch 36) and Ch 37 carry no line that leans on Lou letting Grace drop; not in the three sheets",
+   "orientation": "no: who is there and where is set by the stove and the lawn chair",
+   "confusing": "no: the move from Grace to the bomb is plain without it",
+   "weight": "no: the beat edit 214 planned (Lou has the question and drops it) is still on the page in 'Lou nodded.' and his turn to the fire and the walnuts, 'not at him'"
+  },
+  "page_after_cut": "Lou nodded .",
+  "sheets_that_quote_it": ""
+ },
+ {
+  "line": 4791,
+  "chapter": "Chapter 39: It's Six Now",
+  "cut": "It came out hard, and there was nothing hard under it.",
+  "kind": "explanation",
+  "shown_by": "He set the glass down, came around the bar and got Elijah in a big bear hug.",
+  "first_reader_why": "It tells the reader the hostility is not real one sentence before the bear hug shows exactly that, the way CT dictated it in edit 445 ('it's not really real hostility. And he just, like, hugs him').",
+  "first_reader_test": {
+   "fact": "no: nothing happens in it; David's words are on the line before and the hug is in the next sentence",
+   "setup": "no: searched 'came out hard', 'nothing hard', 'hard under', 'cat dragged', 'bear hug' in the book and the three sheets; only this line",
+   "orientation": "no: who is speaking (David, 'he said'), where (the Bear Flag) and who is in the room are set by the lines before it",
+   "confusing": "no: whether David is really angry is answered by the hug in the very next sentence, in the same paragraph",
+   "weight": "no: the hug and, two lines on, 'I love you. I already forgave you a while ago.' carry how much the welcome means; this line only names it"
+  },
+  "page_after_cut": "He set the glass down, came around the bar and got Elijah in a big bear hug.",
+  "sheets_that_quote_it": ""
+ }
+]

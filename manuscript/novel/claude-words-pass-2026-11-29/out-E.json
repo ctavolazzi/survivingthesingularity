@@ -1,0 +1,42 @@
+[
+  {
+    "chapter": "Chapter 26: The Indignant Worm",
+    "line": 2828,
+    "cut": "She touched the low string with one finger.",
+    "kind": "join",
+    "shown_by": "",
+    "test": {
+      "fact": "no: touching a string gives no fact; the strings themselves are named in her next sentence, which stays",
+      "setup": "no: searched 'low string', 'one finger', 'touched the', 'flat wound' in the whole book; nothing later leans on the touch, and the plants, knowledge and objects sheets do not quote it (the objects sheet quotes lines 2824 and 2839 for the birthday Telecaster, not this one)",
+      "orientation": "no: she has just laid the case in front of him and is the only one speaking; the touch places nobody and moves nobody",
+      "confusing": "no: the turn from her father's guitar to the strings is plain from her own words",
+      "weight": "no: the weight of the gift is in 'It's the same one my dad used to play' and 'so I know it's good', which stay; the touch names no weight the words do not carry"
+    },
+    "why": "It is a small gesture that only bridges two parts of one speech of hers, and her words run on without it.",
+    "after": "\"No. Same model. My dad hasn't had a guitar for a long time. But this is the one he used to play, so I know it's good. Curtis said you like flat wound strings, so we got you those too.",
+    "fix": "No name or pronoun changes. Only the quote marks close up: the closing one after \"good.\" and the opening one before \"Curtis\" go, so her two parts run as one quote.",
+    "whose": "Claude",
+    "whose_evidence": "The map: CHECK, edit 435. Edit 435 entry, after listing CT beats for the guitar: \"Mine: the narration\" (the sentence is narration inside the birthday scene, not one of his quoted lines).",
+    "strength": "weak"
+  },
+  {
+    "chapter": "Chapter 26: The Indignant Worm",
+    "line": 3028,
+    "cut": "She ran a finger along the shelf.",
+    "kind": "join",
+    "shown_by": "",
+    "test": {
+      "fact": "no: her finger on the shelf gives no fact; the stones are in her next words and the red-eyed mouse in the next paragraph",
+      "setup": "no: searched 'ran a finger', 'along the shelf', 'the shelf', 'picked one up' in the whole book; the next line, 'She picked one up, turned it around and handed it to him. It was another mouse', still reads from 'these little guys' two lines up and the figures he stood to look at; the sheets do not quote it",
+      "orientation": "no: she is already at the shelf (she 'returned it to its spot on the shelf' at line 3018) and the next sentence has her pick a figure up; nobody is placed or moved by it",
+      "confusing": "no: the turn from how long it took to what stones she uses is plain from her own words",
+      "weight": "no: the month of work and the twelve thousand dollars carry the moment, and they stay"
+    },
+    "why": "It is a small gesture that only bridges two parts of one speech of hers about her work.",
+    "after": "\"It took me a month. Could have probably got it done in a couple weeks, but I decided to take my time and really do it right. I use mostly rubies, but if I don't have rubies, garnets.",
+    "fix": "No name or pronoun changes. Only the quote marks close up: the closing one after \"right.\" and the opening one before \"I use\" go, so her two parts run as one quote.",
+    "whose": "Claude",
+    "whose_evidence": "The map: CLAUDE, edit 489, quoted in the entry. Edit 489 entry, in its flagged list of Claude words: \"She ran a finger along the shelf\"",
+    "strength": "weak"
+  }
+]

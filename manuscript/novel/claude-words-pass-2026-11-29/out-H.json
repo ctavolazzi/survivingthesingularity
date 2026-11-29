@@ -1,0 +1,22 @@
+[
+  {
+    "chapter": "Chapter 39: It's Six Now",
+    "line": 4791,
+    "cut": "It came out hard, and there was nothing hard under it.",
+    "kind": "explanation",
+    "shown_by": "He set the glass down, came around the bar and got Elijah in a big bear hug.",
+    "test": {
+      "fact": "no: nothing happens in it; David's words are on the line before and the hug is in the next sentence",
+      "setup": "no: searched 'came out hard', 'nothing hard', 'hard under', 'cat dragged', 'bear hug' in the book and the three sheets; only this line",
+      "orientation": "no: who is speaking (David, 'he said'), where (the Bear Flag) and who is in the room are set by the lines before it",
+      "confusing": "no: whether David is really angry is answered by the hug in the very next sentence, in the same paragraph",
+      "weight": "no: the hug and, two lines on, 'I love you. I already forgave you a while ago.' carry how much the welcome means; this line only names it"
+    },
+    "why": "It tells the reader the hostility is not real one sentence before the bear hug shows exactly that, the way CT dictated it in edit 445 ('it's not really real hostility. And he just, like, hugs him').",
+    "after": "\"Holy shit,\" he said. \"Look what the fucking cat dragged in. Where the hell have you been?\"\nHe set the glass down, came around the bar and got Elijah in a big bear hug.",
+    "fix": "",
+    "whose": "Claude",
+    "whose_evidence": "edit 445: quoted in the entry after the mark 'Mine:' (\"Mine: \"It came out hard, and there was nothing hard under it.\"\")",
+    "strength": "clear"
+  }
+]

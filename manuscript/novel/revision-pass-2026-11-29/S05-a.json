@@ -1,0 +1,211 @@
+[
+ {
+  "kind": "swap",
+  "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+  "line": 1289,
+  "quote": "he never imagined he'd ever have done in his life",
+  "line2": "",
+  "quote2": "",
+  "what": "The doubled never and ever and the would-have-done tangle the line that sets up the block, so the reader trips right before the beat it is building to.",
+  "offer": "he never in his life thought he'd do",
+  "test": {},
+  "fix": "",
+  "words_saved": 2,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+  "line": 1292,
+  "quote": "and he had spent his whole life trying to prove them wrong",
+  "line2": 1292,
+  "quote2": "Everything he had ever done to be liked, he had done to be anything but that.",
+  "what": "Both say his whole life went into disproving the people who named him, one before the cake, tab and weddings and one after them, so the paragraph makes the same point twice around its own examples.",
+  "offer": "One line, at the end, after the cake, the tab and the weddings: it must carry that it was his whole life, that the people were the ones who were supposed to know him, and that being liked was how he fought them (for example, end the earlier sentence at \"supposed to know him.\" and keep the closing line).",
+  "test": {
+   "piece1": "the whole life, and that he was answering people who were supposed to know him (that clause stays either way)",
+   "piece2": "the same whole life, plus that being liked was the method and \"that\" is the names (greedy, selfish, dumb); it is the paragraph's last word before the hot face on the bus"
+  },
+  "fix": "",
+  "words_saved": 12,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+  "line": 1313,
+  "quote": "It was met only with the crushing weight of his own feelings in the silence.",
+  "line2": 1314,
+  "quote2": "The engine ticked as it cooled. Up the hill a branch moved. There was no voice and no sign.",
+  "what": "A stock phrase tells the silence and its weight, and the next line shows that silence with the ticking engine, the branch and no voice; the \"It\" also has nothing clear to point back to.",
+  "offer": "",
+  "test": {
+   "fact": "no: the next line gives the silence and that no answer came",
+   "setup": "no: searched \"crushing\", \"weight of\", \"in the silence\"; the only other \"crushing\" is line 923, unrelated; not in the three sheets",
+   "orientation": "no: still in the cab, same minute; line 1312 and line 1314 hold the place",
+   "confusing": "no: it explains nothing; its own \"It\" is the unclear part",
+   "weight": "no: \"He actually waited\" and \"like a man who has asked a fair question and is owed an answer\" (line 1312), \"Nobody was listening, or somebody was and had decided not to say\" (line 1314) and the crying at line 1318 carry it"
+  },
+  "fix": "",
+  "words_saved": 15,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+  "line": 1318,
+  "quote": "the way the yelling had",
+  "line2": "",
+  "quote2": "",
+  "what": "A \"the way\" habit that jingles against \"all the way\" three words later.",
+  "offer": "like the yelling had",
+  "test": {},
+  "fix": "",
+  "words_saved": 1,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+  "line": 1319,
+  "quote": "The rain didn't care.",
+  "line2": 1319,
+  "quote2": "It was not for him and it was not against him.",
+  "what": "Two sentences in a row say the rain is indifferent to him.",
+  "offer": "One statement of the rain's indifference, keeping \"kept on at the same rate\" and the roofs it falls on (for example, \"The rain kept on at the same rate. It was not for him and it was not against him.\").",
+  "test": {
+   "piece1": "the rain's indifference, said flat and plain",
+   "piece2": "the same indifference, with the sense that it is no answer from God either way, after the yelling at the roof"
+  },
+  "fix": "\"It kept on\" becomes \"The rain kept on\"",
+  "words_saved": 3,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1324,
+  "quote": "All of it had come to pass.",
+  "line2": "",
+  "quote2": "",
+  "what": "It restates the paragraph's first sentence after the list, and it stands between \"Her.\" and \"He was still there.\"",
+  "offer": "",
+  "test": {
+   "fact": "no: \"Everything he had ever been afraid of had happened\" opens the same paragraph",
+   "setup": "no: searched \"come to pass\" (only use) and \"had happened\"; not in the three sheets",
+   "orientation": "no: first light, the cab, given in line 1323",
+   "confusing": "no",
+   "weight": "no: the list ending on \"Her.\" and the one-line paragraph \"He was still there.\" carry it, and land harder next to each other"
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1341,
+  "quote": "He could have taken it.",
+  "line2": "",
+  "quote2": "",
+  "what": "Vague: \"it\" is the Lodi scrap offer from line 1338, and the loan paragraph and the book paragraph sit in between, so the reader has to hunt for what he could have taken.",
+  "offer": "He could have taken the scrap money.",
+  "test": {},
+  "fix": "",
+  "words_saved": -2,
+  "strength": "clear"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1353,
+  "quote": "Elijah didn't want to pile more onto David's plate.",
+  "line2": 1353,
+  "quote2": "He wished, honestly, that he could be there for his friend instead of needing his friend.",
+  "what": "Both say he will not lean on David; the first in a stock phrase, the second plainly and with more in it.",
+  "offer": "One sentence that carries that David had already offered, that Elijah won't add to what David is carrying, and that he wishes he were the one helping; the second sentence already does all of it after \"And David had offered once already.\"",
+  "test": {
+   "piece1": "he won't burden David (stock phrase; nothing on the page says what is on David's plate)",
+   "piece2": "the same reluctance, plus the wish to be there for David instead, in his plain voice"
+  },
+  "fix": "",
+  "words_saved": 9,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1400,
+  "quote": "Here it was nothing, and it was everything, because it was all there was.",
+  "line2": "",
+  "quote2": "",
+  "what": "A mirrored nothing-and-everything line built to be quoted, where the plain fact does the job.",
+  "offer": "Here it was all he had.",
+  "test": {},
+  "fix": "",
+  "words_saved": 8,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1518,
+  "quote": "He didn't know why exactly, but something about this one caught his attention.",
+  "line2": "",
+  "quote2": "",
+  "what": "He already didn't know why he stopped on it at line 1387, \"this one\" reads like a first look at an email he has read and nearly answered, and \"caught\" comes back two lines later in \"caught his eye\".",
+  "offer": "This time something in it reached him.",
+  "test": {},
+  "fix": "",
+  "words_saved": 6,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1522,
+  "quote": "For whatever reason, or set of reasons, he decided to reply.",
+  "line2": "",
+  "quote2": "",
+  "what": "It announces the decision that the next paragraph shows him making, and it is one more can't-say-why beat after lines 1387 and 1518.",
+  "offer": "",
+  "test": {
+   "fact": "no: line 1523 \"Writing back was the hardest thing he'd done in that town\" gives that he replied",
+   "setup": "no: searched \"set of reasons\", \"decided to reply\"; plants row 39 (Will Elijah answer Grace?) is paid at line 1524, not here",
+   "orientation": "no: same cab, same hour",
+   "confusing": "no: the reasons are on the page (the food bank, the twenty, the feeling in his chest at line 1518, the photo and the smile)",
+   "weight": "no: the twenty minutes of thumbs and the stop at the windshield in line 1523 carry it"
+  },
+  "fix": "",
+  "words_saved": 11,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1542,
+  "quote": "There was a certain sense of familiarity right away. If you'd asked Elijah to explain it, he couldn't. But something about that call",
+  "line2": "",
+  "quote2": "",
+  "what": "\"A certain sense of\" is vague, and \"couldn't explain it\" is the same can't-say-why beat the chapter has already used at lines 1387, 1518 and 1522; the stove line after it is the part that works.",
+  "offer": "It felt familiar right away. Something about that call",
+  "test": {},
+  "fix": "",
+  "words_saved": 14,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1555,
+  "quote": "All his pent-up pain started rolling out of his lungs at once.",
+  "line2": "",
+  "quote2": "",
+  "what": "Stock \"pent-up\" and pain rolling out of lungs, when the laugh getting away from him and the wiped eyes already show the release; the line only needs to say how much was in it.",
+  "offer": "It had five months in it.",
+  "test": {},
+  "fix": "",
+  "words_saved": 6,
+  "strength": "clear"
+ }
+]

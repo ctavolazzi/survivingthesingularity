@@ -1,0 +1,103 @@
+[
+ {
+  "kind": "swap",
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "line": 4323,
+  "quote": "getting steadily more animated with each breath",
+  "line2": "",
+  "quote2": "",
+  "what": "A stock phrase that names the change instead of letting us see or hear it; the speech that follows is already louder and more worked up.",
+  "offer": "and getting louder as he went",
+  "test": {},
+  "fix": "",
+  "words_saved": 1,
+  "strength": "clear"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 36: This Is the Gate",
+  "line": 4452,
+  "quote": "She wanted him to have an answer.",
+  "line2": 4452,
+  "quote2": "He could see that she would have taken almost anything.",
+  "what": "Back to back, both sentences say the same thing: she is hoping he will give her something, anything, she can accept.",
+  "offer": "One sentence that keeps her wanting an answer, how little she would have settled for, and that this is his read of her, so \"He had only the one.\" still lands. Sketch: He could see she would have taken almost any answer.",
+  "test": {
+   "piece 1": "carries that she wants him to have an answer, which the merged sentence keeps in \"any answer\".",
+   "piece 2": "carries his read of her and how low her bar was (\"almost anything\"), and gives \"He had only the one\" its noun; the merged sentence keeps both."
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 36: This Is the Gate",
+  "line": 4498,
+  "quote": "Elijah's voice was barely a whisper.",
+  "line2": "",
+  "quote2": "",
+  "what": "\"Barely a whisper\" is a stock phrase at the last thing he says to her.",
+  "offer": "He could hardly get it out.",
+  "test": {},
+  "fix": "",
+  "words_saved": 0,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 36: This Is the Gate",
+  "line": 4500,
+  "quote": "Her chin quivered only for a moment, threatening tears that didn't come.",
+  "line2": "",
+  "quote2": "",
+  "what": "\"Threatening tears that didn't come\" is a stock, written-sounding phrase where the plain physical thing is stronger.",
+  "offer": "Her chin shook, once, and she didn't cry.",
+  "test": {},
+  "fix": "",
+  "words_saved": 4,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 36: This Is the Gate",
+  "line": 4502,
+  "quote": "watching her silhouette grow smaller and smaller",
+  "line2": "",
+  "quote2": "",
+  "what": "\"Grow smaller and smaller\" is a stock closing image; the fire she is walking toward gives a plainer, truer one.",
+  "offer": "watching her get small against the fire",
+  "test": {},
+  "fix": "",
+  "words_saved": 0,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 37: New Tape on an Old Gate",
+  "line": 4529,
+  "quote": "Elijah's eyes glazed over, and he looked out past Lou",
+  "line2": "",
+  "quote2": "",
+  "what": "\"Glazed over\" usually means a dull or bored look, the wrong signal here, and his eyes have already filled two lines up (\"Elijah's eyes had filled.\").",
+  "offer": "Elijah looked away, out past Lou",
+  "test": {},
+  "fix": "",
+  "words_saved": 4,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 37: New Tape on an Old Gate",
+  "line": 4538,
+  "quote": "there was a little fear in his eyes, and the tears were welling up again",
+  "line2": "",
+  "quote2": "",
+  "what": "It looks at Elijah's eyes from outside in a scene told from inside him, and \"welling up\" is a stock phrase.",
+  "offer": "he was a little afraid, and his eyes filled again",
+  "test": {},
+  "fix": "",
+  "words_saved": 5,
+  "strength": "weak"
+ }
+]

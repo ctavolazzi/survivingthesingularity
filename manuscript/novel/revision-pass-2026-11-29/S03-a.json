@@ -1,0 +1,144 @@
+[
+ {
+  "kind": "swap",
+  "chapter": "Chapter 8: Elijah Madrona",
+  "line": 614,
+  "quote": "He was no stranger to that kind of look.",
+  "line2": "",
+  "quote2": "",
+  "what": "A stock phrase; the plain verb says the same thing, and the joke in the next line still lands.",
+  "offer": "He knew that kind of look.",
+  "test": {},
+  "fix": "",
+  "words_saved": 3,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 8: Elijah Madrona",
+  "line": 631,
+  "quote": "Elijah didn't really know how to answer.",
+  "line2": 631,
+  "quote2": "\"I, uh. I mean…\"",
+  "what": "The narration says he has no answer, and his stammer, right after it, shows the same thing.",
+  "offer": "",
+  "test": {
+   "fact": "no: the stammer and the moderator's \"Don't answer that\" give it",
+   "setup": "no: searched \"how to answer\"; only this line; nothing in the sheets for L631",
+   "orientation": "no: the moderator puts the question to Elijah by name, so the stammer reads as his",
+   "confusing": "no",
+   "weight": "no: the stammer, the moderator cutting him off, and the lost sentence at L637 carry the moment"
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 8: Elijah Madrona",
+  "line": 705,
+  "quote": "It was clearly fish of some kind, so it had to be fresh.",
+  "line2": "",
+  "quote2": "",
+  "what": "\"Clearly\" and \"so it had to be\" make a chain of logic that doesn't follow; a plain description does the job, and \"of some kind\" still sets up \"What's the fish?\"",
+  "offer": "It was fish of some kind, and very fresh.",
+  "test": {},
+  "fix": "",
+  "words_saved": 4,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 8: Elijah Madrona",
+  "line": 705,
+  "quote": "It was presented incredibly.",
+  "line2": 705,
+  "quote2": "On each one was a little square club sandwich, three layers high.",
+  "what": "A judging word after the paragraph has already shown the plating: three layers, wafer-thin bread, one quail egg on top.",
+  "offer": "",
+  "test": {
+   "fact": "no: the paragraph already gives how it was built and set on the plate",
+   "setup": "no: searched \"presented\" and \"presentation\"; the only other hit (L2453) is unrelated; nothing in the sheets",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: how much the plate weighs comes from \"sixty bucks a square\", Ruby's list, and \"more than my rent back home\""
+  },
+  "fix": "",
+  "words_saved": 4,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 9: The Wrong Verb",
+  "line": 731,
+  "quote": "the way you'd report the weather",
+  "line2": "",
+  "quote2": "",
+  "what": "A \"the way\" simile; the same weather picture was used four pages back (L600, \"as if Elijah did the weather\"), and Ruby's next words already say this is routine.",
+  "offer": "",
+  "test": {
+   "fact": "no: Ruby's \"She always does the dishes\" says it is routine",
+   "setup": "no: searched \"weather\" (L93, L600, L1908); none leans on this line; nothing in the sheets",
+   "orientation": "no: \"one of them told Ruby\" keeps speaker and listener",
+   "confusing": "no",
+   "weight": "no: the caterers standing in the hall \"like people sent out of their own room\" (L730) carry their mood"
+  },
+  "fix": "End the sentence at \"told Ruby.\" (drop the comma before the cut words).",
+  "words_saved": 6,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 9: The Wrong Verb",
+  "line": 738,
+  "quote": "closing Elijah off from seeing what was going on",
+  "line2": "",
+  "quote2": "",
+  "what": "Explains what the shut door already does; the round window was papered over from the inside a few lines earlier (L729).",
+  "offer": "",
+  "test": {
+   "fact": "no: L729 gives the papered window and the shut door, and \"it swung shut behind him\" stays",
+   "setup": "no: L802 \"He never saw her face straight on\" leans on him not seeing, but L729 carries that; searched \"seeing what\" and \"see what was going on\" (only this line)",
+   "orientation": "no: \"from the hall\" stays, so the reader knows he is outside, listening",
+   "confusing": "no",
+   "weight": "no"
+  },
+  "fix": "End the first sentence at \"behind him.\" and change \"he could still hear\" to \"Elijah could still hear\" (without the clause, \"he\" would read as Ruby).",
+  "words_saved": 9,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 9: The Wrong Verb",
+  "line": 798,
+  "quote": "the one the caterers used",
+  "line2": "",
+  "quote2": "",
+  "what": "Can confuse: the caterers were last seen coming out through the swinging door into the hall (L730), not a door on the far side; the cold draft and the garden light (L802) say it is a door to outside.",
+  "offer": "the outside one",
+  "test": {},
+  "fix": "",
+  "words_saved": 2,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 10: Frozen Peas",
+  "line": 887,
+  "quote": "There was sincerity.",
+  "line2": "",
+  "quote2": "",
+  "what": "Says again what \"there was truth in her eyes\" says in the line before.",
+  "offer": "",
+  "test": {
+   "fact": "no: \"But there was truth in her eyes\" gives it",
+   "setup": "no: searched \"sincer\" (only here and the afterword's \"sincerely\") and \"truth in her eyes\"; nothing in the sheets",
+   "orientation": "no",
+   "confusing": "no: the reasons he listened to her stay (her eyes, his gut, his father's rule)",
+   "weight": "no"
+  },
+  "fix": "",
+  "words_saved": 3,
+  "strength": "clear"
+ }
+]

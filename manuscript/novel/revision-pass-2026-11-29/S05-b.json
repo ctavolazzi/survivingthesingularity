@@ -1,0 +1,144 @@
+[
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+  "line": 1313,
+  "quote": "It was met only with the crushing weight of his own feelings in the silence.",
+  "line2": 1314,
+  "quote2": "The engine ticked as it cooled. Up the hill a branch moved. There was no voice and no sign.",
+  "what": "The narration names the feeling in a stock phrase (\"crushing weight\") between two lines that already show it: him waiting with his chest going and his hands open, then the engine and the branch and no voice.",
+  "offer": "",
+  "test": {
+   "fact": "no: that nothing answered him is in 1314 (\"There was no voice and no sign\").",
+   "setup": "no: searched \"crushing\", \"own feelings\" and \"silence\" in the book and \"crushing\" and \"own feelings\" in the three sheets; nothing leans on it.",
+   "orientation": "no: 1312 and 1314 keep him in the cab, on the seat, waiting.",
+   "confusing": "no: nothing in the moment needs explaining.",
+   "weight": "no: 1312 (\"like a man who has asked a fair question and is owed an answer\") and the crying at 1318 carry how hard the silence lands; this sentence says it again in general words."
+  },
+  "fix": "",
+  "words_saved": 15,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1324,
+  "quote": "All of it had come to pass.",
+  "line2": "",
+  "quote2": "",
+  "what": "The paragraph opens by saying everything he feared had happened, the list shows it, and this closing sentence says it a second time just before \"He was still there.\"",
+  "offer": "",
+  "test": {
+   "fact": "no: \"Everything he had ever been afraid of had happened\" opens the same paragraph.",
+   "setup": "no: searched \"come to pass\" and \"to pass\" in the book (only here) and in the three sheets; nothing leans on it.",
+   "orientation": "no: he is in the truck at first light, from 1323.",
+   "confusing": "no.",
+   "weight": "no: the list (\"The job. The friends. The rooms. The house. Her.\") and the one-line \"He was still there.\" carry it; \"Her.\" straight into \"He was still there.\" lands harder."
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-gap",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1334,
+  "quote": "realized just how haggard he'd become",
+  "line2": "",
+  "quote2": "",
+  "what": "The narration says he looks haggard, but nothing on the page shows what he sees in the phone screen (the belt and the \"You look thin\" lines come months later).",
+  "offer": "one plain thing he sees on his face in the screen",
+  "test": {},
+  "fix": "",
+  "words_saved": 0,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1341,
+  "quote": "He could have taken it.",
+  "line2": "",
+  "quote2": "",
+  "what": "Two paragraphs (the loan, the book at night) now sit between the scrap yard's offer at 1338 and this \"it\", so \"it\" reads as the loan or the book.",
+  "offer": "He could have taken the scrap yard's offer.",
+  "test": {},
+  "fix": "",
+  "words_saved": -3,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1353,
+  "quote": "Elijah didn't want to pile more onto David's plate.",
+  "line2": "",
+  "quote2": "",
+  "what": "A stock phrase that says what the next sentence says better: he wishes he could be there for his friend instead of needing him.",
+  "offer": "",
+  "test": {
+   "fact": "no: \"And David had offered once already\" stays before it, and the next sentence (\"be there for his friend instead of needing his friend\") gives his reason for not calling.",
+   "setup": "no: searched \"plate\" (no later David line) and \"pile more\"; not in the three sheets.",
+   "orientation": "no: the paragraph names David and Wes at its start.",
+   "confusing": "no.",
+   "weight": "no: the wish in the next sentence carries what it costs him."
+  },
+  "fix": "",
+  "words_saved": 9,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1400,
+  "quote": "Here it was nothing, and it was everything, because it was all there was.",
+  "line2": "",
+  "quote2": "",
+  "what": "The nothing-and-everything flip is a line built to be quoted, and \"That was all there was\" already closes a beat at 1143.",
+  "offer": "Here it was nothing, and it was all he had.",
+  "test": {},
+  "fix": "",
+  "words_saved": 4,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1522,
+  "quote": "For whatever reason, or set of reasons, he decided to reply.",
+  "line2": "",
+  "quote2": "",
+  "what": "The next line (\"Writing back was the hardest thing he'd done in that town\") already says he replied, and the reasons are on the page just before it.",
+  "offer": "",
+  "test": {
+   "fact": "no: 1523 shows him writing back, and 1524 to 1525 show what he sent.",
+   "setup": "no: searched \"set of reasons\" and \"decided to reply\"; the plants sheet pays \"Will Elijah answer Grace?\" at 1524, not here.",
+   "orientation": "no: 1523 opens on \"Writing back\", in the truck, in that town.",
+   "confusing": "no: what turns him is already given (the old man's lines at 1512 to 1513, the feeling in his chest at 1518, the smile at 1521).",
+   "weight": "no: 1523 carries the weight (\"the hardest thing he'd done in that town\", twenty minutes of thumbs, six lines)."
+  },
+  "fix": "",
+  "words_saved": 11,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 15: The Twenty, Folded Small",
+  "line": 1542,
+  "quote": "But something about that call warmed a corner of the stove in his heart that hadn't been lit in a hot minute.",
+  "line2": 1543,
+  "quote2": "He hadn't liked anything in a while.",
+  "what": "Both paragraphs close the video call by saying this is the first warmth he has felt in a long time (\"hadn't been lit in a hot minute\", \"hadn't liked anything in a while\"), with \"For the first time in a while\" two lines earlier at 1521.",
+  "offer": "One paragraph: the familiarity he can't explain, the stove image, \"He liked them. That was most of it.\" and the arms as the fallback; say the long time once by dropping \"He hadn't liked anything in a while.\"",
+  "test": {
+   "fact": "1542 carries the familiarity he can't explain and the stove image; 1543 carries \"He liked them. That was most of it.\" (his reason for going) and the arms if it goes bad; both carry the long time since he felt it, which is the only overlap.",
+   "setup": "searched \"in a while\" (1521, 1543) and \"hot minute\" (1542, 1899); nothing leans on \"He hadn't liked anything in a while.\"",
+   "orientation": "no: both are the same moment, after the Sunday call.",
+   "confusing": "no.",
+   "weight": "the stove sentence carries it; the dropped sentence repeats it."
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "weak"
+ }
+]

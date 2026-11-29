@@ -1,0 +1,138 @@
+[
+ {
+  "kind": "cut",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2625,
+  "quote": "scratched his head and",
+  "line2": 0,
+  "quote2": "",
+  "what": "Two head gestures in one beat: he scratches his head, and a sentence later his hand takes hold of the hair on top of his head, which is the stronger one.",
+  "offer": "",
+  "test": {
+   "fact": "no: nothing is learned from the scratch that the hair grab does not give",
+   "setup": "no: searched the book for \"scratched\" and \"scratched his head\", only this line; nothing in the three sheets",
+   "orientation": "no: he and Grace stay where they are, and \"He pulled a long breath in through his nose\" still opens the sentence",
+   "confusing": "no: nothing to explain",
+   "weight": "no: the hand taking hold of the hair on top of his head carries the strain on its own"
+  },
+  "fix": "",
+  "words_saved": 4,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2625,
+  "quote": "On the way out,",
+  "line2": 0,
+  "quote2": "",
+  "what": "Vague: \"On the way out\" reads first as him leaving the room, when it means as the breath goes out.",
+  "offer": "As he let it out,",
+  "test": {},
+  "fix": "",
+  "words_saved": -1,
+  "strength": "clear"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2667,
+  "quote": "and it had edges",
+  "line2": 2667,
+  "quote2": "You watched a man get optimized out by a spreadsheet he never saw, and you had the spreadsheet.",
+  "what": "The narration says Denny's verdict was hard before we hear it, and his words show how hard it is.",
+  "offer": "",
+  "test": {
+   "fact": "no: the edge is in his own words, \"You of all people\" and \"you had the spreadsheet\"",
+   "setup": "no: searched the book for \"edges\" (other uses at 1332, 1428, 2086, 3589 are hedges, a photo, case edges and a wrist brace) and \"verdict\" (only here); nothing in the three sheets",
+   "orientation": "no: Denny is still named, \"Denny gave the verdict.\"",
+   "confusing": "no: nothing to explain",
+   "weight": "no: \"You of all people\" and Tyler's \"I could've started looking in March\" before it carry how much it stings"
+  },
+  "fix": "drop the comma: \"Denny gave the verdict.\"",
+  "words_saved": 4,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2672,
+  "quote": "He had lost a register",
+  "line2": 0,
+  "quote2": "",
+  "what": "Clever where plain would do: \"lost a register\" reads for a second like he lost a cash register, when it means the job at one.",
+  "offer": "He had lost the register job",
+  "test": {},
+  "fix": "",
+  "words_saved": -1,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2682,
+  "quote": "He didn't throw any of it away.",
+  "line2": 2682,
+  "quote2": "Elijah propped the chart he'd sat on for eight months on the shelf in the shouse, beside the broken weld coupons.",
+  "what": "Propping the chart on the shelf beside the broken coupons already says he keeps it, and his failures, in view.",
+  "offer": "",
+  "test": {
+   "fact": "no: the chart on the shelf is given in the sentence before, and line 2536 already says he kept the broken coupons (\"he kept those too\")",
+   "setup": "no: searched \"throw\" (only here), \"shelf\", \"coupons\" and \"chart\"; line 3834 (\"Frank's chart leaned where he had propped it\") and line 4509 (the coupons go in a coffee can) lean on the propping sentence, which stays",
+   "orientation": "no: where the chart is stays in the sentence before",
+   "confusing": "no: nothing to explain",
+   "weight": "no: setting it beside the broken coupons already says he keeps his failures where he can see them"
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2750,
+  "quote": "a restaurant and a sign by the door that said SHOWERS",
+  "line2": 2753,
+  "quote2": "The sign by the door said SHOWERS.",
+  "what": "The SHOWERS sign is set out twice, word for word, four sentences apart.",
+  "offer": "Name the sign once, at 2753 where it brings back Stockton; 2750 keeps the truck stop itself: \"a truck stop with a diesel island and a restaurant.\"",
+  "test": {
+   "fact": "2750 carries the place (a truck stop, a diesel island, a restaurant) and plants the sign; 2753 carries the sign again and turns it into the Stockton memory and the seventeen dollars",
+   "setup": "searched \"SHOWERS\": only these two lines; 2753 sets the sign out in full on its own, so it does not lean on 2750",
+   "orientation": "2750 keeps where he is and that he left the engine running; 2753 still reads whole with \"The sign by the door\"",
+   "confusing": "neither explains anything",
+   "weight": "the only thing the repeat may carry is his eye going back to the sign while he does the money; it stays weak for that reason"
+  },
+  "fix": "",
+  "words_saved": 8,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2755,
+  "quote": "A single tear slipped out of his eye.",
+  "line2": 0,
+  "quote2": "",
+  "what": "Stock phrase at a heavy moment; the plain physical thing does more.",
+  "offer": "He wiped one eye with his wrist.",
+  "test": {},
+  "fix": "",
+  "words_saved": 1,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2760,
+  "quote": "Her face did what it wanted anyway.",
+  "line2": 0,
+  "quote2": "",
+  "what": "Vague: it never says what her face did, and it repeats the shape of \"The corner of her mouth didn't get the message\" from the start of the chapter.",
+  "offer": "She was smiling anyway.",
+  "test": {},
+  "fix": "",
+  "words_saved": 3,
+  "strength": "clear"
+ }
+]

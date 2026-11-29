@@ -1,0 +1,255 @@
+[
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 33: A Poem About Tide Pools",
+  "line": 4033,
+  "quote": "He'd been talking for a while.",
+  "line2": 4043,
+  "quote2": "Then you talked about doors for ten minutes.",
+  "what": "The narration says he talked a long time, and the failing light in the same line and Grace's \"ten minutes\" already say it.",
+  "offer": "",
+  "test": {
+   "fact": "no: Grace gives the length at L4043 (\"ten minutes\") and \"The light was almost gone\" stays in the same line.",
+   "setup": "no: searched \"talking for a while\" and \"ten minutes\" in the book and the three sheets; L4043 stands on its own.",
+   "orientation": "no: still the two of them on the edge of bed four at dusk.",
+   "confusing": "no: \"He ran down\" follows \"He was off\" and reads as winding down.",
+   "weight": "no: Grace's line at L4043 carries how long he went on and what it cost the question."
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 33: A Poem About Tide Pools",
+  "line": 4088,
+  "quote": "He didn't have to.",
+  "line2": null,
+  "quote2": "",
+  "what": "A stock follow-up line; \"He didn't look at Elijah\" already points the speech at him, and the polish pass of 26 Nov took the same phrase out of Chapter 34.",
+  "offer": "",
+  "test": {
+   "fact": "no: nothing new; \"He didn't look at Elijah\" stays.",
+   "setup": "no: searched \"didn't have to\" in the book (only this line now) and the three sheets; nothing leans on it.",
+   "orientation": "no: Lou is standing, mid-speech, named in the lines around it.",
+   "confusing": "no: the speech (laughed at, shut out, friends on the other side) is Elijah's own story, and the pointed not-looking says so.",
+   "weight": "no: \"He didn't look at Elijah\" carries it."
+  },
+  "fix": "",
+  "words_saved": 4,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4170,
+  "quote": "Curtis sat there. Then he took his boots off the dash.",
+  "line2": null,
+  "quote2": "",
+  "what": "The beat-counting pattern (\"sat there. Then he ...\"), and \"Lou let that sit\" two lines up already gave the pause.",
+  "offer": "Curtis took his boots off the dash.",
+  "test": {},
+  "fix": "",
+  "words_saved": 4,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4214,
+  "quote": "She kept the books, and",
+  "line2": null,
+  "quote2": "",
+  "what": "Says again what Irene's kitchen said 26 lines up (\"Marta kept the co-op's books and wrote most of its grants\").",
+  "offer": "",
+  "test": {
+   "fact": "no: L4188 in the same chapter gives it, and L2857 before that.",
+   "setup": "no: searched \"kept the books\", \"the books\" and \"treasurer\" in the book and the three sheets; no later line leans on this one.",
+   "orientation": "no: Marta is named in the sentence, and the reader knows from L4188 why the money is hers.",
+   "confusing": "no.",
+   "weight": "no: the weight is in \"something left at the bottom of the page\", which stays."
+  },
+  "fix": "capitalize the next word: \"For the first time since the land went into the trust\"",
+  "words_saved": 5,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4215,
+  "quote": "Priya had the sheet, and Marta and Grace had signed it under her.",
+  "line2": null,
+  "quote2": "",
+  "what": "It retells the signing the reader watched fifteen lines earlier, at the end of the scene in Irene's kitchen.",
+  "offer": "",
+  "test": {
+   "fact": "no: L4200 shows Marta signing under Priya's name and Grace under Marta.",
+   "setup": "no: searched \"signed\", \"the sheet\" and \"tall one\" after L4215 and in the three sheets; nothing leans on it.",
+   "orientation": "no: the reader has just come from Irene's kitchen with the sheet, and \"Then Marta brought up the tall one\" stays.",
+   "confusing": "no.",
+   "weight": "no: that Grace backed the tall one before the arms is already on the page at L4200."
+  },
+  "fix": "",
+  "words_saved": 13,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4241,
+  "quote": "Lou's presence was somehow larger, even though he had barely moved an inch.",
+  "line2": 4242,
+  "quote2": "Grace opened her mouth, and shut it. She turned back around in her chair.",
+  "what": "His dictated line tells that Lou fills the room, and \"somehow\" admits nothing visible changed; Grace going quiet in the next line shows it.",
+  "offer": "",
+  "test": {
+   "fact": "no: that he barely moved is not used anywhere.",
+   "setup": "no: searched \"presence\" and \"moved an inch\" in the book and the three sheets; nothing.",
+   "orientation": "no: \"She turned on Lou\" names him in the line before, and he speaks in his own paragraph.",
+   "confusing": "no.",
+   "weight": "no: Grace opening her mouth, shutting it and turning away shows what his word weighs; \"His voice was firm, but warm\" stays."
+  },
+  "fix": "",
+  "words_saved": 13,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4243,
+  "quote": "It was like a cold draft had come in under the door.",
+  "line2": null,
+  "quote2": "",
+  "what": "A stock simile for a chill in the room that the rest of the line and Wren's hand at her throat already show.",
+  "offer": "",
+  "test": {
+   "fact": "no: it is a simile; nothing in the room changes.",
+   "setup": "no: searched \"draft\", \"under the door\" and \"cold\" after it in the book and the three sheets; nothing leans on it.",
+   "orientation": "no: still the meeting, the same people.",
+   "confusing": "no.",
+   "weight": "no: twenty-some people looking at him and then at each other, nobody going first, and Wren's hand at her throat (L4244) carry it."
+  },
+  "fix": "",
+  "words_saved": 12,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4275,
+  "quote": "She wasn't angry.",
+  "line2": 4275,
+  "quote2": "She looked like a woman turning down a pamphlet at her front door.",
+  "what": "The pamphlet picture right after it already says she is polite and closed, not angry (the same \"He didn't look angry. He looked like\" shape is at L1922).",
+  "offer": "",
+  "test": {
+   "fact": "no: the pamphlet line says it.",
+   "setup": "no: searched \"angry\" in the book and the three sheets; nothing leans on this one.",
+   "orientation": "no.",
+   "confusing": "no: \"She said it quietly, with her hand flat on her binder\" and the pamphlet keep her calm.",
+   "weight": "no: \"If I look at it, I'll want it\" (L4278) carries what her no costs her."
+  },
+  "fix": "",
+  "words_saved": 3,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4282,
+  "quote": "An arm would have done exactly what she told it, to the ounce, in every box.",
+  "line2": 4282,
+  "quote2": "The arms could have run that shed better and more precisely than it had ever been run.",
+  "what": "Both sentences make the same claim, that the arms would be more exact than the people (\"to the ounce\", \"more precisely\").",
+  "offer": "One sentence that keeps \"exactly what she told it, to the ounce, in every box\" and his boast that it would beat how the shed had ever been run, for example ending \"..., in every box, better than that shed had ever been run.\"",
+  "test": {
+   "first": "the arm obeys her exactly, to the ounce, in every box (a machine that does what it is told, against the book's asking).",
+   "second": "his boast that machines would run the shed better than they ever have, which sets up \"they just don't want to learn a new way of doing things\"."
+  },
+  "fix": "",
+  "words_saved": 9,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4295,
+  "quote": "Heads among the group turned toward Elijah",
+  "line2": null,
+  "quote2": "",
+  "what": "\"Heads among the group\" is a roundabout way of saying everybody looked.",
+  "offer": "Everybody turned to Elijah",
+  "test": {},
+  "fix": "",
+  "words_saved": 3,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4297,
+  "quote": "The image of being utterly shunned by his former buds leapt to mind.",
+  "line2": null,
+  "quote2": "",
+  "what": "\"The image of ... leapt to mind\" is stock and abstract, and the book already has the picture: Nate and Wes outside the music store in Chapter 13 (L1194 to 1200).",
+  "offer": "He saw Nate and Wes with the keyboard, walking on like he wasn't there.",
+  "test": {},
+  "fix": "",
+  "words_saved": -1,
+  "strength": "clear"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4299,
+  "quote": "to cut the tension",
+  "line2": 4300,
+  "quote2": "Yeah, well, when Skynet wakes up, I hope it comes with catgirls!",
+  "what": "Says what Curtis's joke is for, and the joke and the laugh after it already show it.",
+  "offer": "",
+  "test": {
+   "fact": "no.",
+   "setup": "no: searched \"tension\" in the book (only this line) and the three sheets.",
+   "orientation": "no: \"as Curtis jumped in\" stays, so the next line is still his.",
+   "confusing": "no.",
+   "weight": "no: the joke, Grace's smack and the laugh (L4301) carry it."
+  },
+  "fix": "",
+  "words_saved": 4,
+  "strength": "clear"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4301,
+  "quote": "Grace's admonition was loud but friendly.",
+  "line2": 4301,
+  "quote2": "She smacked Curtis on the arm.",
+  "what": "\"Curtis!\" with its exclamation mark is the loud, and the smack and the laugh are the friendly; \"admonition\" is also a word nobody in the book would use.",
+  "offer": "",
+  "test": {
+   "fact": "no.",
+   "setup": "no: searched \"admonition\" in the book and the three sheets; nothing.",
+   "orientation": "no, once the pronoun names her (see fix).",
+   "confusing": "no.",
+   "weight": "no: the laugh after the smack shows the room easing."
+  },
+  "fix": "\"She smacked Curtis on the arm.\" becomes \"Grace smacked him on the arm.\"",
+  "words_saved": 6,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4301,
+  "quote": "Several members of the room laughed and seemed to relax.",
+  "line2": null,
+  "quote2": "",
+  "what": "\"Members of the room\" reads like meeting minutes, and \"seemed to relax\" is vague.",
+  "offer": "A few people laughed, and the room eased.",
+  "test": {},
+  "fix": "",
+  "words_saved": 2,
+  "strength": "weak"
+ }
+]

@@ -1,0 +1,238 @@
+[
+ {
+  "kind": "cut",
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 921,
+  "quote": "Every version sounded like a guy who wanted something.",
+  "line2": null,
+  "quote2": "",
+  "what": "The next sentence says the same thing in his own words, so the page says it twice in a row.",
+  "offer": "",
+  "test": {
+   "fact": "no: the next sentence, 'He couldn't write a billionaire without wanting something', gives the same fact.",
+   "setup": "no: searched 'wanted something' and 'wanting something'; the callbacks at 1052 ('One more person who wanted something') and 1056 lean on the idea, which the next sentence keeps; no sheet row.",
+   "orientation": "no: 'He looked at that one for a whole minute' already says which text and who.",
+   "confusing": "no: nothing here needs explaining.",
+   "weight": "no: the next sentence carries the bind and the turn ('he still couldn't figure out what he wanted')."
+  },
+  "fix": "",
+  "words_saved": 9,
+  "strength": "clear"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 965,
+  "quote": "Gus told every story against himself.",
+  "line2": 965,
+  "quote2": "He called it an accident. He said it like a guy describing how he'd backed into a mailbox.",
+  "what": "Names a trait the stories show right after it, and again at 981 ('the only smart thing I ever did on purpose').",
+  "offer": "",
+  "test": {
+   "fact": "no: the stories themselves (965, 967, 981) give it.",
+   "setup": "no: searched 'against himself'; nowhere else in the book or the sheets.",
+   "orientation": "no: 'Elijah found out the rest in pieces. Cabs are good for that.' keeps us in the cab.",
+   "confusing": "no: 'He called it an accident' makes the point plainly.",
+   "weight": "no: the mailbox line does the work."
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "clear"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 1002,
+  "quote": "He was the same guy he'd been a mile ago.",
+  "line2": 1002,
+  "quote2": "He asked if Elijah wanted the rest of the sunflower seeds.",
+  "what": "Tells what the radio, 'That was all.' and the seeds already show: Gus did not change after the no.",
+  "offer": "",
+  "test": {
+   "fact": "no: 'That was all.' and the seeds give it.",
+   "setup": "no: searched 'same guy' and 'a mile ago'; the Ch 39 payoff at 4774 ('somebody who'd let you say no') leans on Gus taking the no, which 1001 ('Yeah, I figured ... Thought I'd ask, though') and the seeds still show.",
+   "orientation": "no: still the cab, still Gus driving.",
+   "confusing": "no: the bracing at 1000 says what to watch for, and the seeds answer it.",
+   "weight": "no: 'Elijah sat there with the bag in his hand' (1003) carries the weight."
+  },
+  "fix": "",
+  "words_saved": 10,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 12: The Seventeen-Dollar Shower",
+  "line": 1022,
+  "quote": "He wasn't going to walk back through the door with nothing to show for it.",
+  "line2": 1022,
+  "quote2": "If he came home empty, all he'd be doing there was eating her food.",
+  "what": "Two sentences in a row say he won't come home empty-handed.",
+  "offer": "One sentence that keeps his door and ends on her food, which leads into 'Greedy little grub', e.g. 'If he walked back through the door with nothing to show for it, all he'd be doing there was eating her food.'",
+  "test": {
+   "fact": "first: he won't go home with nothing (his line); second: the same, plus that at home he'd only be eating her food (his line).",
+   "setup": "searched 'nothing to show', 'came home empty', 'eating her food': nowhere else; the second leads into 'Greedy little grub' (1023), so the merged sentence must end on her food.",
+   "orientation": "neither places anyone; the cab and the farm two hours north are set at 1021 and 1022.",
+   "confusing": "neither explains a term.",
+   "weight": "the resolve in 'He wasn't going to' is also carried by 'The plan was to figure things out first, bring something back' (1023)."
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 12: The Seventeen-Dollar Shower",
+  "line": 1023,
+  "quote": "So he slept in a truck, two hours from a porch light that was on for him.",
+  "line2": null,
+  "quote2": "",
+  "what": "Repeats the truck (1021) and the porch light two hours north (1022) from a few lines up.",
+  "offer": "",
+  "test": {
+   "fact": "no: 1021 has him sleeping in the cab of the Ranger; 1022 has the farm two hours north with the porch light on for him.",
+   "setup": "no: searched 'porch light' (1842, 3893, 4146, 4763, 4941 are other porches) and 'two hours from'; nothing leans on this one; no sheet row.",
+   "orientation": "no: we are in the cannery lot from 1021.",
+   "confusing": "no: nothing here needs explaining.",
+   "weight": "no: 1022 sets the same contrast, and 'Elijah believed he was living by his principles and that this was a good idea' lands the irony."
+  },
+  "fix": "",
+  "words_saved": 17,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 12: The Seventeen-Dollar Shower",
+  "line": 1057,
+  "quote": "but he also didn't want to be just another guy with his hand out",
+  "line2": null,
+  "quote2": "",
+  "what": "The same thought sits just before it ('one more person who wanted something everywhere else', 1056) and just after it ('never take a handout').",
+  "offer": "",
+  "test": {
+   "fact": "no: 1056 has 'one more person who wanted something' and the next sentence has 'never take a handout'.",
+   "setup": "no: searched 'hand out' and 'handout'; 2646 ('I didn't want to be the crackpot again') leans on 'crackpot or disposable', which stays, and 3675 leans on the father's rule, which stays.",
+   "orientation": "no: still the truck after the party.",
+   "confusing": "no: the father's rule right after says it plainly.",
+   "weight": "no: the thought that turns him before 'So he decided to let it ride' is still carried by 'crackpot or disposable', the father's rule and the Gravenstein paragraph."
+  },
+  "fix": "End the sentence after 'either': 'He didn't want to be either.'",
+  "words_saved": 14,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1069,
+  "quote": "Go mode hadn't shut off yet.",
+  "line2": 1069,
+  "quote2": "Some part of him was still standing on the cannery dock, waiting for Friday.",
+  "what": "Both say why the tight throat doesn't turn into crying: he is still running on the job.",
+  "offer": "One sentence with his 'go mode' and the dock and Friday, e.g. 'Some part of him was still in go mode, standing on the cannery dock, waiting for Friday.'",
+  "test": {
+   "fact": "first: he is still in go mode (his beat, the only 'go mode' in the book); second: the same as a picture, plus that he still hopes Trent pays on Friday.",
+   "setup": "searched 'go mode' (only here) and 'cannery dock'; 1181 ('still crated on the cannery dock') comes back to the dock, so the dock must stay.",
+   "orientation": "neither moves anyone; the side street in Stockton is set at 1063.",
+   "confusing": "each explains why 'it didn't' turn into anything; one sentence can do that.",
+   "weight": "both carry the same weight; the merged sentence keeps both words that carry it."
+  },
+  "fix": "",
+  "words_saved": 3,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1072,
+  "quote": "It had gone the way his things went.",
+  "line2": null,
+  "quote2": "",
+  "what": "A vague 'the way' line; the next sentence says plainly how it went.",
+  "offer": "",
+  "test": {
+   "fact": "no: 'He'd said yes to everything and been easy to be around, and one day there wasn't enough of him left to be with' gives how it went.",
+   "setup": "no: searched 'the way his things went' and 'his things'; nowhere else; the later lines about his dating history lean on the paragraph, which stays.",
+   "orientation": "no: 'The last time had been a few years ago' places it.",
+   "confusing": "no: nothing here needs explaining.",
+   "weight": "no: the pattern of yeses is in the next sentence and at 1056."
+  },
+  "fix": "",
+  "words_saved": 8,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1107,
+  "quote": "The signs had been right in front of him, and he had gone",
+  "line2": null,
+  "quote2": "",
+  "what": "A stock phrase; the paragraph has just shown him hearing the signs and letting them go, so the plain version hits harder.",
+  "offer": "And he had gone",
+  "test": {},
+  "fix": "",
+  "words_saved": 9,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1121,
+  "quote": "That couldn't have been further from the truth. It wasn't that he didn't care.",
+  "line2": null,
+  "quote2": "",
+  "what": "Says the denial twice, once as a stock phrase and once as a mirrored 'It wasn't that X. He just Y.'",
+  "offer": "He did.",
+  "test": {},
+  "fix": "",
+  "words_saved": 12,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1135,
+  "quote": "She nodded, with a knowing smile,",
+  "line2": null,
+  "quote2": "",
+  "what": "'A knowing smile' is a stock phrase, and a smile is odd in a room with a box of tissues; a plain look at the page that the farm would pay for says what she knows.",
+  "offer": "She nodded at the second page,",
+  "test": {},
+  "fix": "",
+  "words_saved": 0,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1146,
+  "quote": "A number of people he didn't look at had listened.",
+  "line2": null,
+  "quote2": "",
+  "what": "Clever where plain would do: 'a number ... he didn't look at' first reads as people he wouldn't look at.",
+  "offer": "More people had listened than he ever let himself count.",
+  "test": {},
+  "fix": "",
+  "words_saved": 0,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1172,
+  "quote": "He was polite and kind, but firm.",
+  "line2": 1180,
+  "quote2": "\"The offer's good through Friday,\" he said. \"I am sorry about your mother.\"",
+  "what": "Names the manner his lines and actions show: sorry twice, he doesn't move at 'Get bent' (1178), and the offer stands.",
+  "offer": "",
+  "test": {
+   "fact": "no: 'He was very sorry about Elijah's mother' (1172), 'The man didn't move' (1178) and 1180 give it.",
+   "setup": "no: searched 'polite' and 'firm'; nothing later leans on this line; no sheet row.",
+   "orientation": "no: 'The man from Sacramento got out with a folder' (1170) brings him in, and 'He was very sorry' still reads as him.",
+   "confusing": "no: nothing here needs explaining.",
+   "weight": "no: the squared folder and the card on top (1180) carry it."
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "weak"
+ }
+]

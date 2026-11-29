@@ -1,0 +1,201 @@
+[
+ {
+  "kind": "cut",
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 921,
+  "quote": "Every version sounded like a guy who wanted something.",
+  "line2": null,
+  "quote2": "",
+  "what": "Says what the next sentence says: his own line right after it, that he couldn't write a billionaire without wanting something, carries the same point and goes further.",
+  "offer": "",
+  "test": {
+   "fact": "no: the kept sentence gives the same fact (every draft wanted something)",
+   "setup": "no: searched 'wanted something' (L1052, L1056) and 'Every version'; the later echoes lean on the wanting, which the kept sentence still has ('without wanting something'); no sheet row",
+   "orientation": "no: the drafts and 'He looked at that one for a whole minute' stay",
+   "confusing": "no",
+   "weight": "no: the minute spent on one draft and the kept sentence carry it"
+  },
+  "fix": "",
+  "words_saved": 9,
+  "strength": "clear"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 965,
+  "quote": "Gus told every story against himself.",
+  "line2": 965,
+  "quote2": "He called it an accident. He said it like a guy describing how he'd backed into a mailbox.",
+  "what": "Names Gus's habit right before the cab talk shows it: the accident, the mailbox, 'That's not me being modest', 'the only smart thing I ever did on purpose' (L981).",
+  "offer": "",
+  "test": {
+   "fact": "no: a trait, and the talk that follows shows it",
+   "setup": "no: searched 'against himself' and 'every story': only here; no sheet row",
+   "orientation": "no, once the next sentence names Gus (see fix)",
+   "confusing": "no",
+   "weight": "no"
+  },
+  "fix": "\"He'd built a part for the show\" becomes \"Gus had built a part for the show\" (after \"Cabs are good for that.\" a bare \"He'd\" could read as Elijah)",
+  "words_saved": 5,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 984,
+  "quote": "He's a kid with nobody to tell him no.",
+  "line2": null,
+  "quote2": "",
+  "what": "With 'He's not a bad kid.' before it, this makes the mirrored 'He's not X. He's Y.' shape; Gus can say the plain thing, and 'left' ties it to the grandmother he just named.",
+  "offer": "There's nobody left to tell him no.",
+  "test": {},
+  "fix": "",
+  "words_saved": 2,
+  "strength": "clear"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 1002,
+  "quote": "He was the same guy he'd been a mile ago.",
+  "line2": 1002,
+  "quote2": "He asked if Elijah wanted the rest of the sunflower seeds.",
+  "what": "Tells that Gus didn't change after the no; the radio, 'That was all.' and the sunflower seeds already answer Elijah's bracing in L1000.",
+  "offer": "",
+  "test": {
+   "fact": "no: the radio and the seeds show nothing changed",
+   "setup": "no: searched 'same guy' and 'a mile ago': only here; no sheet row",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: L1000 sets the expectation (the air would change), 'That was all.' answers it, and 'Elijah sat there with the bag in his hand' shows what it meant to him"
+  },
+  "fix": "",
+  "words_saved": 10,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 1004,
+  "quote": "even though the trip was over",
+  "line2": null,
+  "quote2": "",
+  "what": "Explains the joke: they have just backed up to the dock, and 'one last time' already says the checking is past any use.",
+  "offer": "",
+  "test": {
+   "fact": "no: the same paragraph opens with them backed up to the cannery dock",
+   "setup": "no: searched 'trip was over': only here; his 'See? Not a strap.' leans on the strap checks, which stay",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: the gag lands on 'one last time' and 'I'm almost disappointed.'"
+  },
+  "fix": "the comma before it goes; the sentence ends \"checked the straps one last time.\"",
+  "words_saved": 6,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1072,
+  "quote": "It had gone the way his things went.",
+  "line2": null,
+  "quote2": "",
+  "what": "A vague 'the way' line; the next sentence says plainly how it went (he said yes to everything until there wasn't enough of him left).",
+  "offer": "",
+  "test": {
+   "fact": "no: the next sentence gives how it ended",
+   "setup": "no: searched 'the way his things' and 'his things went': only here; the later chapters that lean on this paragraph (Ch 8, 23, 26) lean on the relationship, which stays",
+   "orientation": "no: 'The last time had been a few years ago' stays",
+   "confusing": "no",
+   "weight": "no: the tie to his yes-saying is in the next sentence's own words"
+  },
+  "fix": "",
+  "words_saved": 8,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1107,
+  "quote": "The signs had been right in front of him, and he had gone to Stockton",
+  "line2": null,
+  "quote2": "",
+  "what": "A stock phrase that tells what the paragraph just showed (the same question twice, calling him Joe, and he let it go); the record says the pronoun pass put it in for 'He had seen it'.",
+  "offer": "And he had gone to Stockton",
+  "test": {},
+  "fix": "",
+  "words_saved": 9,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1121,
+  "quote": "It wasn't that he didn't care.",
+  "line2": null,
+  "quote2": "",
+  "what": "Says a third time what 'That couldn't have been further from the truth.' already said; dropping it also loses the mirrored shape with the last sentence. His words (edit 98), so his to approve.",
+  "offer": "",
+  "test": {
+   "fact": "no: 'That couldn't have been further from the truth.' already says he cared",
+   "setup": "no: searched 'didn't care' and 'show it': nothing later leans on this sentence; Ch 32's 'She kept the payments off the table' echoes the paragraph, which stays",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: 'He just didn't always know how to show it.' carries the point and still follows naturally"
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1135,
+  "quote": "She nodded, with a knowing smile, and that was it.",
+  "line2": null,
+  "quote2": "",
+  "what": "'A knowing smile' is a stock phrase, and a smile from the woman with the box of tissues, at 'It's just me', can read as smug; 'and that was it' already says she knows how this goes. His line (edit 73), so his to approve.",
+  "offer": "She nodded, and that was it.",
+  "test": {},
+  "fix": "",
+  "words_saved": 4,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1146,
+  "quote": "That phone had heard him talk for a year. It had heard what was coming and how it was going, from hay bales and green rooms and the front seat of this truck.",
+  "line2": 1146,
+  "quote2": "A number of people he didn't look at had listened.",
+  "what": "Two sentences give the phone the hearing, then the next one gives it to the people; both say he had a listening audience for a year, and the people are the ones who did it (CT, edit 127: people do things, objects don't).",
+  "offer": "One sentence: for a year he talked into that phone (what was coming and how it was going; hay bales, green rooms, this truck), and people he never looked at listened. Keep the people last, since 'In all that time he had never asked them for one thing' leans on them.",
+  "test": {
+   "piece1": "a year of talk into this phone, what it was about, and where (hay bales, green rooms, this truck)",
+   "piece2": "that people he never looked at heard it, which the next sentence's 'them' needs"
+  },
+  "fix": "",
+  "words_saved": 3,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 13: The Buckets in the Barn",
+  "line": 1172,
+  "quote": "He was polite and kind, but firm.",
+  "line2": 1180,
+  "quote2": "\"The offer's good through Friday,\" he said. \"I am sorry about your mother.\"",
+  "what": "Lists three qualities that the scene shows: he is sorry about her twice, he doesn't move when Elijah yells (L1178), and he leaves the folder squared with a deadline. His sentence (edit 78), so his to approve.",
+  "offer": "",
+  "test": {
+   "fact": "no: a trait the scene shows",
+   "setup": "no: searched 'polite' and 'firm': nothing later leans on it; no sheet row",
+   "orientation": "no: the next sentence's 'He' still points to the man from Sacramento, named two lines up",
+   "confusing": "no",
+   "weight": "no"
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "weak"
+ }
+]

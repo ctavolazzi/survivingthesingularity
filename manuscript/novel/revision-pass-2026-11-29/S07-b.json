@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1884,
+  "quote": "It was not like her.",
+  "line2": 1753,
+  "quote2": "You don't understand anything, Curtis.",
+  "what": "The narration tells that Priya's silence is unusual; the Sunday table earlier in the chapter has already shown her taking Curtis apart.",
+  "offer": "",
+  "test": {
+   "fact": "no: that Priya speaks up and argues is on the page at the Sunday table (L1743, her correction of Curtis at L1749, L1753)",
+   "setup": "no: searched 'not like her', 'like her', 'pounce': L1925's 'waiting for her moment to pounce' leans on her holding back, which 'who hadn't said a thing since the check-in' still carries",
+   "orientation": "no: the speaker stays named ('That was Priya, at the far end')",
+   "confusing": "no",
+   "weight": "no: the silence is named in the same sentence and her pointed question follows at once"
+  },
+  "fix": "",
+  "words_saved": 5,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-gap",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1908,
+  "quote": "Some of the jokes were not for mixed company. He apologized for those, sincerely, every time, to every woman at the table, by name.",
+  "line2": "",
+  "quote2": "",
+  "what": "The narration tells a habit of Curtis's, the off-color joke and the apology to each woman by name, and no scene in the book shows it (searched 'apolog', 'mixed company', 'sorry' with Curtis).",
+  "offer": "one joke that goes too far at a table, then Curtis apologizing to a woman there by name",
+  "test": {},
+  "fix": "",
+  "words_saved": 0,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1922,
+  "quote": "He didn't look angry.",
+  "line2": "",
+  "quote2": "",
+  "what": "Half of a mirrored pair ('He didn't look angry. He looked like he'd done this before.'); the second half already gives Denny's calm, and he says he isn't mad eight lines later.",
+  "offer": "",
+  "test": {
+   "fact": "no: that Denny isn't angry is said in his own mouth at L1930 ('I'm not mad at you,' Denny said, and meant it)",
+   "setup": "no: searched 'angry' and 'mad at you': nothing leans on this sentence; L1930 stands on its own",
+   "orientation": "no: Denny is named in the sentence before",
+   "confusing": "no: the folded hands and 'He looked like he'd done this before' show the calm",
+   "weight": "no: the stopped forks and the quiet carry the weight, and 'done this before' carries his patience"
+  },
+  "fix": "",
+  "words_saved": 4,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1928,
+  "quote": "He's not on a ladder.",
+  "line2": "",
+  "quote2": "",
+  "what": "It restates 'standing on a floor' as its mirror (the 'He's on this side of the fence. His friends aren't.' shape); the ladder is already two sentences back in the same speech.",
+  "offer": "",
+  "test": {
+   "fact": "no: 'is standing on a floor' already says the man giving the advice isn't climbing",
+   "setup": "no: searched 'ladder' and 'floor': L1946 'two ladders, both moved' and L2272 'the second ladder' lean on 'climb this ladder', and L1942 'the floor Parliament wouldn't' and L1987 'Marta's floor' lean on 'floor', not on this sentence",
+   "orientation": "no",
+   "confusing": "no: 'climb this ladder' opens the same speech, so 'a floor' reads as its opposite",
+   "weight": "no: the speech lands on 'standing on a floor'"
+  },
+  "fix": "",
+  "words_saved": 5,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1940,
+  "quote": "The frames weren't the enemy and everybody knew it. The wages were.",
+  "line2": "",
+  "quote2": "",
+  "what": "A mirrored 'It's not X. It's Y.' close on a speech that is otherwise plain fact in Marta's load-rating voice.",
+  "offer": "The fight was over wages, and everybody knew it.",
+  "test": {},
+  "fix": "",
+  "words_saved": 3,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1978,
+  "quote": "\"Your knowledge earns your keep here, Elijah. That's all.\"",
+  "line2": "",
+  "quote2": "",
+  "what": "Since the grant and grocery money lines went in ahead of it, this is a second untagged paragraph of Grace's talk, and a new paragraph that opens on a quote reads as a new speaker (Curtis speaks next); the settled words stay, only a tag is added.",
+  "offer": "\"Your knowledge earns your keep here, Elijah,\" she said. \"That's all.\"",
+  "test": {},
+  "fix": "",
+  "words_saved": -2,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1992,
+  "quote": "adjusted himself in the seat",
+  "line2": "",
+  "quote2": "",
+  "what": "'Adjusted himself' is the usual phrase for a man fixing his crotch, so a reader hears that; the beat is Curtis settling his body in the driver's seat.",
+  "offer": "shifted in his seat",
+  "test": {},
+  "fix": "",
+  "words_saved": 1,
+  "strength": "clear"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 18: Gary and Sal",
+  "line": 2017,
+  "quote": "\"You've got a call in half an hour,\" she said.",
+  "line2": 2033,
+  "quote2": "And you've got that call with your mother coming up. Those are important.",
+  "what": "Both remind him of the 9:40 call with his mother, once as Marta comes in and once as she goes, with 'So could your mother' (L2032) between them.",
+  "offer": "One reminder, at the door out (the beat CT asked for in edit 423), still saying the call is soon and that it matters; the half hour is already in the narration ('ten past nine on a Sunday', 'his call'), so she can sit straight down after looking at the dashboard.",
+  "test": {
+   "fact": "first piece carries: the call is in half an hour, which L2016 also gives ('ten past nine on a Sunday', 'kept her grinder off for his call') with the 9:40 call set up in Ch 17 (L1735 to L1737); second piece carries: the call is coming up and these calls are important, and it leads into CT's time line",
+   "setup": "searched 'call', 'half an hour', '9:40': L2044 'At 9:40 that morning he called' leans on the call being named, which L2016 and the second piece both do; nothing leans on 'half an hour'",
+   "orientation": "without the first piece the reader still knows the hour and that she came because of the call (L2016)",
+   "confusing": "no",
+   "weight": "the first piece puts a clock on her visit; L2016 already puts it there, and the second piece is where the call's weight is said"
+  },
+  "fix": "",
+  "words_saved": 10,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 18: Gary and Sal",
+  "line": 2042,
+  "quote": "He put it in a drawer that closed.",
+  "line2": "",
+  "quote2": "",
+  "what": "'A drawer that closed' is clever where the plain act would do, and it leaves the reader asking which drawers don't.",
+  "offer": "He put it in a drawer and shut it.",
+  "test": {},
+  "fix": "",
+  "words_saved": -1,
+  "strength": "weak"
+ }
+]

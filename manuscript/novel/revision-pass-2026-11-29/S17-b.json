@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "swap",
+  "chapter": "Chapter 38: A Truck Over a Cattle Guard",
+  "line": 4685,
+  "quote": "\"What does this mean?\" Rosa said.",
+  "line2": 4732,
+  "quote2": "",
+  "what": "Rosa asks this a page before L4732 says \"Sit down, Curtis\" was \"the first thing she'd said since she sat down\" and that \"Everybody had forgotten she was there\"; CT gave the question in edit 462 but the speaker was Claude's pick, so moving it keeps both of his lines true.",
+  "offer": "\"What does this mean?\" Patricia said.",
+  "test": {},
+  "fix": "",
+  "words_saved": 0,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 38: A Truck Over a Cattle Guard",
+  "line": 4733,
+  "quote": "You told me it doesn't change my dinner.",
+  "line2": 1968,
+  "quote2": "",
+  "what": "Rosa points back to Curtis telling her at her door that it doesn't change her dinner, but edit 411 took that line out of Chapter 17 (CT: \"This line falls flat\") and put in his \"they could make a bajillion robots and none of them could ever replace you here in my heart\" (L1968), so the callback now points at nothing on the page.",
+  "offer": "You told me a bajillion robots couldn't replace me.",
+  "test": {},
+  "fix": "",
+  "words_saved": -1,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 39: It's Six Now",
+  "line": 4784,
+  "quote": "bickered and argued on the farm",
+  "line2": 0,
+  "quote2": "",
+  "what": "\"they\" has no one to point to yet in this chapter, and \"the farm\" sits right beside \"his grandmother's place\", which the Appendix puts behind Ma's farm, so for a beat it can read as Ma's old place; weak because the clause is CT's (edit 462), the book often calls the co-op \"the farm\", and Chapter 38 has just shown the argument.",
+  "offer": "bickered and argued up north",
+  "test": {},
+  "fix": "",
+  "words_saved": 1,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 39: It's Six Now",
+  "line": 4791,
+  "quote": "It came out hard, and there was nothing hard under it.",
+  "line2": 4791,
+  "quote2": "He set the glass down, came around the bar and got Elijah in a big bear hug.",
+  "what": "The narration tells us David's rough greeting isn't meant before the bear hug shows it; CT's beat was hostile, then the hug (edit 445), and this line, which is Claude's, explains the turn before it lands.",
+  "offer": "",
+  "test": {
+   "fact": "no: it says the anger isn't real; the hug in the next sentence and \"I love you. I already forgave you a while ago.\" (L4794) say the same",
+   "setup": "no: searched \"nothing hard\", \"came out hard\", \"hard under\" in book.txt, only L4791; the plants sheet pays \"Will David forgive him?\" at L4794, not here; nothing on the knowledge or objects sheets",
+   "orientation": "no: \"He set the glass down\" follows David's own line (\"he said\", L4790), so He is still David and the reader knows he is behind the bar",
+   "confusing": "no: the hug comes in the very next sentence, before the greeting can be misread",
+   "weight": "no: the bear hug and L4794 carry how much the welcome means"
+  },
+  "fix": "",
+  "words_saved": 11,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Afterword",
+  "line": 4967,
+  "quote": "the threat isn't that we learned to grow food more efficiently. It's that we failed",
+  "line2": 4966,
+  "quote2": "",
+  "what": "A mirrored \"isn't X. It's Y.\" (the shape CT called AI-sounding); L4966 already says \"The machines can do exactly what they were built to do\", so the plain version keeps the point.",
+  "offer": "then we failed",
+  "test": {},
+  "fix": "",
+  "words_saved": 12,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Afterword",
+  "line": 4985,
+  "quote": "Enough food is grown every year to feed everyone alive and more.",
+  "line2": 4973,
+  "quote2": "",
+  "what": "It restates the UN line twelve lines up, and its one new piece, \"and more\", goes past what that cited source says.",
+  "offer": "",
+  "test": {
+   "fact": "no: L4973 gives it, quoted and sourced (\"today's global food production is enough to feed everyone on the planet.\"); \"and more\" is the only addition and it is not in the source",
+   "setup": "no: searched \"feed everyone\", \"enough food\", \"grown every year\" in book.txt, only L4973 and L4985; L4986 \"Our society should be able to promise that to us all\" still points at \"adequate food available to everyone\" in the sentence before; Afterword lines are not on the sheets",
+   "orientation": "no: essay, no scene or speaker to lose",
+   "confusing": "no: nothing in it needs explaining",
+   "weight": "no: the heading \"Food first\" and \"I want adequate food available to everyone, regardless of income or employment\" carry the section's emphasis"
+  },
+  "fix": "",
+  "words_saved": 12,
+  "strength": "weak"
+ }
+]

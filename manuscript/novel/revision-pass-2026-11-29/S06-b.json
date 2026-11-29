@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "swap",
+  "chapter": "Chapter 16: The Red Bin",
+  "line": 1576,
+  "quote": "That's not a limitation, Mr. Spreadsheet. That's the load-bearing wall.",
+  "line2": "",
+  "quote2": "",
+  "what": "A mirrored \"It's not X. It's Y.\" line; the load-bearing wall makes her point by itself.",
+  "offer": "That's the load-bearing wall, Mr. Spreadsheet.",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 4,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 16: The Red Bin",
+  "line": 1600,
+  "quote": "Something crossed her face, quick.",
+  "line2": "",
+  "quote2": "",
+  "what": "Vague stock phrase; the plain physical thing reads better, and line 1605 already has her smiling \"with a little worry in it now\".",
+  "offer": "For a second her smile slipped.",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": -1,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 16: The Red Bin",
+  "line": 1617,
+  "quote": "Lou's steps were light as a feather.",
+  "line2": "",
+  "quote2": "",
+  "what": "The third telling of his light step, in a stock phrase, straight after \"he had a light step\".",
+  "offer": "",
+  "test": {
+   "fact": "no: \"he had a light step, instead of pounding the ground like so many men his size\" gives it in the sentence before, and \"He moved gently\" before that",
+   "setup": "no: searched the book for \"feather\" (only 1617, and an unrelated jar of feathers at 2980) and \"light step\" (only 1617); no row in the plants, knowledge or objects sheets",
+   "orientation": "no: Lou is named and standing at the corner of the shed either way",
+   "confusing": "no: nothing in it needs explaining",
+   "weight": "no: his gentleness is carried by the two sentences before it"
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1654,
+  "quote": "a big laugh that went off like a shot",
+  "line2": "",
+  "quote2": "",
+  "what": "Stock simile, and \"like a shot\" was used sixty lines earlier for Grace's hand on his arm (1593).",
+  "offer": "a big, sudden laugh",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 5,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1723,
+  "quote": "Lou said with a knowing gaze",
+  "line2": "",
+  "quote2": "",
+  "what": "A stock tag that tells what his next words show (\"I would have thought you'd have learned that by now\").",
+  "offer": "Lou said",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 4,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1723,
+  "quote": "You don't want to play all your cards at once.",
+  "line2": 1723,
+  "quote2": "Never reveal all of your cards again.",
+  "what": "The same card advice twice in one five-sentence speech, with \"Keep something to yourself\" between them saying it a third way.",
+  "offer": "One card line, the one with \"again\" (it points at the video): \"You need to have an ace in the hole, Elijah,\" Lou said. \"Keep something to yourself. Never reveal all of your cards again. I would have thought you'd have learned that by now.\"",
+  "test": {
+   "fact": "piece 1 carries: don't show everything at once; piece 2 carries the same, plus \"again\", that he already showed everything once; the merged speech keeps piece 2",
+   "setup": "no: searched \"play all\" and \"reveal all\" (only 1723); line 3296 leans on \"Don't tell anybody\" and \"An ace in the hole\", both kept",
+   "orientation": "no: same speaker, same speech",
+   "confusing": "no: the ace and \"Keep something to yourself\" still say it",
+   "weight": "no: the sting is in \"again\" and \"learned that by now\", both kept"
+  },
+  "fix": "",
+  "words_saved": 10,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1740,
+  "quote": "come on Fridays",
+  "line2": "",
+  "quote2": "",
+  "what": "He lives on the farm, so \"come on Fridays\" is unclear; the Friday dinner has not been named yet (only Grace's \"They fight about it on Fridays\", line 1527), and Lou's invitation at 1776 answers this line.",
+  "offer": "come to Friday dinner",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": -1,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1743,
+  "quote": "He had worked on Priya's campaign for county commissioner",
+  "line2": "",
+  "quote2": "",
+  "what": "Repeats \"county commissioner\" from three sentences earlier in the same paragraph; the reader already knows which campaign.",
+  "offer": "He had worked on Priya's campaign",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 3,
+  "strength": "clear"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1783,
+  "quote": "A week and a half of sweeping Marta's floor, and this had been humming along a few hundred yards away the whole time.",
+  "line2": 1826,
+  "quote2": "For a week and a half he had kept his head down over a broom and a pump.",
+  "what": "Both say he spent a week and a half head down on chores and missed the farm around him, on the same walk, forty-three lines apart.",
+  "offer": "Say it once, at the warehouse where the surprise is; at the view keep \"He looked. He had just walked through a good piece of the place, and he still hadn't taken it in.\"",
+  "test": {
+   "fact": "piece 1 carries: how long he has been there, the sweeping, and the surprise that the warehouse was running all along; piece 2 carries the same time and chores (plus the pump, already shown at 1644) as the reason he hasn't taken the land in",
+   "setup": "no: searched \"week and a half\" (only these two lines) and \"head down\" (448 and 590, neither leans on this); no row in the sheets",
+   "orientation": "no: the time on the farm stays at 1783, and \"He had just walked through a good piece of the place\" keeps where they are",
+   "confusing": "no: \"he still hadn't taken it in\" reads whole after \"He looked.\"",
+   "weight": "no: the not-having-looked is carried by 1783 and by \"he still hadn't taken it in\""
+  },
+  "fix": "",
+  "words_saved": 18,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1798,
+  "quote": "Real life skills, not screen skills.",
+  "line2": "",
+  "quote2": "",
+  "what": "A slogan in the mirrored \"X, not Y\" shape; the father and the carrot show it, and Elijah's PDF thought right after says the same thing.",
+  "offer": "",
+  "test": {
+   "fact": "no: the father teaching the girl to hold her hand flat under a carrot is the fact",
+   "setup": "no: searched \"screen skills\" and \"life skills\" (only 1798); no row in the plants, knowledge or objects sheets",
+   "orientation": "no: the rail, the father and the girl stay",
+   "confusing": "no: \"why would you ever want to know how to make a PDF\" carries the contrast",
+   "weight": "no: the carrot and the thought carry it"
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "clear"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1803,
+  "quote": "It took him a second to work it out.",
+  "line2": 1803,
+  "quote2": "Through process of elimination, he figured, something that kind of weirded him out.",
+  "what": "Both sentences are him working out where the smell comes from, and the second leaves unclear what weirded him out.",
+  "offer": "One sentence that keeps his process of elimination and says it was the answer that weirded him, e.g. \"He figured it out by process of elimination, and the answer kind of weirded him out.\"",
+  "test": {
+   "fact": "piece 1 carries: it took a moment; piece 2 carries: the method (elimination) and that the answer weirded him; the merged sentence keeps both",
+   "setup": "no: \"It must be Grace\", \"better than anyone\" (paid in Pondwater) and the perfume guess all stay",
+   "orientation": "no: same moment in the cab",
+   "confusing": "no: the merge makes it clearer, since \"something that kind of weirded him out\" now hangs off \"he figured\"",
+   "weight": "no: \"kind of weirded him out\" stays"
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "clear"
+ }
+]

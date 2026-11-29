@@ -1,0 +1,302 @@
+[
+ {
+  "kind": "cut",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 87,
+  "quote": "He went in believing in what he was doing.",
+  "line2": "",
+  "quote2": "",
+  "what": "It says again what the paragraph's first sentence says, and the next paragraph spells the belief out.",
+  "offer": "",
+  "test": {
+   "fact": "no: 'He took the job with his whole heart' (L87) and 'he thought he was going to spend his career building tools that made his friends more secure' (L88) give it",
+   "setup": "no: searched 'believing', 'went in', 'whole heart' (only L87) and the three sheets; nothing points back at it",
+   "orientation": "no: nothing about who, where or when",
+   "confusing": "no: 'That's the thing people miss' still points back at 'with his whole heart'",
+   "weight": "no: 'with his whole heart' and 'He thought of himself as a bridge' carry how much he meant it before the fall"
+  },
+  "fix": "",
+  "words_saved": 9,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 104,
+  "quote": "Nobody was cheating.",
+  "line2": "",
+  "quote2": "",
+  "what": "The paragraph says there was no trick four ways (no trick, no man behind the curtain, nobody cheating, no 'Actually Indians' typing behind the scenes); this is the thinnest of the four.",
+  "offer": "",
+  "test": {
+   "fact": "no: 'there was no trick, no man behind the curtain' says it in the same breath",
+   "setup": "no: searched 'cheating' (only L104); 'catch the wires' (L107) leans on 'no trick, no man behind the curtain', which stays",
+   "orientation": "no",
+   "confusing": "no: the trick lines that stay explain what he was looking for",
+   "weight": "no"
+  },
+  "fix": "",
+  "words_saved": 3,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 106,
+  "quote": "Elijah had not only watched its capacity to think get better, he had helped it, a lot faster than he thought possible",
+  "line2": "",
+  "quote2": "",
+  "what": "Knotted and vague: 'its capacity to think' and 'helped it' leave the reader unsure what he helped, and 'a lot faster than he thought possible' lands on 'helped it' instead of on 'get better'. The record has this as Claude's wording of CT's 'had not only watched but contributed to helping its capacity to think get better' (edit 252); the offer keeps both of his facts.",
+  "offer": "Elijah had watched it get better a lot faster than he thought possible, and he'd helped",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 130,
+  "quote": "the way you replay the moment before a car crash",
+  "line2": "",
+  "quote2": "",
+  "what": "A stock image, and one of five 'the way you' similes in this stretch (L123, L130, L181, L185, L241); a delivery driver's dashcam makes 'the exact frame' in the same sentence literal.",
+  "offer": "like dashcam footage of a crash",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 4,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 134,
+  "quote": "Somebody had finally listened.",
+  "line2": 128,
+  "quote2": "They asked good questions.",
+  "what": "Sums up the paragraph after the scene has shown them listening (the questions, the napkin folded into the breast pocket, the beer) and after 'a little less alone' has named the feeling.",
+  "offer": "",
+  "test": {
+   "fact": "no: they asked good questions (L128), took the napkin and bought him a beer (L134)",
+   "setup": "no: searched 'listened' (the later uses are other scenes and none points back) and 'finally'; L155 'They saw.' leans on 'see what's coming' (L131, L132), not on this",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: 'feeling, for the first time in a month, a little less alone' and L125's 'he'd been waiting a month for a single human being to ask' carry it"
+  },
+  "fix": "",
+  "words_saved": 4,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 151,
+  "quote": "which was that it wasn't a client. It was the tide.",
+  "line2": "",
+  "quote2": "",
+  "what": "The mirrored 'It's not X. It's Y.' shape CT has called AI-sounding; the tide can carry the point by itself.",
+  "offer": "which was that the whole tide was going out.",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 2,
+  "strength": "clear"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 153,
+  "quote": "There was nothing special about these three men except that they'd gotten the demonstration early.",
+  "line2": 154,
+  "quote2": "They weren't villains. That was the terrifying part. They were ordinary people doing the ordinary sensible thing, one week after first contact.",
+  "what": "Both paragraphs say the three men were ordinary and only early; the second says it again in a 'weren't X ... were Y' shape, with 'ordinary' twice.",
+  "offer": "One paragraph that keeps 'They weren't villains.', that nothing set them apart but seeing it first, and that this is the terrifying part; then 'Nobody had needed to train them...' as it stands. Sketch: 'They weren't villains. There was nothing special about these three men except that they'd gotten the demonstration early, and that was the terrifying part.'",
+  "test": {
+   "fact": "L153 carries: nothing special about them, they saw it early. L154's piece carries: not villains, the terrifying part, the ordinary sensible thing, one week in. 'One week' stays in L154's 'was seven days' sentence",
+   "setup": "searched 'villains', 'nothing special', 'first contact', 'ordinary': Ch 6's 'Not because anybody's evil' (L467) leans on 'They weren't villains', which the merge keeps; nothing leans on the 'ordinary people' sentence",
+   "orientation": "no: same scene, same moment",
+   "confusing": "no",
+   "weight": "the merge keeps 'that was the terrifying part', the line that weighs it"
+  },
+  "fix": "",
+  "words_saved": 8,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 173,
+  "quote": ", at 12:30 a.m.,",
+  "line2": "",
+  "quote2": "",
+  "what": "The hour was given three lines up ('12:30 in the morning', L170), and 'at that hour' (L175) gives it again.",
+  "offer": "",
+  "test": {
+   "fact": "no: L170 gives the time in the same scene",
+   "setup": "no: searched '12:30'; Ch 8's 'a document he'd started at 12:30 in the morning' (L814) points at L170, which stays; L1504 is the food bank line",
+   "orientation": "no: L170 sets the hour two paragraphs up",
+   "confusing": "no",
+   "weight": "no: the late hour is carried by L170 and L175"
+  },
+  "fix": "drop both commas: 'Elijah couldn't remember whether the crisis was the fourth turning or the fifth'",
+  "words_saved": 3,
+  "strength": "clear"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 173,
+  "quote": "in a bar, over a beer, to applause,",
+  "line2": "",
+  "quote2": "",
+  "what": "Says again, in the same rhythm, what L158 said fifteen lines up ('in a bar, to a toast').",
+  "offer": "",
+  "test": {
+   "fact": "no: L147 (three glasses up) and L158 ('in a bar, to a toast') give it",
+   "setup": "no: searched 'to applause' (only L173) and 'in a bar' (L158, L173, and Ch 19's L2139, which points at the toast scene itself)",
+   "orientation": "no: 'he was standing inside one' places the wave",
+   "confusing": "no",
+   "weight": "no: L158 ('the most significant thing that had ever happened in his lifetime ... in a bar, to a toast') carries the size of it against the setting"
+  },
+  "fix": "keep one comma: 'The wave had already broken, and almost nobody had heard it land.'",
+  "words_saved": 8,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 0: Three Glasses Up",
+  "line": 175,
+  "quote": "So he did the only thing he knew how to do at that hour, with shaking hands.",
+  "line2": "",
+  "quote2": "",
+  "what": "'the only thing he knew how to do' echoes 'when he didn't know what else to do' in the sentence before it.",
+  "offer": "So that's what he did, at that hour, with shaking hands.",
+  "test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 1: A Bet for Lamb",
+  "line": 194,
+  "quote": "Elijah knew that tone. It wasn't from work. It was from the back of the bus",
+  "line2": "",
+  "quote2": "",
+  "what": "The mirrored 'It wasn't X. It was Y.' shape; where he knows the tone from can go straight onto the first sentence.",
+  "offer": "Elijah knew that tone from the back of the bus",
+  "test": {
+   "fact": "",
+   "setup": "Ch 14's 'The boys at the back of the bus asking him questions just to watch him try' still points here; the swap keeps the bus and the rest of the sentence",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "clear"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 1: A Bet for Lamb",
+  "line": 223,
+  "quote": "Later that night Elijah decided to settle it with his own hands.",
+  "line2": 223,
+  "quote2": "After everything that had just happened, he wanted to crack one of these things open for himself.",
+  "what": "The paragraph's first and last sentences both say he decided to find out for himself.",
+  "offer": "One sentence that keeps the time, his own hands and cracking one open, with 'Devendra wanted a prediction, and Elijah had given him a guess. He could do better than that.' after it ('prediction engine', L231, leans on that). Sketch: 'Later that night Elijah decided to crack one of these things open with his own hands.' The second piece is CT's dictation (edit 260), so it is his call.",
+  "test": {
+   "fact": "first piece carries: later that night, he decides, with his own hands. Second carries: the reason (after everything) and cracking one open for himself. The reason is also in the middle sentences and in L224 ('he'd know it was just software')",
+   "setup": "searched 'settle it', 'own hands', 'crack one': nothing later quotes either; 'prediction' (L231) leans on the middle sentences, which stay",
+   "orientation": "the merge keeps 'Later that night'",
+   "confusing": "no",
+   "weight": "no"
+  },
+  "fix": "",
+  "words_saved": 12,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 1: A Bet for Lamb",
+  "line": 227,
+  "quote": "because he was stubborn, ",
+  "line2": 227,
+  "quote2": "He queued another run anyway",
+  "what": "Names the trait right after 'anyway' has shown it.",
+  "offer": "",
+  "test": {
+   "fact": "no: 'anyway' after the temperature warning says it, and L84 gave him 'a farm kid's tolerance for grinding'",
+   "setup": "no: searched 'stubborn' (only L227)",
+   "orientation": "no",
+   "confusing": "no: 'anyway' carries why he queued it",
+   "weight": "no: the hard shutdown and 'Shit.' carry the moment"
+  },
+  "fix": "'He queued another run anyway, and it shut off hard.'",
+  "words_saved": 4,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 2: The Coin Slot",
+  "line": 278,
+  "quote": "The land didn't stop producing. It just stopped being theirs.",
+  "line2": "",
+  "quote2": "",
+  "what": "The mirrored 'didn't X. It just Y.' shape (CT's example: 'They can. They just won't.'), and in Elijah's mouth it sounds built to be quoted. Edit 266 trimmed this line and the shape stayed, so weak.",
+  "offer": "The land kept on producing for somebody else.",
+  "test": {
+   "fact": "",
+   "setup": "Ch 6's 'the fence' (L450) leans on 'when the commons got fenced', which stays",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "fix": "",
+  "words_saved": 2,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Meanwhile (after Chapter 2)",
+  "line": 313,
+  "quote": "He was not a stupid man.",
+  "line2": 314,
+  "quote2": "And nobody knew it was worth a dime until a machine showed up hungry.",
+  "what": "Tells what his next lines show: the jump from Claypot's corpus to farmland is the proof. It is the shape of CT's own 'He may have been naive, but he wasn't an idiot.', so weak.",
+  "offer": "",
+  "test": {
+   "fact": "no: his lines L314 to L324 show it",
+   "setup": "no: searched 'stupid' (L1392, L2850, L4485, L4548 are about other people); the sheets' Bidwell rows (G3, G7) quote other lines",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: 'Does farmland have one?' and 'Find out what their dirt costs' carry the threat; L298's 'did not read' is turned by those lines"
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "weak"
+ }
+]

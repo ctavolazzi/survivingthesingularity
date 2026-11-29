@@ -1,0 +1,170 @@
+[
+  {
+    "kind": "swap",
+    "chapter": "Chapter 3: A Satellite Over the Star Thistle",
+    "line": 326,
+    "quote": "The papers got worse after midnight. Not harder. Worse.",
+    "line2": null,
+    "quote2": "",
+    "what": "A mirrored 'Not X. Y.' pair, the shape CT has called AI-sounding and the polish pass took out of Chapter 21 ('Not dramatically. Just constantly.'); this one scene has three more of the same turn (lines 340, 341 and 344).",
+    "offer": "The papers got scarier after midnight.",
+    "test": {},
+    "fix": "",
+    "words_saved": 3,
+    "strength": "weak"
+  },
+  {
+    "kind": "swap",
+    "chapter": "Chapter 3: A Satellite Over the Star Thistle",
+    "line": 340,
+    "quote": "The vertigo didn't come from any one paper. It came when",
+    "line2": null,
+    "quote2": "",
+    "what": "A mirrored 'didn't come from X. It came when Y.' pair; 'when he stopped reading and worked out where it was all going' already says that no single paper did it.",
+    "offer": "The vertigo came when",
+    "test": {},
+    "fix": "",
+    "words_saved": 7,
+    "strength": "clear"
+  },
+  {
+    "kind": "cut",
+    "chapter": "Chapter 3: A Satellite Over the Star Thistle",
+    "line": 342,
+    "quote": "The curve lies to you at the beginning. It sits there looking manageable right up until the knee.",
+    "line2": null,
+    "quote2": "",
+    "what": "An aphorism laid over the thistle, which already shows the same thing, and it brings in 'the knee', a math term the book never explains; Elijah says the plain version to his mother sixteen lines later.",
+    "offer": "",
+    "test": {
+      "fact": "no: that it looks like nothing and then is everywhere is in the thistle just before ('Nothing, nothing, a patch you could clear in an afternoon and kept meaning to. Then one morning the whole field was silver-green to the fence line') and in Elijah's 'How it looked like nothing and then it was everything?' (line 358)",
+      "setup": "no: searched 'curve', 'knee', 'lies to you', 'manageable' in book.txt; 'the curve he'd been drawing in notebooks for four years' (line 3193, Ch 27) leans on the notebooks and the Chapter 4 chart, not this line; Frank's 'Gradually, then suddenly' (line 2663, Ch 25) stands on its own; plants-payoffs row 10 ('Will it leave?') rests on stage 7, not this; nothing in knowledge-evidence or objects",
+      "orientation": "no: it sets no person, place or time; the next paragraph opens on the systems ('Every system so far improved because people improved it')",
+      "confusing": "no: 'He knew exponentials. Not from math class, from the farm.' already tells the reader the thistle is the exponential; the line adds a term rather than explaining one",
+      "weight": "no: 'and an afternoon wasn't going to do it' lands the thistle, and 'He sat very still, because he was dizzy' lands the scene"
+    },
+    "fix": "",
+    "words_saved": 18,
+    "strength": "clear"
+  },
+  {
+    "kind": "tell-shown",
+    "chapter": "Chapter 3: A Satellite Over the Star Thistle",
+    "line": 361,
+    "quote": "To her it was a kindness.",
+    "line2": 360,
+    "quote2": "in the voice she used for fevers",
+    "what": "It says she meant the joke kindly, which her fever voice shows and the next two sentences ('She wasn't trying to hurt him. She never was.') say again.",
+    "offer": "",
+    "test": {
+      "fact": "no: her good intent stays in 'She wasn't trying to hurt him. She never was.' and shows in 'in the voice she used for fevers' and 'He could hear her smiling.'",
+      "setup": "no: searched 'kindness' (only here and line 4557, Ch 37, a different moment) and 'meant well'; 'As always, she meant well' (line 523, Ch 7) leans on her intent, which the two sentences after the cut still carry; nothing in plants-payoffs, knowledge-evidence or objects",
+      "orientation": "no: she is the only other person on the call, and 'She laughed, pleased with that one.' still names the joke",
+      "confusing": "no: the joke it refers to is the line just before",
+      "weight": "no: 'She wasn't trying to hurt him. She never was.' and 'He didn't have anything.' carry the moment"
+    },
+    "fix": "",
+    "words_saved": 6,
+    "strength": "clear"
+  },
+  {
+    "kind": "combine",
+    "chapter": "Chapter 5: The Tenant Who Paid No Rent",
+    "line": 399,
+    "quote": "Nearly two thousand dollars of difference between a man who thinks about machine intelligence and a man who runs it, printed on paper and mailed to his door like a grade.",
+    "line2": 401,
+    "quote2": "He'd understood it then the way you understand a headline. Now he was holding the invoice.",
+    "what": "Both make the same turn two paragraphs apart: he had known the cost in his head, and now it is on paper in his hand.",
+    "offer": "One piece that carries: the bill is the price of running the thing, not thinking about it, and it came to him on paper. The headline and invoice lines already carry both and tie the bill to the heat wall that 'Intelligence was energy, arranged' builds on, so they can be the one piece, and the paragraph before ends at 'breathing like sled dogs in his living room.' If the thinking-against-running contrast is wanted, a few words of it can ride on 'the invoice'.",
+    "test": {
+      "fact": "piece 1 carries the size of the jump (nearly two thousand dollars over the usual forty-something; the $2,011.46 itself stays at line 397) and that it came by mail; piece 2 carries the callback to the tower cooking itself and the heat wall, and the paper in his hand",
+      "setup": "searched 'who runs it', 'like a grade', 'two thousand', 'headline', 'invoice': nothing later leans on piece 1; Ch 19 and Ch 22 (lines 2138 and 2357) lean on the $2,011.46 bill, which stays; plants-payoffs row 12 is paid at line 397, which stays",
+      "orientation": "neither orients; both come after he has opened the bill at the sink",
+      "confusing": "piece 2 gives the step from the bill to heat that the next paragraph needs; piece 1 explains nothing piece 2 does not",
+      "weight": "both weigh the same thing, knowing the cost against paying it; one of them carries it"
+    },
+    "fix": "",
+    "words_saved": 31,
+    "strength": "weak"
+  },
+  {
+    "kind": "tell-shown",
+    "chapter": "Chapter 5: The Tenant Who Paid No Rent",
+    "line": 419,
+    "quote": "Whatever else his father had gotten wrong, when it counted he had put the two of them first.",
+    "line2": 418,
+    "quote2": "You and your mother shouldn't have to pay the interest on my sins.",
+    "what": "It restates what Ray's own words and the bar put in his wife's name, just above, already show: that he put them first.",
+    "offer": "",
+    "test": {
+      "fact": "no: that he put his wife and son first is in line 418 (he bought the bar 'before he could ruin it', 'put it in his wife's name', and his own line to David); what he got wrong is the horses and the drinking in the same paragraph",
+      "setup": "no: searched 'when it counted', 'the two of them first', 'gotten wrong' (only here; line 4982 is the Afterword, unrelated); plants-payoffs row 14 (the notebook as his horses, paid at line 571) leans on the horses, not this sentence; nothing in knowledge-evidence or objects",
+      "orientation": "no: 'David loved him for it' still points at the act just told, and 'That was why Ray still had his stool' follows from it",
+      "confusing": "no: nothing in it needs explaining",
+      "weight": "no: 'David loved him for it' (stays) and the stool kept for Ray every night carry it"
+    },
+    "fix": "",
+    "words_saved": 18,
+    "strength": "weak"
+  },
+  {
+    "kind": "tell-shown",
+    "chapter": "Chapter 5: The Tenant Who Paid No Rent",
+    "line": 421,
+    "quote": "He didn't realize how heavy that was. Everybody else did.",
+    "line2": 422,
+    "quote2": "David didn't look at Elijah the rest of the night.",
+    "what": "It tells the reader the line landed hard and Elijah missed it, which 'deadpan', Ray taking his soda back to his stool, and David not looking at him already show.",
+    "offer": "",
+    "test": {
+      "fact": "no: that Elijah meant it as a dry joke is in 'deadpan'; that the others felt it is in 'Ray nodded like that was fair, and took his club soda back to his stool' and in David not looking at him all night",
+      "setup": "no: searched 'how heavy', 'Everybody else did' (only here); David's 'I watched my dad go like this for ten years, with the horses' (line 571, Ch 7) leans on the horses and the notebook, not this; nothing in plants-payoffs, knowledge-evidence or objects",
+      "orientation": "no: who speaks and who is in the room do not change",
+      "confusing": "no: why it stings is in the horses paragraph just above (Ray came within a few bad Saturdays of losing the house)",
+      "weight": "no: 'David didn't look at Elijah the rest of the night' carries how much it weighed"
+    },
+    "fix": "",
+    "words_saved": 10,
+    "strength": "weak"
+  },
+  {
+    "kind": "tell-shown",
+    "chapter": "Chapter 6: Two Minutes and Eleven Seconds",
+    "line": 443,
+    "quote": "She was the kindest manager he ever had, and everybody said so.",
+    "line2": 443,
+    "quote2": "She remembered your kids' names if you had kids and your dog's if you didn't.",
+    "what": "A topic sentence that names her kindness right before the four sentences that show it.",
+    "offer": "",
+    "test": {
+      "fact": "no: her kindness is in the names, the soup and the raises in the same paragraph, and in the hug 'which nobody at Claypot did' (line 448)",
+      "setup": "no: searched 'kindest', 'everybody said so'; the Appendix cast list (line 5019) says 'the kindest one he ever had', a summary that stays true from what is shown; Ch 38 uses the same build for Grace (line 4701, 'She was the kindest person at that table, anyone there would have told you so'), which would then be the only one; nothing in plants-payoffs, knowledge-evidence or objects",
+      "orientation": "no: 'Nina ran the data team.' still introduces her",
+      "confusing": "no: nothing in it needs explaining",
+      "weight": "no: the walk, the hug, and 'Nina looked at the table' in the meeting carry what her warning weighs"
+    },
+    "fix": "",
+    "words_saved": 12,
+    "strength": "weak"
+  },
+  {
+    "kind": "tell-shown",
+    "chapter": "Chapter 7: You're Early",
+    "line": 553,
+    "quote": "David didn't say anything to that.",
+    "line2": 553,
+    "quote2": "He let his eyes drop to his beer and kept them there.",
+    "what": "It says David went quiet just before the sentence that shows him go quiet.",
+    "offer": "",
+    "test": {
+      "fact": "no: that David does not answer is in the next sentence and in 'So Elijah showed him the last thing he had.'",
+      "setup": "no: searched 'didn't say anything to that', 'helped create', 'eyes drop', 'kept them there'; nothing later leans on it; nothing in plants-payoffs, knowledge-evidence or objects (it is already row 1 of the Claude-words dataset)",
+      "orientation": "no, with the fix: the next sentence's 'He' would follow Elijah's quoted line, so it becomes 'David'",
+      "confusing": "no: nothing in it needs explaining",
+      "weight": "no: the eyes going down to the beer and staying there, right after 'I kind of helped create it.', carry his refusal to answer"
+    },
+    "fix": "'He let his eyes drop' becomes 'David let his eyes drop'",
+    "words_saved": 6,
+    "strength": "clear"
+  }
+]

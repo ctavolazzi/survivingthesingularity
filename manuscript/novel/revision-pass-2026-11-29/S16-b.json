@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "line": 4309,
+  "quote": "He did what he always did.",
+  "line2": 4310,
+  "quote2": "What'd you want to happen?",
+  "what": "The narration names Lou's habit of answering a question with questions, and the three questions that follow (L4310, L4312, L4314) are the habit itself; it is also the second of three \"always\" in ten lines (L4305, L4309, L4315).",
+  "offer": "",
+  "test": {
+   "fact": "no: that Lou won't answer and asks back is already said by \"he didn't answer it either\" in the same paragraph and shown by the three questions",
+   "setup": "no: searched \"always did\" in the book (only L2449, about Elijah, Ch 22) and the plants, knowledge and objects sheets (none)",
+   "orientation": "no: Lou is named in the sentence before, and the next line is plainly his",
+   "confusing": "no: a question answered with a question needs no explaining after \"he didn't answer it either\"",
+   "weight": "no: the moment's weight is in Elijah's \"It hurt my feelings\", not in this line"
+  },
+  "fix": "",
+  "words_saved": 6,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "line": 4332,
+  "quote": "He took a kind of step back inside his own head.",
+  "line2": null,
+  "quote2": "",
+  "what": "A vague, hedged stage direction for thinking between \"Elijah opened his mouth.\" and the thought itself, which follows at once.",
+  "offer": "",
+  "test": {
+   "fact": "no: it gives no fact; the missiles, the notebooks and why he never thinks about it are all in the sentences after",
+   "setup": "no: searched \"step back\" and \"own head\" in the book (only L4461, \"She took a step back from it\", a different moment) and in the three sheets (none)",
+   "orientation": "no: the paragraph still opens on Elijah's thought, right after \"Elijah opened his mouth.\", and \"those things\" still points back to Lou's \"nuclear winter\"",
+   "confusing": "no: nothing in the paragraph depends on it",
+   "weight": "no: the pause is carried by \"Elijah opened his mouth.\" and the turn by \"He was doing the exact same thing they were.\""
+  },
+  "fix": "",
+  "words_saved": 11,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "line": 4371,
+  "quote": "You've got eleven notebooks of the ways it goes wrong, Thoreau",
+  "line2": null,
+  "quote2": "",
+  "what": "Lou repeats the thought Elijah had one line before (L4370, eleven notebooks of the people who would launch it), and it is the third \"eleven notebooks\" in the chapter (L4332, L4370); the wrong and right pair is also a mirrored shape.",
+  "offer": "All those notebooks, Thoreau",
+  "test": {},
+  "fix": "",
+  "words_saved": 7,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "line": 4374,
+  "quote": "Money tells you what got sold. It doesn't tell you who didn't eat.",
+  "line2": null,
+  "quote2": "",
+  "what": "A mirrored \"tells you X. It doesn't tell you Y.\" line built to be quoted, the same family as the \"They can. They just won't.\" that edit 214 took out of this chapter; the swap keeps \"who didn't eat\", which Chapter 38 leans on (L4696, L4699).",
+  "offer": "Money just counts what got sold. There's no column for who didn't eat.",
+  "test": {},
+  "fix": "",
+  "words_saved": 0,
+  "strength": "weak"
+ },
+ {
+  "kind": "combine",
+  "chapter": "Chapter 36: This Is the Gate",
+  "line": 4384,
+  "quote": "He had been carrying Lou's two sentences around for two weeks. You can't change anyone's mind. People have to change their own.",
+  "line2": 4390,
+  "quote2": "You can't change anybody's mind, Grace. They have to change their own.",
+  "what": "Both give Lou's two sentences in nearly the same words six lines apart, first in Elijah's head and then out loud to Grace.",
+  "offer": "Say the two sentences once, in his mouth, as L4390 has them. L4384 keeps the two weeks and a pointer back to where Lou said it, for example \"For two weeks he had carried around what Lou told him by the kale.\", and goes on to \"Somewhere in the orchard it had quit feeling like losing.\"",
+  "test": {
+   "fact": "piece one carries that he had carried Lou's words for two weeks (and leads into their having quit feeling like losing); piece two carries the words themselves, said to Grace, with \"All I can do is show them\" after. The words are the same in both; the two weeks and the orchard stay in the offer",
+   "setup": "searched \"two sentences\", \"change anyone's mind\", \"change anybody's mind\" and \"change their own\": the source is Lou in Ch 35 (L4339, L4341); the later callbacks lean on other Lou lines (L4413 \"The information they are given\", L4563 \"How hard is it to change yourself?\"); none of the three sheets has them",
+   "orientation": "the reminder of where Lou said it stays (\"by the kale\", the scene's object in L4305, L4327, L4351)",
+   "confusing": "no: the reader hears the sentences in full six lines later",
+   "weight": "the weight of the moment is that he thinks she will be glad and she is not; that stays"
+  },
+  "fix": "",
+  "words_saved": 8,
+  "strength": "clear"
+ }
+]

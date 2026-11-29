@@ -1,0 +1,104 @@
+[
+ {
+  "kind": "swap",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2625,
+  "quote": "On the way out,",
+  "line2": null,
+  "quote2": "",
+  "what": "Clever compression: \"On the way out\" means the breath going out, but it first reads as Elijah leaving the room.",
+  "offer": "As he let it out,",
+  "test": {},
+  "fix": "",
+  "words_saved": -1,
+  "strength": "weak"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2636,
+  "quote": "She lit up and tried to hide it.",
+  "line2": 2636,
+  "quote2": "She squinted at him, hard, so he would know she was still mad. The corner of her mouth didn't get the message.",
+  "what": "The narration names both halves of her reaction, then the next two sentences show each half: the squint is the hiding, the mouth corner is the lighting up.",
+  "offer": "",
+  "test": {
+   "fact": "no: the squint and the mouth corner give the pleasure and the hiding",
+   "setup": "no: searched \"lit up\", \"tried to hide\", \"didn't get the message\"; nothing leans on it, and L3202 \"She was lit up. He had never seen her like this.\" reads cleaner without an earlier lit up; no sheet row",
+   "orientation": "no: same two people at the desk table, she is answering his ice cream offer",
+   "confusing": "no: \"so he would know she was still mad\" explains the squint",
+   "weight": "no: a light beat, carried by the mouth corner"
+  },
+  "fix": "",
+  "words_saved": 7,
+  "strength": "clear"
+ },
+ {
+  "kind": "tell-shown",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2667,
+  "quote": "and it had edges",
+  "line2": 2667,
+  "quote2": "\"You of all people,\" he said. \"You watched a man get optimized out by a spreadsheet he never saw, and you had the spreadsheet.\"",
+  "what": "The narration says the verdict was harsh before Denny says it, and \"You of all people\" already carries the sting.",
+  "offer": "",
+  "test": {
+   "fact": "no: the quote itself is the harsh part",
+   "setup": "no: searched \"edges\" and \"verdict\"; no other use leans on it; no sheet row",
+   "orientation": "no: Denny is named as the speaker",
+   "confusing": "no: nothing to explain",
+   "weight": "no: \"You of all people\" and \"you had the spreadsheet\" weigh it"
+  },
+  "fix": "End the sentence at the verdict: \"Denny gave the verdict.\"",
+  "words_saved": 4,
+  "strength": "clear"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2668,
+  "quote": "honest wholesale, not vulture pennies",
+  "line2": null,
+  "quote2": "",
+  "what": "A narrator's judging contrast (honest, vulture) with no one in the scene saying it; the plain fact is that they paid him a fair price.",
+  "offer": "fair wholesale",
+  "test": {},
+  "fix": "",
+  "words_saved": 3,
+  "strength": "weak"
+ },
+ {
+  "kind": "cut",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2750,
+  "quote": "and a sign by the door that said SHOWERS",
+  "line2": null,
+  "quote2": "",
+  "what": "The SHOWERS sign is given twice in four lines; L2753 \"The sign by the door said SHOWERS.\" gives it in full at the moment it matters, before Stockton.",
+  "offer": "",
+  "test": {
+   "fact": "no: L2753 gives the same sign by the same door",
+   "setup": "no: searched \"SHOWERS\" and \"showers\"; L2753 restates the sign in full and stands alone; no sheet row",
+   "orientation": "no: the truck stop, diesel island, restaurant and far end of the lot all stay",
+   "confusing": "no: nothing to explain",
+   "weight": "no: the Stockton seventeen dollars in ones at L2753 carries the weight; the first mention only lists the sign"
+  },
+  "fix": "The list then ends \"a truck stop with a diesel island and a restaurant.\" (the comma before \"a restaurant\" becomes \"and\")",
+  "words_saved": 8,
+  "strength": "weak"
+ },
+ {
+  "kind": "swap",
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "line": 2755,
+  "quote": "A single tear slipped out of his eye.",
+  "line2": null,
+  "quote2": "",
+  "what": "\"A single tear slipped\" is a stock phrase in a heavy moment; the plain version keeps the one tear.",
+  "offer": "One tear got out.",
+  "test": {},
+  "fix": "",
+  "words_saved": 4,
+  "strength": "clear"
+ }
+]

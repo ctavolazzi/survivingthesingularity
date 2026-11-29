@@ -49,7 +49,7 @@ Don't push back on: his taste, his word choices, his style, or a decision he has
 9. Commit (one change, plain message) and push to `claude/singularity-publication-build-kparqk` (CT, 25 Nov:
    "Push to kparqk, like the procedure says"), whatever branch the chat itself was given.
 10. Do NOT update the Drive copy after each edit (CT, 25 Nov: it costs tokens). Refresh "StS edit list, edits 1 to N
-   (mirror of GitHub)" (id 1XCyh_smTFjfrtraACmCbfDfl0_2I7TdeV4R_bSATEwA, edits 1 to 488, made 29 Nov, in "StS Publication Files"; https://docs.google.com/document/d/1XCyh_smTFjfrtraACmCbfDfl0_2I7TdeV4R_bSATEwA; the 466, 385, 348, 347 and 295 copies are "OLD:") once, at the end of the session. Upload EDITS.md as text/plain: a markdown upload turns the edit numbers into an auto-numbered list (27 Nov).
+   (mirror of GitHub)" (id 1f1nVrBo05HiEgPW9j9WVCFNkLKxgG7rzsk5u0vh5XMo, edits 1 to 501, made 29 Nov, in "StS Publication Files"; https://docs.google.com/document/d/1f1nVrBo05HiEgPW9j9WVCFNkLKxgG7rzsk5u0vh5XMo; the 488, 466, 385, 348, 347 and 295 copies are "OLD:") once, at the end of the session. Upload EDITS.md as text/plain: a markdown upload turns the edit numbers into an auto-numbered list (27 Nov).
    It is remade from a text file (the connector cannot replace a Doc's text without retyping it), so the id
    changes each time: the newest one is here, and the old copy gets "OLD:" in its title and a pointer at the top.
 11. Reply in two or three lines: the number, what it says, anything of Claude's wording, one open question at most.
@@ -244,6 +244,20 @@ Edits 1 to 138 are all in v6: the Google Doc "StS v6 draft (Nov 25)", the CURREN
 and makes his final edits there. The next edit is 139. Log it the same way (number, where, "Book now," "Change
 to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/edits-v6/ops.py`, and check it
 against a fresh read of the v6 Doc. The v5 Doc stays as it is.
+
+## Where things stand (edit 501, 29 Nov, the Chapter 17 Sunday chat)
+- **Edits 1 to 501 are logged; 224 to 501 are in GitHub only.** make_v6.py on the v5 read: all 502 check rows pass.
+  `final_check.py gate`: READY. `sheets_agree.py`: 0 hard disagreements. **The next edit is 502.**
+- Edits 495 to 501 came from a second chat beside the cut read: the second Sunday in Chapter 17 (495 to 498, rebuilt
+  as "One each"), the rover known before Elijah came (499, Ch 26), "Groans" (500, Ch 34), four line fixes (501).
+  The write-up: Claude Doc "StS: the Chapter 17 Sunday chat (29 Nov)" and its Drive copy in "StS Publication Files".
+- **Every sheet in GitHub is at edit 501:** the scene sheet (scene 45 is now the second Sunday and stands before 44,
+  the first Friday dinner), the calendar, conversations, desires, layer two, money, objects, plants, senses, who knows
+  what, problem scenes, character arcs, the map (its line numbers moved to the new book; scene 45's scores kept from
+  the truck scene, patched, not scored again), and the final check.
+- **Drive's sheets are still at edit 488** (the scene sheet workbook, the story checks workbook, the map). The edit list
+  mirror is at edit 501. The PDF CT has is V10 (edit 494).
+- New tools: `design_paths.py`, `decide.py`, `pieces.py` (`REFERENCE.md`).
 
 ## Where things stand (V10, 29 Nov)
 - **Edits 1 to 494 are logged; 224 to 494 are in GitHub only.** make_v6.py on the v5 read: 1,059 replacements, all 495

@@ -538,7 +538,7 @@ C=[
 (468, 'Ch 26', ["Even though she thought she'd made it clearer than an alpine day that she was into him"], ["Even though she'd made it clearer"]),
 (469, 'Ch 13 and Ch 29', ['"The sale\'s posted at the county," he said, before Elijah could ask. "I drive out to all of them."', '"I pull everything an outfit like that records. Thirty years of habit. I\'ve had this a year and a half."'], []),
 (470, 'Ch 33', ['"Small damn world," somebody said.', '"That\'s my company," Reuben said. "One moment."'], []),
-(471, 'Ch 33', ['"That\'s my company," Reuben said. "One moment."\nHe got up and went out.', 'Reuben came back with a copy of the deed and laid it on the table.\nPriya had her pencil out. Reuben had gone a little pale.'], []),
+(471, 'Ch 33', ['"That\'s my company," Reuben said. "One moment."\nHe got up and went out.', 'Reuben came back with a copy of the deed and laid it on the table.'], []),  # narrowed at edit 473 (the H is Harlan)
 (472, 'Ch 23, 29, 33 and 37', ['the day he signed. RVH Land, LLC. Same agent.', 'The grantee was RVH Land, LLC.', '"I sold it to them. My mother\'s place. RVH Land, LLC."', '"The three letters. RVH. That was us.', 'The man told him a name with three letters and an LLC on the end.'], ['The grantee had three letters and an LLC.']),
 (473, 'Ch 33', ['Reuben came back with a copy of the deed and laid it on the table. "The H is Harlan," he said. "My grandfather."'], []),
 ]

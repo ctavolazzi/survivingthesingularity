@@ -31,14 +31,14 @@ The sheets you check rows against are in `manuscript/novel/`: `plants-payoffs-20
 `knowledge-sheet-2026-11-27.csv` (who knows what), `objects-2026-11-27.csv`, `senses-2026-11-27.csv`,
 `calendar-2026-11-27.csv`, `scene-sheet-2026-11-27.csv` and `problem-scenes-2026-11-29.csv`. Each is also a tab in a
 Google Sheet in Drive; `sheets-bridge.json` says which tab is which file, and
-`python3 manuscript/tools/edits-v6/sheets_bridge.py status` says which edit each Drive sheet holds.
+`python3 manuscript/tools/book/sheets_bridge.py status` says which edit each Drive sheet holds.
 
 **What the last chat left you. Read all of it before you judge a row.**
 - `CUT-LIST-2026-11-29.md`: the first list, 97 rows in book order. Each row is marked CUT (nothing later depends on
   it), TRIM (part can go) or WEIGH (something protects it). The Page column is empty.
 - `cut-read-2026-11-29/reader-candidates.json`: 88 candidates from 15 blind readers, each with a full dependency
   check (what leans on it, what protects it, whose words it is, with edit numbers). The list's one-line notes are a
-  summary of these. The long notes are the evidence. Line numbers in it are lines of the built text, `v6.txt`.
+  summary of these. The long notes are the evidence. Line numbers in it are lines of the built text, `book.txt`.
 - `cut-read-2026-11-29/cut-list-rows.json`, `make_list.py`, `write_md.py`: the rows and the two scripts that made
   the list (their paths point at the old chat's scratch folder; change them). `read-notes.md`: that chat's own notes
   from reading every line.
@@ -69,7 +69,7 @@ two repeats in the Afterword; four tiny trims. Check these too. Do not take them
    were made at edit 494, so their line numbers have moved and some passages have changed (edits 495 to 501
    rebuilt the second Sunday in Chapter 17 and I ruled on Curtis's Star Trek line in Chapter 34). Find every row
    again by its words, read those edits in `EDITS.md`, and drop or redo any row an edit has overtaken. Work from the built text, not from memory
-   and not from the sheets alone. Then run `python3 manuscript/tools/edits-v6/sheets_bridge.py check OUT/v6.txt`
+   and not from the sheets alone. Then run `python3 manuscript/tools/book/sheets_bridge.py check OUT/book.txt`
    (OUT is where you built the text); it must end ALL PASS, which means the sheets, their links and the notes agree
    with the book you are about to read.
 2. Go through all 97 rows. For each one, read the passage in place with the page before and after it, read the long
@@ -122,4 +122,4 @@ on my go.
 If I approved a cut and you logged it as an edit, the sheets have changed: run the generators (the "Rebuilt by"
 commands in `REFERENCE.md` section 2), run `sheets_bridge.py status`, bring each Drive workbook it says is behind up to
 date by the recipe at the top of `sheets_bridge.py` (`REFERENCE.md` 4.7, step 4a), and make
-`sheets_bridge.py check OUT/v6.txt` end ALL PASS before you commit. If I approved nothing, no sheet changes.
+`sheets_bridge.py check OUT/book.txt` end ALL PASS before you commit. If I approved nothing, no sheet changes.

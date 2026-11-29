@@ -28,7 +28,7 @@ Don't push back on: his taste, his word choices, his style, or a decision he has
 4. **A question or "think it through"**: answer in chat. Build and log nothing until he settles it.
 
 ## Procedure for each edit
-1. Find the passage in make_v6.py's `v6.txt` (every logged edit applied; grep it, don't read the whole file), so
+1. Find the passage in build_book.py's `book.txt` (every logged edit applied; grep it, don't read the whole file), so
    "Book now" is quoted exactly as the book stands now. Not from the raw Doc: it lacks every edit not put in yet.
 2. Write it in `EDITS.md` with the next number: where, "Book now," "Change to."
 3. Use CT's words word for word. Mark anything Claude worded ("Claude's wording"). Smooth only dictation breaks.
@@ -40,11 +40,11 @@ Don't push back on: his taste, his word choices, his style, or a decision he has
    the meaning ("bleed out" vs "bug-out"), log it as he said it and ask one short question.
 6. If something he asks cannot work in the book as it stands (Grace is only on speaker, Curtis is driving), say
    it in one line, give one recommendation, and wait. Once he decides, log his decision without arguing.
-7. Add a check row to `manuscript/tools/edits-v5/checks.py` (words that must be in the book, words that must be
-   gone; `[break]` means a scene break) and a find and replace row to `manuscript/tools/edits-v6/ops.py` (above the
+7. Add a check row to `manuscript/tools/book/checks.py` (words that must be in the book, words that must be
+   gone; `[break]` means a scene break) and a find and replace row to `manuscript/tools/book/ops.py` (above the
    ITALIC list). See "The tools" below for what a row can do.
-8. Run `python3 manuscript/tools/edits-v6/make_v6.py V5_READ.json OUT --no-docx`: every row must pass. Then
-   `python3 manuscript/tools/edits-v5/verify.py V6_READ.json --table manuscript/novel/EDITS-status.md` for the status
+8. Run `python3 manuscript/tools/book/build_book.py BASE_READ.json OUT --no-docx`: every row must pass. Then
+   `python3 manuscript/tools/book/verify.py DOC_READ.json --table manuscript/novel/EDITS-status.md` for the status
    table (new edits show "not in the Doc", which is right until CT says to put them in).
 9. Commit (one change, plain message) and push to `claude/singularity-publication-build-kparqk` (CT, 25 Nov:
    "Push to kparqk, like the procedure says"), whatever branch the chat itself was given.
@@ -64,7 +64,7 @@ Don't push back on: his taste, his word choices, his style, or a decision he has
 - A broken check row was committed and pushed (26 Nov, e9862f96; fixed in b992f584). A script that edits several
   files stopped on an assert after changing two of them, and the shell line went on to commit and push because its
   steps were joined with `;`. Join the build, the commit and the push with `&&`, so nothing is committed unless
-  make_v6.py has just passed.
+  build_book.py has just passed.
 - Counts drifting: the Totals line must match the latest verify run.
 - A later edit that changes words of an earlier one breaks the earlier check row. Narrow the earlier row to the words
   that still hold (row 113 for edit 183) or update it to the new words (row 137 for edit 182); never delete it.
@@ -78,36 +78,40 @@ Don't push back on: his taste, his word choices, his style, or a decision he has
 - Naming: CT got lost between v5 and v6 names (26 Nov: "The naming system is confusing me"). Name things for what they
   are now: the edit list is `EDITS.md`; the PDF to read has CURRENT, the date and the edit range in its title; old
   copies say "OLD:" and go in "Older builds". Don't leave an old version number on something current.
-- Tokens: CT asked (26 Nov) "Are you trying to conserve tokens when you can?" Use code: grep `v6.txt` and the saved
+- Tokens: CT asked (26 Nov) "Are you trying to conserve tokens when you can?" Use code: grep `book.txt` and the saved
   Doc reads instead of reading them; ask Drive for `excludeContentSnippets` and small pages; don't print big JSON.
 
 ## The tools
-- `manuscript/tools/edits-v6/make_v6.py V5_READ.json OUT [--no-docx]`: the v5 Doc with its suggestions accepted, then
-  every row of `ops.py`, then every check row. Writes `OUT/v6.txt`, `OUT/v6-read.json` and (without `--no-docx`)
-  `OUT/v6.docx` with the 19 pictures. It never calls Google.
+- `manuscript/tools/book/build_book.py BASE_READ.json OUT [--no-docx]`: the v5 Doc with its suggestions accepted, then
+  every row of `ops.py`, then every check row. Writes `OUT/book.txt`, `OUT/book-read.json` and (without `--no-docx`)
+  `OUT/book.docx` with the 19 pictures. It never calls Google.
 - An `ops.py` row is (edit number, find, replace). The find must appear exactly once. In the replacement a newline
   starts a paragraph, an empty line is a scene break, `*...*` is italic, and at the start of a paragraph `§H1 ` makes
   it a heading and `§C ` centers it. A find of `""` inserts at the very start of the book (edit 184); a find of
   `(start, end)` replaces the span from the one start to the first end after it (edit 185). The build gives any line
   before the title a page of its own; nothing uses that now (CT: the title page comes first).
 - `ITALIC` in `ops.py`: lines that must be italic end to end (verify.py cannot see italics).
-- `manuscript/tools/edits-v5/verify.py READ.json`: where each edit stands in a Doc (accepted, suggested, not in the
+- `manuscript/tools/book/verify.py READ.json`: where each edit stands in a Doc (accepted, suggested, not in the
   Doc, PARTIAL).
 - `manuscript/tools/edits-v7/make_v7.py`: remakes the separate v7 copy (v6 through edit 171 plus `ops_v7.py`). Leave
   it alone unless CT asks about v7.
 
 ## Making the large print PDF (only when CT asks)
 1. In a fresh container: `pip install -r publication/novel/build/requirements.txt` and `mkdir -p publication/novel/work`.
-2. `python3 manuscript/tools/edits-v6/make_v6.py V5_READ.json OUT --no-pictures` (the large print has no pictures;
+2. `python3 manuscript/tools/book/build_book.py BASE_READ.json OUT --no-pictures` (BASE_READ.json is a fresh read of
+   the base Doc, `version.py`: BASE_DOC_ID) (the large print has no pictures;
    `--no-pictures` drops the picture-only paragraphs so none prints as a scene break, and needs no picture links, which
    expire in a read).
-3. `python3 publication/novel/build/build.py OUT/v6.docx --only large --skip-edit-gate`. Every check in
+3. `python3 publication/novel/build/build.py OUT/book.docx --only large --skip-edit-gate` (add `--over-limit-ok` while the
+   large print is over KDP's 828 pages: 874 at edit 501). Every check in
    `publication/novel/output/CHECKS.md` must pass. The PDF has no pictures (`include_pictures: false` in book.json)
    and no About the Author page (`about_author_in_book: false`, so "Recognize Your Power" is the last line).
 4. Look at the first and last pages (`pdftotext -f 1 -l 5`, and the last five).
-5. Upload to the Drive folder "StS Publication Files" (id 1QmqU-MsDcqfh1sC5Q_DsGeqcdyf_kLB_) titled "StS v6 large
-   print CURRENT (date, edits 1 to N, what is new).pdf". Rename the one it replaces "OLD: StS v6 large print (edits
-   1 to M).pdf" and move it to "Older builds" (id 12CbC-hEUy_5rArVtz8v393rc_ciV9Ltv). Give CT the link.
+5. Upload to the Drive folder "StS Publication Files" (`version.py`: DRIVE_FOLDER) with the title
+   `python3 manuscript/tools/book/version.py pdf-title "what is new"` prints, for example "StS v10 large print CURRENT
+   (29 Nov, edits 1 to 501, the Chapter 17 second Sunday).pdf". Rename the one it replaces to the title
+   `version.old_pdf_title(N, NEW_ID)` gives ("OLD: StS v10 large print (edits 1 to N) (newer: NEW_ID).pdf") and move it
+   to "Older builds" (DRIVE_OLDER). Give CT the link. The version in the title comes from book.json; never type it.
 
 ## Final-pass checks (CT's standing list)
 - Every call to his mother: after the stroke, Elijah calls Sunday 9:40 in the MORNING. Exactly one call is at night
@@ -140,7 +144,7 @@ word either, not since Grace walked Patricia down the line." Claude's judgment w
 ## Writing a beat for CT (learned 26 Nov, edit 188, the laugh)
 Three tries before CT took one: the first echoed his own phrase from another chapter, the second was "really dry",
 the third "a little too much". What the one he took does:
-- Before writing, grep v6.txt for the key word and its cousins (laugh, chuckle), so the new line doesn't repeat a
+- Before writing, grep book.txt for the key word and its cousins (laugh, chuckle), so the new line doesn't repeat a
   construction the book already has.
 - Show the thing happening in two or three small steps (snort, laugh, it gets away from him). Not one flat
   statement, and not a pile of detail (ribs, blurry road, a summary of his life).
@@ -151,7 +155,7 @@ the third "a little too much". What the one he took does:
 - No beat-counting pattern: "He read it twice. Then he wrote back." (edit 196). CT: "Don't do the pattern." The book
   already leans on reading or watching a thing a counted number of times, and on a short fact followed by "Then he
   ...". Go straight to the action.
-- Prose tics measured in the book (26 Nov, make_v6.py's v6.txt, 93,742 words; counts by script): "the way you/a/she
+- Prose tics measured in the book (26 Nov, build_book.py's book.txt, 93,742 words; counts by script): "the way you/a/she
   ..." similes 76; "He knew" / "he didn't know" 69; X, Y, and Z lists 73; runs of three or more very short sentences
   63; "looked at him/her/it" 59; "for a while" / "a long time" 50; "didn't say anything" / "said nothing" 39; "nodded" /
   "shrugged" 29; "That was all/it/the ..." closers 28; "He" opens 16% of sentences. In anything Claude writes: no
@@ -240,12 +244,12 @@ short, what is still CT's:
 
 ## v6 (25 Nov)
 Edits 1 to 138 are all in v6: the Google Doc "StS v6 draft (Nov 25)", the CURRENT copy in the bridge map, made by
-`manuscript/tools/edits-v6/make_v6.py` (see "Applied" in `EDITS.md`). CT reads v6 in the large print PDF
+`manuscript/tools/book/build_book.py` (see "Applied" in `EDITS.md`). CT reads v6 in the large print PDF
 and makes his final edits there. The next edit is 139. Log it the same way (number, where, "Book now," "Change
-to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/edits-v6/ops.py`, and check it
+to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/book/ops.py`, and check it
 against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 
-## Where things stand (V10 pressed at edit 501, 29 Nov, evening)
+## Where things stand (edit 501, V10 pressed, 29 Nov, evening)
 
 - **The PDF CT has is V10 at edit 501**, pressed on his word ("Press the v10 PDF before you rename anything"):
   "StS v10 large print CURRENT (29 Nov, edits 1 to 501, the Chapter 17 second Sunday).pdf"
@@ -259,7 +263,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   about 88 words, nothing cut. Page numbers in that list can now come from this PDF.
 
 ## Where things stand (edit 501, 29 Nov, the Chapter 17 Sunday chat)
-- **Edits 1 to 501 are logged; 224 to 501 are in GitHub only.** make_v6.py on the v5 read: all 502 check rows pass.
+- **Edits 1 to 501 are logged; 224 to 501 are in GitHub only.** build_book.py on the v5 read: all 502 check rows pass.
   `final_check.py gate`: READY. `sheets_agree.py`: 0 hard disagreements. **The next edit is 502.**
 - Edits 495 to 501 came from a second chat beside the cut read: the second Sunday in Chapter 17 (495 to 498, rebuilt
   as "One each"), the rover known before Elijah came (499, Ch 26), "Groans" (500, Ch 34), four line fixes (501).
@@ -278,7 +282,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   has is V10 (edit 494). Neither manuscript Doc was changed.
 - **The sheets bridge (new, 29 Nov, CT: "a code bridge ... carefully and thoroughly connected and up to date").**
   `manuscript/novel/sheets-bridge.json` (every workbook's Drive id, every tab's gid and the file that makes it, the edit
-  it holds and the hash of each source file it was verified from), `manuscript/tools/edits-v6/sheets_bridge.py`
+  it holds and the hash of each source file it was verified from), `manuscript/tools/book/sheets_bridge.py`
   (`status`, `check`, `links`, `pointers`, `twins`, `stage`, `copies`, `plan`, `verify`, `record`, `export`, `selftest`)
   and `SHEETS-BRIDGE.md` (the registry as a page). It never calls Google; Claude does the Drive calls and saves each
   result to a file. Two independent readers went through it and their bugs are fixed. What it found the first time it
@@ -287,7 +291,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   299 had changed (now `numbers-to-check-2026-11-29.csv`); the three knowledge tabs in Drive had been trimmed by hand at
   488 (the 501 CSVs have no doubled facts); 39 `line N` pointers in the map's Storylines and People tabs; the problems
   sheet's "of the 95 scenes" (94 live scenes; the typed 95 counted the cut row; now counted); the character arcs xlsx
-  five scenes behind its CSV. `check OUT/v6.txt` ends ALL PASS at edit 501.
+  five scenes behind its CSV. `check OUT/book.txt` ends ALL PASS at edit 501.
 - **Left, said plainly (the bridge prints it as a note):** the map's Scenes tab has a "Worst: line" and an "End: line"
   for each scene, line numbers from an older build: 96 and 113 of 134 are outside or not at the end of their own scene.
   No tool reads them and the old line was not recorded, so nothing here can move them to the right place. CT's call:
@@ -297,7 +301,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 - New tools: `design_paths.py`, `decide.py`, `pieces.py` (`REFERENCE.md`).
 
 ## Where things stand (V10, 29 Nov)
-- **Edits 1 to 494 are logged; 224 to 494 are in GitHub only.** make_v6.py on the v5 read: 1,059 replacements, all 495
+- **Edits 1 to 494 are logged; 224 to 494 are in GitHub only.** build_book.py on the v5 read: 1,059 replacements, all 495
   check rows pass. `final_check.py gate`: READY. **The next edit is 495.**
 - **The PDF CT has is V10, at edit 494:** "StS v10 large print CURRENT (29 Nov, edits 1 to 494).pdf"
   (`1OBFfavNvINgDamgXYtFXerjYsI2HL1JR`), 858 pages, with "StS V10: before and after (29 Nov, edits 366 to 494)"
@@ -307,7 +311,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   `CHECKPOINT-2026-11-29-v10.md`.
 
 ## Where things stand (the final review, V9 and CT's read of V9, 28 Nov)
-- **Edits 349 to 385 are logged in GitHub only.** make_v6.py on the v5 read: 878 replacements, all 386 check rows
+- **Edits 349 to 385 are logged in GitHub only.** build_book.py on the v5 read: 878 replacements, all 386 check rows
   pass. `final_check.py gate`: READY. Then edit 386 (Ch 15, CT's words, after the close; 879 replacements, 387 rows; not in Drive's copies). Then edit 387 (Ch 15, the last line in italics, "know a good mechanic"). Then edit 388 (Ch 16, "Mr. Spreadsheet"). Then edit 389 (Ch 16, Marta's "Three" as a question). Then edit 390 (Ch 16, Grace's skin). Then edit 391 (Ch 16, "You actually came through."). Then edit 392 (Ch 17, "the situation in about six lines"). Then edit 393 (Ch 17, "What, you want something to be wrong?"). Then edit 394 (Ch 17, why he lies about the arms). Then edit 395 (Ch 17, "She dropped the subject."). Then edit 396 (Ch 17, the hardware store and the flatbed to Praether's). Then edit 397 (Ch 17, the crates to the barn on the flatbed). Then edit 398 (Ch 17, Lou's "ol' servant's heart"). Then edit 399 (Ch 17, the Sunday calls said plainly). Then edit 400 (Ch 17, "One of those Sundays"). Then edit 401 (Ch 17, "You can't force a flower to bloom"). Then edit 402 (Ch 17, Lou's nephew and the tower computer). Then edit 403 (Ch 17, "a bullshit horse ranch"). Then edit 404 (Ch 17, "Who raised the horses? We did."). Then edit 405 (Ch 17, Grace's aside about Curtis, "unusual people"). Then edit 406 (Ch 17, Lou tries to cut the tension). Then edit 407 (Ch 17, seconds and crosstalk). Then edit 408 (Ch 17, "feeling full, with the light of this new community"). Then edit 409 (Ch 17, "Perhaps a new perfume?"). Then edit 410 (Ch 17, "The following Tuesday" out). Then edit 411 (Ch 17, Curtis and Rosa, "a bajillion robots"). Then edit 412 (Ch 17, "Was there another shoe at play?"). Then edit 413 (Ch 17, Curtis's thing about capitalism). Then edit 414 (Ch 17, "I hate billionaires", the two in his phone). Then edit 415 (Ch 17, Curtis's capitalism set up at the dinner). Then edit 416 (Ch 17, "before capitalism kills us all!"). Then edit 417 (Ch 18 opens with him settling in). Then edit 418 (Ch 17, what the kitchen is and how the food is paid for). Then edit 419 (Ch 17, "talent" for one "knack"). Then edit 420 (Ch 17 and 18, Marta and the Sunday call). Then edit 421 (Ch 18, "She just helped me"). Then edit 422 (Ch 18, the jar note). Then edit 423 (Ch 18, Marta on the call with his mother). Then edit 424 (Ch 18, Grace fills a jar again). Then edit 425 (Ch 18, the pot placed first). Then edit 426 (Ch 19, "Mr. Spreadsheet" again). Then edit 427 (Ch 19, something tangible). Then edit 428 (Ch 19, "a helper's heart"). Then edit 429 (Ch 19, "haven't clocked about myself"). Then edit 430 (Ch 36, his hiding is the same mistake). Then edit 431 (the old man's horse line, and its repeat in Ch 35). Then edit 432 (Ch 15, the horse and Coca-Cola; what he carries to the email). Then edit 433 (Ch 17 and 19, the order is Curtis's doing). Then edit 434 (Ch 15, the truck thought shown, not said). Then edit 435 (Ch 26, a new scene: his birthday and the Telecaster; Ch 36, 37 and 39 follow). Then edit 436 (Ch 36, the uncle's guitar at the bonfire). Then edit 437 (Ch 27, the Telecaster plugged in; Grace and Marta listen). Then edit 438 (Ch 36, the bonfire played out). Then edit 439 (Ch 36, Grace asks about the trip). Then edit 440 (Ch 36, her head on his shoulder). Then edit 441 (Ch 27, a new scene: the harvest fire of October 2026; Ch 36's fire trimmed). Then edit 442 (Lou and Bidwell no longer related; a new Meanwhile after Ch 37). Then edit 443 (Ch 26 and 27, three of Claude's lines tightened). Then edit 444 (Ch 15, why he doesn't call anyone). Then edit 445 (Ch 39, the reunion at the Bear Flag; Ch 15, David's plate). Then edit 446 (Ch 39, "give 'em a seat"). Then edit 447 (Ch 39, the tide pools named; David's later lines trimmed). Then edit 448 (Ch 39, "You really haven't seen this?"). Then edit 449 (Ch 17, "give people time to come around"). Then edit 450 (Ch 27, what the arms are worth). Then edit 451 (Ch 19 and 26, the flat wound strings planted). Then edit 452 (Ch 15, the loan and the book in the truck). Then edit 453 (Ch 17 and 37, who paid off the storage unit). Then edit 454 (Ch 39, the phone off and on: the unknown number, and Wes). Then edit 455 (Ch 38 and 39, the machine's words first heard in the bar). Then edit 456 (Ch 38, "Run where? Run how?"). Then edit 457 (Ch 39, the old-timer and the Go board). Then edit 458 (Ch 25, a new scene: Grace at the fence, "I'm kind of hoping you stay"). Then edit 459 (Ch 0, 7 and 39, the old guys' game, unnamed until the end). Then edit 460 (Ch 38, edit 456 reversed). Then edit 461 (Ch 38, "It wants to run for office."). Then edit 462 (Ch 38 and 39, the table's questions; "While they bickered"). Then edit 463 (Epilogue, the Telecaster needs the amp). Then edit 464 (Ch 8, Ruby and the conference kitchen). Then edit 465 (Marta is the treasurer). Then edit 466 (Ch 34, "Let's order one"). Then edit 467 (Ch 8, black truffles). Then edit 468 (Ch 26, "she thought she'd made it clearer"). Then edit 469 (Ch 13 and 29, a line each: why the buyer drove up, why Reuben has the deed). Then edit 470 (Ch 33, "Small damn world" and "That's my company"). Then edit 471 (Ch 33, he comes back with a copy of the deed). Then edit 472 (the LLC named: RVH Land, LLC). Then edit 473 (Ch 33, "The H is Harlan"). Then edit 474 (Ch 1, the realtors drank on Thursdays). Then edit 475 (Ch 11, the Creator Fund dries up). Then edit 476 (Ch 36, "didn't know if he had helped her"). Then edit 477 (Ch 36, "Why did you pretend to be poor?"). Then edit 478 (Ch 34, Tyler looks at the floor). Then edit 479 (Ch 0, "He did not like"). Then edit 480 (the route moves to Wednesdays). Then edit 481 (Ch 15, "just hang out with us for a while"). Then edit 482 (Ch 39, "the way people get the first time" cut). Then edit 483 (Ch 39, Gaelen). Then edit 484 (Ch 17, "Ah, the damn VA"). Then edit 485 (Ch 8, accosted by the air). Then edit 486 (Ch 8, "more than my rent back home"). Then edit 487 (Ch 33, "Small damn world," Frank said). Then edit 488 (Ch 8, the order of the plates exchange). Then edit 489 (Ch 26, a new scene: Grace's room, June 2026). Then edit 490 (Ch 27, "four or five months" and "Why are men?"). Then edit 491 (Ch 19, the Claypot tease; Ch 6, "at Claypot"). Then edit 492 (Ch 20 and 26, Grace's quad). Then edit 493 (Ch 16, the smell and sound of animals). Then edit 494 (Ch 17, 26, 31, grocery store money for every household). **The next edit is 495.** Record: `CHECKPOINT-2026-11-28-final-review.md`.
 - Every item of `cover-to-cover-read-2026-11-28.md` (the read's 16 and the audit's 17) has CT's ruling beside it; so do
   the coats and the two lines of edit 296.
@@ -353,7 +357,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 - `verify.py` was not run in this chat (no read of the v8 Doc was made); `EDITS-status.md` is as the last chat left it.
 
 ## Where things stand (the final pass, 28 Nov, the same chat)
-- **Edits 328 to 347 are logged in GitHub only** (the final pass, 37 changes, Chapters 11 to 39). make_v6.py on the
+- **Edits 328 to 347 are logged in GitHub only** (the final pass, 37 changes, Chapters 11 to 39). build_book.py on the
   fresh v5 read: 801 replacements, all 348 check rows pass. `final_check.py gate`: READY (every finding has a verdict
   in `final-check-ledger.csv`). Then edit 348 (Ch 17, CT's words: the barn's smell); 802 replacements, all 349 check rows pass, gate still READY. **The next edit is 349.** Record: `CHECKPOINT-2026-11-28-final-pass.md`.
 - The cover-to-cover read (seven readers and a checker for each, plus a spelling and punctuation sweep) found no clear
@@ -372,7 +376,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 
 ## Where things stand (end of the seventeenth chat, 27 Nov)
 - **Edits 296 to 300 are logged in GitHub only** (the shouse scene in Chapter 21 and its three follow-ons; Lou's hands
-  in Chapter 35, CT's words). make_v6.py on a fresh v5 read: 711 replacements, all 301 check rows pass. **The next edit
+  in Chapter 35, CT's words). build_book.py on a fresh v5 read: 711 replacements, all 301 check rows pass. **The next edit
   is 301.**
 - CT, 27 Nov, asked whether Claude had been heavy-handed where a thing could be implied. Claude searched for narration
   that explains a moment and showed him six lines. He kept five as they are and reworded one (edit 300). His test, in
@@ -386,7 +390,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 - Drive was not updated: the edit list mirror and the Google Sheet stop at edit 295. Neither Doc was changed.
 - **The habits pass is done** (28 Nov): edits 301 to 322 (and 297 corrected in place), every check row passing (323).
   The PDF CT reviews: "StS v8 large print CURRENT (28 Nov, edits 1 to 322, the habits pass).pdf" (`1SS145ExuGZIvprNmiIKC-brau1aSOx8D`). Then edit 323 (Ch 0, CT's "Folks with no margin"), not in that PDF, and edit 324 (Ch 11, CT's words: who asks Gus). Edit 325 (Ch 12, CT: his state of mind in the truck). Edit 326 (Ch 12: the shower itself). Edit 327 (Ch 12: "Figures"), and 326 corrected in place. **The next edit is 328.** The final pass is next: `FINAL-PASS-PROMPT.md`.
-- **The final-pass checker is built** (`manuscript/tools/edits-v6/final_check.py`, 28 Nov): 318 findings open at edit
+- **The final-pass checker is built** (`manuscript/tools/book/final_check.py`, 28 Nov): 318 findings open at edit
   326, none judged. The final pass works them to `gate` READY, then the V9 PDF on CT's word (`FINAL-PASS-PROMPT.md`).
 - verify.py on the v8 Doc shows 5 PARTIAL, all expected: 66, 197, 222 and 223, because the habits pass updated their check
   rows to its new words and v8 still has the old ones; and 306, because "Lou said he would cover" was already in v8
@@ -401,7 +405,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   231 (Grace's talk about the bed, Ch 17), 232 (Rosa makes Thanksgiving 2026, her grace and the ladle, Ch 27, 38), 233
   (the finishing pass, 31 line fixes). verify.py on a v8 read shows 223 "accepted" and 224 to 233 "not in the Doc",
   nothing PARTIAL. **The next edit is 234.**
-- make_v6.py on a fresh v5 read passes all 233 rows (591 replacements). 103,443 words in the chapters
+- build_book.py on a fresh v5 read passes all 233 rows (591 replacements). 103,443 words in the chapters
   (`story_report.py`). build_gate.py: NOT READY, 8 open boxes in `TODO.md`.
 - **The scene sheet:** "Surviving the Singularity: scene sheet (edits 1 to 233)", a Google Sheet in CT's Drive, id
   `13hXnHxprSx-IGW_-TOFzeJFHIpzWyicHx_NtTgaya7o` (https://docs.google.com/spreadsheets/d/13hXnHxprSx-IGW_-TOFzeJFHIpzWyicHx_NtTgaya7o/edit). One row per scene (138),
@@ -414,14 +418,14 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 - Checked again on 27 Nov at the close of the Riemann and Praether chat, on fresh reads of both Docs: the same counts
   (233 rows pass, 591 replacements; 223 accepted, 224 to 233 not in the Doc, nothing PARTIAL).
 - **Since then, edit 234 (27 Nov, the Riemann chat, CT's dictation):** Grace doesn't know about the arms until the
-  table finds out (Ch 17, 18, 34, 35, 36). make_v6.py now passes **234 rows (608 replacements)**; verify.py on v8 shows
+  table finds out (Ch 17, 18, 34, 35, 36). build_book.py now passes **234 rows (608 replacements)**; verify.py on v8 shows
   223 accepted and **224 to 234 not in the Doc**, nothing PARTIAL; 103,503 words. **The next edit is 235.** The lines
   above this one describe the end of the eleventh chat and are one edit behind.
 - The Drive copy of the edit list is still "edits 1 to 233": edit 234 and the context notes added under 229 and 230
   on 27 Nov are not in it. Refresh it at the end of the next session (step 10).
 - **Since then, edits 235 and 236 (27 Nov, the smell chat, CT's words from `WRITING-INSTRUCTIONS.md` 7a):** the smell
   of the truck (Ch 15) and the smell of the high-dollar party (Ch 9). On fresh reads of both Docs that day,
-  make_v6.py passes **236 rows (611 replacements)**; verify.py on v8 shows 223 accepted and **224 to 236 not in the
+  build_book.py passes **236 rows (611 replacements)**; verify.py on v8 shows 223 accepted and **224 to 236 not in the
   Doc**, nothing PARTIAL; 103,647 words; build_gate.py NOT READY, 10 open boxes once the taste pass box was added at the close. **The next edit is 237.** Neither Doc
   was changed. The Drive copy of the edit list was refreshed at the end of the smell chat, on CT's word: "StS edit
   list, edits 1 to 236 (mirror of GitHub)", id `1iMTDBkZeVOphVySnKMBNRHNZO2stZrsaUYi7VgRcZXc`, uploaded as text/plain and checked against `EDITS.md` (the
@@ -429,23 +433,23 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   top. The scene sheet (Sheet and CSV) was not changed: rows 29
   and 48 are 100 and 48 words short, and its title still says edits 1 to 233. **The knowledge sheet** (who knows
   what, and when; CT asked for it at the close of the smell chat): `knowledge-sheet-2026-11-27.md` and three CSVs
-  here, built by `manuscript/tools/edits-v6/knowledge.py`, and in Drive as the Google Sheet "Surviving the
+  here, built by `manuscript/tools/book/knowledge.py`, and in Drive as the Google Sheet "Surviving the
   Singularity: who knows what (edits 1 to 236)", id `11zW0LizfKqEXEmFIrTQ5MpeuW7rLtg9C5mrqm1zjsf8`
   (https://docs.google.com/spreadsheets/d/11zW0LizfKqEXEmFIrTQ5MpeuW7rLtg9C5mrqm1zjsf8/edit), three tabs. A backup of this branch as it stood
   before the smell chat is the branch `backup/book-branch-2026-11-27`, in both repos.
 - **Then edit 237 (27 Nov, the same chat, CT's dictation):** Miles Renner on the big screen, a new scene in Chapter
-  26. make_v6.py passes **237 rows (612 replacements)**; verify.py on v8 shows 223 accepted and **224 to 237 not in
+  26. build_book.py passes **237 rows (612 replacements)**; verify.py on v8 shows 223 accepted and **224 to 237 not in
   the Doc**; 104,129 words; 138 scenes. **The next edit is 238.** The Drive copy of the edit list (edits 1 to 236)
   does not have it. The scene sheet (137 rows) does not have the new scene, so `scene_sheet.py check` will report a
   structure difference until a row is added.
 - **Then edits 238 and 239 (27 Nov, the same chat, CT's dictation):** Lou and Grace at the fence with cider, and
-  Grace leaving for the winter, the two new scenes that open Chapter 26. make_v6.py passes **239 rows (614
+  Grace leaving for the winter, the two new scenes that open Chapter 26. build_book.py passes **239 rows (614
   replacements)**; verify.py on v8 shows 223 accepted and **224 to 239 not in the Doc**; 104,647 words; 140 scenes.
   **The next edit is 240.** "Grace's winter away" is settled. Still his, from the same dictation and not written:
   Grace's Hinge profile and "maybe I'll be a spinstress after all", and the coworkers exchange for the night they
   get together (`next-version-scenes-2026-11-26.md`, section 6).
 - **Then edit 240 (27 Nov, the same chat, CT's dictation):** "Pondwater" ends on the near kiss; a new scene in
-  Chapter 27 has the weeks after and the pillow talk; one sentence is out of the fire in Chapter 36. make_v6.py passes
+  Chapter 27 has the weeks after and the pillow talk; one sentence is out of the fire in Chapter 36. build_book.py passes
   **240 rows (618 replacements)**; verify.py on v8 shows 223 accepted and **224 to 240 not in the Doc**; 104,974
   words; 142 scenes. **The next edit is 241.** Edits 237 to 240 have not been read in place, in order: that is the
   first job of the next chat.
@@ -532,7 +536,7 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 
 
 ## Four things in the book for CT, from a third check of the scene sheet (27 Nov, the fifth logging chat)
-Found by four readers against the book built with edits 1 to 234 and confirmed on the page in that build's v6.txt.
+Found by four readers against the book built with edits 1 to 234 and confirmed on the page in that build's book.txt.
 Not yet in the lists above. For CT; nothing changed. (The sheet fixes this check found were already made by the
 second full read above; the "four thousand" replies and the Sunday lien sale are already recorded.)
 - **Who sent Ma the video.** Ch 6: Elijah sends the link to her chat, and she writes at 6:10, "I watched it. You look
@@ -551,7 +555,7 @@ second full read above; the "four thousand" replies and the Sunday lien sale are
 "I want the v6 that I'm reading in large print to be the most current version." Everything goes into v6, including
 anything first made for v7 (edits 184 to 186). v7 is a frozen side copy; nothing goes into it unless CT asks. The next
 version of the book (CT hopes the last) will be made from v6 with every logged edit: when he says go, the logged
-edits go into the v6 Doc as suggestions (see "Later, when CT says go"), or a new Doc is made from make_v6.py's .docx
+edits go into the v6 Doc as suggestions (see "Later, when CT says go"), or a new Doc is made from build_book.py's .docx
 the way v6 was made from v5. Ask him which before doing either, then add the new copy to the bridge map.
 
 ## v7 (26 Nov): a separate copy

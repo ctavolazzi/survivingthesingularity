@@ -62,18 +62,18 @@ From Chapter 12 on: 143 lines in 63 pile-ups.
 
 ## The toolbox
 
-`manuscript/tools/edits-v6/habits.py` (its docstring lists every command). Build the book first, as every chat does:
-read the v5 Doc fresh, `make_v6.py V5_READ.json OUT --no-docx`.
+`manuscript/tools/book/habits.py` (its docstring lists every command). Build the book first, as every chat does:
+read the v5 Doc fresh, `build_book.py BASE_READ.json OUT --no-docx`.
 
 | Command | What it gives |
 |---|---|
-| `habits.py sheet OUT/v6.txt V5_READ.json` | `habits-sheet.csv`: every instance, its line, counts, and where the words came from. Run it first, and again after any logged edit (row numbers follow the book) |
-| `habits.py piles OUT/v6.txt --from 12` | The pile-ups in book order, one line each, marked done or part from the ledger |
-| `habits.py batch OUT/v6.txt --from 12 --size 8 --skip 0` | The next pile-ups in full: each line in its paragraph, whose words, and three moves dealt for it |
+| `habits.py sheet OUT/book.txt BASE_READ.json` | `habits-sheet.csv`: every instance, its line, counts, and where the words came from. Run it first, and again after any logged edit (row numbers follow the book) |
+| `habits.py piles OUT/book.txt --from 12` | The pile-ups in book order, one line each, marked done or part from the ledger |
+| `habits.py batch OUT/book.txt --from 12 --size 8 --skip 0` | The next pile-ups in full: each line in its paragraph, whose words, and three moves dealt for it |
 | `habits.py deal "the way ..." --row 41 --seed 2` | Three other moves for one line, if the first deal does not fit |
 | `habits.py use --row 41 --move the-way.how --before "..." --after "..." --status proposed` | One line in `habits-ledger.csv` |
 | `habits.py count` | How often each move has been used, against its cap |
-| `habits.py repeats OUT/v6.txt` | Exact phrases the book uses more than once, which nobody has named yet |
+| `habits.py repeats OUT/book.txt` | Exact phrases the book uses more than once, which nobody has named yet |
 
 `habits-moves.json` is the only hand-written part: for each habit, the ways out, each with a cap. CT's own move ("how")
 is marked. Add a move when he gives one, in his words. The dealer is seeded, never deals a move at its cap, and leans
@@ -81,7 +81,7 @@ to the least used, so one fix does not become the next habit.
 
 ## How to run a batch
 
-1. `batch` prints the next pile-ups. For each, read the paragraph it prints. Open the scene in `OUT/v6.txt` only when
+1. `batch` prints the next pile-ups. For each, read the paragraph it prints. Open the scene in `OUT/book.txt` only when
    the paragraph is not enough. Do not send readers; the Chapter 11 trial used nine agents and about 1.3 million tokens
    for 16 lines, which is what CT wants to stop.
 2. **One stays.** In each pile-up keep the strongest instance and reword only the weaker ones. A pile-up of two usually
@@ -90,7 +90,7 @@ to the least used, so one fix does not become the next habit.
    `EDITS.md`. CT's dictated lines stay as he said them. So does anything on the guide's kept list.
 4. Write one version with a dealt move. Say it, hear what is off, try it again, keep the last. If nothing beats the
    original, it stays: record it with `use --move keep`.
-5. Search the book for the new words (`find_in_book.py OUT/v6.txt find "phrase"`) so the fix repeats nothing.
+5. Search the book for the new words (`find_in_book.py OUT/book.txt find "phrase"`) so the fix repeats nothing.
 6. Record each with `use` (status `proposed`).
 7. **Show CT before and after, in book order, a batch at a time.** Nothing is logged without his yes. On his yes, log
    one edit per chapter by `EDIT-LOGGING-PROCEDURE.md` (EDITS.md, an ops row and a check row for each change, the scene

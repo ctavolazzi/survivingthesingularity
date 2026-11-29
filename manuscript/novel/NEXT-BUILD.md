@@ -17,10 +17,10 @@ front is CT's call (his Docs).
 ## 2. What it is made of
 
 - **Base:** the Google Doc "StS v5 draft (Nov 23)" with its suggestions accepted.
-- **Plus** every row of `manuscript/tools/edits-v6/ops.py`: edits 87 to 223 (517 replacements).
-- **Checked by** every row of `manuscript/tools/edits-v5/checks.py` (223; all pass).
-- **Composed by** `python3 manuscript/tools/edits-v6/make_v6.py V5_READ.json OUT --no-pictures`, which writes
-  `OUT/v6.docx` with headings and italics. That .docx became the v8 Doc. The book has no pictures (the bridge rule:
+- **Plus** every row of `manuscript/tools/book/ops.py`: edits 87 to 223 (517 replacements).
+- **Checked by** every row of `manuscript/tools/book/checks.py` (223; all pass).
+- **Composed by** `python3 manuscript/tools/book/build_book.py BASE_READ.json OUT --no-pictures`, which writes
+  `OUT/book.docx` with headings and italics. That .docx became the v8 Doc. The book has no pictures (the bridge rule:
   "the author cut them"); the v8 Doc has an empty paragraph, mid-scene, where each of the 19 was.
 - The v6 Doc "StS v6 draft (Nov 25)" has edits 1 to 138, 141 and 151. It is not the base of the build and is not
   changed by it.
@@ -115,7 +115,7 @@ Thank You; "Recognize Your Power".
 
 ## 6. The gate
 
-`python3 manuscript/tools/edits-v6/build_gate.py OUT/v6.txt --todo manuscript/novel/TODO.md` lists every line that
+`python3 manuscript/tools/book/build_gate.py OUT/book.txt --todo manuscript/novel/TODO.md` lists every line that
 must be gone and every line that must be there (`build-gate.json` beside it), and every unticked box in the to-do list.
 Run in the tenth logging chat, after edit 223: every line passes; it says NOT READY only for the open boxes in
 `TODO.md` (the smell pass, the ISBN, the release build, Praether once more before Chapter 34, the Instagram synopsis).
@@ -124,7 +124,7 @@ v8 was made before the gate said READY, on CT's word.
 ## 7. Composing a copy (how v8 was made; the same for any next one, on CT's go)
 
 1. A fresh read of the v5 Doc.
-2. `make_v6.py V5_READ.json OUT --no-pictures` for the .docx; open it and check the headings and the first and last
+2. `build_book.py BASE_READ.json OUT --no-pictures` for the .docx; open it and check the headings and the first and last
    pages.
 3. Upload it as a new Google Doc, titled as CT decides, and a locked backup beside it.
 4. Update `src/lib/data/novel/instances.json`, run `node scripts/sts-bridge.mjs export md > manuscript/novel/BRIDGE.md`,

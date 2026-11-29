@@ -44,13 +44,13 @@ A yes to any one means it stays, and it does not go on the list. If I cannot tel
 
 ## How to work
 
-1. Work from the built text at the newest edit (`make_v6.py`, every check row passing). Never from memory or the sheets
+1. Work from the built text at the newest edit (`build_book.py`, every check row passing). Never from memory or the sheets
    alone.
 2. Find by code first: repeated phrases and sentences (`habits.py repeats`, `find_in_book.py`), people named and
    described more than once, the lessons already known to recur (never take a handout, the Sunday call, helper's
    heart, keep it secret, Lou's, Marta's, Priya's). Code finds; it does not judge.
 3. Use the history (CT, 29 Nov: "let's use commits to help decide what to cut as we review the text like this
-   systematically"). Run `python3 manuscript/tools/edits-v6/history.py OUT/v6.txt --ch N [--to M]`. It says, for each
+   systematically"). Run `python3 manuscript/tools/book/history.py OUT/book.txt --ch N [--to M]`. It says, for each
    paragraph, the newest logged edit in it and the commit that logged it, and it pairs paragraphs that share their
    rare words, marking LATER where the second telling came in with a later edit. What the history tells me:
    - A telling added by a later edit next to one the page already had (a moved line, a new scene) is the likeliest

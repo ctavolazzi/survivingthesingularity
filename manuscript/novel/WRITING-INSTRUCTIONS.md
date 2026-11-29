@@ -423,7 +423,7 @@ the truck (it is "What the hell was that?" "Oh, it's okay. I speak wingnut."). "
 1. Read the chapter whole, its part of the plan, and this file's sections 5 to 12.
 2. Search the book for each key phrase, so nothing repeats a construction already there.
 3. Count the first words of the narration's sentences. No opener carries a run
-   (`python3 manuscript/tools/edits-v6/openers.py OUT/v6.txt --ch NN-NN` lists the runs).
+   (`python3 manuscript/tools/book/openers.py OUT/book.txt --ch NN-NN` lists the runs).
 4. Read every new line against sections 6 and 10. Unpack anything clever. One idea per sentence.
 5. Read each line as a stranger: who, what, what kind, where is he standing?
 6. Would a person do that? Has everyone named been introduced?
@@ -452,7 +452,7 @@ the truck (it is "What the hell was that?" "Oh, it's okay. I speak wingnut."). "
 - **Read before you claim.** CT, 26 Nov, after a synopsis check built from grepped lines: "Right now it feels like
   you're just giving me what you think I want. I consistently don't want that. I want you to actually read the book
   ... write some code ... And then give me a real answer." To say whether something is true of the book, find it with
-  `manuscript/tools/edits-v6/find_in_book.py`, then read the chapters it is in, and say plainly what an earlier answer
+  `manuscript/tools/book/find_in_book.py`, then read the chapters it is in, and say plainly what an earlier answer
   got wrong. The same day Claude told him Ray's vice was horses and not drink; Chapter 5 says Ray "quit drinking the
   same year." He remembered his book; Claude hadn't read it.
 - When an idea of his collides with a page already written, say which page and offer one way through; that is the
@@ -771,7 +771,7 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   those two middles." Each step was better than the last because it was argued from the page: the map showed the
   stretch already flat (six of seven scene ends at 3 or under), the days on the page gave a clock (the lien sale),
   and the who-knows-what sheet gave the two things held back (his arms; what the table agreed he was for).
-- **The tool.** `manuscript/tools/edits-v6/design_paths.py --ch NN OUT/v6.txt` prints that evidence (the stretch and
+- **The tool.** `manuscript/tools/book/design_paths.py --ch NN OUT/book.txt` prints that evidence (the stretch and
   its scores, the clock, what is held back and by whom, the open questions, who is first named where, the chapter's
   firsts and onlys, any promise you name) and then the five paths as a worksheet. Run it before proposing where a
   scene goes or how a stretch should feel. It gathers; the writing of the paths is still a judgment, and his words

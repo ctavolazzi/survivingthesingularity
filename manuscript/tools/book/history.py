@@ -4,7 +4,7 @@
 
 CT, 29 Nov 2026, starting the repeat pass: "let's use commits to help decide what to cut as we review the text like
 this systematically." So each paragraph of a chapter is traced to the edits whose replacement text is in it (ops.py),
-and each edit to the commit that first logged it (git log --follow -S on ops.py, so the history from before ops.py moved out of edits-v6/ on 29 Nov is kept). A paragraph no edit reaches is from the v5
+and each edit to the commit that first logged it (git log -S on ops.py, under its path now and the path it had until 29 Nov, manuscript/tools/edits-v6/ops.py). A paragraph no edit reaches is from the v5
 Doc (which already holds CT's edits 1 to 86 as suggestions, so "v5 Doc" does not mean "older text": check EDITS.md).
 
 Then it pairs paragraphs that say much the same thing (shared content words), across the chapters asked for, and
@@ -88,8 +88,8 @@ def chunks(text, n=8):
 def commit_for(edit):
     """The first commit that logged this edit's row in ops.py: (hash, date, subject)."""
     try:
-        r = subprocess.run(["git", "log", "--follow", "--reverse", "--format=%h|%ad|%s", "--date=format:%d %b %H:%M",
-                            f"-S({edit},", "--", "manuscript/tools/book/ops.py"],
+        r = subprocess.run(["git", "log", "--reverse", "--format=%h|%ad|%s", "--date=format:%d %b %H:%M",
+                            f"-S({edit},", "--", "manuscript/tools/book/ops.py", "manuscript/tools/edits-v6/ops.py"],
                            cwd=ROOT, capture_output=True, text=True, timeout=60)
         first = r.stdout.strip().splitlines()
         if first:

@@ -40,7 +40,7 @@ please be sure to start with your own. Recognize your power."
 
 | Goal | How it is checked |
 |---|---|
-| Every change is logged in GitHub and can be rebuilt | `EDITS.md` entry, check row, ops rows and a `drafts/` file for each edit; make_v6.py passes every row |
+| Every change is logged in GitHub and can be rebuilt | `EDITS.md` entry, check row, ops rows and a `drafts/` file for each edit; build_book.py passes every row |
 | The Docs are untouched until CT clears them | verify.py on a fresh read of the v8 Doc shows every logged edit "accepted" (v8 was made from all 223, on CT's word, 26 Nov) and "not in the Doc" for everything newer |
 | A new chat can pick up cold | `REFERENCE.md` and `TODO.md` are current at the end of every session, with "Where things stand" in `EDIT-LOGGING-PROCEDURE.md` |
 
@@ -48,7 +48,7 @@ please be sure to start with your own. Recognize your power."
 
 | Goal | How it is checked |
 |---|---|
-| One current copy | A new Google Doc made from make_v6.py's .docx (on CT's go), named for what it is, marked CURRENT in the bridge map. Its structure and gate: `NEXT-BUILD.md`; `build_gate.py` says READY. **Met 26 Nov:** "StS v8 draft (Nov 26)", every edit 1 to 223, CURRENT in the bridge map; the gate's lines all pass, and it waits only on open boxes in `TODO.md` |
+| One current copy | A new Google Doc made from build_book.py's .docx (on CT's go), named for what it is, marked CURRENT in the bridge map. Its structure and gate: `NEXT-BUILD.md`; `build_gate.py` says READY. **Met 26 Nov:** "StS v8 draft (Nov 26)", every edit 1 to 223, CURRENT in the bridge map; the gate's lines all pass, and it waits only on open boxes in `TODO.md` |
 | The front and back are right | Title page first; Dedication; Thank You and "Recognize Your Power" last; the cover credit on the copyright page (CT: "cover credit : me, the author, sketches and Midjourney", inside, where other books have it); an ISBN CT buys. **Met except the ISBN** (v8 large print PDF, 26 Nov) |
 | The files he sells | The large print PDF on request, then the release build (PDF and EPUB) with every check in `publication/novel/output/CHECKS.md` passing |
 | CT says it's done | CT's word |

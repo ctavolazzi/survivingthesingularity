@@ -242,13 +242,20 @@ def main():
         chosen, by, name = book, "scene", "person-" + person.lower().replace(" ", "-")
     else:
         sys.exit("say what to break down: --book, --act, --ch, --scene, --lines or --person")
+    default_by = by
     by = opt("--by", by)
-    if person and "--person" in a and not any(x in a for x in ("--book", "--act", "--ch", "--scene", "--lines")):
-        chosen = [s for s in chosen if any(person in (w or "") for w in speakers(s["paras"]))
-                  or any(PEOPLE_C[m.group(0)] == person for _, t in s["paras"] for m in NAME_RE.finditer(QUOTE.sub(" ", norm(t))))]
+    if person:      # only the scenes the person speaks in or is named in
+        def has(s):
+            return person in speakers(s["paras"]) or any(
+                PEOPLE_C[m.group(0)] == person for _, t in s["paras"] for m in NAME_RE.finditer(QUOTE.sub(" ", norm(t))))
+        chosen = [s for s in chosen if has(s)]
+        if not name.startswith("person-"):
+            name += "-" + person.lower().replace(" ", "-")
     if not chosen:
         sys.exit("nothing in the book matches that")
-    name = opt("--name", name + ("" if by in ("scene", "chapter") and not person else "" if person else f"-by-{by}"))
+    if by != default_by:
+        name += f"-by-{by}"
+    name = opt("--name", name)
     outdir = NOVEL / "pieces"
     outdir.mkdir(exist_ok=True)
     out_path = Path(opt("--out", outdir / f"{name}.csv"))
@@ -321,15 +328,27 @@ def main():
                 w.writerow({"Group": g, "Piece": "TOTAL", "Words": n, "Share": f"{100 * n / total:.1f}%"})
         w.writerow({"Group": "All of it", "Piece": "TOTAL", "Words": total, "Share": "100.0%"})
     # the notes file: keep what is there, add a row for any piece that has none
-    have = set(note_by)
+    # the notes file: keep what is there, add a row for any piece that has none, and never drop a note whose opening
+    # words an edit has changed (it goes to the end, marked, so its judged columns can be moved by hand)
+    have, used = set(note_by), set()
     with open(notes_path, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["Starts with", "Piece"] + JUDGED)
         w.writeheader()
         for r, (_, _, ps, _, _) in zip(rows, pieces):
             opening = norm(ps[0][1]).replace("*", "")
             key = next((k for k in have if opening.startswith(k)), None)
+            used.add(key)
             old = note_by.get(key, {})
             w.writerow({"Starts with": key or " ".join(opening.split()[:9]), "Piece": old.get("Piece", ""), **{j: old.get(j, "") for j in JUDGED}})
+        orphans = [k for k in note_by if k not in used]
+        for k in orphans:
+            old = note_by[k]
+            w.writerow({"Starts with": k, "Piece": "NOT FOUND IN THE BOOK: " + old.get("Piece", "").replace("NOT FOUND IN THE BOOK: ", ""),
+                        **{j: old.get(j, "") for j in JUDGED}})
+    if orphans:
+        print(f"{len(orphans)} note(s) whose opening words are no longer in this stretch; kept at the end of the notes file:")
+        for k in orphans:
+            print("  ", k)
     print(f"{len(rows)} pieces, {total:,} words -> {out_path}")
     print(f"notes (the judged columns{', and the cuts' if by == 'beat' else ''}) -> {notes_path}")
     for r in rows[:40]:

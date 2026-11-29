@@ -78,7 +78,7 @@ CT, at the close: "prepare to make v10 of the manuscript." Nothing is built; the
 - **Edit 369** (Ruby's room): the five words "I've been in the room." are gone, and Chapter 33 echoes them.
 - **Chapter 37:** he sobs with Lou and cries again at the gate; Lou's "sell those arms" is a plant with no payoff
   checked; the card holds forty-eight hundred dollars and in Chapter 39 he still cashes a check and hears "grub".
-- **The free sample on the site** (Chapters 0 to 10) lacks edits 323, 349, 350, 351, 366, 367, 369, 459 (the old guys' game, Ch 0 and Ch 7), 464 (Ruby and the conference kitchen, Ch 8) 467 (black truffles, Ch 8) 474 (the realtors drank on Thursdays, Ch 1) 479 ("He did not like", Ch 0) 485 (accosted by the air, Ch 8) and 486 (the sandwich and the plates, Ch 8). Remake it when he
+- **The free sample on the site** (Chapters 0 to 10) lacks edits 323, 349, 350, 351, 366, 367, 369, 459 (the old guys' game, Ch 0 and Ch 7), 464 (Ruby and the conference kitchen, Ch 8), 467 (black truffles, Ch 8), 474 (the realtors drank on Thursdays, Ch 1), 479 ("He did not like", Ch 0), 485 (accosted by the air, Ch 8), and 486 and 488 (the sandwich and the plates, Ch 8). Remake it when he
   says; the site was not touched.
 - Carried over, only CT can do: the ISBN, edits 224 to 385 into a Google Doc, the merge to `main`.
 

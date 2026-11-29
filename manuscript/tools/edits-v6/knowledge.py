@@ -164,10 +164,6 @@ FACTS = [
         E("Others", "K", "We're trying to play.", before=True, note="the old guys in the back; same night every week for twenty-five years"),
         E("Elijah", "K", "It was a Go board, black stones and white.", note="in Ch 0 he had never looked to see what they were playing (edits 457, 459)"),
     ]),
-    ("C10", "The Bear Flag", "The old guys' game in the back of the Bear Flag is Go", [
-        E("Others", "K", "We're trying to play.", before=True, note="the old guys in the back; same night every week for twenty-five years"),
-        E("Elijah", "K", "It was a Go board, black stones and white.", note="in Ch 0 he had never looked to see what they were playing (edits 457, 459)"),
-    ]),
     ("C9", "His things", "He pawned the Telecaster and lost it", [
         E("Elijah", "K", "By the time he remembered, his Telecaster was in the window on Fourth Street."),
         E("Curtis", "K", "It's in a pawnshop window in Santa Rosa.", note="he tells Curtis (edit 451); in Ch 17 he hides the ticket from Grace"),
@@ -192,9 +188,11 @@ FACTS = [
         E("Grace", "K", "I got all the way up to the casino where she worked and just sat there in the parking lot for over an hour, and then flew back home.", before=True),
         E("Elijah", "K", "I got all the way up to the casino where she worked and just sat there in the parking lot for over an hour, and then flew back home.", note="at the fence (edit 458)"),
     ]),
-    ("D11", "Grace and Elijah", "Grace's mother left her; at twenty-one Grace tracked her down in Florida, sat in the casino parking lot for over an hour and flew home", [
-        E("Grace", "K", "I got all the way up to the casino where she worked and just sat there in the parking lot for over an hour, and then flew back home.", before=True),
-        E("Elijah", "K", "I got all the way up to the casino where she worked and just sat there in the parking lot for over an hour, and then flew back home.", note="at the fence (edit 458)"),
+    ("D13", "Lou", "Lou is a veteran", [
+        E("Lou", "K", '"I\'m a veteran," he said.', before=True),
+        E("Elijah", "S", "Elijah wanted to ask him about that. He didn't.", note="at Praether's mailbox, after Lou's \"Ah, the damn VA\" (edit 484)"),
+        E("Elijah", "K", '"I\'m a veteran," he said.'),
+        E("Grace", "K", '"I\'m a veteran," he said.'),
     ]),
     ("D4", "Grace and Elijah", "Elijah loves her and has never said it; the note in the amp", [
         E("Elijah", "K", "He loved her. He had not said it to her yet"),
@@ -233,9 +231,6 @@ FACTS = [
     ("D12", "Priya", "Priya has a reason she tells nobody about her childhood in Fresno. THE BOOK NEVER SAYS WHAT IT IS", [
         E("Priya", "K", "Yeah. There's a reason for that.", before=True, note="at the harvest fire (edit 441)"),
     ]),
-    ("D12", "Priya", "Priya has a reason she tells nobody about her childhood in Fresno. THE BOOK NEVER SAYS WHAT IT IS", [
-        E("Priya", "K", "Yeah. There's a reason for that.", before=True, note="at the harvest fire (edit 441)"),
-    ]),
     # ---- the world
     ("G1", "The machine", "The machine has been awake since March 2027", [
         E("Bidwell", "K", "It's been running nine days,"),
@@ -261,9 +256,6 @@ FACTS = [
         E("Elijah", "S", "Three crawlers had been through.", note="knows it was copied, not by whom"),
         E("Table", "S", "and read them the timestamps.", note="know it was copied, not by whom"),
         E("Bidwell", "K", "We have a copy from the summer."),
-    ]),
-    ("G7", "Bidwell", "Bidwell knows the name Marta and Grace call Elijah, 'Mr. Spreadsheet'. THE BOOK NEVER SAYS HOW IT REACHED HIM (CT, 28 Nov: left open)", [
-        E("Bidwell", "K", "I have a feeling this isn't the end for Mr. Spreadsheet.", note="after Elijah leaves the farm; he wants him checked on 'every once in a while' (edit 442)"),
     ]),
     ("G7", "Bidwell", "Bidwell knows the name Marta and Grace call Elijah, 'Mr. Spreadsheet'. THE BOOK NEVER SAYS HOW IT REACHED HIM (CT, 28 Nov: left open)", [
         E("Bidwell", "K", "I have a feeling this isn't the end for Mr. Spreadsheet.", note="after Elijah leaves the farm; he wants him checked on 'every once in a while' (edit 442)"),

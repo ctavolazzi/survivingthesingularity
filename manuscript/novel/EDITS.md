@@ -6805,6 +6805,8 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Grace names Curtis's Klingon at the Sunday table in Chapter 17 (edit 495), so the table knows he is a Trekkie.
      Book now: "Blank faces, all the way down the plywood." Change to: "Groans, all the way down the plywood."
      Curtis's next line stands: "Oh, come on. Star Trek? Really? Nobody's seen Star Trek around here?"
+     CT, asked whether to change it after the groans: "'Nobody speaks Klingon around here' would be a better, more
+     self-aware line but I feel like readers will understand your line about Star Trek more". Kept as it is.
      The same message rules on the Klingon in edit 495: "taH pagh taHbe'" (To be or not to be), already on the page.
 
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of

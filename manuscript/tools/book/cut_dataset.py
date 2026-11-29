@@ -15,6 +15,7 @@ For each candidate (the JSON the readers write, fields in REPEAT-PASS.md) it:
 - finds the scene: its number in the scene sheet, and whether it is one of CT's protected problem scenes;
 - names the edits whose words are on that line and the commit that logged the newest (history.py), or "v5 Doc";
 - marks Chapters 0 to 10 (the published sample) and Chapter 37 to the Epilogue (the lightest touch);
+- adds the case for keeping it, from a second reader who argues the other side (--keep-cases);
 - lists any story sheet (plants and payoffs, who knows what, objects) that quotes words inside the cut, because a
   sheet that quotes them means something later may depend on them.
 """
@@ -112,6 +113,7 @@ def main():
     ap.add_argument("--pdf", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--rejects")
+    ap.add_argument("--keep-cases", help="JSON list of {line, keep_case, holds, breaks} from the reader who argues to keep")
     a = ap.parse_args()
 
     text = Path(a.book).read_text()
@@ -128,6 +130,10 @@ def main():
         hs = [t for k, t in heads if k <= i]
         return hs[-1] if hs else "front"
 
+    keep = {}
+    if a.keep_cases:
+        for k in json.load(open(a.keep_cases)):
+            keep[int(k["line"])] = k
     rows, rejects = [], []
     cands = []
     for f in a.candidates:
@@ -185,6 +191,9 @@ def main():
             "Strength": c.get("strength", ""),
             "Flags": "; ".join(flags),
             "Sheets that quote it": "; ".join(touches),
+            "Case for keeping": keep.get(int(c.get("line", 0)), {}).get("keep_case", ""),
+            "Does the case hold": keep.get(int(c.get("line", 0)), {}).get("holds", ""),
+            "What breaks if cut": keep.get(int(c.get("line", 0)), {}).get("breaks", ""),
             "CT's call": c.get("ct", ""),
         })
     rows.sort(key=lambda r: r["Line"])

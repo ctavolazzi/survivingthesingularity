@@ -189,3 +189,14 @@ Against the page (not asked yet when this was saved): Chapter 26 says that if th
 one person at that table drawing a check", and Denny says "I'm unpaid" (Chapter 29), so "she makes enough money from
 the farm to live off of" needs a line about how; "I worked for a fire district. Before here." (Chapter 24) can stand
 beside a master's in art; there is no quad in the book.
+
+### Where she went to art school (29 Nov)
+
+"And Elijah can ask where she went to art school. You went to art school? Where at? And she'll say, maybe she's a little
+embarrassed about it. Because it's not prestigious, but it is a good school. You can tell me which one. She could say,
+like, I worked a lot of shifts at a lot of different jobs to save up for that. And got a couple of really lucky
+scholarships. Something like that, you know. She'd be like, I got lucky. My work was selected for a fellowship. That
+would make sense, right?"
+Claude's pick, put to him: Central Washington University in Ellensburg, whose MFA in Art has a jewelry and
+metalsmithing concentration and competitive graduate assistantships that cover tuition and pay a stipend (the
+university's own pages, seen 29 Nov 2026). Waiting on his yes.

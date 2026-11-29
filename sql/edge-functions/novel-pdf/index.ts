@@ -97,16 +97,22 @@ Deno.serve(async (req) => {
   if (req.method !== "POST") return json({ error: "POST only" }, 405);
   const raw = await req.text();
 
-  let whsec: string;
+  // The live endpoint's signing secret, and the test-mode endpoint's when there is one (Stripe's sandbox, for test
+  // purchases with the card 4242 4242 4242 4242). A test event carries livemode false and is recorded that way.
+  const whsecs: string[] = [];
   try {
-    whsec = await secret("novel_pdf_stripe_webhook_secret");
+    whsecs.push(await secret("novel_pdf_stripe_webhook_secret"));
   } catch (e) {
     console.error(`[novel-pdf] ${(e as Error).message}`);
     return json({ error: "not configured" }, 503);
   }
-  if (!(await signed(raw, req.headers.get("stripe-signature") ?? "", whsec))) {
-    return json({ error: "bad signature" }, 400);
-  }
+  try {
+    whsecs.push(await secret("novel_pdf_stripe_webhook_secret_test"));
+  } catch (_) { /* no test endpoint */ }
+  const header = req.headers.get("stripe-signature") ?? "";
+  let good = false;
+  for (const key of whsecs) if (await signed(raw, header, key)) { good = true; break; }
+  if (!good) return json({ error: "bad signature" }, 400);
 
   const event = JSON.parse(raw);
   if (!EVENTS.has(event.type)) return json({ received: true, ignored: event.type });

@@ -6251,6 +6251,18 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      his land trust is written to keep ground from "a string of companies with one mailing address" (Ch 23), Devendra
      still says "The three letters. That was us." (Ch 37), and nothing follows "One moment." yet.
 
+471. **Chapter 33: Reuben comes back with a copy of the deed.** CT, 29 Nov, asked what Reuben does after "One moment."
+     (edit 470): "He comes back with a copy of the deed".
+     Now: Elijah's "... I didn't want anybody up here to know." / Reuben nodded, once, and wrote something on the tab
+     of his folder. / "Small damn world," somebody said. / "That's my company," Reuben said. "One moment." / He got
+     up and went out. / "And it asked what?" / "I don't know. Permission, maybe. That's what she was working on." /
+     Reuben came back with a copy of the deed and laid it on the table. / Priya had her pencil out. Reuben had gone a
+     little pale. ...
+     His: that he comes back with a copy of the deed. Mine: "He got up and went out.", "and laid it on the table", the
+     two lines of talk that pass while he is gone (they were already there), and moving "Reuben nodded, once ..." ahead
+     of his two lines so he is not writing on his folder after "One moment." INVENTED: nothing about where he gets the
+     copy from. The collisions listed under edit 470 are not reconciled and still wait on CT.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

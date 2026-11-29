@@ -2102,6 +2102,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (469, 'The man from Sacramento got out with a folder.', 'The man from Sacramento got out with a folder.\n"The sale\'s posted at the county," he said, before Elijah could ask. "I drive out to all of them."'),
     (469, '"I checked it that week," Reuben said. "I\'ve had this a year and a half."', '"I checked it that week," Reuben said. "I pull everything an outfit like that records. Thirty years of habit. I\'ve had this a year and a half."'),
     (470, 'I didn\'t want anybody up here to know."\nReuben nodded, once,', 'I didn\'t want anybody up here to know."\n"Small damn world," somebody said.\n"That\'s my company," Reuben said. "One moment."\nReuben nodded, once,'),
+    (471, '"Small damn world," somebody said.\n"That\'s my company," Reuben said. "One moment."\nReuben nodded, once, and wrote something on the tab of his folder.', 'Reuben nodded, once, and wrote something on the tab of his folder.\n"Small damn world," somebody said.\n"That\'s my company," Reuben said. "One moment."\nHe got up and went out.'),
+    (471, 'That\'s what she was working on."\nPriya had her pencil out.', 'That\'s what she was working on."\nReuben came back with a copy of the deed and laid it on the table.\nPriya had her pencil out.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

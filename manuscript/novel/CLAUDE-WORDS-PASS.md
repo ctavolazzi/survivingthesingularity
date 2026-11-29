@@ -78,7 +78,9 @@ Two more conditions for a row:
    page around it, never my conclusion. They return candidates, quoted exactly, with the test answered.
 4. Every quote is checked against the built book by script (`cut_dataset.py` does this). A quote that is not in the
    book word for word, or not once, is set aside with the reason.
-5. Every candidate is checked again against the map: a line the map does not show as Claude's is set aside.
+5. Every candidate is checked again against the map (`whose_map.py`): a line the map shows as CT's is set aside, and so
+   is a line the map cannot tell, unless the reader quoted the edit's entry naming it as Claude's and the quote is in
+   the entry word for word (`cut_dataset.py --pass claude-words` checks both). Then I read the entry for every row.
 6. One more reader argues for keeping every candidate. Its claims are checked against the page too, and each row says
    whether the case holds.
 7. Check each candidate against the plants, who-knows-what and objects sheets, the 32 problem scenes

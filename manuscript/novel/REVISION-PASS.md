@@ -60,7 +60,7 @@ A yes on 3 or 5 counts only when the reader names the exact thing. If I cannot t
 1. Build the book from a fresh read of the base Doc, every check row passing. Work from `OUT/book.txt`.
 2. Seventeen stretches of about 7,000 words, cut at chapter breaks (Chapter 17 at its scene break). Two readers read
    each stretch apart, from the plain text (no tags from the whose-words map), with this file's test and the brief.
-3. Every quote is checked by script against the built book (`cut_dataset.py --pass revision`). Rows the two readers of a
+3. Every quote is checked by script against the built book (`manuscript/tools/book/revision_dataset.py`). Rows the two readers of a
    stretch both found are marked "both readers".
 4. Whose words: `whose_map.py` labels each row where the record can tell. It is information, not a gate.
 5. The rows of passes one and two (`repeat-dataset-2026-11-29.csv`, `claude-words-dataset-2026-11-29.csv`) and the CUT

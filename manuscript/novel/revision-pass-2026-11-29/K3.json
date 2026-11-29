@@ -1,0 +1,1013 @@
+[
+ {
+  "line": 3449,
+  "quote": "Elijah had been building toward that sentence for a year",
+  "keep_case": "Swap. The record gives this as the author's own line (v5 Doc). 'That sentence' is the three words just before it, 'The mesh held.', framed as the line Elijah has wanted to be able to say; it fits a man who writes his predictions down as short dated sentences (3831). 'Building' is his trade verb for the mesh, the same as 'something he'd built' (3461). The offer keeps the meaning, so only that framing is lost. Weak.",
+  "evidence": [
+   {
+    "line": 3449,
+    "quote": "The mesh held. Elijah had been building toward that sentence for a year"
+   },
+   {
+    "line": 3831,
+    "quote": "7, he had written once, at one in the morning. It leaves."
+   },
+   {
+    "line": 3461,
+    "quote": "hearing something he'd built get along without him"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3450,
+  "quote": "The co-op's map stayed lit, house to house, short messages hopping the valley on watts you could count on your fingers. Marta's shop stayed lit. The greenhouse alarms stayed armed. The whole nervous system he'd been laying into walls and fence posts kept right on reporting, calm as a pulse.",
+  "keep_case": "Rhythm. The paragraph is a run of 'stayed' sentences (map stayed lit, shop stayed lit, alarms stayed armed) that builds to 'kept right on reporting' and then turns on 'Except node 7.' The cut makes the run two steps. The fact itself is already at 3447, so rhythm is all that is lost.",
+  "evidence": [
+   {
+    "line": 3450,
+    "quote": "The co-op's map stayed lit"
+   },
+   {
+    "line": 3450,
+    "quote": "The greenhouse alarms stayed armed."
+   },
+   {
+    "line": 3451,
+    "quote": "Except node 7."
+   },
+   {
+    "line": 3447,
+    "quote": "That night it carried the mesh, the shop's freezer and the kitchen trailer."
+   }
+  ],
+  "holds": "close",
+  "breaks": "A three-step 'stayed' run becomes two; nothing else."
+ },
+ {
+  "line": 3458,
+  "quote": "The ridge trail was a different place in a storm. The rain went sideways",
+  "keep_case": "The first sentence says the trail is one they know in fair weather, so the storm has made a known place strange; the offer keeps the place and the storm but not that contrast. The page hints they know it ('Nobody climbed the ridge alone', the node he 'bolted' there) but the next three sentences show the storm anyway. Weak.",
+  "evidence": [
+   {
+    "line": 3457,
+    "quote": "Nobody climbed the ridge alone"
+   },
+   {
+    "line": 3462,
+    "quote": "Node 7's enclosure was where he'd bolted it"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3460,
+  "quote": "All of it happened around Elijah, because the whole design assumed",
+  "keep_case": "'All of it happened around Elijah' moves the hole from the node ('the hole he'd made') to the man on the trail, which is the turn 'any one node, any one person' and 'get along without him' (3461) make. The offer keeps 'any one person', so the turn survives. It is the third telling of the hole. Weak.",
+  "evidence": [
+   {
+    "line": 3460,
+    "quote": "the system working around the hole he'd made"
+   },
+   {
+    "line": 3460,
+    "quote": "any one node, any one person, could be the one that failed"
+   },
+   {
+    "line": 3461,
+    "quote": "It was a strange thing, hearing something he'd built get along without him."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3464,
+  "quote": "Battery voltage: 12.9, holding under load.",
+  "keep_case": "The colon form reads as the meter's display, which he called out over the net (he kept the multimeter in his coat 'to keep the display warm'); the second reading comes after Tyler breaks in and is said as speech. Two ways of writing could mark two kinds of reading, but the page does not make that plain. The record gives the line as the author's own. Weak.",
+  "evidence": [
+   {
+    "line": 3459,
+    "quote": "the multimeter zipped inside his coat to keep the display warm"
+   },
+   {
+    "line": 3466,
+    "quote": "Five point one volts, solid."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3468,
+  "quote": "Sunday's update had changed how it started",
+  "keep_case": "None I can make beyond the author's own wording (record: CT, v5 Doc). The day only marks when the update was done; 3452 already dates it and nothing later uses Sunday.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3473,
+  "quote": "I said fence them out. I meant you.",
+  "keep_case": "Each piece carries something the merge loses. (1) 'I wanted a fence for people like you' is the third time the book uses 'people like you' of Elijah: Ruby collects people like him (860), Grace wants people like him around and he asks what she means (1637, 1638), and now Curtis wanted a fence for them. The first speech says 'Laptop people', not 'people like you'. (2) 'Still want the fence' (3478) turns on the past 'wanted' in 3475; the first speech has 'said', not 'wanted'. (3) The beat: Elijah's quick 'I know.' would let Curtis off, and Curtis says it again, plainly, which is the apology; 'Elijah waited.' is Elijah giving him room. Two tellings on purpose, in a storm where he 'had to nearly shout it'.",
+  "evidence": [
+   {
+    "line": 3475,
+    "quote": "I wanted a fence for people like you."
+   },
+   {
+    "line": 3478,
+    "quote": "Still want the fence,"
+   },
+   {
+    "line": 860,
+    "quote": "I just like having people like you around. I collect them."
+   },
+   {
+    "line": 1637,
+    "quote": "It's just good to have people like you around, you know?"
+   },
+   {
+    "line": 1638,
+    "quote": "What do you mean, people like me?"
+   },
+   {
+    "line": 3473,
+    "quote": "He had to nearly shout it."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "'Still want the fence' loses the 'wanted' it turns on, and the 'people like you' thread (Ruby, Grace, Curtis) loses its third use."
+ },
+ {
+  "line": 3504,
+  "quote": "and which he had been building for a month,",
+  "keep_case": "The clause makes the sentence delay his opening line the way a month of preparation does ('which was his, and which he had been building for a month, and said:'), so the big line lands after a build; 'He had come loaded.' then stands as its own plain beat. The offer keeps the month and 'Of course he had', so only that rhythm is lost. Weak.",
+  "evidence": [
+   {
+    "line": 3504,
+    "quote": "which was his, and which he had been building for a month, and said:"
+   },
+   {
+    "line": 3505,
+    "quote": "He had come loaded. Of course he had."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3506,
+  "quote": "Supply shocks: modeled. The Memphis platform buying their steel distributor the way it bought Frank's: modeled, with a second-source list already drafted. Grid failures, fuel spikes, a hostile county commissioner, a change in the property assessment, a land buyer with better lawyers: modeled, modeled, modeled, modeled.",
+  "keep_case": "Fact, setup and rhythm. (1) Fact: only here does the Memphis platform threaten the co-op's own steel distributor, with a second-source list drafted; 2611 and 2663 give only Frank's distributor. (2) Setup: Bidwell's holdings at 3784 include 'the platform in Memphis', and this is the reader's last reminder before it that the platform is at the co-op's door. 'A land buyer with better lawyers' comes before Reuben's Alderson letter, 'better written than any lawyer I know' (3812). (3) Weight and rhythm: 'modeled, modeled, modeled, modeled' builds the thoroughness Marta then punctures (3508), and Reuben throws the word back at him: 'You modeled forty ways for us to die tonight.' (3543). Without the list the verb first appears in Reuben's mouth.",
+  "evidence": [
+   {
+    "line": 2611,
+    "quote": "Frank's regional distributor had been bought by a logistics platform out of Memphis"
+   },
+   {
+    "line": 3784,
+    "quote": "the platform in Memphis"
+   },
+   {
+    "line": 3812,
+    "quote": "This is better written than any lawyer I know."
+   },
+   {
+    "line": 3508,
+    "quote": "Your machine's got no column for the stuff that actually kills these things"
+   },
+   {
+    "line": 3543,
+    "quote": "You modeled forty ways for us to die tonight."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "Reuben's 'You modeled' (3543) loses the refrain it answers, and the platform's threat to the co-op's steel is gone before Bidwell's list."
+ },
+ {
+  "line": 3511,
+  "quote": "the lever goes down with him",
+  "keep_case": "'The lever' says what the channel is to the co-op: the thing that moves its money and its reach, not just a show. The book proves it: when Denny leaves, the channel falls and the trust's check to Irene comes up short (3886, 3887, 3900). 'So does the channel' only says the channel stops, and repeats the word that opens the sentence. The record gives the line as the author's (it is in the 19 Nov manuscript).",
+  "evidence": [
+   {
+    "line": 3886,
+    "quote": "On the first of April the trust's check to Irene came up short."
+   },
+   {
+    "line": 3887,
+    "quote": "The channel had been falling since Denny left."
+   },
+   {
+    "line": 3900,
+    "quote": "The channel's column fell off a shelf in February."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3518,
+  "quote": "Tuesdays haven't fixed it and won't.",
+  "keep_case": "Setup paid. 'Tuesdays' is Marta's physical therapy, which the journal published in Chapter 22: 'Marta's physical therapy schedule, Tuesdays, for the shoulder she never mentioned' (2373); Marta herself throws the Tuesday back at Elijah (2386). The knowledge sheet carries it (row D6). So the line gives a fact found only here: the therapy has failed and will not work, which is why the two years are final. The first reader's search missed 2373.",
+  "evidence": [
+   {
+    "line": 2373,
+    "quote": "Marta's physical therapy schedule, Tuesdays, for the shoulder she never mentioned."
+   },
+   {
+    "line": 2386,
+    "quote": "You published which houses stand empty between two and four on a Tuesday"
+   }
+  ],
+  "holds": "yes",
+  "breaks": "The Chapter 22 plant (her Tuesday therapy) loses its payoff; the reader never learns the therapy failed."
+ },
+ {
+  "line": 3522,
+  "quote": "to have something to do",
+  "keep_case": "Weight. The reason tells the reader the cup is cover for feeling, so 'He thought it was the shoulder' reads as Elijah's mistake. Without it, a shake one breath after she has talked about her rotator cuff can be read by the reader exactly as Elijah reads it. Marta is the woman who 'has never been nice one day in her life'; this clause is what says Tyler's yes moved her. The author's own words (record CT).",
+  "evidence": [
+   {
+    "line": 3518,
+    "quote": "Rotator cuff."
+   },
+   {
+    "line": 3521,
+    "quote": "He looked at the stove, and at her hand on the cup."
+   },
+   {
+    "line": 3558,
+    "quote": "Marta has never been nice one day in her life."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3524,
+  "quote": "Starting an apprentice doesn't make one finished.",
+  "keep_case": "Marta's trade logic: a certified welder is 'finished', an apprentice is not, and her next line is measured against that ('Somebody already halfway there would do'). But Priya has already given the gap and 'halfway there' reads without it. Weak.",
+  "evidence": [
+   {
+    "line": 3524,
+    "quote": "Somebody already halfway there would do. Somebody whose coupons bend."
+   },
+   {
+    "line": 3523,
+    "quote": "That leaves two years we haven't covered"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3532,
+  "quote": "Curtis read that line twice.",
+  "keep_case": "The author's own line (record CT, v5 Doc), and not the whole pattern he struck ('He read it twice. Then he wrote back.'): no 'Then' follows, and it goes straight into his speech. The reread is where Rosa's line stops him, and he is the one who then takes on telling the households (3534). But 'put his finger on that line' keeps the stop, so nothing named is lost.",
+  "evidence": [
+   {
+    "line": 3531,
+    "quote": "And can you tell us before the week it stops?"
+   },
+   {
+    "line": 3534,
+    "quote": "Curtis said he'd be the one to tell the households what was promised and what wasn't."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3533,
+  "quote": "It gave them something to ask for, with a price on it and people behind it.",
+  "keep_case": "The line turns the paragraph back after 'None of that guaranteed a vote.' and says what the plan is for: an ask with a price and people behind it, instead of waiting on who is generous this month (3532). Its two halves plant the next chapter: Priya's one number (3571), Grace's 'You open with who' (3574), and Rosa as the people behind it (3593). No later line quotes it, so it is a summing-up that also sets the next chapter's two halves.",
+  "evidence": [
+   {
+    "line": 3532,
+    "quote": "They shouldn't have to keep wondering who's generous this month."
+   },
+   {
+    "line": 3571,
+    "quote": "What it costs to feed one person on the route for a week."
+   },
+   {
+    "line": 3574,
+    "quote": "You open with who."
+   },
+   {
+    "line": 3593,
+    "quote": "The name on the back of her hand was Rosa's."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The paragraph ends on 'None of that guaranteed a vote.'"
+ },
+ {
+  "line": 3541,
+  "quote": "I'm asking why I had to go and look.",
+  "keep_case": "Reuben's voice is short and exact ('I don't carry tales.'); 'I'm asking' is shorter than 'What I want to know is'. The two halves are split by an action (he squares the sleeve), so this is a records man narrowing his question, the sale forgiven and the hiding not, more than a built quote. Elijah throws back the verb at 3978. The 26 Nov polish pass left it as speech that sounds like the speaker. The offer keeps the meaning, so this is voice only.",
+  "evidence": [
+   {
+    "line": 3541,
+    "quote": "He squared the sleeve to the edge of the table."
+   },
+   {
+    "line": 3543,
+    "quote": "I don't carry tales."
+   },
+   {
+    "line": 3978,
+    "quote": "You asked me why you had to go and look."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3544,
+  "quote": "the way he did everything",
+  "keep_case": "Setup. 'The way he did everything' makes the careful door Reuben's known habit, and Grace borrows it at 3913: 'She walked out and shut the door behind her, carefully, the way Reuben did.' That line leans on the reader having been told this is how Reuben does things, not that he did it once 370 lines back. It also closes his scene: the night he stacks the chairs, 'which he never did', he still leaves his usual way. The first reader searched only the exact phrase and missed 3913.",
+  "evidence": [
+   {
+    "line": 3913,
+    "quote": "She walked out and shut the door behind her, carefully, the way Reuben did."
+   },
+   {
+    "line": 3536,
+    "quote": "He stacked the chairs, which he never did."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "3913's 'the way Reuben did' would point back to a single exit instead of a known habit."
+ },
+ {
+  "line": 3545,
+  "quote": "There was one row he did not keep.",
+  "keep_case": "The cut breaks the next line: 'He typed it anyway' (3546) has nothing to be 'anyway' against without this sentence; the first reader's own test says it is safe only once a fix is made. It also does work: the reader knows before he types that he will hide the row, so watching him type FOUNDER HIDES THINGS and delete it is the hiding done in front of us. The 26 Nov polish pass already looked at this line and kept it, adding 'row'.",
+  "evidence": [
+   {
+    "line": 3546,
+    "quote": "He typed it anyway, at the bottom, where the small risks went. FOUNDER HIDES THINGS."
+   },
+   {
+    "line": 3547,
+    "quote": "Then he deleted it and saved the file."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "'He typed it anyway' (3546) loses what 'anyway' answers; the line would need rewriting."
+ },
+ {
+  "line": 3549,
+  "quote": "the old document, the one with the title on it",
+  "keep_case": "'The one with the title on it' keeps a thread the book builds: the title of Elijah's book is never told to the reader. 1885 (he hadn't told anybody the title), 4509 (the manuscript 'had a title') and the payoff 4909, which the plants sheet lists for 'What will his writing become?'. 'The manuscript' names the thing but drops the title, one link of that chain. The author's own words (record CT).",
+  "evidence": [
+   {
+    "line": 1885,
+    "quote": "He hadn't told anybody the title. It was on the cover page of the manuscript"
+   },
+   {
+    "line": 4509,
+    "quote": "the manuscript, which was three hundred pages and had a title"
+   },
+   {
+    "line": 4909,
+    "quote": "The title was in block letters, pressed hard."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3562,
+  "quote": "That's easier, and it's harder.",
+  "keep_case": "Lou talks in turns like this ('It's five scared people and a clock.'), and the 26 Nov polish pass left it as speech that sounds like the speaker. It tells Elijah that being needed at six is the harder ask, not a comfort. But the morning after shows that, and it is the paradox shape the author dislikes. Weak.",
+  "evidence": [
+   {
+    "line": 3581,
+    "quote": "It's five scared people and a clock."
+   },
+   {
+    "line": 3564,
+    "quote": "At six Lou was at the end of the east bed with two coffees."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3574,
+  "quote": "You don't open with a number. You open with who.",
+  "keep_case": "The first half is not an invented X: it answers Priya's actual advice ('Then you get one number', 'Say that first'), and Priya's reply moves the number to second place, which is her taking that half. But these are Claude's words (edit 209) in the mirrored shape the author has struck, and 'You open with who' alone still disagrees with her.",
+  "evidence": [
+   {
+    "line": 3569,
+    "quote": "Then you get one number."
+   },
+   {
+    "line": 3573,
+    "quote": "Say that first. Then stop."
+   },
+   {
+    "line": 3575,
+    "quote": "Then the number. Then stop."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3574,
+  "quote": "You don't open with a number.",
+  "keep_case": "Same as the swap on this line: the half answers Priya's 'Say that first', and her 'Then one name ... Then the number' takes it. Claude's words (edit 209) in the struck shape; 'You open with who' still answers her alone.",
+  "evidence": [
+   {
+    "line": 3573,
+    "quote": "Say that first. Then stop."
+   },
+   {
+    "line": 3575,
+    "quote": "Then the number. Then stop."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3588,
+  "quote": "From somewhere outside himself he watched himself skip",
+  "keep_case": "The offer breaks the sentence: the same subject goes on to 'say \"so the model suggests\" into the microphone', and a hand cannot say anything. He watches his whole self, mouth included. The out-of-body sense also leads into Chapter 31, where at the circle he 'couldn't find his hands' and 'Last night he'd left his own hands'; 'his own hand' here spends that image early, on a smaller moment.",
+  "evidence": [
+   {
+    "line": 3588,
+    "quote": "he watched himself skip to the last slide, which was the wrong slide, and say \"so the model suggests\" into the microphone"
+   },
+   {
+    "line": 3710,
+    "quote": "He went to do it and he couldn't find his hands."
+   },
+   {
+    "line": 3739,
+    "quote": "Last night he'd left his own hands."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "'and say \"so the model suggests\"' would have a hand as its subject."
+ },
+ {
+  "line": 3590,
+  "quote": "I'm not here to say thank you, though I am thankful. I'm here because every month we don't know if it's the last month.",
+  "keep_case": "Meaning. Rosa came uninvited and says why she is here, and she refuses the grateful-recipient part before she claims her right to be told. That is the chapter's point, from Curtis's 'who's generous this month' to Grace's 'We asked nicely'. The offer opens on thanks, which turns her into a recipient with a complaint, and drops 'I'm here because', the answer to why she came. The author's own words (record CT); more polished than her voice at 3400, but she is at a microphone.",
+  "evidence": [
+   {
+    "line": 3589,
+    "quote": "She hadn't told anyone she was coming."
+   },
+   {
+    "line": 3532,
+    "quote": "They shouldn't have to keep wondering who's generous this month."
+   },
+   {
+    "line": 3605,
+    "quote": "We asked nicely"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3629,
+  "quote": "It was the easiest thing in the world to say.",
+  "keep_case": "It is one step of a four-step run ('She wanted to.', this, 'It was one sentence.', 'She sat on her hands.') that builds the cost of her silence, like the run at 3624 the polish pass kept on purpose. But 'It was one sentence' already says how small the thing is, and the phrase is stock. Weak.",
+  "evidence": [
+   {
+    "line": 3624,
+    "quote": "She knew what it was on the second rod. She could hear it from the bucket. She kept her hands where they were."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3656,
+  "quote": "It's not urgency, it's a budget.",
+  "keep_case": "Meaning. Elijah's line is a denial: he refuses Wren's word 'urgency' while, as she says, he keeps saying June. The denial is the character (the man who ends every call on 'Working. All good.'), and the scene proves him wrong (3660). The offer explains instead of denying, and borrows Wren's 'I'm just' from the line before.",
+  "evidence": [
+   {
+    "line": 3655,
+    "quote": "I'm just noticing there's a lot of urgency in the room"
+   },
+   {
+    "line": 3655,
+    "quote": "You keep saying June."
+   },
+   {
+    "line": 3764,
+    "quote": "Working. All good."
+   },
+   {
+    "line": 3660,
+    "quote": "He didn't have an answer he liked, and he didn't give one."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3661,
+  "quote": "Two weeks is long enough to learn where the guard is. It isn't long enough to learn why.",
+  "keep_case": "'Long enough' answers Elijah's pitch in his own unit ('Two weeks, room and board'): she measures his two weeks against what the press takes to learn. The offer keeps 'guard' and 'why', which the Emeka story and 'Show me the guard' need. Marta does talk in full trade sentences elsewhere. Small loss. Weak.",
+  "evidence": [
+   {
+    "line": 3646,
+    "quote": "Two weeks, room and board"
+   },
+   {
+    "line": 3509,
+    "quote": "Factories don't die of the strategy"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3673,
+  "quote": "That was how it was done here.",
+  "keep_case": "It names the custom before the two pictures of it, and 3675's 'the city's way' builds on 'how it was done'. The author's own words (record CT). But the squash sentence makes the custom plain, and the page reads without it. Weak.",
+  "evidence": [
+   {
+    "line": 3675,
+    "quote": "He would not do it the city's way."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3721,
+  "quote": "from the way his neck felt",
+  "keep_case": "None I can make. The author's own fix for this 'the way' is 'how'.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3782,
+  "quote": "Then, because he was who he was, he asked it",
+  "keep_case": "The author's own line (record CT), left by the 26 Nov polish pass as passable. It says the question is Bidwell's nature, not a choice, which the scene ends on ('Somebody owns everything', 'Does it know it's mine?'). But 'the only question he had ever cared about' says nearly the same. Weak.",
+  "evidence": [
+   {
+    "line": 3795,
+    "quote": "Somebody owns everything"
+   },
+   {
+    "line": 3803,
+    "quote": "Does it know it's mine?"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3807,
+  "quote": "Nobody got a plan from him.",
+  "keep_case": "None I can make that holds. It is a short plain line closing the grounds list; the next sentence gives the same fact with Wren's reaction, and 4263 leans on that one.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3821,
+  "quote": "on a Sunday,",
+  "keep_case": "Sunday is Elijah's day for his mother (he calls her on Sundays, and Devendra after her), and the fifth thing, the picture of his mother's place, arrives on that day. A quiet fit, not something any line uses. The author's own words (record CT).",
+  "evidence": [
+   {
+    "line": 2001,
+    "quote": "Sundays he called his mother"
+   },
+   {
+    "line": 2660,
+    "quote": "Elijah called him on Sundays, after he called Ma."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3829,
+  "quote": "and none of it was news,",
+  "keep_case": "Repetition on purpose: it closes the list of five with the chapter's own first line, a bookend, inside a sentence built 'and ..., and ..., and'. It also sets up the table: Elijah wants it on the channel (3995) and is refused. The author's own words (record CT).",
+  "evidence": [
+   {
+    "line": 3806,
+    "quote": "In March five small things went wrong, and none of them made the news."
+   },
+   {
+    "line": 3995,
+    "quote": "It goes on the channel."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The bookend with 3806 goes."
+ },
+ {
+  "line": 3841,
+  "quote": "He didn't go help.",
+  "keep_case": "The four sentences run action, speech, speech, action: he does not go help, does not speak, would once have said six things, stands and lets her. 'He didn't go help' answers the dropped match right before it. But 'let her' still carries the not-helping. In the 19 Nov manuscript. Weak.",
+  "evidence": [
+   {
+    "line": 3840,
+    "quote": "She fumbled a match out and dropped it, and got another."
+   },
+   {
+    "line": 3841,
+    "quote": "He stood where he was, in his coat, and let her."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3853,
+  "quote": "the way other people look at a painting",
+  "keep_case": "'Other people' sets Priya against everyone else: she looks at a soil wall the way others look at art. 'Like it was a painting' loses that contrast. Small.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3887,
+  "quote": "and the numbers knew the difference",
+  "keep_case": "'The numbers' are the channel's metrics, which here are money: the ledger comes next, and 'The channel's column fell off a shelf in February'. 'The viewers could tell' is about taste, not the money that makes the check short. But it gives the knowing to a thing, which the author has ruled against, and it is Claude's wording. Weak.",
+  "evidence": [
+   {
+    "line": 3900,
+    "quote": "The channel's column fell off a shelf in February."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3933,
+  "quote": "That was the whole idea.",
+  "keep_case": "'That was the whole idea' sets up an echo two exchanges later: Tyler says testing on the tree is 'the whole point' (3943), and Wren answers 'It's not a test, though. It's Walt's.' The narration fixes the idea as Walt's shape; Tyler's point has slid from Walt's shape to his machine, and Wren puts it back. The page does not say the echo is meant.",
+  "evidence": [
+   {
+    "line": 3933,
+    "quote": "That was the whole idea. Walt's shape, kept."
+   },
+   {
+    "line": 3943,
+    "quote": "But I have to test it on the tree. That's the whole point."
+   },
+   {
+    "line": 3944,
+    "quote": "It's not a test, though. It's Walt's."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The 'whole idea' and 'whole point' pair goes."
+ },
+ {
+  "line": 3944,
+  "quote": "It's not a test, though. It's Walt's.",
+  "keep_case": "The first half answers Tyler's own word 'test' (3943): a test is something you can undo, and her next sentence is 'You can't undo a cut.' The bare 'It's Walt's.' matches the book's 'less like Walt's' (3930). The offer keeps Walt but answers 'the whole point' instead of 'test'. It is the mirrored shape the author dislikes, so this is half a case.",
+  "evidence": [
+   {
+    "line": 3943,
+    "quote": "But I have to test it on the tree."
+   },
+   {
+    "line": 3944,
+    "quote": "You can't undo a cut."
+   },
+   {
+    "line": 3930,
+    "quote": "every week it looked a little less like Walt's and a little more like a bush"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 3944,
+  "quote": "She said it gently.",
+  "keep_case": "'It's not a test, though. It's Walt's.' is a correction, and without the tag it can be heard as a rebuke; the tag sets it as kind. The 27 Nov habits pass (edit 315) cut this tag's tail and kept 'She said it gently.' on purpose. But Wren's manner is set at 2870 and her 'Oh no', 'Okay' and 'honestly' show it. Weak.",
+  "evidence": [
+   {
+    "line": 2870,
+    "quote": "She said it very gently, the way she said everything."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4003,
+  "quote": "She had never said it boldly to his face.",
+  "keep_case": "'Boldly' is the author's word, chosen and approved: in edit 241 (27 Nov) he changed 'She had never said it before.' to this line ('Yes she had never said it boldly to his face is good'), because he has dictated a later scene in which Grace whispers that she loves him as he falls asleep. The offer puts back the meaning he took out, that she had never said it at all. 'Boldly to his face' is about saying it in public, which is what the next lines turn on.",
+  "evidence": [
+   {
+    "line": 4002,
+    "quote": "She put her hand on his arm, in front of everybody."
+   },
+   {
+    "line": 4004,
+    "quote": "Not with the whole table watching. He'd say it later, when it was just them."
+   },
+   {
+    "line": 4764,
+    "quote": "It said I love you too, in his handwriting"
+   }
+  ],
+  "holds": "yes",
+  "breaks": "It reverses edit 241 and rules out the whisper scene he has planned."
+ },
+ {
+  "line": 4032,
+  "quote": "It's not about whether it helps you. It can obviously help you. It's whether it stands on the step first.",
+  "keep_case": "The author's own line (record CT, v5 Doc), in a speech the page marks as Elijah riffing. 'It's whether' is a refrain he builds and lands at the end of the speech ('It's whether you get to say come in.'). The offer changes the first 'It's whether' to 'The thing is whether' and breaks the pair. Grace's 'ten minutes' needs it to sound like a riff.",
+  "evidence": [
+   {
+    "line": 4032,
+    "quote": "He was off. He had his free hand going."
+   },
+   {
+    "line": 4032,
+    "quote": "It's all one thing. It's whether you get to say come in."
+   },
+   {
+    "line": 4043,
+    "quote": "Then you talked about doors for ten minutes."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4033,
+  "quote": "He'd been talking for a while.",
+  "keep_case": "None I can make that holds. The author's own words (record CT), but 'He ran down' and the light already give it, and Grace gives the number later.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4088,
+  "quote": "He didn't have to.",
+  "keep_case": "Confusing. Alone, 'He didn't look at Elijah' reads two ways: Lou sparing him, or the speech not being about him. 'He didn't have to.' settles it: the whole table already knows the speech (laughed at, shut out, friends on the other side) is Elijah's. The author's own line (record CT); the 26 Nov polish pass took the other 'He didn't have to.' out of Chapter 34, so this one stands alone.",
+  "evidence": [
+   {
+    "line": 4087,
+    "quote": "You get laughed at. You get shut out. People who were your friends line up on the other side."
+   },
+   {
+    "line": 4088,
+    "quote": "He didn't look at Elijah."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4091,
+  "quote": "My Marianne had a card up in her classroom. All it takes for evil to win is for good people to do nothing. Nobody knows who said it first. She said that was the point. Everybody said it, and nobody did anything.",
+  "keep_case": "Fact: 'She said that was the point.' is the only thought of Marianne's in the book (she is named only here and at 4109). The trim takes her voice out and leaves only the card. It does repeat Lou's 'everybody else sat around talking about it', which is the first reader's reason; but this time it is hers.",
+  "evidence": [
+   {
+    "line": 4091,
+    "quote": "Nobody knows who said it first. She said that was the point."
+   },
+   {
+    "line": 4109,
+    "quote": "Marianne's pension."
+   },
+   {
+    "line": 4075,
+    "quote": "everybody else sat around talking about it"
+   }
+  ],
+  "holds": "close",
+  "breaks": "Marianne's one thought of her own goes; 4109 still names her."
+ },
+ {
+  "line": 4153,
+  "quote": "fourteen-dollar reader",
+  "keep_case": "None I can make. 'Fourteen-dollar' calls back the gadget that beat the dealer in Chapter 18, and the offer keeps it; 'The code was' in the next sentence already says what it reads.",
+  "evidence": [
+   {
+    "line": 2180,
+    "quote": "Curtis found it in nine minutes with a fourteen-dollar gadget plugged in under the dash."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4158,
+  "quote": "It could see the code just fine. It couldn't make the code go away.",
+  "keep_case": "Weight. It names the reversal of 2180, where the same fourteen-dollar tool found the fault and Curtis fixed it for two dollars of hose. Now the tool still reads the code and can do nothing, and the next beats keep going back to it in his lap. The mechanism is in 4154 and 4155, so it sums up, but it is the line that says the cheap tool is useless now.",
+  "evidence": [
+   {
+    "line": 2180,
+    "quote": "Curtis found it in nine minutes with a fourteen-dollar gadget plugged in under the dash."
+   },
+   {
+    "line": 4166,
+    "quote": "Curtis looked at the reader in his lap."
+   },
+   {
+    "line": 4167,
+    "quote": "He turned the reader over."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4170,
+  "quote": "Curtis sat there. Then he took his boots off the dash.",
+  "keep_case": "The pause is Curtis's, a different pause from 'Lou let that sit' (Lou giving room to the granddad story): Curtis deciding, on Lou's question, to drop the fight he has been stewing in with his boots on the dash. Only one 'Then', which the author allows. But the offer keeps the boots coming down, which carries the decision. Weak.",
+  "evidence": [
+   {
+    "line": 4159,
+    "quote": "his boots on the dash, and got madder with every video"
+   },
+   {
+    "line": 4169,
+    "quote": "So what have we got that runs without asking anybody?"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4241,
+  "quote": "Lou's presence was somehow larger, even though he had barely moved an inch.",
+  "keep_case": "The author dictated this line (his words in PLAN-CHAPTERS-20-TO-36.md, section 10.5), and his rule is that his flat feeling lines are his voice. On the page it is the only thing that says why Grace stops: not his reasons but his weight in the room. Her mouth opening and shutting shows that she stopped, not what stopped her. It also plays against 4084, where Lou had to stand to speak, which nobody had seen; here he barely moves.",
+  "evidence": [
+   {
+    "line": 4084,
+    "quote": "He stood up. Elijah had never seen him stand up to speak at that table."
+   },
+   {
+    "line": 4242,
+    "quote": "Grace opened her mouth, and shut it."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "Grace's silence loses its cause."
+ },
+ {
+  "line": 4243,
+  "quote": "It was like a cold draft had come in under the door.",
+  "keep_case": "The simile echoes the Architect's exit in Chapter 9, 'a cold draft came under the swinging door and over his shoes', the night she said she works on whether it asks first. Here the draft comes as the room learns Elijah kept a machine secret from them. The line is in the author's 19 Nov manuscript (record CT). The page does not say the echo is meant.",
+  "evidence": [
+   {
+    "line": 798,
+    "quote": "a cold draft came under the swinging door and over his shoes"
+   },
+   {
+    "line": 791,
+    "quote": "I work on whether it asks first."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4243,
+  "quote": "nobody wanted to go first",
+  "keep_case": "Callback. 'Nobody wanted to go first' repeats, at the same table, the line that closed Lou's dinner speech (4123), and that speech is about going first: whoever goes first is laughed at, shut out, and his friends line up on the other side (4087). Elijah has just gone first with the arms, and the next page is that speech coming true (4262, Lupe's 'here come the friends'). 'Nobody spoke' keeps the silence and loses the tie. This one is also the older of the two (it is in the 19 Nov manuscript).",
+  "evidence": [
+   {
+    "line": 4087,
+    "quote": "Because whoever goes first takes the whole brunt of it."
+   },
+   {
+    "line": 4123,
+    "quote": "Nobody wanted to go first."
+   },
+   {
+    "line": 4262,
+    "quote": "Then all of it turned on him."
+   },
+   {
+    "line": 4267,
+    "quote": "and then here come the friends?"
+   }
+  ],
+  "holds": "yes",
+  "breaks": "The payoff of Lou's going-first speech goes."
+ },
+ {
+  "line": 4275,
+  "quote": "She wasn't angry.",
+  "keep_case": "The pamphlet image alone can read as contempt; 'She wasn't angry' gives Elijah's surprise that the no is calm, which 4281 builds on and her 'If I look at it, I'll want it' explains. But 'quietly' and the hand flat on the binder already give the calm. Weak.",
+  "evidence": [
+   {
+    "line": 4278,
+    "quote": "If I look at it, I'll want it."
+   },
+   {
+    "line": 4281,
+    "quote": "He could have taken a no."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4282,
+  "quote": "An arm would have done exactly what she told it, to the ounce, in every box.",
+  "keep_case": "The two sentences make two claims, and they step up: first the arm obeys her ('exactly what she told it', the control Lou names the next morning), then the arms beat the people who run the shed, which is the step to 'they just don't want to learn' and 'the meanest thing he'd ever thought about them'. His resentment builds in the steps. The merge keeps both phrases, so the loss is the step, not a fact.",
+  "evidence": [
+   {
+    "line": 4282,
+    "quote": "It was the meanest thing he'd ever thought about them, and it felt good."
+   },
+   {
+    "line": 4320,
+    "quote": "People want control more than they want anything else."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4295,
+  "quote": "Heads among the group turned",
+  "keep_case": "The author dictated this closing scene word for word (edit 213, 'End chapter there'), so these are his words. On the page nothing named is lost: 'among the group' adds no one the kitchen trailer has not already put there.",
+  "evidence": [
+   {
+    "line": 4287,
+    "quote": "Afterward the kitchen trailer was full of people doing dishes who didn't want to go home yet."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4297,
+  "quote": "The image of being utterly shunned by his former buds leapt to mind.",
+  "keep_case": "The author's dictated words (edit 213). 'Utterly shunned' names the size of it, and 'his former buds' is Elijah's casual word beside 'his band back home'. The offer's picture is accurate (1198, 1199) but smaller than what happened: they kept walking. 'Shut out' and 'friends' in Lou's speech (4087) come back here in Elijah's own words.",
+  "evidence": [
+   {
+    "line": 1198,
+    "quote": "Wes found something to look at across the street."
+   },
+   {
+    "line": 1200,
+    "quote": "They kept walking."
+   },
+   {
+    "line": 4087,
+    "quote": "You get shut out."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4299,
+  "quote": "to cut the tension",
+  "keep_case": "The author's dictated words (edit 213). Curtis is the table's doom voice, so 'to cut the tension' tells the reader this Skynet line is a kindness, not his fear. But 'catgirls' makes the joke plain. Weak.",
+  "evidence": [
+   {
+    "line": 4223,
+    "quote": "For all my fear-mongering about Skynet"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 4301,
+  "quote": "Grace's admonition was loud but friendly.",
+  "keep_case": "Orientation, and the cut breaks the page. Grace is not named anywhere in the kitchen scene (4287 to 4300) until 'Grace's admonition'. Without it 'Curtis!' has no speaker, and 'She smacked Curtis on the arm' points back to the last woman named, Lupe, who has gone (4287). The first reader's own test says it holds only once a fix names her. Also the author's dictated words (edit 213).",
+  "evidence": [
+   {
+    "line": 4287,
+    "quote": "He had walked Hector and Lupe out to their truck"
+   },
+   {
+    "line": 4301,
+    "quote": "She smacked Curtis on the arm."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "'She' would point to no one present (or to Lupe, who has left), and 'Curtis!' would have no speaker."
+ },
+ {
+  "line": 4301,
+  "quote": "Several members of the room laughed",
+  "keep_case": "None I can make beyond the author's own dictated words (edit 213); 'Several people laughed' says the same.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ }
+]

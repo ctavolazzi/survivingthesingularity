@@ -1,0 +1,2059 @@
+[
+ {
+  "line": 1783,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "combine",
+  "quote": "A week and a half of sweeping Marta's floor, and this had been humming along a few hundred yards away the whole time.",
+  "second_piece": "For a week and a half he had kept his head down over a broom and a pump.",
+  "what": "Both say he spent a week and a half head down on chores and missed the farm around him, on the same walk, forty-three lines apart.",
+  "offer": "Say it once, at the warehouse where the surprise is; at the view keep \"He looked. He had just walked through a good piece of the place, and he still hadn't taken it in.\"",
+  "first_reader_test": {
+   "fact": "piece 1 carries: how long he has been there, the sweeping, and the surprise that the warehouse was running all along; piece 2 carries the same time and chores (plus the pump, already shown at 1644) as the reason he hasn't taken the land in",
+   "setup": "no: searched \"week and a half\" (only these two lines) and \"head down\" (448 and 590, neither leans on this); no row in the sheets",
+   "orientation": "no: the time on the farm stays at 1783, and \"He had just walked through a good piece of the place\" keeps where they are",
+   "confusing": "no: \"he still hadn't taken it in\" reads whole after \"He looked.\"",
+   "weight": "no: the not-having-looked is carried by 1783 and by \"he still hadn't taken it in\""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1796,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "tell-shown",
+  "quote": "Elijah was beside himself.",
+  "second_piece": "This is the cutest goddamn thing I've ever seen.",
+  "what": "Tells the delight his next words show at once.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: his line says how he feels about the ponies",
+   "setup": "no: searched \"beside himself\" in book.txt (this line only) and the three sheets",
+   "orientation": "no, with the fix: Grace has just spoken, so \"his shin\" needs his name",
+   "confusing": "no",
+   "weight": "no: \"the cutest goddamn thing I've ever seen\" carries how much"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1798,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "tell-shown",
+  "quote": "Real life skills, not screen skills.",
+  "second_piece": "a young father was showing a little girl how to hold her hand flat under a carrot",
+  "what": "A mirrored \"X, not Y\" line built to be quoted; the father with the carrot shows the real skill and the PDF thought names the screen one.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the father teaching his girl and the PDF question carry both halves",
+   "setup": "no: searched \"screen skills\", \"real life\", \"Real life\" in book.txt and the three sheets; Grace's \"I like real life people more than internet ones\" (line 3014) is her own line and does not lean on this",
+   "orientation": "no",
+   "confusing": "no: \"If you had a life like this\" reads straight off the father and the carrot",
+   "weight": "no"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 1803,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "combine",
+  "quote": "It took him a second to work it out.",
+  "second_piece": "Through process of elimination, he figured, something that kind of weirded him out.",
+  "what": "Both sentences say he worked out where the smell came from, and the second is hard to parse.",
+  "offer": "One sentence with the delay, the process of elimination, and that it kind of weirded him out, e.g. \"It took him a second, and a process of elimination that kind of weirded him out.\"",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 1840,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "combine",
+  "quote": "Inside his psyche something started to turn.",
+  "second_piece": "Although Elijah was quite unaware of it, his nervous system was beginning to let down its guard.",
+  "what": "Both say something in him began to give without his knowing; the second says it plainly.",
+  "offer": "One sentence that keeps that he does not know it and that his guard is coming down, just before he snaps at her; the second sentence alone does it.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1884,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "tell-shown",
+  "quote": "It was not like her.",
+  "second_piece": "You don't understand anything, Curtis.",
+  "what": "The narration tells that Priya's silence is unusual; the Sunday table earlier in the chapter has already shown her taking Curtis apart.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: that Priya speaks up and argues is on the page at the Sunday table (L1743, her correction of Curtis at L1749, L1753)",
+   "setup": "no: searched 'not like her', 'like her', 'pounce': L1925's 'waiting for her moment to pounce' leans on her holding back, which 'who hadn't said a thing since the check-in' still carries",
+   "orientation": "no: the speaker stays named ('That was Priya, at the far end')",
+   "confusing": "no",
+   "weight": "no: the silence is named in the same sentence and her pointed question follows at once"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1908,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "swap",
+  "quote": "the way other men read the weather",
+  "second_piece": "",
+  "what": "A \"the way\" habit; the same frame comes back close by in \"the way you'd report the weather\" (Ch 9) and Reuben's \"the way other men say\" (Ch 19).",
+  "offer": "like other men read the weather",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1922,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "swap",
+  "quote": "He didn't look angry. He looked like he'd done this before.",
+  "second_piece": "",
+  "what": "A mirrored \"He didn't look X. He looked Y.\" line; the book has the same shape again in Ch 34 (\"She wasn't angry. She looked like a woman turning down a pamphlet\").",
+  "offer": "(his line: his to approve or write) He looked calm, like he'd done this before.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1922,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "cut",
+  "quote": "He didn't look angry.",
+  "second_piece": "",
+  "what": "Half of a mirrored pair ('He didn't look angry. He looked like he'd done this before.'); the second half already gives Denny's calm, and he says he isn't mad eight lines later.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: that Denny isn't angry is said in his own mouth at L1930 ('I'm not mad at you,' Denny said, and meant it)",
+   "setup": "no: searched 'angry' and 'mad at you': nothing leans on this sentence; L1930 stands on its own",
+   "orientation": "no: Denny is named in the sentence before",
+   "confusing": "no: the folded hands and 'He looked like he'd done this before' show the calm",
+   "weight": "no: the stopped forks and the quiet carry the weight, and 'done this before' carries his patience"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1927,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "cut",
+  "quote": "He looked around the table, then back at Elijah.",
+  "second_piece": "",
+  "what": "A second stage beat between Denny's two speeches, right after the line that already breaks them, and a man \"oblivious to the mood\" does not scan the table.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: who he is talking to is given by \"Denny,\" Elijah started and \"I'm not mad at you\" just after",
+   "setup": "no: searched \"looked around the table\" (here and an unrelated Elijah line in Ch 33); no row in the plants, knowledge or objects sheets",
+   "orientation": "no: the line before names Denny and says he kept going, and his speech follows straight on",
+   "confusing": "no",
+   "weight": "no: \"Nobody moved\" and the paragraph before already carry the room"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1928,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "swap",
+  "quote": "is standing on a floor. He's not on a ladder.",
+  "second_piece": "",
+  "what": "A mirrored line built to be quoted; the ladder is already in the sentence before, so the second half only restates it.",
+  "offer": "(his line: his to approve or write) has a floor under him.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1928,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "cut",
+  "quote": "He's not on a ladder.",
+  "second_piece": "",
+  "what": "It restates 'standing on a floor' as its mirror (the 'He's on this side of the fence. His friends aren't.' shape); the ladder is already two sentences back in the same speech.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: 'is standing on a floor' already says the man giving the advice isn't climbing",
+   "setup": "no: searched 'ladder' and 'floor': L1946 'two ladders, both moved' and L2272 'the second ladder' lean on 'climb this ladder', and L1942 'the floor Parliament wouldn't' and L1987 'Marta's floor' lean on 'floor', not on this sentence",
+   "orientation": "no",
+   "confusing": "no: 'climb this ladder' opens the same speech, so 'a floor' reads as its opposite",
+   "weight": "no: the speech lands on 'standing on a floor'"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1940,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "swap",
+  "quote": "The frames weren't the enemy and everybody knew it. The wages were.",
+  "second_piece": "",
+  "what": "A mirrored 'It's not X. It's Y.' close on a speech that is otherwise plain fact in Marta's load-rating voice.",
+  "offer": "(his line: his to approve or write) The fight was over wages, and everybody knew it.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1971,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "swap",
+  "quote": "Elijah stayed where he was.",
+  "second_piece": "",
+  "what": "Vague about place: the page has not said where he was, and the reader needs him by Grace when he asks her.",
+  "offer": "Elijah hung back at the pass.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1974,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "swap",
+  "quote": "It went through him like current.",
+  "second_piece": "",
+  "what": "The same frame as her first touch in Ch 16 (\"It went through him like a shot of something\"), for the same hand on the same arm; \"It went through him\" is in the book four times.",
+  "offer": "It ran up his arm like current.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1978,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "swap",
+  "quote": "\"Your knowledge earns your keep here, Elijah. That's all.\"",
+  "second_piece": "",
+  "what": "Since the grant and grocery money lines went in ahead of it, this is a second untagged paragraph of Grace's talk, and a new paragraph that opens on a quote reads as a new speaker (Curtis speaks next); the settled words stay, only a tag is added.",
+  "offer": "(his line: his to approve or write) \"Your knowledge earns your keep here, Elijah,\" she said. \"That's all.\"",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1992,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "swap",
+  "quote": "adjusted himself in the seat",
+  "second_piece": "",
+  "what": "'Adjusted himself' is the usual phrase for a man fixing his crotch, so a reader hears that; the beat is Curtis settling his body in the driver's seat.",
+  "offer": "shifted in his seat",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 1996,
+  "chapter": "Chapter 17: Twice Certified",
+  "kind": "trim",
+  "quote": "They passed a sheriff's cruiser idling in the shade of the feed store. Curtis lifted two fingers off the wheel, the way everybody in the valley did, and kept them up a second longer than he had to.",
+  "second_piece": "\"Ten years back,\" he said, \"the feds took more off people with forfeiture than every burglar in the country stole. Don't even have to charge you. Just the paperwork.\"",
+  "what": "Cut the 29-word forfeiture speech (the second paragraph only). Nothing relies on \"forfeiture\", \"feds\" or the cruiser. Keep the Curtis two-finger wave. Claude's words, 22 Nov.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 2007,
+  "chapter": "Chapter 18: Gary and Sal",
+  "kind": "cut",
+  "quote": ", seven weeks after he'd walked into the shop",
+  "second_piece": "",
+  "what": "Says again how long he has been there; the chapter's first line, six paragraphs up, already says \"Almost two full months in\".",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: \"Almost two full months in\" (L2001) gives the span, and \"in late April\" stays",
+   "setup": "no: searched \"seven weeks\" (only here); Marta's \"seven Sundays running\" (L2016) stands on its own; no Ch 18 row in the plants, knowledge or objects sheets",
+   "orientation": "no: \"in late April\" keeps the when",
+   "confusing": "no",
+   "weight": "no"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2010,
+  "chapter": "Chapter 18: Gary and Sal",
+  "kind": "trim",
+  "quote": "He saw many such posts. He consumed until he couldn't consume anymore. He was voracious in his appetite. And the compelling crackpots of the world rose to meet his demand.",
+  "second_piece": "It had grown harder to tell whose voice was worth listening to in all the clutter, but it was clear that somewhere between all the different voices was something that resembled consensus. The truth was never clean. It often came as an amalgamation, like Frankenstein's monster, made of everyone's hopes and dreams and pain.",
+  "what": "Only the second paragraph (54 words) is free: no function later. Keep the first, the one line that shows the feed feeding on him. His words (edits 114, 115).",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 2017,
+  "chapter": "Chapter 18: Gary and Sal",
+  "kind": "combine",
+  "quote": "\"You've got a call in half an hour,\" she said.",
+  "second_piece": "And you've got that call with your mother coming up. Those are important.",
+  "what": "Marta reminds him of the call twice in one visit, coming in and going out; both pieces do the same job.",
+  "offer": "One reminder. Keep her opener (it gives the clock and breaks a run of \"She\" openers); at the door go from \"She stood up.\" straight to his two sentences, which already say why the call matters. It must carry the half hour, that the call is his mother (\"So could your mother\" is just before), and his money-and-time line word for word.",
+  "first_reader_test": {
+   "fact": "first piece: the clock (ten past nine plus half an hour, the 9:40 call) and her reason to come in; second piece: the same reminder naming his mother, and \"Those are important\", which his next two sentences already say",
+   "setup": "searched \"half an hour\" and \"coming up\": the 9:40 call (L2044) leans on the clock, not on the second reminder; CT asked for the door reminder (edit 423) before the opener's line existed in his copy, and the double was flagged to him then, not ruled",
+   "orientation": "the first piece places the call in time; the second adds nothing on where or when",
+   "confusing": "no: \"So could your mother\" (L2032) keeps \"someone you love\" pointed at her",
+   "weight": "his two sentences carry the weight; \"Those are important\" only names it"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2018,
+  "chapter": "Chapter 18: Gary and Sal",
+  "kind": "swap",
+  "quote": "like a woman with one meeting left on her calendar",
+  "second_piece": "",
+  "what": "An office simile for a welder, and the second \"like a woman\" for Marta in two scenes (\"like a woman refueling a machine\" at the dinner); the plain thing is that she has cleared her day for him.",
+  "offer": "(his line: his to approve or write) like she had cleared her day for this",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2042,
+  "chapter": "Chapter 18: Gary and Sal",
+  "kind": "swap",
+  "quote": "He put it in a drawer that closed.",
+  "second_piece": "",
+  "what": "'A drawer that closed' is clever where the plain act would do, and it leaves the reader asking which drawers don't.",
+  "offer": "He put it in a drawer and shut it.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2044,
+  "chapter": "Chapter 18: Gary and Sal",
+  "kind": "swap",
+  "quote": "the way he had every Sunday",
+  "second_piece": "",
+  "what": "A \"the way\" habit where \"as\" is the plain word.",
+  "offer": "as he had every Sunday",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2066,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "swap",
+  "quote": "it has your prior work experience written all over it",
+  "second_piece": "",
+  "what": "\"Prior work experience\" is resume language, and Marta talks plain; she means his old job.",
+  "offer": "(his line: his to approve or write) it has your old job written all over it",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2066,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "combine",
+  "quote": "It reminds me way too much of the mainstream devices we're starting to see come out.",
+  "second_piece": "I just want you to spend a little more time making this feel like it was made by us and not Claypot.",
+  "what": "Both lines say the first design looks like a big company's product, and the second one says it plainly by naming Claypot.",
+  "offer": "One piece: Marta's praise, 'your prior work experience written all over it', and 'made by us and not Claypot'. The mainstream-devices sentence goes.",
+  "first_reader_test": {
+   "fact": "piece 1 carries: the design looks like what big companies are shipping ('mainstream devices' appear nowhere else in the book; the vibe-coded hardware trend is already at line 2058). piece 2 carries: the same point, named as Claypot, plus what she wants instead",
+   "setup": "no: searched 'mainstream' and 'devices': only line 632 (AGI, unrelated). The knowledge sheet (D15) cites line 2068, not 2066",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: line 2067 (his shoulders drop) and line 2068 ('You're a good engineer. I mean it.') carry the sting and the softening"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2066,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "cut",
+  "quote": "It reminds me way too much of the mainstream devices we're starting to see come out.",
+  "second_piece": "",
+  "what": "A third way of saying the design looks like the big companies' work, and the vaguest of the three: \"your prior work experience written all over it\" just before and \"made by us and not Claypot\" (L2068) already say it.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the sentence before it and L2068 (\"made by us and not Claypot\") give the same point; no other line mentions devices coming out",
+   "setup": "no: searched 'mainstream' (only L632, unrelated) and 'devices' (only here); the knowledge sheet (D15) rests on L2068, not this line",
+   "orientation": "no: Marta is speaking at the whiteboard, unchanged",
+   "confusing": "no: nothing in it needs explaining later",
+   "weight": "no: 'Elijah's shoulders dropped a little' (L2067) carries how it lands"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2087,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "swap",
+  "quote": "He didn't lean on the feeling.",
+  "second_piece": "",
+  "what": "Vague: 'lean on' a feeling. The plain thing is that he didn't trust it yet, and the next sentence says why.",
+  "offer": "He didn't trust it yet.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2087,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "swap",
+  "quote": "But recent events and the flow of the day put that doubt out of his mind quickly.",
+  "second_piece": "",
+  "what": "'Recent events' is vague and 'the flow of the day' is a stock phrase; the plain thing is that the work on the line kept him busy. (If 'recent events' means Grace's soup jar at the end of Chapter 18, name the jar instead.)",
+  "offer": "(his line: his to approve or write) But there was always another case on the bench, and the doubt didn't last.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2113,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "combine",
+  "quote": "But he's quite useful.",
+  "second_piece": "Saved our ass quite a few times,",
+  "what": "Priya's last sentence and Lou's line both say Reuben is useful, back to back, and both lean on 'quite' and 'ass'.",
+  "offer": "Priya ends on 'It's what makes him such a pain in the ass.' and Lou's line carries the usefulness, with the history (he has saved them before).",
+  "first_reader_test": {
+   "fact": "piece 1 carries: Reuben is useful. piece 2 carries: the same, plus that he has rescued them before, in Lou's voice",
+   "setup": "no: searched 'quite useful' and 'Saved our ass': each appears once, nothing later leans on either",
+   "orientation": "no: Lou's tag places him down the line either way",
+   "confusing": "no",
+   "weight": "no"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2113,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "cut",
+  "quote": "But he's quite useful.",
+  "second_piece": "",
+  "what": "Lou's next line, \"Saved our ass quite a few times,\" says the same thing more concretely, and the two lines run \"quite\" back to back; without it, \"pain in the ass\" turns straight into \"saved our ass.\"",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: L2114 ('Saved our ass quite a few times') gives the same fact",
+   "setup": "no: searched 'useful' (lines 931, 932, 1027, 2239 are other matters) and the three sheets; nothing leans on it",
+   "orientation": "no: Priya is still the speaker, named in the same line",
+   "confusing": "no",
+   "weight": "no: Reuben's worth is carried by his folder and by Lou's line"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2124,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "cut",
+  "quote": "It wasn't a question.",
+  "second_piece": "",
+  "what": "A stock tag: the period inside her line and 'Patricia dropped her hands' already make it an accusation, and the book uses the same tag again at line 2535.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: her words end on a period, so the reader already hears a statement",
+   "setup": "no: searched 'wasn't a question': lines 2124 and 2535 only; nothing leans on 2124",
+   "orientation": "no: 'she said' stays and names the speaker",
+   "confusing": "no",
+   "weight": "no: 'Patricia dropped her hands' (line 2123) and Tyler's 'Why wouldn't I?' carry the turn"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2134,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "swap",
+  "quote": "What you're saying doesn't sound like complaints about tech, it sounds like complaints about capitalism.",
+  "second_piece": "",
+  "what": "A mirrored \"not X, it's Y\" line, long and built; \"It's a tool. It's just a tool.\" right after already carries the \"not tech\" half. (Avoids Priya's \"You have a problem with capitalism\" at L1744.)",
+  "offer": "(his line: his to approve or write) Sounds like you're mad at capitalism.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2140,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "swap",
+  "quote": "To Tyler it had never been a secret. It was a file.",
+  "second_piece": "",
+  "what": "A mirrored 'never X. It was Y.' line; the plain thing is that Tyler didn't know Elijah was hiding it, which is what 'and understood' two sentences later turns on.",
+  "offer": "Tyler hadn't known it was a secret.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2154,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "swap",
+  "quote": "held Elijah's eye a beat too long",
+  "second_piece": "",
+  "what": "A stock phrase ('a beat too long'); the plain physical thing is a stare.",
+  "offer": "stared at Elijah a second",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2173,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "combine",
+  "quote": "Nobody could have told you why the four lines worked, and Elijah was in no position to complain about that.",
+  "second_piece": "Nobody in the valley could read what was inside those boxes, including the two people who had put it there.",
+  "what": "Two sentences a paragraph apart say nobody can read what is in the code; the second is the payoff the plants sheet names (plant 51).",
+  "offer": "Keep line 2174 as the close. It must still carry Marta's zero and 'including the two people who had put it there', which already counts Elijah; his silence about his own board is already on the page at line 2152.",
+  "first_reader_test": {
+   "fact": "piece 1 carries: nobody knows why the fix works, and Elijah can't complain because of his own board (said already at line 2152: 'he couldn't say one word against how it was made'). piece 2 carries: nobody can read the boxes, including Tyler and Elijah, tied to the zero on Marta's whiteboard",
+   "setup": "no: the plants-payoffs sheet (51, 'Can anyone read what's inside the boxes?') is paid at line 2174, not 2173; searched 'four lines' and 'no position': nothing later",
+   "orientation": "no",
+   "confusing": "no: the fix and the blinking light are explained before it",
+   "weight": "no: line 2174 carries the weight of the section's close"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2176,
+  "chapter": "Chapter 19: Eleven, One, Zero",
+  "kind": "swap",
+  "quote": "the fledgling production team",
+  "second_piece": "",
+  "what": "A press-release label in a plain paragraph; the book already calls this crew \"the shop\" (L2062, \"He presented it to the shop\").",
+  "offer": "the shop",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2199,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "combine",
+  "quote": "It was still a cool spring.",
+  "second_piece": "It hadn't been very hot yet.",
+  "what": "Two sentences in a row say the same thing: the heat hasn't come yet.",
+  "offer": "One short sentence that keeps the 'yet', which points at the hundred and four in Chapter 21 (line 2323).",
+  "first_reader_test": {
+   "fact": "piece 1 carries: the spring has been cool so far. piece 2 carries: the same, with 'yet' as the warning",
+   "setup": "no: searched 'cool spring' and 'hot yet': once each; the payoff is line 2323, which either sentence alone sets up",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: the sentence before it (the board Elijah let an AI lay out, and told nobody) carries the dread"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2199,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "cut",
+  "quote": "It was still a cool spring.",
+  "second_piece": "",
+  "what": "Two sentences in a row say the weather has stayed cool; \"It hadn't been very hot yet\" keeps the fact and the \"yet\" that points at June.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the next sentence gives the same weather",
+   "setup": "no: L2323 ('the valley hit a hundred and four') leans on 'hadn't been very hot yet', which stays; searched 'cool spring' and 'very hot': only L2199",
+   "orientation": "no: May is set at L2190",
+   "confusing": "no",
+   "weight": "no: the warning sits in 'yet', which stays"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2220,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "tell-shown",
+  "quote": "Lou was like that. He asked you about three questions first, to find out where you were standing, and then he told you one thing.",
+  "second_piece": "Okay. Pop quiz. What's a tomato cost?",
+  "what": "Tells Lou's habit right after the scene showed it: his questions, then the one thing (HANDS, somebody's always eating the difference).",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the questions are on the page ('What's a tomato cost?' 2201, 'Who ate it at your place?' 2212, 'Where's she now?' 2217) and so is the one thing",
+   "setup": "no: searched 'three questions', 'where you were standing', 'told you one thing': once only; the end of the chapter (2252 to 2256) does the same thing again without needing the told line",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: the sentence before it ('the best explanation of anything he'd gotten since he came north') keeps the weight"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2228,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "swap",
+  "quote": "one of the best artists most people had ever met",
+  "second_piece": "",
+  "what": "A judging phrase with no real judge ('most people'); the painted walls in the same paragraph already show her gift.",
+  "offer": "(his line: his to approve or write) the best painter Elijah had ever met",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2232,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "tell-shown",
+  "quote": "Wren still looked worried, though.",
+  "second_piece": "She looked like somebody had proposed paving the creek.",
+  "what": "The narration names her worry, and the next sentence shows it with a better picture.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the paving-the-creek line gives the same",
+   "setup": "no: searched 'worried' (other uses at 392, 566, 1116, 1121, 1398, 2351, 4193 are other scenes) and 'paving'; nothing leans on it",
+   "orientation": "no, once 'She looked' becomes 'Wren looked' so the name stays after Elijah's mustard",
+   "confusing": "no",
+   "weight": "no: the creek line and her next speech (L2233) carry how much it bothers her"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2242,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "combine",
+  "quote": "For a man in muck boots, that was pure ivory tower.",
+  "second_piece": "All the dirt under his nails couldn't make up for how egg-headed it was.",
+  "what": "Two sentences in a row make the same joke: a farmer talking like a professor.",
+  "offer": "One sentence: one picture of Lou's farm body (the boots or the nails) against how academic he sounded, then the turkey sandwich.",
+  "first_reader_test": {
+   "fact": "piece 1 carries: Lou's speech is ivory tower for a man in muck boots. piece 2 carries: the same, with dirt under his nails and 'egg-headed'",
+   "setup": "no: searched 'ivory', 'egg-headed', 'muck boots': once each",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: the turkey sandwich after it lands the joke"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2242,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "cut",
+  "quote": "All the dirt under his nails couldn't make up for how egg-headed it was.",
+  "second_piece": "",
+  "what": "The sentence before it, \"For a man in muck boots, that was pure ivory tower,\" makes the same joke in fewer words, and \"make up for\" doesn't quite hold.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: 'For a man in muck boots, that was pure ivory tower' gives the same",
+   "setup": "no: searched 'egg-head', 'ivory tower', 'dirt under' (L76 is Elijah's childhood, not a callback); nothing leans on it",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: the turkey sandwich beat right after carries the joke home"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2248,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "cut",
+  "quote": "The inventions of humanity are natural.",
+  "second_piece": "",
+  "what": "Wren says the same idea three times in a row; this is the abstract middle one, between the beaver dam and 'We are nature.'",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: 'A beaver dam and a circuit board share the same point of origin: Mother Nature' and 'We are nature' give it",
+   "setup": "no: searched 'natural', 'nature', 'beaver': nothing later leans on it (line 5008, 'The Naturalists', is a separate label)",
+   "orientation": "no: she is speaking before and after it",
+   "confusing": "no",
+   "weight": "no"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2250,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "swap",
+  "quote": "Not the machine. Nobody getting a vote.",
+  "second_piece": "",
+  "what": "A mirrored 'Not X. Y.' line, and she already said 'I'm not against the machine' at line 2248.",
+  "offer": "Nobody getting a vote.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2250,
+  "chapter": "Chapter 20: The Bottom of the Column",
+  "kind": "cut",
+  "quote": "Not the machine.",
+  "second_piece": "",
+  "what": "A mirrored \"Not X. Y.\" that repeats what Wren said two lines up (L2248, \"I'm not against the machine\").",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: L2248 gives it",
+   "setup": "no: searched 'Not the machine': only here",
+   "orientation": "no: 'Wren said' stays",
+   "confusing": "no: 'That's what scares me' points at Elijah's 'Nobody gets a vote,' and 'Nobody getting a vote' names it",
+   "weight": "no: 'Nobody getting a vote' carries it"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2267,
+  "chapter": "Chapter 21: Forty-One Views",
+  "kind": "swap",
+  "quote": "He did everything correctly. That was the problem.",
+  "second_piece": "",
+  "what": "'That was the problem' is a stock closer that tells the reader what the next paragraphs show (Denny's 'Nobody talks like this', forty-one views).",
+  "offer": "(his line: his to approve or write) He did it all by the numbers.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2271,
+  "chapter": "Chapter 21: Forty-One Views",
+  "kind": "swap",
+  "quote": "I'm not talking to the algorithm.",
+  "second_piece": "",
+  "what": "The mirrored \"I'm not X. I'm Y.\" shape CT has turned down (edits 119 and 174); Denny can wave the word off and go straight to the guy on his couch.",
+  "offer": "(his line: his to approve or write) Forget the algorithm.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2275,
+  "chapter": "Chapter 21: Forty-One Views",
+  "kind": "cut",
+  "quote": "It looked like everything around it.",
+  "second_piece": "",
+  "what": "Says in one line what line 2276 shows in detail: the same urgent pauses, the same little promises withheld.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: line 2276 gives it ('heard the resemblance: the same urgent pauses, the same little promises withheld until after the next cut')",
+   "setup": "no: searched 'everything around it': once",
+   "orientation": "no: 'Forty-one views' follows straight on from the feed",
+   "confusing": "no",
+   "weight": "no: 'Forty-one views' and 'He had spent two weeks trying to make a human being sound like a format' carry it"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2278,
+  "chapter": "Chapter 21: Forty-One Views",
+  "kind": "cut",
+  "quote": "Several wrote that a friend had sent the link.",
+  "second_piece": "",
+  "what": "Repeats the sentence before it, \"Then people started sending it to each other.\"",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: L2277 gives it",
+   "setup": "no: searched 'sent the link', 'friend had sent', 'sending it': nothing later leans on it",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no: the forklift drivers, the paralegals and the repair-card question carry the testimony"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2288,
+  "chapter": "Chapter 21: Forty-One Views",
+  "kind": "combine",
+  "quote": "The channel was Denny's.",
+  "second_piece": "The voice and the face and the say-so were Denny Osei's.",
+  "what": "Back to back, both say the channel belongs to Denny.",
+  "offer": "One sentence after 'They made it official at the next Friday dinner' that says the channel, the voice, the face and the say-so were Denny's; then 'Elijah ran the pipes'.",
+  "first_reader_test": {
+   "fact": "piece 1 carries: what was made official (the channel is Denny's). piece 2 carries: the same, spelled out, with 'say-so' leading to 'Denny could say no to the camera'. His full name is already given at line 1871",
+   "setup": "no: searched 'say-so' and 'The channel was Denny': once each",
+   "orientation": "no: the merged sentence must sit where 'it' in 'made it official' needs it",
+   "confusing": "no",
+   "weight": "no"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2289,
+  "chapter": "Chapter 21: Forty-One Views",
+  "kind": "trim",
+  "quote": "The voice and the face and the say-so were Denny Osei's. The co-op wrote down how the money would be shared and how members could keep their lives out of the footage. Denny could say no to the camera any day he wanted. Nobody had to ask where that line came from.",
+  "second_piece": "\"You put my face on the one I said no to?\"",
+  "what": "Denny said no and Elijah took the cut down six lines earlier; the sentence restates it.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "pass one (repeats); the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 2308,
+  "chapter": "Chapter 21: Forty-One Views",
+  "kind": "trim",
+  "quote": "Elijah forgot about the crimper. A person could weld a bracket at that bench and sleep at the other end of the same room, with the stove going. He liked it a lot more than he had expected to like a drawing of two boxes.",
+  "second_piece": "Elijah forgot about the crimper. (L2308); \"Wait. No, this is really cool,\" he said. (L2309)",
+  "what": "The narration names the feeling that his next line says out loud, and \"Wait. No\" already carries the change from \"What the fuck is a shouse?\".",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: what the drawing shows is in L2305 and Marta's line at L2307",
+   "setup": "no: searched 'drawing of two boxes', 'expected to like', 'liked it', 'two boxes'; nothing later leans on it; nothing in the three sheets",
+   "orientation": "no: he is still at the whiteboard, and the next line is his",
+   "confusing": "no: Marta's \"A shop that's set up to keep the person running it alive.\" and the bench-and-bed sentence before it explain the shouse",
+   "weight": "no: CT's beat for the scene (\"he marvels at it\", edit 296) is carried by his own \"this is really cool\" and by the rafters paragraph"
+  },
+  "found_by": "pass two (Claude's connective words); the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 2358,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "swap",
+  "quote": "the way everything in the shed went together",
+  "second_piece": "",
+  "what": "A \"the way\" habit (136 in the book), with \"went together\" said twice before the joke list; \"like\" gets to the list sooner.",
+  "offer": "(his line: his to approve or write) like everything else in the shed",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2369,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "swap",
+  "quote": "Ray had told him once.",
+  "second_piece": "",
+  "what": "The callback has nothing to hang on: the nearest thing Ray holds is his club soda and lime, so \"I had one of those\" can read as the drink, and the notebook Ray was looking at (Chapter 5, L417) is about 1,950 lines back.",
+  "offer": "Ray had told him once, looking at the notebook.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2379,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "swap",
+  "quote": "He looked at the truck.",
+  "second_piece": "",
+  "what": "He is sitting on the truck's running board (L2378), so the truck is an odd place to put his eyes; the beat wants the eight hundred miles in front of him.",
+  "offer": "(his line: his to approve or write) He looked down the road.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2393,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "tell-shown",
+  "quote": "and it was not a rescue",
+  "second_piece": "We got burned by a boy who left it lit and unwatched.",
+  "what": "The narration says Marta's look is not taking his side; her next words put the fault on him and already say it (still true if the swap in the next row is taken).",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: nothing new; her next sentence puts the blame on Elijah",
+   "setup": "no: searched \"rescue\" in the book, one hit, this line; nothing in the three sheets",
+   "orientation": "no: speaker, room and who she faces are all set",
+   "confusing": "no: a reader who thinks she is defending him is set right in the same paragraph by \"a boy who left it lit\"",
+   "weight": "no: the blame in her own mouth carries it"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2393,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "swap",
+  "quote": "We didn't get burned by the model, Curtis. We got burned by a boy who left it lit and unwatched.",
+  "second_piece": "",
+  "what": "A mirrored \"not X, Y\" pair built to be quoted, closing a speech that is already a parable.",
+  "offer": "(his line: his to approve or write) What burned us, Curtis, was a boy who left it lit and unwatched.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2396,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "swap",
+  "quote": "Then we took his confidence for a check.",
+  "second_piece": "",
+  "what": "Clever where plain would do, and \"check\" can be heard as money (Irene gets \"a check every month\" in the next chapter, L2456).",
+  "offer": "(his line: his to approve or write) Then we let him check his own work.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2396,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "swap",
+  "quote": "We owe ourselves a setup that doesn't depend on you never having a bad Friday.",
+  "second_piece": "",
+  "what": "Mirrored against the sentence before (you owe us, we owe ourselves), and \"doesn't depend on you never having\" is a double negative to untangle. The offer keeps \"bad Friday\", which L2404 leans on.",
+  "offer": "(his line: his to approve or write) And we need a setup that still works when you have a bad Friday.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2402,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "swap",
+  "quote": "By noon it was on the board.",
+  "second_piece": "",
+  "what": "The clock runs backward: the next line is \"before breakfast\", and Reuben's \"Leave by noon\" (L2414) happens before noon.",
+  "offer": "By the time they broke up, it was on the board.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2422,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "cut",
+  "quote": "Two sets of eyes.",
+  "second_piece": "",
+  "what": "A fragment that sums up the sentence before it, which already gives the rule.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: \"without a second person checking what an outsider could see\" gives the rule",
+   "setup": "no: searched \"sets of eyes\", \"second person\", \"outsider\"; the payoff (Chapter 29, L3548, \"Priya checked what an outsider could see\") leans on the sentence before, not this one; nothing in the sheets",
+   "orientation": "no",
+   "confusing": "no: the rule is already stated in plain words",
+   "weight": "no"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2435,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "swap",
+  "quote": "Turns out she was never keeping score. I was.",
+  "second_piece": "",
+  "what": "A mirrored turn built to be quoted (she was never, I was).",
+  "offer": "Turns out I was the one keeping score.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2442,
+  "chapter": "Chapter 22: Two Slashes",
+  "kind": "swap",
+  "quote": "At eleven he was in the shed",
+  "second_piece": "",
+  "what": "The sentence gives away the hour the clock is about to turn to (\"The clock in the corner of the screen went to 11:00\"), so the clock beat lands flat; the offer also moves him from the 9:40 call to the shed.",
+  "offer": "After the call he was in the shed",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2470,
+  "chapter": "Chapter 23: Owner or Occupant",
+  "kind": "tell-shown",
+  "quote": "and Dale was not wrong by his own lights",
+  "second_piece": "He had done that math once, on the back of a hospital page.",
+  "what": "The narrator rules on Dale before he speaks; his own words, Elijah's silence (L2471) and \"Reuben didn't have that one in a folder\" (L2474) show he has a point.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: Dale's speech gives his reasons",
+   "setup": "no: searched \"own lights\" and \"not wrong\" (the other hits are other people in later chapters); no sheet row",
+   "orientation": "no: \"with Dale on speakerphone\" says who is on the line, and \"Mom\" and \"I'm in Phoenix\" name the speaker",
+   "confusing": "no",
+   "weight": "no: L2471 and L2474 carry it"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2481,
+  "chapter": "Chapter 23: Owner or Occupant",
+  "kind": "combine",
+  "quote": "Once, he had gotten involved with someone he worked with, and this felt the same.",
+  "second_piece": "He had learned a long time ago not to date where you eat",
+  "what": "Two sentences in a row give the same old lesson (a romance at work, and what it taught him) before the turn to Grace.",
+  "offer": "One sentence for the romance and the rule it taught him, then the turn to Grace in his words, e.g. \"Once, he had gotten involved with someone he worked with, and he'd learned not to date where you eat. But there was just something so alluring about Grace.\" Keep \"He ate at her table every night.\" after it.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2513,
+  "chapter": "Meanwhile (after Chapter 23)",
+  "kind": "swap",
+  "quote": "Bidwell didn't remember the face. He remembered the order.",
+  "second_piece": "",
+  "what": "A mirrored two-sentence contrast (\"didn't remember X. He remembered Y.\"); one plain sentence keeps the point that he knows the order and not the man.",
+  "offer": "Bidwell remembered the order but not the face.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2535,
+  "chapter": "Chapter 24: A Chair a Foot Closer",
+  "kind": "cut",
+  "quote": "It wasn't a question.",
+  "second_piece": "",
+  "what": "A stock tag, already used for Patricia at L2124; \"See the sparkle,\" has no question mark and reads as an order on its own.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no",
+   "setup": "no: searched \"wasn't a question\": L2124 and this line only; nothing leans on it; no sheet row",
+   "orientation": "no: \"she said\" names Marta",
+   "confusing": "no",
+   "weight": "no: the snapped coupon and the rest of her speech carry it"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2547,
+  "chapter": "Chapter 24: A Chair a Foot Closer",
+  "kind": "swap",
+  "quote": "charge for the visits",
+  "second_piece": "",
+  "what": "Vague: the only visitors on the page are the neighbors in his room that night, so it reads as charging them; the plan it points to is Chapter 31's paying visitors (L3646).",
+  "offer": "charging outsiders to visit",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2592,
+  "chapter": "Chapter 24: A Chair a Foot Closer",
+  "kind": "tell-shown",
+  "quote": "They both heard it.",
+  "second_piece": "\"God. We're fun.\"",
+  "what": "The narration points at the echo between their two lines; the lines sit side by side, and the long look and her \"God. We're fun.\" show they both caught it.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no",
+   "setup": "no: searched \"heard it\"; nothing later leans on this one; no sheet row",
+   "orientation": "no",
+   "confusing": "no: \"they chose\" and \"he chose\" are one line apart",
+   "weight": "no: the look \"a little too long\" and her laugh carry it"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2625,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "cut",
+  "quote": "scratched his head and",
+  "second_piece": "",
+  "what": "Two head gestures in one beat: he scratches his head, and a sentence later his hand takes hold of the hair on top of his head, which is the stronger one.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: nothing is learned from the scratch that the hair grab does not give",
+   "setup": "no: searched the book for \"scratched\" and \"scratched his head\", only this line; nothing in the three sheets",
+   "orientation": "no: he and Grace stay where they are, and \"He pulled a long breath in through his nose\" still opens the sentence",
+   "confusing": "no: nothing to explain",
+   "weight": "no: the hand taking hold of the hair on top of his head carries the strain on its own"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2625,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "swap",
+  "quote": "On the way out,",
+  "second_piece": "",
+  "what": "Vague: \"On the way out\" reads first as him leaving the room, when it means as the breath goes out.",
+  "offer": "As he let it out,",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2636,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "tell-shown",
+  "quote": "She lit up and tried to hide it.",
+  "second_piece": "She squinted at him, hard, so he would know she was still mad. The corner of her mouth didn't get the message.",
+  "what": "The narration names both halves of her reaction, then the next two sentences show each half: the squint is the hiding, the mouth corner is the lighting up.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the squint and the mouth corner give the pleasure and the hiding",
+   "setup": "no: searched \"lit up\", \"tried to hide\", \"didn't get the message\"; nothing leans on it, and L3202 \"She was lit up. He had never seen her like this.\" reads cleaner without an earlier lit up; no sheet row",
+   "orientation": "no: same two people at the desk table, she is answering his ice cream offer",
+   "confusing": "no: \"so he would know she was still mad\" explains the squint",
+   "weight": "no: a light beat, carried by the mouth corner"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2667,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "tell-shown",
+  "quote": "and it had edges",
+  "second_piece": "\"You of all people,\" he said. \"You watched a man get optimized out by a spreadsheet he never saw, and you had the spreadsheet.\"",
+  "what": "The narration says the verdict was harsh before Denny says it, and \"You of all people\" already carries the sting.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the quote itself is the harsh part",
+   "setup": "no: searched \"edges\" and \"verdict\"; no other use leans on it; no sheet row",
+   "orientation": "no: Denny is named as the speaker",
+   "confusing": "no: nothing to explain",
+   "weight": "no: \"You of all people\" and \"you had the spreadsheet\" weigh it"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2668,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "swap",
+  "quote": "honest wholesale, not vulture pennies",
+  "second_piece": "",
+  "what": "A narrator's judging contrast (honest, vulture) with no one in the scene saying it; the plain fact is that they paid him a fair price.",
+  "offer": "fair wholesale",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2672,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "swap",
+  "quote": "He had lost a register",
+  "second_piece": "",
+  "what": "Clever where plain would do: \"lost a register\" reads for a second like he lost a cash register, when it means the job at one.",
+  "offer": "He had lost the register job",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2682,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "tell-shown",
+  "quote": "He didn't throw any of it away.",
+  "second_piece": "Elijah propped the chart he'd sat on for eight months on the shelf in the shouse, beside the broken weld coupons.",
+  "what": "Propping the chart on the shelf beside the broken coupons already says he keeps it, and his failures, in view.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the chart on the shelf is given in the sentence before, and line 2536 already says he kept the broken coupons (\"he kept those too\")",
+   "setup": "no: searched \"throw\" (only here), \"shelf\", \"coupons\" and \"chart\"; line 3834 (\"Frank's chart leaned where he had propped it\") and line 4509 (the coupons go in a coffee can) lean on the propping sentence, which stays",
+   "orientation": "no: where the chart is stays in the sentence before",
+   "confusing": "no: nothing to explain",
+   "weight": "no: setting it beside the broken coupons already says he keeps his failures where he can see them"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2750,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "combine",
+  "quote": "a restaurant and a sign by the door that said SHOWERS",
+  "second_piece": "The sign by the door said SHOWERS.",
+  "what": "The SHOWERS sign is set out twice, word for word, four sentences apart.",
+  "offer": "Name the sign once, at 2753 where it brings back Stockton; 2750 keeps the truck stop itself: \"a truck stop with a diesel island and a restaurant.\"",
+  "first_reader_test": {
+   "fact": "2750 carries the place (a truck stop, a diesel island, a restaurant) and plants the sign; 2753 carries the sign again and turns it into the Stockton memory and the seventeen dollars",
+   "setup": "searched \"SHOWERS\": only these two lines; 2753 sets the sign out in full on its own, so it does not lean on 2750",
+   "orientation": "2750 keeps where he is and that he left the engine running; 2753 still reads whole with \"The sign by the door\"",
+   "confusing": "neither explains anything",
+   "weight": "the only thing the repeat may carry is his eye going back to the sign while he does the money; it stays weak for that reason"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2750,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "cut",
+  "quote": "and a sign by the door that said SHOWERS",
+  "second_piece": "",
+  "what": "The SHOWERS sign is given twice in four lines; L2753 \"The sign by the door said SHOWERS.\" gives it in full at the moment it matters, before Stockton.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: L2753 gives the same sign by the same door",
+   "setup": "no: searched \"SHOWERS\" and \"showers\"; L2753 restates the sign in full and stands alone; no sheet row",
+   "orientation": "no: the truck stop, diesel island, restaurant and far end of the lot all stay",
+   "confusing": "no: nothing to explain",
+   "weight": "no: the Stockton seventeen dollars in ones at L2753 carries the weight; the first mention only lists the sign"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2755,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "swap",
+  "quote": "A single tear slipped out of his eye.",
+  "second_piece": "",
+  "what": "\"A single tear slipped\" is a stock phrase in a heavy moment; the plain version keeps the one tear.",
+  "offer": "(his line: his to approve or write) One tear got out.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2760,
+  "chapter": "Chapter 25: Long Enough to Laminate",
+  "kind": "swap",
+  "quote": "Her face did what it wanted anyway.",
+  "second_piece": "",
+  "what": "Vague: it never says what her face did, and it repeats the shape of \"The corner of her mouth didn't get the message\" from the start of the chapter.",
+  "offer": "She was smiling anyway.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2766,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "smelled like petrichor and moss when it rained",
+  "second_piece": "",
+  "what": "Petrichor is a clever word where a plain one would do, and since it means the smell of rain on dry ground, \"when it rained\" says the rain twice.",
+  "offer": "smelled like wet dirt and moss when it rained",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2791,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "I didn't paint you for a party girl.",
+  "second_piece": "",
+  "what": "\"Paint you for\" is not a saying people use; it reads as a dictation slip for \"peg you for\", and Elijah does not know yet that she is an artist, so it is not a pun.",
+  "offer": "(his line: his to approve or write) I didn't peg you for a party girl.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 2803,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "tell-shown",
+  "quote": "like the scientist she had never stopped being",
+  "second_piece": "Six got only the mulch. Everything else the same.",
+  "what": "The narration names her as a scientist, and the trial laid out in the next sentences (six and six, everything else the same) already shows it.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: her master's in soil science is given at L2002 and her extension-office past at L3087",
+   "setup": "no: searched \"scientist\" and \"never stopped\"; L385 and L2274 are about Elijah, L3306 is unrelated, and nothing later leans on this phrase",
+   "orientation": "no: \"That spring she built her trial\" keeps who, what and when",
+   "confusing": "no: the design of the trial is spelled out in the same paragraph",
+   "weight": "no: the controlled design and her pencil at L2806 carry it"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2804,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "for once in that shed he knew something nobody had taught him there",
+  "second_piece": "",
+  "what": "They are out on the pad behind the shed, not in it, and \"in that shed ... there\" says the place twice.",
+  "offer": "(his line: his to approve or write) for once up there he knew something nobody had taught him",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2809,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "on a payroll form",
+  "second_piece": "",
+  "what": "Nobody at the co-op draws a wage until the July vote (line 3063, and line 3067: \"he would be the one person at that table drawing a wage\"), so a payroll form in March reads as a slip; the plainer reason is the paperwork for the pay Grace brought to the table in November.",
+  "offer": "(his line: his to approve or write) on the paperwork for his pay",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2836,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "Elijah looked at the Telecaster. Then he lifted it out of the case and hugged it.",
+  "second_piece": "",
+  "what": "Beat-counting (\"He looked at it. Then he ...\"), the pattern he has asked to drop; the hug can come straight after Denny's glass.",
+  "offer": "Elijah lifted the Telecaster out of the case and hugged it.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2857,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "cut",
+  "quote": "Marta kept the books, and she said the little one was also the one they could pay for.",
+  "second_piece": "",
+  "what": "Restates the cost already given at L2847 (the tall frame \"cost more than the co-op had cleared all spring\"), right after Marta has had her line; he may want to keep it as Marta's first money beat on the robots.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: L2847 gives the cost of the tall frame, and Marta keeping the books is given again at L4189 and L4214",
+   "setup": "no: searched \"little one\", \"pay for\", \"kept the books\"; L4180, L4183 and L4218 (Lupe: \"When we bought the little one\") lean on \"They bought the little one\", which stays; nothing leans on Marta's verdict",
+   "orientation": "no: Marta spoke at L2856, and \"They bought the little one\" says what happened",
+   "confusing": "no: nothing to explain",
+   "weight": "no: a small purchase, and Lupe's reason at L2850 already settles it"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2858,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "tell-shown",
+  "quote": "It was not fast.",
+  "second_piece": "It went down a path like an old man crossing a street.",
+  "what": "The flat statement is said again, better, by the very next sentence.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the old-man simile gives the slowness, and line 2911 gives it again (\"at its usual crawl\")",
+   "setup": "no: searched the book for \"not fast\" (only here) and the sheets for rover and fast; line 2911's \"usual crawl\" leans on the simile, not this line",
+   "orientation": "no: nobody and nothing moves in it",
+   "confusing": "no: nothing to explain",
+   "weight": "no: the simile carries the comic weight on its own"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2870,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "the way she said everything",
+  "second_piece": "",
+  "what": "A \"the way\" habit carrying an absolute (\"everything\"), in a paragraph that already says \"said\" five times.",
+  "offer": "(his line: his to approve or write) as usual",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 2916,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "combine",
+  "quote": "He was telling a room how it felt to be fired by his own board on a Friday and hired back by Tuesday.",
+  "second_piece": "They threw him out and took him back inside of a week.",
+  "what": "Both tell the same fact back to back: Renner was fired by his board and rehired within days.",
+  "offer": "Tell the firing once. Keep the stage picture with Friday and Tuesday, and let Curtis only name him: \"That's Miles Renner,\" Curtis said, to nobody. \"PorusAI.\" (Or keep Curtis's whole headline and make the narration just a man telling a room about himself.)",
+  "first_reader_test": {
+   "fact": "piece 1 carries the stage picture and the firing with its days; piece 2 carries the firing again in Curtis's words, while his name and company stay in the rest of L2917",
+   "setup": "searched \"Renner\", \"hired back\", \"by Tuesday\", \"inside of a week\": none is used again; Grace's \"giving speeches like that CEO guy\" at L2936 leans on the stage picture, which stays",
+   "orientation": "no: who is on the screen and who is watching stay either way",
+   "confusing": "no: either piece alone explains why he is on a stage talking about his board",
+   "weight": "no: the firing is told the same way twice, so neither adds weight the other lacks"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3015,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "Elijah couldn't tell if this was a compliment or a dig.",
+  "second_piece": "",
+  "what": "\"Couldn't tell\" is used five lines earlier in the same scene (line 3010: \"he couldn't tell\").",
+  "offer": "(his line: his to approve or write) Elijah wasn't sure if this was a compliment or a dig.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3018,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "He kept reading, and discovered that not only was the article praising her work, it compared her to several names he recognized.",
+  "second_piece": "",
+  "what": "Wordy \"discovered that not only ... it\" build, and the praise is already in the two passages he reads out at L3009 and L3011.",
+  "offer": "(his line: his to approve or write) He kept reading. The article compared her to several names he recognized.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3019,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "tell-shown",
+  "quote": "admiring them, and also looking for a price",
+  "second_piece": "If you're looking for a price, you won't find one,",
+  "what": "The narration says he is admiring them and looking for a price, then Grace says the price part word for word, he says the admiring part (line 3021), and he admits the curiosity (line 3023); her catching him lands better if the reader hasn't been told first.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: Grace's line, his \"I'm just admiring your work\" (3021) and \"I'd be lying if I said I wasn't curious\" (3023) give both halves",
+   "setup": "no: searched the book for \"looking for a price\" and \"admiring\"; the only later uses are the two lines of dialogue that follow",
+   "orientation": "no: \"He stood up for a closer look\" still moves him to the shelf",
+   "confusing": "no: nothing to explain",
+   "weight": "no: the exchange carries it"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3028,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "cut",
+  "quote": "I've done a few with emerald, a few with gold. Once you learn how to do something like this, it's really only a hop, skip and a jump to start working with other materials. They all have their own idiosyncrasies.",
+  "second_piece": "",
+  "what": "Nothing depends on it. But these are his dictated sentences of 29 Nov (edit 489), so it goes to you marked his.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 3032,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "combine",
+  "quote": "But everybody around here has extra talents, and they contribute in their own way.",
+  "second_piece": "Everybody speaks a different creative language,",
+  "what": "Both tell Elijah that everybody at the co-op brings a talent of their own, and the list between them (Tyler, Frank, Marta, Curtis) already shows it.",
+  "offer": "Say it once, in Grace's own phrase if he likes it (\"creative language\"), in the first speech where it answers the money and sets up \"talents you can contribute, if you want to\"; the second speech then opens on \"I feel really lucky to be surrounded by such interesting people\" and still leads to art school.",
+  "first_reader_test": {
+   "fact": "piece one carries: short on money but everybody contributes, and it leads to the invitation he repeats (\"If I want to.\"); piece two carries her luck and the bridge to art school; both carry \"everybody here has a talent\"",
+   "setup": "searched \"creative language\" and \"talents\": no later line leans on either",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3034,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "trim",
+  "quote": "And we help each other learn.\" She counted on her fingers. \"Tyler showed Curtis how to work a crimper. Frank's teaching Tyler to solder. Marta's got you welding.\"",
+  "second_piece": "\"Marta's got me breaking welds.\"",
+  "what": "The list of who taught whom (edit 489, flagged). Cut from \"And we help each other learn\" through \"Marta's got me breaking welds.\" and \"That's how it starts.\" (about 36 words). The scenes already show each teaching. Keep his Curtis pop culture line. Claude's words.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 3066,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "at that point in time",
+  "second_piece": "",
+  "what": "A stock filler phrase; the paragraph's mock-serious tone holds without it.",
+  "offer": "(his line: his to approve or write) for now",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3068,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "cut",
+  "quote": "And time had a different story to tell.",
+  "second_piece": "",
+  "what": "A second stock phrase in a row saying what \"fate has a way of wearing you down\" already says, and \"a different story\" comes back at L3091 about the probes.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: it adds nothing beyond the sentence before it",
+   "setup": "no: searched \"different story\" and \"time had\"; only L3091 (\"the deep probes were telling a different story\"), which does not lean on it",
+   "orientation": "no: no change of time, place or person",
+   "confusing": "no: nothing to explain",
+   "weight": "no: \"fate has a way of wearing you down\" makes the turn, and the fence-line picture on the quad shows it"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3086,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "combine",
+  "quote": "July had cooked the top of every bed the same, and his dashboard had read that one thin layer and called it the whole bed.",
+  "second_piece": "You measured the part that's easiest to reach and assumed the rest agreed with it.",
+  "what": "The narration gives the diagnosis, then Priya gives it again one line later.",
+  "offer": "Keep July cooking the top of every bed the same as the beat where he sees it, and let Priya say the rest: the one centimeter and the thirty (the notebook line pays them off) and \"assumed the rest agreed with it\", which she needs for \"Everybody does. Whole nations do.\"",
+  "first_reader_test": {
+   "fact": "piece one carries the cause (July's heat on the top layer), which only it gives, and his own moment of seeing it; piece two carries the depths and the lead-in to Roosevelt",
+   "setup": "line 3099 (DEPTH OF SENSOR: 1 cm. DEPTH OF ROOT: 30.) leans on Priya's numbers, not on the narration; plants sheet #44 pays at 3099",
+   "orientation": "no",
+   "confusing": "no: Priya's line explains it fully",
+   "weight": "the narration line is him getting it before she says it; that is the cost of the merge"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3089,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "Priya made him keep doing that part monthly.",
+  "second_piece": "",
+  "what": "\"Monthly\" is said again in the next sentence (\"on the first of the month\").",
+  "offer": "(his line: his to approve or write) Priya made him keep doing that part.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3091,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "were telling a different story than the surface ones",
+  "second_piece": "",
+  "what": "A stock phrase, and it echoes CT's \"time had a different story to tell\" twenty-three lines earlier (line 3068).",
+  "offer": "(his line: his to approve or write) disagreed with the surface ones",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3092,
+  "chapter": "Chapter 26: The Indignant Worm",
+  "kind": "swap",
+  "quote": "It's not a recipe.",
+  "second_piece": "",
+  "what": "With the sentence before it this is the mirrored shape (\"It's a reason ... It's not a recipe.\"); the first sentence is a plant (sheet #81) and stays as it is.",
+  "offer": "(his line: his to approve or write) Don't go writing it up as a recipe.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3111,
+  "chapter": "Pondwater",
+  "kind": "swap",
+  "quote": "Ever-oblivious to the moods around him, Curtis forged on.",
+  "second_piece": "",
+  "what": "It names a trait that his \"Optimus friggin Prime\" answer to Priya's horror has just shown, with a stock \"forged on\", and Chapter 17 already says nearly the same of Denny (line 1926: \"oblivious to the mood of the people around him\").",
+  "offer": "(his line: his to approve or write) Curtis kept going.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3111,
+  "chapter": "Pondwater",
+  "kind": "tell-shown",
+  "quote": "Ever-oblivious to the moods around him,",
+  "second_piece": "Nah, this is Optimus friggin Prime, baby!",
+  "what": "The narration names Curtis's trait right after he has shown it by answering Priya's horror with glee; the book already used the same phrase for Denny (line 1926).",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: his not reading the room is in his answer at 3110 and in 'everyone besides Curtis' at 3114",
+   "setup": "no: searched 'oblivious' (only 1926, Denny) and 'moods'; no row in the three sheets",
+   "orientation": "no: 'Curtis forged on.' stays, so the next line is still his",
+   "confusing": "no: nothing needs explaining",
+   "weight": "no: the mood is carried by Priya's horror, her shiver and Marta's 'Absolutely fucking not'"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3113,
+  "chapter": "Pondwater",
+  "kind": "swap",
+  "quote": "Priya physically shivered, noticeably.",
+  "second_piece": "",
+  "what": "\"Physically\" and \"noticeably\" add nothing: a shiver is a body thing and the table can see it.",
+  "offer": "(his line: his to approve or write) Priya shivered.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3114,
+  "chapter": "Pondwater",
+  "kind": "swap",
+  "quote": "said with definitive certainty. Putting her whole foot down, she simply said",
+  "second_piece": "",
+  "what": "\"Definitive certainty\" says the same thing twice and \"simply\" is filler; her line and \"Absolutely fucking not.\" carry the certainty. The second sentence stays because it gives \"Absolutely fucking not.\" its speaker.",
+  "offer": "(his line: his to approve or write) said. Putting her whole foot down, she said",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3114,
+  "chapter": "Pondwater",
+  "kind": "cut",
+  "quote": "with definitive certainty",
+  "second_piece": "",
+  "what": "The tag tells how sure Marta is when her own words, and the 'Absolutely fucking not' after them, already are.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: her two lines carry the certainty",
+   "setup": "no: searched 'definitive' and 'certainty'; nothing leans on it",
+   "orientation": "no: 'Marta said' stays",
+   "confusing": "no",
+   "weight": "no: 'Absolutely fucking not' is the weight"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3117,
+  "chapter": "Pondwater",
+  "kind": "tell-shown",
+  "quote": "who was the most visibly shaken of the group",
+  "second_piece": "Priya physically shivered, noticeably.",
+  "what": "The narration tells that Priya took it hardest, three lines after we watched her shiver, and as she is leaving the table.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the shiver at 3113 and her walking off already show she took it hardest",
+   "setup": "no: searched the book for \"shaken\" (only 3352, about Marta), \"organoid\", \"real brain\", \"weeder\"; nothing later leans on Priya being the most shaken; nothing in the plants, knowledge or objects sheets",
+   "orientation": "no: \"said Priya\" stays, so the speaker is clear",
+   "confusing": "no",
+   "weight": "no: the shiver and her leaving carry it"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3118,
+  "chapter": "Pondwater",
+  "kind": "swap",
+  "quote": "Curtis said defensively, and with a little bit of hurt feelings in his voice.",
+  "second_piece": "",
+  "what": "\"Defensively\" does what his own line already does, and \"with a little bit of hurt feelings in his voice\" is a tangle; the plain hurt can stay.",
+  "offer": "(his line: his to approve or write) Curtis said. He sounded a little hurt.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3192,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "swap",
+  "quote": "the way other generations of men had walked out to check stock",
+  "second_piece": "",
+  "what": "A 'the way' habit (143 in the book), and 'other generations of men' reaches for history where a plain likeness does the job.",
+  "offer": "(his line: his to approve or write) like a farmer walking out to check stock",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3218,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "swap",
+  "quote": "The wall doesn't scale. The blueprints of the wall scale fine. Ship them.",
+  "second_piece": "",
+  "what": "A mirrored \"X doesn't. Y does.\" line built to be quoted, and \"don't scale\" is already in her first sentence. The offer keeps \"blueprints\" and \"wall\" for the chapter title; the plants sheet (#84) quotes the old words as the payoff of \"How will the co-op answer the towns?\".",
+  "offer": "(his line: his to approve or write) Ship them the blueprints. They'll have to build their own wall.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3232,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "cut",
+  "quote": "Whoever it was had cut Marta's note off the drawings.",
+  "second_piece": "",
+  "what": "The narration gives away what Marta finds three lines later, so her \"They cut my note off\" repeats it instead of landing it.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: 3235 gives it, in \"where her note had been\" and in Marta's own words",
+   "setup": "no: searched \"note\", \"Marta's note\", \"cut my note\", \"recipe\"; the only line that leans on it is 3235, which carries it alone; nothing in the plants, knowledge or objects sheets",
+   "orientation": "no: the listing, the price and the stranger's name stay in the same paragraph",
+   "confusing": "no: \"her note\" points back to 3228, where Marta wrote on the drawings that they were a record and not a recipe",
+   "weight": "no: Marta noticing it herself, then going back to her plate, carries it better"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3259,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "swap",
+  "quote": "the body looked like it had been dragged through hell and back",
+  "second_piece": "",
+  "what": "A stock phrase that repeats 'all beaten up, like it had been dropped a few times' from the same paragraph.",
+  "offer": "(his line: his to approve or write) the body was still a mess",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3304,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "combine",
+  "quote": "Elijah enjoyed holding back, and Grace begrudgingly enjoyed being tortured by Elijah's boundaries. It took everything in her not to push him.",
+  "second_piece": "For the first time in her romantic life, she was enjoying taking the scenic route.",
+  "what": "Both say Grace liked the slow pace in spite of herself, with 'enjoy' three times in two lines.",
+  "offer": "One piece that keeps Elijah liking holding back, Grace liking it against her nature, that it was the first time in her romantic life, and that it took everything in her not to push him, with one 'enjoy'. Sketch: Elijah enjoyed holding back. Grace, for the first time in her romantic life, was taking the scenic route, and it took everything in her not to push him.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "searched 'scenic', 'romantic life', 'begrudging'; nothing later leans on either wording",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3306,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "swap",
+  "quote": "Topics crossed intellectual property lines, ranging from",
+  "second_piece": "",
+  "what": "'Intellectual property' is the legal term for who owns ideas, so the phrase reads as a slip or a pun that trips the reader.",
+  "offer": "(his line: his to approve or write) Topics ran from",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3335,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "swap",
+  "quote": "His steps for the rest of the day could have been made by an astronaut on the moon, given how bouncy his spirit was.",
+  "second_piece": "",
+  "what": "\"Given how bouncy his spirit was\" explains the picture it has just drawn, and the sentence before already names the light feeling.",
+  "offer": "(his line: his to approve or write) For the rest of the day he walked like an astronaut on the moon.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3337,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "swap",
+  "quote": "People were eating, and it was a normal day, right up until",
+  "second_piece": "",
+  "what": "'It was a normal day' says 'was just dinner' a second time in three sentences; Priya's 'Can't you see we're eating?' shows the eating.",
+  "offer": "It stayed that way right up until",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 3355,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "tell-shown",
+  "quote": "People said all the classic things, the whataboutism and the goalpost moving.",
+  "second_piece": "That can't be true. No, there's still this. No, there's still that.",
+  "what": "The narration labels the table's answers right after giving them; the labels are judging words with nobody named as judging.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the three quoted objections are the classic things they said",
+   "setup": "no: searched \"whataboutism\", \"goalpost\", \"classic things\"; nowhere else in the book or the sheets",
+   "orientation": "no",
+   "confusing": "no",
+   "weight": "no, weakly: it carries Elijah's impatience with the table, but \"But Marta knew, and Elijah could tell that she knew\" in the same paragraph and \"But Elijah knew\" at 3374 carry his view"
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 3383,
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "kind": "swap",
+  "quote": "Grace got tense. Both of their bodies tensed up, and their shoulders went up.",
+  "second_piece": "",
+  "what": "\"Tense\" is said twice before the plain physical thing, the shoulders going up, which carries it alone.",
+  "offer": "Both of their shoulders went up.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ }
+]

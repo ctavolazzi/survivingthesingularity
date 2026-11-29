@@ -1,0 +1,495 @@
+[
+ {
+  "line": 4309,
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "kind": "tell-shown",
+  "quote": "He did what he always did.",
+  "second_piece": "What'd you want to happen?",
+  "what": "The narration names Lou's habit of answering a question with questions, and the three questions that follow (L4310, L4312, L4314) are the habit itself; it is also the second of three \"always\" in ten lines (L4305, L4309, L4315).",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: that Lou won't answer and asks back is already said by \"he didn't answer it either\" in the same paragraph and shown by the three questions",
+   "setup": "no: searched \"always did\" in the book (only L2449, about Elijah, Ch 22) and the plants, knowledge and objects sheets (none)",
+   "orientation": "no: Lou is named in the sentence before, and the next line is plainly his",
+   "confusing": "no: a question answered with a question needs no explaining after \"he didn't answer it either\"",
+   "weight": "no: the moment's weight is in Elijah's \"It hurt my feelings\", not in this line"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4323,
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "kind": "swap",
+  "quote": "getting steadily more animated with each breath",
+  "second_piece": "",
+  "what": "A stock phrase that names the change instead of letting us see or hear it; the speech that follows is already louder and more worked up.",
+  "offer": "(his line: his to approve or write) and getting louder as he went",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4332,
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "kind": "cut",
+  "quote": "He took a kind of step back inside his own head.",
+  "second_piece": "",
+  "what": "A vague, hedged stage direction for thinking between \"Elijah opened his mouth.\" and the thought itself, which follows at once.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: it gives no fact; the missiles, the notebooks and why he never thinks about it are all in the sentences after",
+   "setup": "no: searched \"step back\" and \"own head\" in the book (only L4461, \"She took a step back from it\", a different moment) and in the three sheets (none)",
+   "orientation": "no: the paragraph still opens on Elijah's thought, right after \"Elijah opened his mouth.\", and \"those things\" still points back to Lou's \"nuclear winter\"",
+   "confusing": "no: nothing in the paragraph depends on it",
+   "weight": "no: the pause is carried by \"Elijah opened his mouth.\" and the turn by \"He was doing the exact same thing they were.\""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4371,
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "kind": "swap",
+  "quote": "You've got eleven notebooks of the ways it goes wrong, Thoreau",
+  "second_piece": "",
+  "what": "Lou repeats the thought Elijah had one line before (L4370, eleven notebooks of the people who would launch it), and it is the third \"eleven notebooks\" in the chapter (L4332, L4370); the wrong and right pair is also a mirrored shape.",
+  "offer": "All those notebooks, Thoreau",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4374,
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "kind": "swap",
+  "quote": "Money tells you what got sold. It doesn't tell you who didn't eat.",
+  "second_piece": "",
+  "what": "A mirrored \"tells you X. It doesn't tell you Y.\" line built to be quoted, the same family as the \"They can. They just won't.\" that edit 214 took out of this chapter; the swap keeps \"who didn't eat\", which Chapter 38 leans on (L4696, L4699).",
+  "offer": "Money just counts what got sold. There's no column for who didn't eat.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4384,
+  "chapter": "Chapter 36: This Is the Gate",
+  "kind": "combine",
+  "quote": "He had been carrying Lou's two sentences around for two weeks. You can't change anyone's mind. People have to change their own.",
+  "second_piece": "You can't change anybody's mind, Grace. They have to change their own.",
+  "what": "Both give Lou's two sentences in nearly the same words six lines apart, first in Elijah's head and then out loud to Grace.",
+  "offer": "Say the two sentences once, in his mouth, as L4390 has them. L4384 keeps the two weeks and a pointer back to where Lou said it, for example \"For two weeks he had carried around what Lou told him by the kale.\", and goes on to \"Somewhere in the orchard it had quit feeling like losing.\"",
+  "first_reader_test": {
+   "fact": "piece one carries that he had carried Lou's words for two weeks (and leads into their having quit feeling like losing); piece two carries the words themselves, said to Grace, with \"All I can do is show them\" after. The words are the same in both; the two weeks and the orchard stay in the offer",
+   "setup": "searched \"two sentences\", \"change anyone's mind\", \"change anybody's mind\" and \"change their own\": the source is Lou in Ch 35 (L4339, L4341); the later callbacks lean on other Lou lines (L4413 \"The information they are given\", L4563 \"How hard is it to change yourself?\"); none of the three sheets has them",
+   "orientation": "the reminder of where Lou said it stays (\"by the kale\", the scene's object in L4305, L4327, L4351)",
+   "confusing": "no: the reader hears the sentences in full six lines later",
+   "weight": "the weight of the moment is that he thinks she will be glad and she is not; that stays"
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4452,
+  "chapter": "Chapter 36: This Is the Gate",
+  "kind": "combine",
+  "quote": "She wanted him to have an answer.",
+  "second_piece": "He could see that she would have taken almost anything.",
+  "what": "Back to back, both sentences say the same thing: she is hoping he will give her something, anything, she can accept.",
+  "offer": "One sentence that keeps her wanting an answer, how little she would have settled for, and that this is his read of her, so \"He had only the one.\" still lands. Sketch: He could see she would have taken almost any answer.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4498,
+  "chapter": "Chapter 36: This Is the Gate",
+  "kind": "swap",
+  "quote": "Elijah's voice was barely a whisper.",
+  "second_piece": "",
+  "what": "\"Barely a whisper\" is a stock phrase at the last thing he says to her.",
+  "offer": "(his line: his to approve or write) He could hardly get it out.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4500,
+  "chapter": "Chapter 36: This Is the Gate",
+  "kind": "swap",
+  "quote": "Her chin quivered only for a moment, threatening tears that didn't come.",
+  "second_piece": "",
+  "what": "\"Threatening tears that didn't come\" is a stock, written-sounding phrase where the plain physical thing is stronger.",
+  "offer": "Her chin shook, once, and she didn't cry.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4502,
+  "chapter": "Chapter 36: This Is the Gate",
+  "kind": "swap",
+  "quote": "watching her silhouette grow smaller and smaller",
+  "second_piece": "",
+  "what": "\"Grow smaller and smaller\" is a stock closing image; the fire she is walking toward gives a plainer, truer one.",
+  "offer": "(his line: his to approve or write) watching her get small against the fire",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4529,
+  "chapter": "Chapter 37: New Tape on an Old Gate",
+  "kind": "swap",
+  "quote": "Elijah's eyes glazed over, and he looked out past Lou",
+  "second_piece": "",
+  "what": "\"Glazed over\" usually means a dull or bored look, the wrong signal here, and his eyes have already filled two lines up (\"Elijah's eyes had filled.\").",
+  "offer": "Elijah looked away, out past Lou",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4538,
+  "chapter": "Chapter 37: New Tape on an Old Gate",
+  "kind": "swap",
+  "quote": "there was a little fear in his eyes, and the tears were welling up again",
+  "second_piece": "",
+  "what": "It looks at Elijah's eyes from outside in a scene told from inside him, and \"welling up\" is a stock phrase.",
+  "offer": "he was a little afraid, and his eyes filled again",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4645,
+  "chapter": "Meanwhile (after Chapter 37)",
+  "kind": "swap",
+  "quote": "eyebrows clenched together",
+  "second_piece": "",
+  "what": "Eyebrows don't clench; it's a verb for a jaw or a fist, and the plain one reads cleaner.",
+  "offer": "eyebrows drew together",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4685,
+  "chapter": "Chapter 38: A Truck Over a Cattle Guard",
+  "kind": "swap",
+  "quote": "\"What does this mean?\" Rosa said.",
+  "second_piece": "",
+  "what": "Rosa asks this a page before L4732 says \"Sit down, Curtis\" was \"the first thing she'd said since she sat down\" and that \"Everybody had forgotten she was there\"; CT gave the question in edit 462 but the speaker was Claude's pick, so moving it keeps both of his lines true.",
+  "offer": "(his line: his to approve or write) \"What does this mean?\" Patricia said.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4732,
+  "chapter": "Chapter 38: A Truck Over a Cattle Guard",
+  "kind": "cut",
+  "quote": "It was the first thing she'd said since she sat down.",
+  "second_piece": "",
+  "what": "It contradicts L4685, where Rosa asks \"What does this mean?\", and the next sentence, \"Everybody had forgotten she was there,\" already carries her quiet (the other fix is to give L4685's question to someone else).",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: the only fact it gives, that she had not spoken since she sat down, is contradicted by L4685 (\"What does this mean?\" Rosa said); her quiet stays in \"Everybody had forgotten she was there\" and \"had not touched her phone\".",
+   "setup": "no: searched the book for \"first thing she\" and \"forgotten she\" (only L4732) and the three sheets for Rosa and the line (nothing leans on it).",
+   "orientation": "no: L4731 already names Rosa as the speaker and puts her on the bench.",
+   "confusing": "no: nothing here needs explaining.",
+   "weight": "no: \"Everybody had forgotten she was there\" carries the weight of the quiet woman finally speaking."
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4733,
+  "chapter": "Chapter 38: A Truck Over a Cattle Guard",
+  "kind": "swap",
+  "quote": "You told me it doesn't change my dinner.",
+  "second_piece": "",
+  "what": "Rosa points back to Curtis telling her at her door that it doesn't change her dinner, but edit 411 took that line out of Chapter 17 (CT: \"This line falls flat\") and put in his \"they could make a bajillion robots and none of them could ever replace you here in my heart\" (L1968), so the callback now points at nothing on the page.",
+  "offer": "(his line: his to approve or write) You told me a bajillion robots couldn't replace me.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4783,
+  "chapter": "Chapter 39: It's Six Now",
+  "kind": "tell-shown",
+  "quote": ", confused",
+  "second_piece": "The fuck? he thought. I just turned on do not disturb.",
+  "what": "The word tells his confusion, and his thought right after it shows it.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "no: his thought gives the same thing.",
+   "setup": "no: searched the book and the three sheets for \"confused\" and \"do not disturb\"; nothing later leans on the word.",
+   "orientation": "no: \"Elijah looked over at it\" keeps who and what.",
+   "confusing": "no: the thought explains itself.",
+   "weight": "no: it is a small, puzzled beat and the thought carries it."
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4784,
+  "chapter": "Chapter 39: It's Six Now",
+  "kind": "swap",
+  "quote": "While they bickered and argued on the farm about what to do,",
+  "second_piece": "",
+  "what": "\"They\" has no one to point to in this chapter (the last \"they\" is Elijah and Ma at lunch), \"the farm\" sits in the sentence where he drives past Ma's old place, and \"bickered and argued\" says one thing twice.",
+  "offer": "(his line: his to approve or write) While the co-op argued about what to do,",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "both readers"
+ },
+ {
+  "line": 4813,
+  "chapter": "Chapter 39: It's Six Now",
+  "kind": "swap",
+  "quote": "In one moment, the last few years flashed through his mind like a bullet train on an exponential growth curve.",
+  "second_piece": "",
+  "what": "Clever where plain would do: \"flashed through his mind\" is a stock phrase and a train riding a growth curve is two pictures fighting, at a quiet moment between two old friends.",
+  "offer": "(his line: his to approve or write) The last few years went through his head all at once.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4824,
+  "chapter": "Chapter 39: It's Six Now",
+  "kind": "swap",
+  "quote": "From now on he would have to be careful in here, more careful than he used to be. He would have to listen.",
+  "second_piece": "",
+  "what": "\"Careful\" is vague (careful of what?) and comes twice, and the next sentence already says the plain thing he means.",
+  "offer": "(his line: his to approve or write) From now on, in here, he would have to listen.",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4922,
+  "chapter": "Chapter 39: It's Six Now",
+  "kind": "swap",
+  "quote": "but as he was just about to touch the notification, a second text appeared",
+  "second_piece": "",
+  "what": "Wordy at a tense beat: \"as he was just about to touch the notification\" is phone-manual talk where the plain spoken version moves faster.",
+  "offer": "(his line: his to approve or write) and before he could, a second text came in",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4932,
+  "chapter": "Chapter 39: It's Six Now",
+  "kind": "swap",
+  "quote": "it went all the way down",
+  "second_piece": "",
+  "what": "The same paragraph ends the chapter on \"People all the way up and all the way down,\" and this earlier \"all the way down\" spends the phrase before the line that needs it.",
+  "offer": "it went deep",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4944,
+  "chapter": "About This Book",
+  "kind": "trim",
+  "quote": "Their story follows a man who wants machines to make his friends more capable, helps set off something with very different consequences, and has to learn what responsibility looks like after the demonstration. His teachers are people who know things he doesn't. Some of the people who tell him he's wrong are right: about who gets paid, who gets asked, and what it costs the ground. He gets better when he starts listening.",
+  "second_piece": "",
+  "what": "Four sentences, 73 words, \"Their story follows a man...\" to \"...starts listening\". Nothing depends on them. Three are original text, so they go to you as his.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 4965,
+  "chapter": "Afterword",
+  "kind": "trim",
+  "quote": "We are getting better at producing things while people are less able to obtain them.",
+  "second_piece": "The food can still grow. The houses can still stand. The machines can do exactly what they were built to do. And yet someone can easily lose the income that gives them access to any of it.",
+  "what": "Cut \"We are getting better at producing things...\" and \"The food can still grow...\" (52 words). Keep \"Those fears deserve a better answer.\" Original text in the Afterword.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 4967,
+  "chapter": "Afterword",
+  "kind": "swap",
+  "quote": "the threat isn't that we learned to grow food more efficiently. It's that we failed",
+  "second_piece": "",
+  "what": "A mirrored \"isn't X. It's Y.\" (the shape CT called AI-sounding); L4966 already says \"The machines can do exactly what they were built to do\", so the plain version keeps the point.",
+  "offer": "(his line: his to approve or write) then we failed",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "one reader"
+ },
+ {
+  "line": 4978,
+  "chapter": "Afterword",
+  "kind": "trim",
+  "quote": "If we have all the tools necessary to feed, clothe, and house every person on the planet, why wouldn't we?",
+  "second_piece": "We could have a society where people grow and learn, fix their own bodies, build amazing things, make wonderful art, and do it all because they want to. Instead we have one where people go hungry and suffer because they have to.",
+  "what": "Cut only the first line, \"If we have all the tools necessary...why wouldn't we?\" (20 words). Keep the \"because they want to / because they have to\" line. Original text.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 5028,
+  "chapter": "Appendix",
+  "kind": "trim",
+  "quote": "At the co-op. Grace runs the town kitchen and the route. Marta Okonkwo runs the shed. She modeled in Los Angeles at sixteen, for two years, before the plant. Denny Osei runs the channel. Lou Parker grew pears outside Ukiah and grows most of what is on the table. Curtis Cudworth drives the route. Priya Ratna digs the pits. Reuben Vance handles the part of the machine that runs on paper. Frank Kowalski ran the hardware store and then the tool library. Tyler writes the firmware. Patricia Ashby speaks for the grower network and asks what a thing costs before anyone else does. Irene Calder owned the forty acres before the land trust; her late husband Walt Calder ran hay on them and left the packing shed and the stove. Rosa Olivera Martinez packs fruit. Wren, a Gen Z artist born in 2001, leads the Sunday circle and paints the seed house. Hector and Lupe Ochoa grew plugs at the north houses until the fall of 2027.",
+  "second_piece": "",
+  "what": "Already names plus one phrase; trimming each to a name and one phrase saves about 24 words, not most of the 167. Nothing depends on it.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 5030,
+  "chapter": "Appendix",
+  "kind": "cut",
+  "quote": "The Bear Flag. David's bar, in the town where Elijah and David grew up.",
+  "second_piece": "The rose garden. Where Ma lives after the farm is sold.",
+  "what": "Nothing depends on it. Back matter; every place is shown in a scene. Original text.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ },
+ {
+  "line": 5039,
+  "chapter": "Appendix",
+  "kind": "cut",
+  "quote": "Late 2022. Chat Horizon goes public. The toast at the Bear Flag. The bet.",
+  "second_piece": "",
+  "what": "Nothing depends on it. Back matter; every event is shown in a scene. Claude's words, added 20 Nov.",
+  "offer": "",
+  "first_reader_test": {
+   "fact": "",
+   "setup": "",
+   "orientation": "",
+   "confusing": "",
+   "weight": ""
+  },
+  "found_by": "the 29 Nov cut list (edit 494)"
+ }
+]

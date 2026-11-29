@@ -1,0 +1,1753 @@
+[
+ {
+  "line": 69,
+  "quote": "Elijah would sit down and it would appear like magic.",
+  "keep_case": "Answers the swap with voice and a word the book uses. 'Like magic' is a small warm joke in a light moment: David knows Elijah so well the beer just turns up. It also sets the bar's ordinary magic beside the machine's: a few lines later the code 'appears' the same way, and the book comes back to the word when it argues the machine is not magic. The offer keeps 'appear' and loses the joke and the word. No later line leans on 'like magic' itself, so this is voice, not a setup.",
+  "evidence": [
+   {
+    "line": 124,
+    "quote": "He had never seen it appear. Whole functions, blooming out of nothing"
+   },
+   {
+    "line": 246,
+    "quote": "The closest thing to magic his species had ever built"
+   },
+   {
+    "line": 402,
+    "quote": "Intelligence wasn't magic."
+   }
+  ],
+  "holds": "close",
+  "breaks": "Nothing structural; 'it would appear' ends the paragraph flatter."
+ },
+ {
+  "line": 73,
+  "quote": "sliding in sideways, covered in scars, via a missed exit on the way to something else",
+  "keep_case": "Weak. 'Via' is in the narrator's direct-address voice ('You should know how he got there'), not Elijah's speech. 'Covered in scars' looks ahead to the madrone two lines on, the tree that can burn and come back from the root, but no line names scars again. I cannot show the image is leaned on.",
+  "evidence": [
+   {
+    "line": 73,
+    "quote": "You should know how he got there, because how he got there is how most of us got where we end up"
+   },
+   {
+    "line": 75,
+    "quote": "It can burn to the ground and come back from the root."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 87,
+  "quote": "He went in believing in what he was doing.",
+  "keep_case": "none I can make that the page proves. It is the plain point of 'the thing people miss', the last of a three-beat build (claim, frame, point). Cut, 'the thing people miss' still points back to 'with his whole heart'. Nothing later leans on 'believing'.",
+  "evidence": [
+   {
+    "line": 87,
+    "quote": "That's the thing people miss when they tell his story back like an accusation."
+   }
+  ],
+  "holds": "no",
+  "breaks": "A small rhythm: the paragraph ends on the frame instead of the point."
+ },
+ {
+  "line": 93,
+  "quote": "Weather that seemed like it might never clear up.",
+  "keep_case": "Confusing. Weather is the thing that changes, so 'became the weather of his life' can be read as a passing mood. The second sentence says the plain thing the clever line means: it felt like it would never lift. That is the unpacking the author's rules ask for. Weather also becomes a thread (Elijah 'did the weather', the forecaster), though no later line leans on this sentence.",
+  "evidence": [
+   {
+    "line": 93,
+    "quote": "became the weather of his life"
+   },
+   {
+    "line": 600,
+    "quote": "as if Elijah did the weather"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The clever line stands alone and can read as temporary."
+ },
+ {
+  "line": 99,
+  "quote": "quietly replaced the heart of machine intelligence",
+  "keep_case": "Each piece carries something the other does not. 'Quietly replaced the heart' has 'quietly', which sets Google against PorusAI, the lab that 'published its breakthroughs like mixtapes' and 'had no such patience', and 'replaced', that the paper displaced what came before. 'Google had made the engine of AI' gives the engine that the next sentence's nitro is thrown on; with only 'heart', 'thrown nitro' mixes the picture. A merge that keeps 'quietly' and 'engine' together loses little; keeping only one, as offered, loses one of them.",
+  "evidence": [
+   {
+    "line": 98,
+    "quote": "PorusAI had no such patience."
+   },
+   {
+    "line": 99,
+    "quote": "the kind of outfit that published its breakthroughs like mixtapes"
+   },
+   {
+    "line": 99,
+    "quote": "With that paper release they'd thrown nitro all over the industry."
+   }
+  ],
+  "holds": "close",
+  "breaks": "If the engine sentence goes, the nitro is thrown on a heart; if the heart clause goes, 'quietly' and the contrast with PorusAI's noise go."
+ },
+ {
+  "line": 104,
+  "quote": "Nobody was cheating.",
+  "keep_case": "none I can make. It is the plainest of the four 'no trick' beats; 'catch the wires' leans on 'no trick, no man behind the curtain', which stays.",
+  "evidence": [
+   {
+    "line": 107,
+    "quote": "the part of him that hoped to catch the wires had nothing to hold"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 106,
+  "quote": "Not very well at first, but Elijah had not only watched its capacity to think get better, he had helped it, a lot faster than he thought possible.",
+  "keep_case": "Weak. 'Had not only watched ... he had helped it' turns him from witness to helper inside one sentence, which the book needs ('I kind of helped create it'). But the offer keeps 'and he had helped' and puts it last, where it lands. I cannot name what the knot carries that the offer drops.",
+  "evidence": [
+   {
+    "line": 552,
+    "quote": "and I kind of helped create it"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 120,
+  "quote": "To his surprise, some realtors were paying close attention.",
+  "keep_case": "Setup. Both halves of the line come back in Chapter 2: 'To his surprise' becomes 'He was done being blindsided', and 'paying close attention' becomes 'He would try to pay closer attention', then 'He paid closer attention'. The comparative 'closer' answers the realtors' 'close attention'. 'Attention' is also the paper's word, four lines on, and Ruby's later. The offer 'Some realtors were.' drops the word the chain runs on. The doubled surprise with 'That surprised him' (128) is real; a fix could cut 'To his surprise' and keep 'paying close attention'.",
+  "evidence": [
+   {
+    "line": 239,
+    "quote": "He was done being blindsided. He would try to pay closer attention."
+   },
+   {
+    "line": 286,
+    "quote": "He paid closer attention, and he wrote down what he saw coming."
+   },
+   {
+    "line": 126,
+    "quote": "what attention meant when a machine did it"
+   },
+   {
+    "line": 845,
+    "quote": "Attention's the only thing that converts."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "Chapter 2's 'pay closer attention' loses the close attention it answers."
+ },
+ {
+  "line": 130,
+  "quote": "the way you replay the moment before a car crash",
+  "keep_case": "The offer changes the meaning. He replays 'the moment before' the crash, looking for the frame where it went wrong, and what he replays is the sentence before the harm (the napkin, 'reach out'). 'Dashcam footage of a crash' shows the crash itself. The dashcam is a fair delivery-driver touch and the 'the way you' count is real, but the 'before' is the point of the line.",
+  "evidence": [
+   {
+    "line": 130,
+    "quote": "looking for the exact frame where it all went wrong"
+   },
+   {
+    "line": 131,
+    "quote": "If you ever want help figuring out how to use this stuff"
+   }
+  ],
+  "holds": "close",
+  "breaks": "'the exact frame where it all went wrong' would point at the crash, not the moment before it."
+ },
+ {
+  "line": 134,
+  "quote": "Somebody had finally listened.",
+  "keep_case": "Weight: dramatic irony. The reader knows from the first line that this is the night Elijah 'ended three careers', so 'Somebody had finally listened' is where what he wanted most is the thing that does the harm. 'A little less alone' names his comfort; it does not carry the irony. The book closes the listening thread with David at the end.",
+  "evidence": [
+   {
+    "line": 67,
+    "quote": "The night Elijah Madrone ended three careers"
+   },
+   {
+    "line": 125,
+    "quote": "he'd been waiting a month for a single human being to ask"
+   },
+   {
+    "line": 4808,
+    "quote": "Maybe I should have listened to you a little more."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The scene ends on his comfort instead of the word that turns on him a week later."
+ },
+ {
+  "line": 151,
+  "quote": "which was that it wasn't a client. It was the tide.",
+  "keep_case": "The offer changes the picture. The kid has 'lost his anchor client' and thinks it is one client; the line says what Elijah knows instead. In this chapter the water comes in: 'the first people every wave hits', the wave that breaks, 'The wave had already broken'. 'The whole tide was going out' runs the water the other way. The mirrored shape is the one CT has flagged, so another swap could be fair; this offer is not it.",
+  "evidence": [
+   {
+    "line": 151,
+    "quote": "That kid had lost his anchor client this week"
+   },
+   {
+    "line": 156,
+    "quote": "the first people every wave hits"
+   },
+   {
+    "line": 173,
+    "quote": "The wave had already broken"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The tide recedes while the chapter's wave breaks over people."
+ },
+ {
+  "line": 153,
+  "quote": "There was nothing special about these three men except that they'd gotten the demonstration early.",
+  "keep_case": "Two beats, and the sketch moves the terror. L153 is its own one-line paragraph, the result of 'Elijah ran the numbers': these men are typical, only early, so everyone will do it. L154 is the moral reading: not villains, and that is the terrifying part. The sketch hangs 'that was the terrifying part' on 'gotten the demonstration early', so what is terrifying moves from 'they weren't villains' to 'they were early'. Ch 6's 'Not because anybody's evil' leans on 'They weren't villains', which the sketch keeps.",
+  "evidence": [
+   {
+    "line": 152,
+    "quote": "Elijah ran the numbers he was uniquely, miserably qualified to run."
+   },
+   {
+    "line": 467,
+    "quote": "Not because anybody's evil."
+   }
+  ],
+  "holds": "close",
+  "breaks": "'that was the terrifying part' would point at the wrong thing."
+ },
+ {
+  "line": 153,
+  "quote": "There was nothing special about these three men except that they'd gotten the demonstration early.",
+  "keep_case": "The trim takes both statements that the men are typical: 'nothing special ... except early' and 'ordinary people doing the ordinary sensible thing'. That typicalness is the result of 'ran the numbers' and what lets the next paragraph go 'down the list' to everyone he knows. 'They weren't villains' says they are not bad, not that anyone would do the same. 'Early' is also the book's word for Elijah, though nothing leans on this use.",
+  "evidence": [
+   {
+    "line": 152,
+    "quote": "Elijah ran the numbers he was uniquely, miserably qualified to run."
+   },
+   {
+    "line": 156,
+    "quote": "Elijah's mind went where it would live from then on: down the list."
+   },
+   {
+    "line": 515,
+    "quote": "You're early."
+   }
+  ],
+  "holds": "close",
+  "breaks": "'ran the numbers' has no stated result; the step from three men to everyone is left to 'seven days'."
+ },
+ {
+  "line": 154,
+  "quote": "That was the terrifying part.",
+  "keep_case": "Confusing and weight. Without it, 'They weren't villains. They were ordinary people doing the ordinary sensible thing' reads as Elijah excusing them, the excuse David makes a few lines later. This sentence turns the excuse into the horror. It is also the author's own refrain of the same shape ('That was the worst part.' twice).",
+  "evidence": [
+   {
+    "line": 165,
+    "quote": "They'd have found a reason"
+   },
+   {
+    "line": 112,
+    "quote": "They were polite about it. That was the worst part."
+   },
+   {
+    "line": 1363,
+    "quote": "It was in tune. That was the worst part."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "'They weren't villains' becomes a defense of the realtors."
+ },
+ {
+  "line": 162,
+  "quote": "and said with a concerned tone",
+  "keep_case": "Confusing. David's lines in this chapter are jokes ('You're scaring the hoes, Mad', said grinning). 'You look like you just buried somebody' can be one more wisecrack. The tag tells the reader this one is not, which matters because Elijah answers it literally with 'Three.' 'Then he leaned in' helps but does not say it.",
+  "evidence": [
+   {
+    "line": 136,
+    "quote": "You're scaring the hoes, Mad."
+   },
+   {
+    "line": 137,
+    "quote": "He was grinning when he said it."
+   },
+   {
+    "line": 163,
+    "quote": "Three."
+   }
+  ],
+  "holds": "close",
+  "breaks": "David's line can read as teasing right before the answer that it isn't."
+ },
+ {
+  "line": 173,
+  "quote": ", at 12:30 a.m.,",
+  "keep_case": "none I can make. The hour excuses why he can't remember which turning, but L170 set 12:30 and 'at that hour' follows.",
+  "evidence": [
+   {
+    "line": 170,
+    "quote": "12:30 in the morning"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 173,
+  "quote": "in a bar, over a beer, to applause,",
+  "keep_case": "Weight. 'To applause' sets against 'almost nobody had heard it land': noise in the room, silence about what happened. It starts a pattern the next chapter keeps, rooms applauding the harm (the CPO's 'real applause'; the thinner applause that 'came' after the artist's question). And it is a refrain that grows: 'in a bar, to a toast' becomes 'in a bar, over a beer, to applause'.",
+  "evidence": [
+   {
+    "line": 158,
+    "quote": "in a bar, to a toast"
+   },
+   {
+    "line": 240,
+    "quote": "walked out to real applause"
+   },
+   {
+    "line": 257,
+    "quote": "The applause that followed was thinner, but it came."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The sentence loses its contrast: the wave broke, and almost nobody heard it."
+ },
+ {
+  "line": 174,
+  "quote": "He was a farm kid who used to drive a delivery route, with two years of self-taught data science, who'd wandered into the engine room of a starship and watched what one week of it did to three ordinary jobs in one ordinary town.",
+  "keep_case": "Rhythm and a refrain. The paragraph turns on it: three things he is not, then what he is; cut, it ends on 'not anybody's idea of a prophet'. The 'who he is' list is a refrain the author builds: L88, here, then the list at the curb outside Ruby's and the same list taken apart in the truck. It is not the first instance (L88), so nothing breaks outright.",
+  "evidence": [
+   {
+    "line": 88,
+    "quote": "A farm kid and a musician who'd taught himself to speak math"
+   },
+   {
+    "line": 890,
+    "quote": "He'd been a farm kid, and a guitar player, and a delivery driver, and a data cowboy"
+   },
+   {
+    "line": 1251,
+    "quote": "He'd been a farm kid, and he had sold the farm."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The paragraph keeps only the negatives; one step of the identity refrain goes."
+ },
+ {
+  "line": 175,
+  "quote": "So he did the only thing he knew how to do at that hour, with shaking hands.",
+  "keep_case": "Weak. 'The only thing' says he had no other move, after 'He didn't have a plan', and the echo of 'what else to do' may be on purpose. But the offer keeps the turn to 'He started to write.' I can't name a loss beyond that shade.",
+  "evidence": [
+   {
+    "line": 174,
+    "quote": "He didn't have a plan."
+   },
+   {
+    "line": 176,
+    "quote": "He started to write."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 185,
+  "quote": "He smiled the way you smile at someone who's just discovered a thing you made your peace with years ago.",
+  "keep_case": "Setup. The smile is aimed at Elijah as a newcomer ('someone who's just discovered'), and in Chapter 25 he remembers exactly that smile: 'smiled at him the way you smile at a child'. The offer 'like a man who'd made his peace with this' is only about Devendra and drops the condescension the later line recalls. 'Made your peace with years ago' also sets up 'I gave up identity crises a long time ago.'",
+  "evidence": [
+   {
+    "line": 2614,
+    "quote": "a calm senior colleague had smiled at him the way you smile at a child"
+   },
+   {
+    "line": 186,
+    "quote": "I gave up identity crises a long time ago."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "Ch 25's memory of being smiled at like a child has no such smile to point back to."
+ },
+ {
+  "line": 194,
+  "quote": "Elijah knew that tone. It wasn't from work. It was from the back of the bus",
+  "keep_case": "Weak. 'It wasn't from work' marks the jolt: a senior coworker using the bus boys' tone at work. The offer still puts the tone on the bus, so the jolt mostly survives, and the later bus line leans on the bus, which stays.",
+  "evidence": [
+   {
+    "line": 1292,
+    "quote": "The boys at the back of the bus asking him questions just to watch him try"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 223,
+  "quote": "Later that night Elijah decided to settle it with his own hands.",
+  "keep_case": "Weak. The two sentences give two motives either side of the Devendra lines: the bet ('settle it') and the need after the toast ('After everything that had just happened'). The merged opener drops the second, but the three careers come back a few lines on anyway.",
+  "evidence": [
+   {
+    "line": 229,
+    "quote": "The machine that had ended three careers at the Bear Flag needed watts"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 227,
+  "quote": "because he was stubborn, ",
+  "keep_case": "none I can make. 'Anyway' after the warning shows it; the word appears only here.",
+  "evidence": [
+   {
+    "line": 227,
+    "quote": "He queued another run anyway"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 232,
+  "quote": "while he processed things",
+  "keep_case": "none I can make. The week off and 'tried not to go off the deep end' carry it, and 'it clicked' follows either way.",
+  "evidence": [
+   {
+    "line": 233,
+    "quote": "and it clicked"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 265,
+  "quote": "He meant to do it, but he never got the chance.",
+  "keep_case": "It is Elijah's own excuse in close third, and the book builds that excuse into a refrain the page then exposes: 'He meant to. He wanted to. But life gets in the way sometimes.' and later 'He meant to drive down'. The chat nobody wrote in again is the page showing what the excuse hides. 'He never did' has the narrator judge him instead, which changes whose voice the line is in.",
+  "evidence": [
+   {
+    "line": 449,
+    "quote": "He meant to. He wanted to. But life gets in the way sometimes."
+   },
+   {
+    "line": 3398,
+    "quote": "He meant to drive down, and he had the Ranger's oil changed for it."
+   },
+   {
+    "line": 476,
+    "quote": "Nobody had written in there since."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The 'He meant to' refrain loses its first, self-excusing instance."
+ },
+ {
+  "line": 278,
+  "quote": "The land didn't stop producing. It just stopped being theirs.",
+  "keep_case": "Setup. 'It just stopped being theirs' is picked up the same night in the notebook: 'when the work is no longer theirs'. That question is a plant the book pays in Chapter 33 (plants sheet row 8). The offer 'for somebody else' keeps the change of owner but drops 'theirs', the word the notebook line repeats. A swap that kept 'theirs' and lost the mirror could work; this one breaks the echo.",
+  "evidence": [
+   {
+    "line": 294,
+    "quote": "What happens to people when the work is no longer theirs, but the bills still are?"
+   }
+  ],
+  "holds": "yes",
+  "breaks": "The notebook's 'no longer theirs' loses the enclosure line it echoes."
+ },
+ {
+  "line": 313,
+  "quote": "He was not a stupid man.",
+  "keep_case": "Confusing, a little. The Meanwhile opens on Bidwell not reading and has him ask what a corpus is; a reader can file him as a dim rich man. In the pause before his insight, this warns that he is the dangerous one. The first reader allows this and says line 314 answers it, which is fair. It fits the narrator's dry lines about him.",
+  "evidence": [
+   {
+    "line": 298,
+    "quote": "Aaron Bidwell did not read. He had a person for that."
+   },
+   {
+    "line": 305,
+    "quote": "The what?"
+   },
+   {
+    "line": 307,
+    "quote": "which he also owned some of"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 326,
+  "quote": "The papers got worse after midnight. Not harder. Worse.",
+  "keep_case": "'Not harder' meets an assumption the page set up: he 'understood maybe half' of the 2017 paper, so a reader expects the trouble to be difficulty. 'Worse' says what the papers say, and carries things getting worse, which 'scarier' (his feeling only) does not. The shape is the one CT has flagged.",
+  "evidence": [
+   {
+    "line": 104,
+    "quote": "By then he'd read the 2017 paper three times and understood maybe half of it"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 340,
+  "quote": "The vertigo didn't come from any one paper. It came when",
+  "keep_case": "none I can make. 'Vertigo', the callback to Chapter 0, stays in the offer, and 'worked out where it was all going' already says no single paper did it.",
+  "evidence": [
+   {
+    "line": 93,
+    "quote": "the vertigo of watching the impossible get a Jira ticket"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 342,
+  "quote": "The curve lies to you at the beginning. It sits there looking manageable right up until the knee.",
+  "keep_case": "Setup answered. 'The curve lies to you at the beginning' is Elijah's answer to Devendra two chapters back, 'A long, slow curve', and to the training curves he saw at Claypot; the first reader's search missed it. The thistle shows the exponential; this line ties it to the argument he lost at the coffee machine. 'The knee' is unexplained, but 'looking manageable right up until' says what it means.",
+  "evidence": [
+   {
+    "line": 189,
+    "quote": "It's a curve, Elijah. A long, slow curve."
+   },
+   {
+    "line": 187,
+    "quote": "he'd seen the training curves inside this building"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The thistle stays a farm memory and stops answering Devendra's 'long, slow curve'."
+ },
+ {
+  "line": 350,
+  "quote": "The phone rang at 9:40 on Sunday because it always rang around 9:40 every Sunday.",
+  "keep_case": "A light joke on a plant. The sentence's circle is a joke about her clockwork habit. The time is one of the book's most used anchors: 9:55 is 'A little late', 10:30 'didn't make sense', the stroke Sunday, every Sunday after. Saying it twice fixes it. The offer still says 9:40 once, so the plant survives; the joke goes.",
+  "evidence": [
+   {
+    "line": 518,
+    "quote": "His mother called at 9:55 that Sunday. A little late"
+   },
+   {
+    "line": 432,
+    "quote": "It was 10:30. That didn't make sense."
+   },
+   {
+    "line": 1361,
+    "quote": "The next Sunday at 9:40 in the morning, under the sycamore, the phone did not ring."
+   }
+  ],
+  "holds": "close",
+  "breaks": "Nothing beyond the joke."
+ },
+ {
+  "line": 361,
+  "quote": "To her it was a kindness.",
+  "keep_case": "Weak. 'To her' marks the split: she thought it was a kindness, and he did not take it as one; 'She wasn't trying to hurt him' says she meant no harm, which is close but not the same. The later 'she meant well' carries it anyway.",
+  "evidence": [
+   {
+    "line": 523,
+    "quote": "As always, she meant well"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 384,
+  "quote": "and stacking guesses doesn't get you truth. It gets you a mural of knowledge.",
+  "keep_case": "The offer changes the meaning. The chapter's problem is that guesses look like knowledge: the names 'made the guesses underneath feel like measurements' and the chart 'drew itself into a beautiful ascending curve'. A mural is a picture that looks like knowledge, which is that problem, and it leads into 'The map is not the territory.' 'Still just a guess' loses that it looked true. The second mirrored shape is real.",
+  "evidence": [
+   {
+    "line": 380,
+    "quote": "they made the guesses underneath feel like measurements"
+   },
+   {
+    "line": 380,
+    "quote": "drew itself into a beautiful ascending curve"
+   },
+   {
+    "line": 385,
+    "quote": "The map is not the territory."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The picture that ties the pretty chart to the map line goes."
+ },
+ {
+  "line": 385,
+  "quote": "at the witching hour when the bars normally closed",
+  "keep_case": "Voice, and the offer adds a repeat. 'When the bars normally closed' tells the hour by his own clock, a man whose band played in the back of the Bear Flag. The offer 'at one in the morning' repeats L381's 'around one in the morning' four lines up, the kind of repeat the first reader is trying to remove. 'Witching hour' is stock.",
+  "evidence": [
+   {
+    "line": 381,
+    "quote": "around one in the morning"
+   },
+   {
+    "line": 71,
+    "quote": "In the back, where Elijah's band used to set up"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The offer repeats 'one in the morning' from four lines up."
+ },
+ {
+  "line": 398,
+  "quote": "was the truth. The meter hadn't lied.",
+  "keep_case": "none I can make. The offer keeps 'the meter hadn't lied', the callback to the meter out by the carport; only a short-sentence beat goes.",
+  "evidence": [
+   {
+    "line": 226,
+    "quote": "the meter he couldn't see spinning somewhere out by the carport"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 399,
+  "quote": "Nearly two thousand dollars of difference between a man who thinks about machine intelligence and a man who runs it, printed on paper and mailed to his door like a grade.",
+  "keep_case": "Two tellings on purpose: each piece closes its own paragraph. Piece 1, at the sink, is the money and the line between 'a man who thinks' and 'a man who runs it', which the chapter builds on: whoever runs it pays, and the end of the chapter looks for a machine worth owning. Piece 2, at the table, is the lesson that leads to 'Intelligence was energy, arranged.'",
+  "evidence": [
+   {
+    "line": 407,
+    "quote": "Somewhere between those two numbers there was a machine worth owning."
+   },
+   {
+    "line": 402,
+    "quote": "Intelligence wasn't magic. Intelligence was energy, arranged."
+   },
+   {
+    "line": 230,
+    "quote": "Whoever could pay for the power and the cooling could have as much of it as they wanted."
+   }
+  ],
+  "holds": "close",
+  "breaks": "One of the two paragraphs loses its close."
+ },
+ {
+  "line": 419,
+  "quote": "Whatever else his father had gotten wrong, when it counted he had put the two of them first.",
+  "keep_case": "Weight. 'Whatever else his father had gotten wrong' is the forgiveness in David's love: he knows the horses and the drinking and loves Ray anyway. 'David loved him for it' gives the love, not that it forgives. That is what makes Elijah's horse joke two lines later land hard, and it is the same forgiveness David gives Elijah at the end.",
+  "evidence": [
+   {
+    "line": 421,
+    "quote": "Horses don't take anybody's job, Ray"
+   },
+   {
+    "line": 4794,
+    "quote": "I already forgave you a while ago."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 421,
+  "quote": "He didn't realize how heavy that was. Everybody else did.",
+  "keep_case": "Confusing. 'Ray nodded like that was fair' can read as Ray agreeing, and 'deadpan' as deliberate cruelty. The line says neither: Elijah missed it and the room did not. 'Everybody else did' leans on 'Everybody in that bar did' (they all knew the horses). It also flags that Ray compared the notebook to his horses, which David says outright in Chapter 7.",
+  "evidence": [
+   {
+    "line": 418,
+    "quote": "Elijah knew about the horses. Everybody in that bar did."
+   },
+   {
+    "line": 422,
+    "quote": "Ray nodded like that was fair"
+   },
+   {
+    "line": 571,
+    "quote": "I watched my dad go like this for ten years, with the horses."
+   }
+  ],
+  "holds": "close",
+  "breaks": "Elijah's line can read as cruel or as harmless; the page means neither."
+ },
+ {
+  "line": 443,
+  "quote": "She was the kindest manager he ever had, and everybody said so.",
+  "keep_case": "Setup, a refrain. 'The kindest ... and everybody said so' comes back almost word for word for Grace in Chapter 38. Both times the kindest person wants the safe answer: Nina says there is no other version; Grace wants the machine to choose for everybody. The examples prove Nina's kindness; 'everybody said so' is the half the later line repeats.",
+  "evidence": [
+   {
+    "line": 4701,
+    "quote": "She was the kindest person at that table, anyone there would have told you so"
+   },
+   {
+    "line": 447,
+    "quote": "There isn't another version. I've looked."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "Grace's line in Ch 38 loses the first time the book said it."
+ },
+ {
+  "line": 449,
+  "quote": "But life gets in the way sometimes.",
+  "keep_case": "The offer makes a repeat: 'He didn't get the chance' copies Chapter 2's 'he never got the chance'. The present line is the second of the 'He meant to' refrain, Elijah's shrug in his own voice, and its understatement makes 'The meeting was short.' land. Stock, but his.",
+  "evidence": [
+   {
+    "line": 265,
+    "quote": "He meant to do it, but he never got the chance."
+   },
+   {
+    "line": 3398,
+    "quote": "He meant to drive down"
+   },
+   {
+    "line": 450,
+    "quote": "The meeting was short."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The offer repeats Ch 2's excuse word for word."
+ },
+ {
+  "line": 452,
+  "quote": "The coffee smelled like a slice of heaven.",
+  "keep_case": "none I can make. The next sentence carries the smell and the loss in his plain voice.",
+  "evidence": [
+   {
+    "line": 452,
+    "quote": "He was really going to miss the smell of that coffee maker doing its thing."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 516,
+  "quote": "It was the most affirming thing anyone had said to him since this began.",
+  "keep_case": "Weight. It ranks the machine's words above every person's 'since this began', a year of the look from everyone. That ranking is what David's answer in the next scene goes after, and why Elijah shows him the photo as the last thing he had. 'So happy he could have cried' gives the feeling, not the comparison with people.",
+  "evidence": [
+   {
+    "line": 569,
+    "quote": "He had been getting the look from everybody for a year"
+   },
+   {
+    "line": 554,
+    "quote": "So Elijah showed him the last thing he had."
+   },
+   {
+    "line": 571,
+    "quote": "A computer told you you're not crazy at four in the morning."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 523,
+  "quote": "We all have dynamics with our family, and Elijah's mother had a long history of hiding criticisms within compliments.",
+  "keep_case": "Fact and confusing. 'A long history' says this is lifelong, which the book leans on ('redoing things to her standard since he was six'). It names what is under 'finally famous' and the floor, which a reader could take as plain praise and care, and her last whole sentences are the same mix. The 'We all' aside is the narrator's own voice.",
+  "evidence": [
+   {
+    "line": 925,
+    "quote": "He had been redoing things to her standard since he was six"
+   },
+   {
+    "line": 1254,
+    "quote": "You look thin. Is that your amp? You should be playing."
+   },
+   {
+    "line": 73,
+    "quote": "how most of us got where we end up"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 573,
+  "quote": "playing music with all of us",
+  "keep_case": "David's loose talk, and 'with' is his point: the band set up in the back of his bar for years, so the music was something the whole room did together, not a show for an audience. 'For all of us' makes it a performance, the performer-and-audience bind Elijah is now in online. The first reader is right that David was never in the band.",
+  "evidence": [
+   {
+    "line": 71,
+    "quote": "In the back, where Elijah's band used to set up"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 586,
+  "quote": "Or maybe his old life was losing its grip on him.",
+  "keep_case": "Weak. 'Losing its grip' is involuntary where 'letting go' sounds chosen, but I cannot show the page needs one over the other.",
+  "evidence": [
+   {
+    "line": 585,
+    "quote": "Maybe the only thing he was losing was his grip on his old life."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 600,
+  "quote": "That was the strange part.",
+  "keep_case": "Only voice: it is one of the author's 'That was the ... part' lines. The paragraph shows the strangeness without it.",
+  "evidence": [
+   {
+    "line": 112,
+    "quote": "That was the worst part."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 603,
+  "quote": "He had watched it turn from a whiteboard more times than he could count.",
+  "keep_case": "Orientation. He knows a stranger from a two-second side profile; 'more times than he could count' is why he can. The offer drops the reason here, and the count only comes at L633. The rub with 'about thirty times' is real; a swap to the count would fix both.",
+  "evidence": [
+   {
+    "line": 603,
+    "quote": "He saw her in side profile for maybe two seconds."
+   },
+   {
+    "line": 633,
+    "quote": "He'd watched the Architect's old lecture about thirty times."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The recognition loses its reason until thirty lines later."
+ },
+ {
+  "line": 607,
+  "quote": "One kind wanted it slowed down.",
+  "keep_case": "The passage is built in pairs: what each side wants, then its slogan ('slowed down' and 'slow down', 'faster' and 'accelerate'); the joke is that the slogans are the wants said louder. 'The brakes on' breaks the plain pair with 'wanted it faster'. The flag-pin man has just used the word too.",
+  "evidence": [
+   {
+    "line": 598,
+    "quote": "nobody in this administration was there to slow anybody down"
+   },
+   {
+    "line": 607,
+    "quote": "The other kind wanted it faster."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The want-and-slogan pairing goes lopsided."
+ },
+ {
+  "line": 613,
+  "quote": "Across the hall two young women were looking at him. One leaned in and whispered something to the other, and they both laughed and looked away, and then looked back.",
+  "keep_case": "Setup. Chapter 26 leans on more than 'prior dating history': it repeats the reason, 'getting entangled', which this beat gives first ('he didn't feel like getting entangled in a city he barely knew'). Cut it and the refusal with Grace is a first, not a pattern. The two women whispering also set up the next woman, who whispers in his ear: the reader expects flirting and gets a warning. 'The last time' at L1072 still gives a past relationship.",
+  "evidence": [
+   {
+    "line": 3066,
+    "quote": "Maybe it was a combination of his prior dating history"
+   },
+   {
+    "line": 3066,
+    "quote": "by getting entangled"
+   },
+   {
+    "line": 620,
+    "quote": "Her hair brushed his cheek, and she said it right into his ear."
+   }
+  ],
+  "holds": "close",
+  "breaks": "Ch 26's 'getting entangled' loses its first time; the whisper at the urn loses its foil."
+ },
+ {
+  "line": 614,
+  "quote": "He was no stranger to that kind of look.",
+  "keep_case": "none I can make. The offer says the same, and the joke after it still lands.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 631,
+  "quote": "Elijah didn't really know how to answer.",
+  "keep_case": "Orientation. It is the only thing in its paragraph that names Elijah. Cut, the stammer follows 'The room laughed nicely.' with no speaker in its paragraph, after a long moderator speech. The question was put to him by name, so most readers will place it, but this line does the placing.",
+  "evidence": [
+   {
+    "line": 630,
+    "quote": "Tell me, do you fancy yourself sort of the people's forecaster?"
+   },
+   {
+    "line": 631,
+    "quote": "The room laughed nicely."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The stammer sits after 'The room laughed nicely' with no named speaker."
+ },
+ {
+  "line": 663,
+  "quote": "On his way out, the woman who had sat on his left found him at the coffee urn. She didn't pat him. \"Both sides like you,\" she said. \"Don't ruin that. You have no idea how valuable it is to be able to speak your mind and not worry what anyone thinks about it.\"",
+  "keep_case": "Weight. The panelist who 'defined it in forty seconds with two citations' is the one who tells him 'You are.' out of his depth, which confirms the panel failure from the person best placed to judge; the chapter's close, 'out of his league', sits on it. 'Both sides like you. Don't ruin that.' also measures what his finger signature on a gray one's letter will cost when it surfaces. Nothing quotes the scene, so it is close.",
+  "evidence": [
+   {
+    "line": 638,
+    "quote": "who defined it in forty seconds with two citations"
+   },
+   {
+    "line": 719,
+    "quote": "He suspected he might be out of his league."
+   },
+   {
+    "line": 1156,
+    "quote": "Signs the letter that hands it to six guys."
+   }
+  ],
+  "holds": "close",
+  "breaks": "Nothing outright."
+ },
+ {
+  "line": 705,
+  "quote": "It was clearly fish of some kind, so it had to be fresh.",
+  "keep_case": "Thin. The bad logic is Elijah's hungry guess before he answers himself ('That's otoro'), a small joke on the way from vague to exact; the offer keeps 'of some kind', which carries the same turn.",
+  "evidence": [
+   {
+    "line": 706,
+    "quote": "That's otoro. Bluefin belly."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 705,
+  "quote": "It was presented incredibly.",
+  "keep_case": "none I can make.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 731,
+  "quote": "one of them told Ruby, the way you'd report the weather.",
+  "keep_case": "A step in a motif. The weather here is the forecaster thread: Devendra's 'play forecaster', Elijah who 'did the weather', the moderator's 'people's forecaster', and a page later the Architect's 'the place where the forecast stops'. The caterer reports her like weather, a fact of nature, just before she says where forecasting ends. The reuse the first reader flags is the motif. Ruby's next line does say it is routine.",
+  "evidence": [
+   {
+    "line": 193,
+    "quote": "You want to play forecaster?"
+   },
+   {
+    "line": 600,
+    "quote": "as if Elijah did the weather"
+   },
+   {
+    "line": 768,
+    "quote": "It means the place where the forecast stops."
+   }
+  ],
+  "holds": "close",
+  "breaks": "One step of the weather and forecast thread goes, a page before it pays."
+ },
+ {
+  "line": 731,
+  "quote": "the way you'd report the weather",
+  "keep_case": "A step in a motif. The weather here is the forecaster thread: Devendra's 'play forecaster', Elijah who 'did the weather', the moderator's 'people's forecaster', and a page later the Architect's 'the place where the forecast stops'. The caterer reports her like weather, a fact of nature, just before she says where forecasting ends. The reuse the first reader flags is the motif. Ruby's next line does say it is routine.",
+  "evidence": [
+   {
+    "line": 193,
+    "quote": "You want to play forecaster?"
+   },
+   {
+    "line": 600,
+    "quote": "as if Elijah did the weather"
+   },
+   {
+    "line": 768,
+    "quote": "It means the place where the forecast stops."
+   }
+  ],
+  "holds": "close",
+  "breaks": "One step of the weather and forecast thread goes, a page before it pays."
+ },
+ {
+  "line": 738,
+  "quote": "closing Elijah off from seeing what was going on",
+  "keep_case": "Orientation of mode. It tells the reader the whole next scene is heard, not seen, and sets up 'But from the hall, he could still hear' as seeing against hearing. The papered window prepares it; this says it. It also sits in the seeing thread: the man who wants people to see what's coming is shut out from seeing, and 'never saw her face straight on'. Without it 'But' still works against 'shut'.",
+  "evidence": [
+   {
+    "line": 738,
+    "quote": "But from the hall, he could still hear."
+   },
+   {
+    "line": 802,
+    "quote": "He never saw her face straight on."
+   },
+   {
+    "line": 729,
+    "quote": "a swinging door with a round window papered over from the inside"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 760,
+  "quote": "the way she had said it to a room of thirty people thirteen years before",
+  "keep_case": "The scene is all sound. Elijah knows her voice from laptop speakers; 'the way she had said it' is her delivery, which he knows by ear, and the next clause describes that manner. 'The sentence she had given' moves the attention from the voice to the words.",
+  "evidence": [
+   {
+    "line": 741,
+    "quote": "He had listened to that voice through bad laptop speakers thirty times."
+   },
+   {
+    "line": 760,
+    "quote": "like she was putting a tool back on its hook"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 768,
+  "quote": "That is all.",
+  "keep_case": "Voice and meaning. The Architect speaks in short closed sentences. 'That is all' says the physics meaning is only that, which sets up 'It does not mean heaven. It does not mean the end.' Her 'so much more' answered Ruby's 'just a single point'; 'That is all' answers the mystical readings. A reader can stumble on the two side by side, which is fair.",
+  "evidence": [
+   {
+    "line": 757,
+    "quote": "That they are correct."
+   },
+   {
+    "line": 797,
+    "quote": "The dishes are done."
+   },
+   {
+    "line": 765,
+    "quote": "It's just a single point."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 770,
+  "quote": "She read it out flat, the way she had read the list.",
+  "keep_case": "none I can make. The offer keeps the point that his question gets the list's flat voice.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 798,
+  "quote": "the one the caterers used",
+  "keep_case": "none I can make. On the page the caterers used the swinging door, so the phrase points at the wrong door, and Elijah has seen no other.",
+  "evidence": [
+   {
+    "line": 730,
+    "quote": "Four caterers in black came out through it as they got there"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 813,
+  "quote": "what she'd marked. Not the list. The line",
+  "keep_case": "Confusing. She said aloud 'One through five are correct', so a reader can take her written 'Correct.' as a mark on the list. 'Not the list.' rules that out and names the turn in him: what she endorsed was the limit, not the stages that made him famous, and the next lines change his title to her word. The shape is the flagged one.",
+  "evidence": [
+   {
+    "line": 747,
+    "quote": "One through five are correct"
+   },
+   {
+    "line": 815,
+    "quote": "to her word"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The reader can take her mark as approving the list."
+ },
+ {
+  "line": 843,
+  "quote": "I'm not being mean. I'm telling you the price.",
+  "keep_case": "Weak. 'I'm not being mean' pairs with David two chapters earlier, two men giving him hard news, but the offer keeps Ruby's 'price' and his 'man', and nothing leans on it.",
+  "evidence": [
+   {
+    "line": 571,
+    "quote": "David wasn't being mean about it."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 880,
+  "quote": "He was really standing there.",
+  "keep_case": "none I can make. 'Elijah froze.' carries the disbelief.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 885,
+  "quote": "The doors closed on him standing in all that white.",
+  "keep_case": "none I can make for 'him'. 'All that white' is Ruby's apartment and comes back later, and the offer keeps it.",
+  "evidence": [
+   {
+    "line": 1052,
+    "quote": "a kid in a white apartment"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 887,
+  "quote": "He didn't know why he listened to the woman who had whispered in his ear, and not Ruby. I mean, Ruby had invited him and made the whole thing happen, but this woman was just some face in the crowd. He didn't even remember her name. But there was truth in her eyes. There was sincerity. He was always someone who had trusted his gut.",
+  "keep_case": "Only rhythm (three short beats: truth, sincerity, gut). The later line leans on the truth in her eyes, which stays.",
+  "evidence": [
+   {
+    "line": 1534,
+    "quote": "the truth he had seen in the eyes of the woman from the conference"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 965,
+  "quote": "Gus told every story against himself.",
+  "keep_case": "Confusing. Without it, 'He called it an accident' can be taken at face value, a lucky man. The line tells the reader to discount it: he undersells himself. That reading is what makes him 'the kind one' a few pages on, and lets 'the only smart thing I ever did on purpose' read as a joke on himself.",
+  "evidence": [
+   {
+    "line": 1015,
+    "quote": "And he'd just said no to the kind one."
+   },
+   {
+    "line": 981,
+    "quote": "It's the only smart thing I ever did on purpose."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 971,
+  "quote": "\"Everybody down there's losing their mind about a machine that makes itself bigger. The folks I know have had one for a hundred years. That's the whole secret, man. That's how it actually works. The money makes money. Nobody had to get smart. Your list's got the wrong machine at number six.\"",
+  "keep_case": "Setup, if the trim takes it. 'That's how it actually works' answers Ruby on the fire escape, two billionaires each telling him how it actually works, with different answers. 'Nobody had to get smart' is the point against stage six: capital improves itself without intelligence. 'That's the whole secret, man' alone is free.",
+  "evidence": [
+   {
+    "line": 832,
+    "quote": "You want to know how it actually works? All of it? I'll tell you."
+   },
+   {
+    "line": 970,
+    "quote": "Six."
+   }
+  ],
+  "holds": "close",
+  "breaks": "Ruby's 'how it actually works' loses its answer from Gus."
+ },
+ {
+  "line": 984,
+  "quote": "He's a kid with nobody to tell him no.",
+  "keep_case": "Weak. 'A kid' is the point about Ruby, but 'He's not a bad kid' keeps it, and the offer keeps 'tell him no'.",
+  "evidence": [
+   {
+    "line": 868,
+    "quote": "he was twenty-four years old, and he looked it"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1002,
+  "quote": "He was the same guy he'd been a mile ago.",
+  "keep_case": "Confusing. Two lines up Elijah braces for exactly this: Gus 'would be very nice to him', then gone. The seeds alone could be that niceness. 'The same guy he'd been a mile ago' answers the brace: no brush-off, no change. The book later names Gus as 'somebody who'd let you say no'.",
+  "evidence": [
+   {
+    "line": 1000,
+    "quote": "Gus would be very nice to him, and then he'd never hear from him again."
+   },
+   {
+    "line": 4774,
+    "quote": "He didn't know what you wrote to somebody who'd let you say no."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The seeds can read as the brush-off Elijah feared."
+ },
+ {
+  "line": 1004,
+  "quote": "even though the trip was over",
+  "keep_case": "none I can make. 'One last time' carries the gag.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1022,
+  "quote": "He wasn't going to walk back through the door with nothing to show for it.",
+  "keep_case": "Weak. The two sentences are pride (nothing to show) and shame (eating her food, which leads to 'Greedy little grub'); the sketch keeps both. Only the flat decision 'He wasn't going to' goes, and 'The plan was to' carries it.",
+  "evidence": [
+   {
+    "line": 1023,
+    "quote": "The plan was to figure things out first, bring something back"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1023,
+  "quote": "So he slept in a truck, two hours from a porch light that was on for him.",
+  "keep_case": "Weight. 'So' ties the grub story back to the truck: because of that word, he sleeps in a truck. L1022's porch light 'would have' been on; this says it 'was on for him', the cost of his pride in one picture, the week before she is found on the kitchen floor. The repeat of truck and light is the point: he is two hours from home on purpose.",
+  "evidence": [
+   {
+    "line": 1022,
+    "quote": "his mother would have left the porch light on for him"
+   },
+   {
+    "line": 1092,
+    "quote": "She had probably been on the kitchen floor since Sunday night."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The grub paragraph no longer comes back to the truck before 'The plan was to'."
+ },
+ {
+  "line": 1057,
+  "quote": "but he also didn't want to be just another guy with his hand out",
+  "keep_case": "A fear that comes true. 'Just another guy with his hand out' is what the commenters call him the first time he does ask, a line he quotes back to himself months later. 'Crackpot or disposable' covers the rest.",
+  "evidence": [
+   {
+    "line": 1153,
+    "quote": "Fuck you. You're just asking for handouts."
+   },
+   {
+    "line": 1353,
+    "quote": "what came back was Fuck you. You're just asking for handouts."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1069,
+  "quote": "Go mode hadn't shut off yet.",
+  "keep_case": "Weak. Two small steps, a plain phrase then the picture; the merge keeps both words.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1072,
+  "quote": "It had gone the way his things went.",
+  "keep_case": "Fact. 'The way his things went' says this is how everything of his ends, not just this relationship: the yes-saying the book has just named. The next sentence explains only her. It also leads to 'he knew exactly how he would do it again.'",
+  "evidence": [
+   {
+    "line": 1056,
+    "quote": "All those yeses, and this was where they had put him."
+   },
+   {
+    "line": 1073,
+    "quote": "he knew exactly how he would do it again"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The relationship becomes one story instead of the pattern of his life."
+ },
+ {
+  "line": 1107,
+  "quote": "The signs had been right in front of him, and he had gone",
+  "keep_case": "Setup. 'The signs had been right in front of him' starts a chain: in the truck 'There was no voice and no sign', and then the old man says the Universe gives signs every day. Elijah missed his mother's signs, asks God for one and gets none, and is told they come daily. The offer drops the first link.",
+  "evidence": [
+   {
+    "line": 1314,
+    "quote": "There was no voice and no sign."
+   },
+   {
+    "line": 1495,
+    "quote": "The Universe gives you signs every day. It's up to you whether or not you want to listen."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "The old man's 'signs every day' loses the signs Elijah missed."
+ },
+ {
+  "line": 1121,
+  "quote": "That couldn't have been further from the truth. It wasn't that he didn't care.",
+  "keep_case": "none I can make. The words are his (edit 98), so his to keep, but nothing on the page needs them.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1121,
+  "quote": "It wasn't that he didn't care.",
+  "keep_case": "none I can make.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1135,
+  "quote": "She nodded, with a knowing smile,",
+  "keep_case": "Weak. 'Knowing' is her experience: she knows the farm will go. The offer has her nod at the second page, which steers him, a small change in meaning, but the present is stock.",
+  "evidence": [
+   {
+    "line": 1126,
+    "quote": "She had done it four times that day."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1146,
+  "quote": "That phone had heard him talk for a year. It had heard what was coming and how it was going, from hay bales and green rooms and the front seat of this truck.",
+  "keep_case": "Setup paid. The phone as his listener is a thread: he tells the phone things, then does not, and here the phone 'had heard him talk for a year'. The phone sentences pay that, then turn: people he never looked at were listening too. CT's rule (edit 127) cuts the other way, and it is his call.",
+  "evidence": [
+   {
+    "line": 595,
+    "quote": "He told the phone about the forty-eight dollars and went in."
+   },
+   {
+    "line": 891,
+    "quote": "He did not tell the phone about any of it."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The 'told the phone' thread loses its close."
+ },
+ {
+  "line": 1146,
+  "quote": "A number of people he didn't look at had listened.",
+  "keep_case": "Weak. 'He didn't look at' is literal and matches his not looking at the numbers; the offer's 'let himself count' carries the same thing.",
+  "evidence": [
+   {
+    "line": 483,
+    "quote": "He didn't look at the middle of the screen, where the numbers were."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1172,
+  "quote": "He was polite and kind, but firm.",
+  "keep_case": "Only thematic: the man for the LLC is 'polite and kind', the danger the Architect named. His manner is shown without it.",
+  "evidence": [
+   {
+    "line": 778,
+    "quote": "I am afraid of the part where it is kind."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1181,
+  "quote": "Elijah sat back down. He would figure it out. He went through it. The two arms Trent owed him, still crated on the cannery dock; he had heard Gus say what one of those cost. The million he had turned down at an elevator. The stages, the podcasts, the rate he didn't have. All the things he could have done, and hadn't.",
+  "keep_case": "A callback and a list that builds. 'The rate he didn't have' answers 'He didn't have a rate' from the same chapter, and further back the listing-video kid with a rate he was embarrassed to quote. The list runs arms, the million, the stages and rate, then 'All the things he could have done'; cut, it is two items and the summary.",
+  "evidence": [
+   {
+    "line": 1161,
+    "quote": "He didn't have a rate."
+   },
+   {
+    "line": 151,
+    "quote": "a rate he was embarrassed to quote"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The list drops to two items before its summary."
+ },
+ {
+  "line": 1289,
+  "quote": "he never imagined he'd ever have done in his life",
+  "keep_case": "none I can make.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1292,
+  "quote": "and he had spent his whole life trying to prove them wrong",
+  "keep_case": "Weak. The point was already made in Chapter 12, and the offer keeps the closing line; the merge loses only the earlier statement.",
+  "evidence": [
+   {
+    "line": 1023,
+    "quote": "But he had spent so many years making it untrue that it had become part of his personality."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1318,
+  "quote": "the way the yelling had",
+  "keep_case": "none I can make.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1319,
+  "quote": "The rain didn't care.",
+  "keep_case": "Two steps that move. 'The rain didn't care' first answers his yelling and reads as a blow. 'Not for him and not against him' corrects it to neutral, which lets the rain fall on everything and put him to sleep. The offer keeps the second step and loses the turn from hurt to comfort.",
+  "evidence": [
+   {
+    "line": 1314,
+    "quote": "Nobody was listening, or somebody was and had decided not to say."
+   },
+   {
+    "line": 1321,
+    "quote": "sometime in the night it put him under"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1324,
+  "quote": "All of it had come to pass.",
+  "keep_case": "Weight, in prophecy words. He is 'not anybody's idea of a prophet', Earl's letters are Revelation, the old man says 'How biblical'. 'Had come to pass' is the phrase for a prophecy fulfilled, and here it is his own fears, on him. The first reader's point that 'Her.' beside 'He was still there.' lands harder is also fair.",
+  "evidence": [
+   {
+    "line": 174,
+    "quote": "not anybody's idea of a prophet"
+   },
+   {
+    "line": 1409,
+    "quote": "How biblical."
+   },
+   {
+    "line": 495,
+    "quote": "Most of it was Revelation."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1341,
+  "quote": "He could have taken it.",
+  "keep_case": "none I can make. 'It' is two paragraphs from the scrap offer.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1353,
+  "quote": "Elijah didn't want to pile more onto David's plate.",
+  "keep_case": "Weak. 'Pile more onto David's plate' carries that David is already stretched, which the page shows; the wish sentence keeps the rest.",
+  "evidence": [
+   {
+    "line": 1232,
+    "quote": "I've got shifts. Benny quit."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1353,
+  "quote": "Elijah didn't want to pile more onto David's plate.",
+  "keep_case": "Weak. 'Pile more onto David's plate' carries that David is already stretched, which the page shows; the wish sentence keeps the rest.",
+  "evidence": [
+   {
+    "line": 1232,
+    "quote": "I've got shifts. Benny quit."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1399,
+  "quote": "That was a Tuesday. On Wednesday the delivery app sent him a notice. It thanked him for his service. His completion rate had fallen below the threshold for his market, it said, and it wished him luck. He'd dropped too many six-dollar runs to the hills.",
+  "keep_case": "A refrain. This is the second machine that thanks him on his way out: Claypot's exit AI thanked him for his candor, and now the app thanks him for his service. Cutting the second loses the pair.",
+  "evidence": [
+   {
+    "line": 451,
+    "quote": "Claypot's system scheduled his exit interview with an AI that thanked him for his candor."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "The Claypot exit line loses its echo."
+ },
+ {
+  "line": 1400,
+  "quote": "Here it was nothing, and it was everything, because it was all there was.",
+  "keep_case": "A callback. 'Nothing ... everything' is the thistle line from Chapter 3; now his seventeen dollars is the thistle in reverse. It also weighs the amount after the Stockton shower. The mirrored shape is the flagged one.",
+  "evidence": [
+   {
+    "line": 358,
+    "quote": "How it looked like nothing and then it was everything?"
+   },
+   {
+    "line": 1400,
+    "quote": "In Stockton seventeen dollars had been a shower."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1467,
+  "quote": "\"Look. People don't know what the fuck they want. People want everything to be smooth. Smooth ride, smooth sailing. You rock the boat just a little bit, you're the bad guy. It's all sunshine and rainbows, and they look at you like you're about to bring the storm down on them.\"",
+  "keep_case": "Setup. 'You rock the boat just a little bit, you're the bad guy' sets up the old man's own next turn ('Now you're the bad guy') and, in Chapter 26, Elijah's commitment to not rocking the boat. 'Bring the storm down' comes the week after he yelled at God and the first rain since April came down on him.",
+  "evidence": [
+   {
+    "line": 1472,
+    "quote": "But you say no once? Now you're the bad guy."
+   },
+   {
+    "line": 3066,
+    "quote": "his steadfast commitment to not rocking the boat"
+   },
+   {
+    "line": 1317,
+    "quote": "The first rain since April hit the roof of the Ranger like gravel off a truck."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The second 'bad guy' loses its first; Ch 26's 'not rocking the boat' loses where he heard it."
+ },
+ {
+  "line": 1518,
+  "quote": "He didn't know why exactly, but something about this one caught his attention.",
+  "keep_case": "A refrain. 'He didn't know why' is how the book marks his gut: the woman he listened to, the no to Gus, the email he stopped on. This line pays it by naming the feeling and listing what it told him before. 'Caught his attention' and 'caught his eye' do repeat.",
+  "evidence": [
+   {
+    "line": 887,
+    "quote": "He was always someone who had trusted his gut."
+   },
+   {
+    "line": 1015,
+    "quote": "He didn't exactly know why."
+   },
+   {
+    "line": 1518,
+    "quote": "the same feeling that told him to join the band"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1522,
+  "quote": "For whatever reason, or set of reasons, he decided to reply.",
+  "keep_case": "Weak. It marks the turn of the act in its own paragraph, but the next lines mark it too.",
+  "evidence": [
+   {
+    "line": 1525,
+    "quote": "He sent it."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1542,
+  "quote": "There was a certain sense of familiarity right away. If you'd asked Elijah to explain it, he couldn't. But something about that call",
+  "keep_case": "Weak. Only the gut refrain again; the offer keeps 'familiar' and 'something about that call'.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1542,
+  "quote": "But something about that call warmed a corner of the stove in his heart that hadn't been lit in a hot minute.",
+  "keep_case": "Weight, in the author's flat voice. 'He hadn't liked anything in a while' is his kind of plain feeling line, and it says something the stove does not: that for months nothing had pleased him at all, the depression the book raised in Stockton. The stove says a corner warmed; this says how cold it had been.",
+  "evidence": [
+   {
+    "line": 1032,
+    "quote": "Am I depressed?"
+   },
+   {
+    "line": 1543,
+    "quote": "He liked them. That was most of it."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1555,
+  "quote": "All his pent-up pain started rolling out of his lungs at once.",
+  "keep_case": "none I can make.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1576,
+  "quote": "That's not a limitation, Mr. Spreadsheet. That's the load-bearing wall.",
+  "keep_case": "Weak. 'Not a limitation' answers his 'scale' pitch head on, in her arguing voice, but her own callback in Chapter 27 drops it and keeps only the wall, as the offer does.",
+  "evidence": [
+   {
+    "line": 3218,
+    "quote": "That's the load-bearing wall. I meant it."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1589,
+  "quote": "the way coffee looks when you add too much cream",
+  "keep_case": "none I can make. The offer keeps CT's image.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1600,
+  "quote": "Something crossed her face, quick.",
+  "keep_case": "The vagueness may be on purpose. Why Grace wrote to him is left open (Lou had a reason), and Bidwell has somebody near him, close enough to eat with. 'Something crossed her face' leaves it unread; 'her smile slipped' names it. L1605 then names worry, so the reader gets a name anyway.",
+  "evidence": [
+   {
+    "line": 2774,
+    "quote": "there's a reason why I asked you to reach out to him"
+   },
+   {
+    "line": 2512,
+    "quote": "There is somebody near him. Close enough to eat with."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1618,
+  "quote": "But that's another story for another time.",
+  "keep_case": "Confusing. The uncle arrives with weight (lessons, the reason he became an Eagle Scout); without the aside a reader expects him back, and he never comes (the later uncles are Curtis's). The line closes that door on purpose. Grace makes the same move in speech a few pages on.",
+  "evidence": [
+   {
+    "line": 1618,
+    "quote": "was a big reason why Elijah eventually became an Eagle Scout"
+   },
+   {
+    "line": 1835,
+    "quote": "Long story. I'll tell you about it another time."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The uncle reads as a plant the book never pays."
+ },
+ {
+  "line": 1654,
+  "quote": "a big laugh that went off like a shot",
+  "keep_case": "none I can make.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1667,
+  "quote": "he was suddenly filled with an idea",
+  "keep_case": "Order. The present holds the idea back so his blurted question reveals it; 'he thought of the crates' gives it away a sentence early. The idea is also more than storage: the little arm running an assembly line is what his big arms could do, the hope he had in the truck.",
+  "evidence": [
+   {
+    "line": 1666,
+    "quote": "This guy's running a whole little assembly line off his desk."
+   },
+   {
+    "line": 1341,
+    "quote": "Somewhere there was a place that needed hands and couldn't pay for them"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The question loses its reveal."
+ },
+ {
+  "line": 1667,
+  "quote": "He hadn't meant to ask anybody, but sometimes the twists and turns of life had different plans.",
+  "keep_case": "none I can make.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1723,
+  "quote": "Lou said with a knowing gaze",
+  "keep_case": "A plant. Lou knows more than he says: he paid off the storage unit, and already knew the sale had not happened. 'A knowing gaze' is the one tell at this moment that Lou holds a card of his own while telling Elijah to keep one. The phrase is stock; what it carries is not.",
+  "evidence": [
+   {
+    "line": 4553,
+    "quote": "And that storage unit, down in California. That was me."
+   },
+   {
+    "line": 1663,
+    "quote": "Somebody had called it in with a card."
+   },
+   {
+    "line": 1670,
+    "quote": "Lou already knew the sale hadn't happened"
+   }
+  ],
+  "holds": "close",
+  "breaks": "Lou's secret has one less hint on the page."
+ },
+ {
+  "line": 1723,
+  "quote": "You don't want to play all your cards at once.",
+  "keep_case": "Two points and Lou's way of talking. 'All your cards at once' is about pace, his whole counsel ('take it slow', 'time to come around'); 'Never reveal all of your cards again' is about secrecy and the past mistake. Lou piles sayings on purpose: ace, cards, keep something, close to your chest.",
+  "evidence": [
+   {
+    "line": 1654,
+    "quote": "Just take it slow."
+   },
+   {
+    "line": 1729,
+    "quote": "You have to give people time to come around."
+   },
+   {
+    "line": 1727,
+    "quote": "Keep it close to your chest."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The slow-pace point leaves the speech."
+ },
+ {
+  "line": 1740,
+  "quote": "come on Fridays",
+  "keep_case": "The swap's reason is not on the page: Friday dinner is named twice before this line, in both of Grace's messages, and Lou's invitation answers it in the same words. 'Come on Fridays' is clear as it stands. The offer does no harm either, so little is lost.",
+  "evidence": [
+   {
+    "line": 1391,
+    "quote": "They both come to dinner Friday."
+   },
+   {
+    "line": 1527,
+    "quote": "They fight about it on Fridays."
+   },
+   {
+    "line": 1776,
+    "quote": "The whole co-op eats together on Fridays, in the shed"
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1743,
+  "quote": "Believe it or not, he had been",
+  "keep_case": "none I can make. The page gives no reason to doubt it; it is the narrator's voice only.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1743,
+  "quote": "He had worked on Priya's campaign for county commissioner",
+  "keep_case": "none I can make.",
+  "evidence": [],
+  "holds": "no",
+  "breaks": "nothing"
+ },
+ {
+  "line": 1753,
+  "quote": "made an exasperated face",
+  "keep_case": "none I can make. 'Rolled her eyes right back' answers Curtis's eye roll and carries it.",
+  "evidence": [
+   {
+    "line": 1750,
+    "quote": "Curtis rolled his eyes."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing"
+ }
+]

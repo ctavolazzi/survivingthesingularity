@@ -1,0 +1,643 @@
+[
+ {
+  "line": 4309,
+  "quote": "He did what he always did.",
+  "keep_case": "Weight of a refrain, and a callback. It is the middle of three \"always\" lines that open the scene on Lou as the fixed point while Elijah has been up all night re-fighting the meeting (where he always was, he did what he always did, he could always tell). It also names the three questions as Lou's habit, the one the book set up at the tailgate, where Lou answered Elijah with questions and Elijah's notebook recorded Lou as a question. The words are from his 19 Nov Doc (FINAL-StS-Manuscript.md). Honest: the three questions show the habit by themselves, so no fact is lost; what goes is the middle beat of the refrain.",
+  "evidence": [
+   {
+    "line": 4305,
+    "quote": "Lou was where he always was"
+   },
+   {
+    "line": 4315,
+    "quote": "Lou could always tell anyway."
+   },
+   {
+    "line": 2252,
+    "quote": "\"Question,\" Lou said. \"It's coming either way?\""
+   },
+   {
+    "line": 2262,
+    "quote": "Lou: if it's already decided, what are you doing on your knees?"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The refrain thins from three \"always\" to two. The paragraph still joins: \"he didn't answer it either\" runs into \"What'd you want to happen?\"."
+ },
+ {
+  "line": 4323,
+  "quote": "getting steadily more animated with each breath",
+  "keep_case": "A word the author chose and defended. On 27 Nov CT picked \"getting steadily more animated with each breath\" over his own plainer first try (EDITS.md, edit 300). The offer also changes the meaning: the sentence is about his hands, and \"animated\" is what the hands are doing; \"louder\" is volume, which nothing in the sentence sets up. The scene keeps Lou's hands moving after this (two fingers, a hand on the shoulder, both hands, palms up), so \"animated\" names what follows.",
+  "evidence": [
+   {
+    "line": 4323,
+    "quote": "Lou had started talking with his hands, getting steadily more animated with each breath."
+   },
+   {
+    "line": 4330,
+    "quote": "Lou pointed at him with two fingers."
+   },
+   {
+    "line": 4338,
+    "quote": "Lou put his other hand on the other shoulder."
+   },
+   {
+    "line": 4347,
+    "quote": "He stepped back and gave a big slow shrug, palms up."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "The sentence would move from gesture to loudness right after \"talking with his hands\", and words CT picked himself would be replaced."
+ },
+ {
+  "line": 4332,
+  "quote": "He took a kind of step back inside his own head.",
+  "keep_case": "The best case: it marks that he does not answer. He opens his mouth to argue and instead looks at himself, which is the move Lou is teaching, and the paragraph ends on him seeing he does the same thing. The words are his, from the 19 Nov Doc. But the pause is already carried by \"Elijah opened his mouth.\", the thought that follows is plainly his, and nothing later leans on the line. None of the five tests is met by the page.",
+  "evidence": [
+   {
+    "line": 4331,
+    "quote": "Elijah opened his mouth."
+   },
+   {
+    "line": 4333,
+    "quote": "He was doing the exact same thing they were."
+   },
+   {
+    "line": 4342,
+    "quote": "How hard is it to change yourself?"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing: the paragraph opens on the Montana missiles and \"those things\" still points back to Lou's \"nuclear winter\"."
+ },
+ {
+  "line": 4371,
+  "quote": "You've got eleven notebooks of the ways it goes wrong, Thoreau",
+  "keep_case": "Two things the offer drops. First, Lou says the number Elijah only thought a line before, which pays off the morning's \"Lou could always tell anyway\": Lou answers what Elijah did not say out loud. Second, \"the ways it goes wrong\" is half of a pair with \"how it goes right\", and that question is the one the Afterword opens and closes on. \"All those notebooks\" keeps \"how it goes right\" but loses the wrong half it is set against. Honest: \"eleven notebooks\" is said three times in the chapter, and that repetition is real.",
+  "evidence": [
+   {
+    "line": 4370,
+    "quote": "He had filled eleven notebooks with the people who would launch the machine."
+   },
+   {
+    "line": 4315,
+    "quote": "Lou could always tell anyway."
+   },
+   {
+    "line": 4951,
+    "quote": "What if it all goes right?"
+   },
+   {
+    "line": 5001,
+    "quote": "What if it all goes right?"
+   }
+  ],
+  "holds": "close",
+  "breaks": "Lou would no longer echo Elijah's unspoken count, and \"how it goes right\" would lose its matching \"goes wrong\". The sentence still works."
+ },
+ {
+  "line": 4374,
+  "quote": "Money tells you what got sold. It doesn't tell you who didn't eat.",
+  "keep_case": "The offer changes whose phrase it is. \"No column for\" is Marta's line from the night she broke his model, so the swap puts her words in Elijah's mouth at the moment he says his one idea out loud for the first time; \"tells you\" is his own way of talking about a measure, right after \"We measure the whole country by GDP.\" The line also sets up Thanksgiving: money can't tell you who didn't eat, and then the machine says it knows who ate and who didn't. The offer keeps \"who didn't eat\", so that setup survives either way. Honest: the shape is the mirrored kind CT has called AI-sounding, and that is the real case against it.",
+  "evidence": [
+   {
+    "line": 3508,
+    "quote": "Your machine's got no column for the stuff that actually kills these things"
+   },
+   {
+    "line": 4372,
+    "quote": "We measure the whole country by GDP. How much got made and sold."
+   },
+   {
+    "line": 4674,
+    "quote": "It says it knows who ate this week and who didn't."
+   },
+   {
+    "line": 4696,
+    "quote": "If it knows who didn't eat this week."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing on the page breaks; the offer would echo Marta's \"no column for\" in Elijah's voice."
+ },
+ {
+  "line": 4384,
+  "quote": "He had been carrying Lou's two sentences around for two weeks. You can't change anyone's mind. People have to change their own.",
+  "keep_case": "The two tellings are on purpose. The first is the sentence as he carries it, in Lou's own words (\"anyone's\", \"People\"), and it is what makes \"He thought she would be glad\" land: the reader holds what he is about to say and sees it coming. The second is the sentence turned toward her (\"anybody's, Grace\", \"They\"), with \"All I can do is show them\" after, and it is what she answers. The book's way of showing him carry Lou is a fragment quoted in his head, and this is the first of three. The offer keeps the two weeks and the kale, so what goes is the reader hearing the words before Grace does.",
+  "evidence": [
+   {
+    "line": 4339,
+    "quote": "You can't change anyone's mind."
+   },
+   {
+    "line": 4341,
+    "quote": "People have to change their own minds."
+   },
+   {
+    "line": 4413,
+    "quote": "He thought about Lou. The information they are given."
+   },
+   {
+    "line": 4563,
+    "quote": "then he heard Lou. How hard is it to change yourself?"
+   },
+   {
+    "line": 4390,
+    "quote": "You can't change anybody's mind, Grace. They have to change their own."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The first of the three Lou fragments he carries in his head would go, and \"He thought she would be glad\" would follow a pointer instead of the words."
+ },
+ {
+  "line": 4452,
+  "quote": "She wanted him to have an answer.",
+  "keep_case": "A list that builds, and a turn in who is seeing. The paragraph steps down: not shouting, pleading, wanting him to have an answer, and then his read that she would have taken almost anything. Each step is smaller and nearer to him, and the last one turns into his point of view (\"He could see\"), which \"He had only the one.\" answers. \"She wanted him to have an answer\" is her want, said flat, in the author's voice; \"would have taken almost anything\" is how little she was asking. These are his 19 Nov Doc words, unchanged. The merge keeps both ideas but folds the step from her want to his seeing it.",
+  "evidence": [
+   {
+    "line": 4452,
+    "quote": "She wasn't shouting anymore. She was pleading."
+   },
+   {
+    "line": 4453,
+    "quote": "He had only the one."
+   },
+   {
+    "line": 4454,
+    "quote": "I'm saying that it's not our responsibility to choose for them."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The run of three \"She\" sentences loses its last step; \"He had only the one.\" still has an answer to point to in the merged sentence."
+ },
+ {
+  "line": 4498,
+  "quote": "Elijah's voice was barely a whisper.",
+  "keep_case": "The offer tells what the line already shows: the ellipsis in \"I… did too.\" is him hardly getting it out. \"Barely a whisper\" gives what the ellipsis does not, how quiet it is. That matches her saying hers to the grass, and it makes the next beat make sense: she slows and waits for him to say something, as if what he said did not reach her. These are his 19 Nov Doc words.",
+  "evidence": [
+   {
+    "line": 4498,
+    "quote": "I… did too."
+   },
+   {
+    "line": 4496,
+    "quote": "She said it to the grass."
+   },
+   {
+    "line": 4500,
+    "quote": "She looked halfway over her shoulder and slowed, long enough for him to say something. When he didn't, she kept walking."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The offer would repeat what the ellipsis shows and drop the volume, the one thing the line adds."
+ },
+ {
+  "line": 4500,
+  "quote": "Her chin quivered only for a moment, threatening tears that didn't come.",
+  "keep_case": "The author's own words, written to fix this beat. On 24 Nov CT replaced her wet face, which he called too much, with this sentence nearly word for word, and said she should cry later or so you can hardly tell (manuscript/NOVEL-CANON-AND-CHANGE-RECORD.md, Nov 24). \"Threatening tears that didn't come\" says she nearly cried and held it; \"she didn't cry\" flattens that to a plain no. It also sets up where the tears do come: at the amp, when her voice goes.",
+  "evidence": [
+   {
+    "line": 4500,
+    "quote": "Her chin quivered only for a moment, threatening tears that didn't come."
+   },
+   {
+    "line": 4764,
+    "quote": "She got as far as the chorus before her voice went. She put her hand over her mouth, and nobody at the table said a word."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "It would replace a line the author wrote himself for this exact moment, and lose the near-cry that the amp scene pays off."
+ },
+ {
+  "line": 4502,
+  "quote": "watching her silhouette grow smaller and smaller",
+  "keep_case": "\"Silhouette\" already puts the fire behind her (she is walking toward it), and it says he can no longer see her face, only her shape, which is the loss the chapter ends on. \"Smaller and smaller\" is the slow, doubled phrase of a man watching the whole way, the same man who was counting her steps a line before; \"get small\" is one state, not the watching. The words are from his 19 Nov Doc, the chapter's last line. Ch 39 leans on her walking back toward a fire, and the present line already carries it.",
+  "evidence": [
+   {
+    "line": 4499,
+    "quote": "She turned her body away from him and took a step toward the fire. Then another. He counted her steps."
+   },
+   {
+    "line": 4848,
+    "quote": "a woman walking back toward a fire"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The chapter's last image would go from watching her the whole way to a single picture; the fire stays either way."
+ },
+ {
+  "line": 4529,
+  "quote": "Elijah's eyes glazed over, and he looked out past Lou",
+  "keep_case": "\"Glazed over\" is the author's narration from his dictation of this scene (EDITS.md, edit 359), while \"Elijah's eyes had filled\" two lines up is Claude's added line, so the offer removes his words and keeps Claude's. On the page it is the right signal: Lou has just called leaving foolish, and Elijah stops taking it in and looks past him over the grounds, already gone; the next long paragraph is him taking inventory of what he won't see again. \"Looked away\" loses that he has gone somewhere behind his eyes.",
+  "evidence": [
+   {
+    "line": 4528,
+    "quote": "It seems kind of foolish to throw this all away over what just happened."
+   },
+   {
+    "line": 4534,
+    "quote": "Elijah took inventory of what he knew he wouldn't see again, or feel again, for a while."
+   },
+   {
+    "line": 4527,
+    "quote": "Elijah's eyes had filled."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The far-off look that leads into the inventory would become a plain look away; the author's word would go and Claude's would stay."
+ },
+ {
+  "line": 4538,
+  "quote": "there was a little fear in his eyes, and the tears were welling up again",
+  "keep_case": "The author's narration from the same dictation (EDITS.md, edit 359: the step toward him, the fear and the tears). The outside view is on purpose: the scene is partly Lou's (\"Lou felt it\"), and the \"but\" sets body against eyes: he does not flinch, but the fear shows. That is what Lou answers, with his line and then the hug. \"He was a little afraid\" turns it into a feeling Lou cannot see. \"Again\" ties back to the filled eyes, and the offer keeps that.",
+  "evidence": [
+   {
+    "line": 4531,
+    "quote": "Lou felt it and kept the hand there anyway."
+   },
+   {
+    "line": 4538,
+    "quote": "Elijah didn't flinch, but there was a little fear in his eyes"
+   },
+   {
+    "line": 4540,
+    "quote": "Lou put his arms around him."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The visible tell Lou responds to would become an inside feeling; the hug still follows."
+ },
+ {
+  "line": 4645,
+  "quote": "eyebrows clenched together",
+  "keep_case": "The author's dictated words for this new scene (EDITS.md, edit 442: his brow and the pursed lips are listed as his). \"Clenched\" is a hard, forced word for a man who holds the controlling piece of eleven companies, and with \"He pursed his lips.\" after it the face tightens twice. \"Drew together\" is an ordinary frown. It is a strong word more than a wrong one.",
+  "evidence": [
+   {
+    "line": 4645,
+    "quote": "He pursed his lips."
+   },
+   {
+    "line": 5023,
+    "quote": "He holds the controlling piece of Claypot, eleven companies and fifty-three parcels."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing on the page; the author's word would become a softer one."
+ },
+ {
+  "line": 4685,
+  "quote": "\"What does this mean?\" Rosa said.",
+  "keep_case": "The best I can make: CT gave the question (edit 462), and Rosa, who came in looking the room over like someone deciding whether to buy it, is a natural one to ask it. But as the page stands it contradicts L4732, the speaker was Claude's pick, and L4732 is his 19 Nov Doc sentence, already changed once (\"since she sat down\") so it stays true to her greeting Curtis on the way in. Giving the question to Patricia breaks nothing for her, though it gives her a second question beside \"Who signs off on a thing like this?\". Only one of L4685 and L4732 can stay as it is.",
+  "evidence": [
+   {
+    "line": 4732,
+    "quote": "It was the first thing she'd said since she sat down."
+   },
+   {
+    "line": 4655,
+    "quote": "She kissed Grace on both cheeks and called Curtis mijo, and looked the room over like someone deciding whether to buy it."
+   },
+   {
+    "line": 4729,
+    "quote": "Who signs off on a thing like this?"
+   }
+  ],
+  "holds": "no",
+  "breaks": "If both L4685 and L4732 stay, Rosa speaks at L4685 and L4732 says she had not."
+ },
+ {
+  "line": 4732,
+  "quote": "It was the first thing she'd said since she sat down.",
+  "keep_case": "Weight, if the fix goes to L4685 instead. This is his 19 Nov Doc sentence, already tuned once (\"all day\" became \"since she sat down\") to stay true. It says her silence at the table was total: through the phones, the video and the fight she said nothing, and her first words are the ones that sit Curtis down. \"Everybody had forgotten she was there\" says they forgot her, not that she had been silent, so it does not carry the same thing. As the page stands it is contradicted by L4685, so it holds only if that question moves to someone else.",
+  "evidence": [
+   {
+    "line": 4731,
+    "quote": "\"Sit down, Curtis,\" Rosa said, and patted the bench beside her."
+   },
+   {
+    "line": 4688,
+    "quote": "\"Somebody needs to shut off our internet connection right now,\" Curtis said."
+   },
+   {
+    "line": 4685,
+    "quote": "\"What does this mean?\" Rosa said."
+   }
+  ],
+  "holds": "close",
+  "breaks": "If cut, the contradiction goes and her quiet still shows in \"Everybody had forgotten she was there\"; what goes is that her first words at the table were the ones that sat Curtis down."
+ },
+ {
+  "line": 4733,
+  "quote": "You told me it doesn't change my dinner.",
+  "keep_case": "\"Dinner\" is what the rest of her beat leans on: she picks up her fork, asks if it was true, and answers it herself with \"Pass the lamb\", and the table keeps the food moving. The machine has just said it knows who ate; Rosa's test is the plate in front of her. The offer moves her question to whether she can be replaced, which was Curtis's flirt, not her worry. People also remember a promise by what it meant to them, and three years on, \"it doesn't change my dinner\" is a fair memory of a man telling her no robot could replace her. \"I've had enough changing\" still matches Ch 17 exactly. Honest: the words she quotes are no longer in Ch 17 since edit 411, and a careful reader will not find them.",
+  "evidence": [
+   {
+    "line": 1966,
+    "quote": "I've had enough changing."
+   },
+   {
+    "line": 1968,
+    "quote": "they could make a bajillion robots and none of them could ever replace you here in my heart"
+   },
+   {
+    "line": 4735,
+    "quote": "\"Pass the lamb,\" Rosa said."
+   },
+   {
+    "line": 4736,
+    "quote": "They kept the food moving."
+   }
+  ],
+  "holds": "close",
+  "breaks": "Her question would stop being about the dinner on the table, which \"Pass the lamb\" answers."
+ },
+ {
+  "line": 4783,
+  "quote": ", confused",
+  "keep_case": "The best case: CT asked that Elijah not suspect what it is at all (edit 454), and \"confused\" pins his reaction as not knowing, while the reader, fresh from Ch 38, knows why every phone is going off. But his thought, \"I just turned on do not disturb,\" already shows he takes it for a phone fault. None I can make that the page proves.",
+  "evidence": [
+   {
+    "line": 4782,
+    "quote": "He put it on do not disturb and turned it face down."
+   },
+   {
+    "line": 4662,
+    "quote": "It was one sound, forty phones on plywood, like a truck going over a cattle guard."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing."
+ },
+ {
+  "line": 4784,
+  "quote": "While they bickered and argued on the farm about what to do,",
+  "keep_case": "The clause is CT's own words from his dictation (EDITS.md, edit 462). It is the only line on the drive that ties his phone going off to the table in Ch 38, so the reader knows it is the same evening and the same message; the offer keeps that. \"Bickered\" is what the co-op scene was, a real fight and a petty one (the squash, a chair scooted six inches, Patricia crying into a napkin); \"argued\" alone loses the petty half. And the book does call the co-op \"the farm\" (the reader in the Meanwhile, Elijah to the girl in the bar). Honest: \"they\" has nothing to point to in this chapter, and \"the farm\" sits in the sentence about his grandmother's place, so a reader can stumble. The case is for his words and \"bickered\"; the pronoun is a real problem.",
+  "evidence": [
+   {
+    "line": 4640,
+    "quote": "\"The farm boy left,\" the reader said."
+   },
+   {
+    "line": 4893,
+    "quote": "\"It's a farm,\" he said to the girl."
+   },
+   {
+    "line": 4736,
+    "quote": "Somebody eat the damn squash."
+   },
+   {
+    "line": 4728,
+    "quote": "scooted her chair six inches back from Patricia's"
+   },
+   {
+    "line": 4737,
+    "quote": "Patricia was blowing her nose in a cloth napkin"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The offer drops CT's \"bickered\" and \"on the farm\"; it does fix the pronoun."
+ },
+ {
+  "line": 4813,
+  "quote": "In one moment, the last few years flashed through his mind like a bullet train on an exponential growth curve.",
+  "keep_case": "CT dictated this line and said he liked it (EDITS.md, edit 445). It sits in a light beat (David has just said he was wrong, Elijah smirks through his teeth and smacks the bar), which is where the writing rules welcome a quip. And it is a callback in Elijah's own trade: the book opens his fear on \"He knew exponentials\" and on the curve that looks manageable right up until the knee, and Devendra's \"long, slow curve\". The last few years are the knee of that curve, and the line says so. \"Went through his head all at once\" loses the curve.",
+  "evidence": [
+   {
+    "line": 341,
+    "quote": "He knew exponentials."
+   },
+   {
+    "line": 342,
+    "quote": "The curve lies to you at the beginning. It sits there looking manageable right up until the knee."
+   },
+   {
+    "line": 189,
+    "quote": "It's a curve, Elijah. A long, slow curve."
+   },
+   {
+    "line": 4811,
+    "quote": "Elijah smacked his hand on the bar top."
+   }
+  ],
+  "holds": "yes",
+  "breaks": "The book's last word on the curve would go, and a line CT said he liked would be replaced."
+ },
+ {
+  "line": 4824,
+  "quote": "From now on he would have to be careful in here, more careful than he used to be. He would have to listen.",
+  "keep_case": "\"More careful than he used to be\" points at what he used to be in this room: the man who slid a napkin to the realtors and explained too long. David has just given him the look from when they were eight and Elijah was explaining something too long, and later in the bar Elijah catches himself before going off at the girl's laptop. \"Careful\" is that restraint, and \"He would have to listen\" is its other half. The offer keeps \"listen\" but drops the comparison with his old self in here. CT kept this sentence when he rebuilt the bar scene (edit 445). Honest: \"careful\" is vague on its own, and it comes twice.",
+  "evidence": [
+   {
+    "line": 4823,
+    "quote": "looked at him like he had when they were eight and Elijah was explaining something too long"
+   },
+   {
+    "line": 4892,
+    "quote": "Five years ago he'd have gone off."
+   },
+   {
+    "line": 4908,
+    "quote": "on the same stretch of wood where he'd once slid a napkin across to three men he thought he was saving"
+   }
+  ],
+  "holds": "close",
+  "breaks": "The line would lose \"than he used to be\", the tie to his old self in this bar that L4892 pays off."
+ },
+ {
+  "line": 4922,
+  "quote": "but as he was just about to touch the notification, a second text appeared",
+  "keep_case": "CT's dictated sentence, nearly word for word (EDITS.md, edit 454). The slow clause holds the reader at his finger, and the second text lands at the instant he reaches for the first, from a number that already knows his full name; that timing is why he is \"Suspicious\" and why the sender seems to be watching. \"Appeared\" is eerier than \"came in\". The offer keeps the timing, so what goes is his wording and the held beat.",
+  "evidence": [
+   {
+    "line": 4920,
+    "quote": "a single text from an unknown number, with his full name."
+   },
+   {
+    "line": 4921,
+    "quote": "Elijah Gaelen Madrone."
+   },
+   {
+    "line": 4924,
+    "quote": "He decided to ignore it for now."
+   }
+  ],
+  "holds": "close",
+  "breaks": "nothing on the page; the author's dictated wording would be replaced."
+ },
+ {
+  "line": 4932,
+  "quote": "it went all the way down",
+  "keep_case": "Repetition for weight, built inside one paragraph. The paragraph moves down and then up in his body: the cold breath goes all the way down, then something starts in his chest and comes up slow to his face, and then he names it, people all the way up and all the way down. The first \"all the way down\" is the body feeling it before he says it, and the closing line gathers both directions. \"It went deep\" breaks that echo at the end of the ending CT loves.",
+  "evidence": [
+   {
+    "line": 4932,
+    "quote": "It was brisk, and it went all the way down, and he felt alive."
+   },
+   {
+    "line": 4932,
+    "quote": "Something started in his chest and came up slow, and by the time it reached his face it was a smile."
+   },
+   {
+    "line": 4932,
+    "quote": "People all the way up and all the way down."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The closing line would lose its echo in his breath; the paragraph still reads."
+ },
+ {
+  "line": 4944,
+  "quote": "Their story follows a man who wants machines to make his friends more capable, helps set off something with very different consequences, and has to learn what responsibility looks like after the demonstration. His teachers are people who know things he doesn't. Some of the people who tell him he's wrong are right: about who gets paid, who gets asked, and what it costs the ground. He gets better when he starts listening.",
+  "keep_case": "It is the only place in the back matter that states the arc in his words: he learns from people who know things he doesn't, and gets better when he starts listening. But the ending shows it, the Afterword says the people who refuse are right and names Patricia and Wren, and the next paragraph already says he is wrong about plenty. Three of the four sentences are his original text. Nothing on the page needs them.",
+  "evidence": [
+   {
+    "line": 4824,
+    "quote": "He would have to listen."
+   },
+   {
+    "line": 4981,
+    "quote": "Patricia wasn't wrong to refuse. Neither was Wren."
+   },
+   {
+    "line": 4946,
+    "quote": "Elijah makes the same call. He pays a lot more for it, and he's wrong about plenty on the way."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing: \"This is a novel. Elijah Madrone and the co-op are fiction.\" runs into \"I'm not worried about the machines.\""
+ },
+ {
+  "line": 4965,
+  "quote": "We are getting better at producing things while people are less able to obtain them.",
+  "keep_case": "The three short lines build (the food can still grow, the houses can still stand, the machines can do what they were built to do) and turn on \"And yet\", a list the author built, and the food-and-house pair runs through the whole Afterword. It is also the line the L4967 swap was offered on: if L4966 goes, \"the threat isn't that we learned to grow food more efficiently\" becomes the only line in that paragraph saying the machines are not the problem. But the point is made again a few lines on, and in About This Book.",
+  "evidence": [
+   {
+    "line": 4971,
+    "quote": "Machines could grow our food and build our houses automatically."
+   },
+   {
+    "line": 4990,
+    "quote": "why can't it help grow food and build a house?"
+   },
+   {
+    "line": 4972,
+    "quote": "We already have abundance. What we lack is distribution."
+   },
+   {
+    "line": 4945,
+    "quote": "I'm not worried about the machines."
+   }
+  ],
+  "holds": "no",
+  "breaks": "If both this trim and the L4967 swap are taken, the paragraph loses every statement that the machines work and the sharing fails; L4945 and L4972 still carry it."
+ },
+ {
+  "line": 4967,
+  "quote": "the threat isn't that we learned to grow food more efficiently. It's that we failed",
+  "keep_case": "The Afterword is his argument in his own voice, from the 19 Nov Doc, not a character's line, and the \"isn't\" here does work: it names \"the threat\", answering the fear the section opens on, and says the efficiency itself is not the enemy, which is the book's stated position. \"Then we failed\" keeps the failure but drops that the machine is not the threat. If the L4965 trim is taken, this is the only line in the paragraph that says so. Honest: it is the mirrored shape CT has called AI-sounding.",
+  "evidence": [
+   {
+    "line": 4960,
+    "quote": "When someone says, \"AI will take my job,\" listen to what follows."
+   },
+   {
+    "line": 4945,
+    "quote": "I'm not worried about the machines."
+   },
+   {
+    "line": 4966,
+    "quote": "The machines can do exactly what they were built to do."
+   }
+  ],
+  "holds": "close",
+  "breaks": "The sentence would no longer say the machine is not the threat; with the L4965 trim also taken, that point leaves the paragraph."
+ },
+ {
+  "line": 4978,
+  "quote": "If we have all the tools necessary to feed, clothe, and house every person on the planet, why wouldn't we?",
+  "keep_case": "It is the hinge question the next line answers (we could, instead we have), in the Afterword's habit of asking, and \"feed, clothe, and house\" echoes Elijah's ALC test. But L4971 already says we could have a world where AI and robots provide for every single person, and L4979 opens on \"We could have a society\" without needing the question. Nothing on the page leans on it.",
+  "evidence": [
+   {
+    "line": 4372,
+    "quote": "Is everybody fed, housed, doctored."
+   },
+   {
+    "line": 4971,
+    "quote": "We could have a beautiful world where AI and robots provide for the physical survival needs of every single person."
+   },
+   {
+    "line": 4989,
+    "quote": "So let's start asking better questions."
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing: L4977 runs into \"We could have a society...\" cleanly."
+ },
+ {
+  "line": 5028,
+  "quote": "At the co-op. Grace runs the town kitchen and the route. Marta Okonkwo runs the shed. She modeled in Los Angeles at sixteen, for two years, before the plant. Denny Osei runs the channel. Lou Parker grew pears outside Ukiah and grows most of what is on the table. Curtis Cudworth drives the route. Priya Ratna digs the pits. Reuben Vance handles the part of the machine that runs on paper. Frank Kowalski ran the hardware store and then the tool library. Tyler writes the firmware. Patricia Ashby speaks for the grower network and asks what a thing costs before anyone else does. Irene Calder owned the forty acres before the land trust; her late husband Walt Calder ran hay on them and left the packing shed and the stove. Rosa Olivera Martinez packs fruit. Wren, a Gen Z artist born in 2001, leads the Sunday circle and paints the seed house. Hector and Lupe Ochoa grew plugs at the north houses until the fall of 2027.",
+  "keep_case": "A few phrases appear nowhere else: Wren as Gen Z, born in 2001 (the body only says she was twenty-four), and Patricia asking what a thing costs before anyone else; Rosa's surname is only here too, but the trim keeps names. The rest is in the body: Marta's modeling, Lou's pears outside Ukiah, Walt's packing shed and stove. The trim saves about 24 words. Nothing in the novel needs the extra phrases.",
+  "evidence": [
+   {
+    "line": 2228,
+    "quote": "She was twenty-four"
+   },
+   {
+    "line": 3102,
+    "quote": "Marta had modeled when she was sixteen, in Los Angeles, for two years she never talked about."
+   },
+   {
+    "line": 2193,
+    "quote": "He'd grown pears outside Ukiah"
+   }
+  ],
+  "holds": "no",
+  "breaks": "nothing."
+ },
+ {
+  "line": 5030,
+  "quote": "The Bear Flag. David's bar, in the town where Elijah and David grew up.",
+  "keep_case": "Every place in the list is given in the body: the Bear Flag's county (the note on the map), that David and Elijah grew up together, the farm ten miles out of town, Stockton two hours from home, the rose garden as where she lives. The list is a reader's index in story order, from the Bear Flag out and back to the rose garden. No fact is lost. If the span is cut as written (\"The Bear Flag...\" to \"...after the farm is sold.\"), the heading \"The places\" is left over nothing, so it would have to go too.",
+  "evidence": [
+   {
+    "line": 5005,
+    "quote": "Ma's farm, the Bear Flag and Santa Rosa are in Sonoma County, California."
+   },
+   {
+    "line": 351,
+    "quote": "His mother lived ten miles out of town, on the farm."
+   },
+   {
+    "line": 5029,
+    "quote": "The places"
+   }
+  ],
+  "holds": "no",
+  "breaks": "The heading \"The places\" (L5029) would sit over nothing unless it goes too."
+ },
+ {
+  "line": 5039,
+  "quote": "Late 2022. Chat Horizon goes public. The toast at the Bear Flag. The bet.",
+  "keep_case": "Setup and a fact. If only this line goes, the next entries lean on it: \"eleven months after the toast\" dates the layoff from a toast the timeline would no longer place, and this is the only entry for the bet. If the whole timeline goes (the cut list's span runs to Thanksgiving 2027), one fact goes with it: the body never prints the year 2026, so the eighteen dark days, the amp on the tailgate and the free files are dated only here; the body has June 12 with no year. These are Claude's words, added 20 Nov, so nothing of CT's is lost.",
+  "evidence": [
+   {
+    "line": 5041,
+    "quote": "Fall 2023. Elijah is laid off, eleven months after the toast."
+   },
+   {
+    "line": 5049,
+    "quote": "June 12, 2026. The big models go dark for eighteen days."
+   },
+   {
+    "line": 2948,
+    "quote": "On June 12 the big models went dark."
+   },
+   {
+    "line": 5038,
+    "quote": "The timeline"
+   }
+  ],
+  "holds": "close",
+  "breaks": "Cut alone, L5041's \"the toast\" has no date in the timeline. Cut whole, the heading \"The timeline\" (L5038) sits over nothing and the year 2026 leaves the book."
+ }
+]

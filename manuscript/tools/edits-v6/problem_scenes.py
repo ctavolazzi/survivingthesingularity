@@ -1,8 +1,20 @@
+"""The scenes where people hit a problem and work it out on the page (CT, 29 Nov: "I want to see people solve
+problems").
+
+    python3 manuscript/tools/edits-v6/problem_scenes.py OUT/v6.txt OUT.csv OUT.xlsx [--edit N]
+
+R below is written by hand: one row per scene (the scene sheet's #), with the problem, how it is worked out, who
+changes, the kind, the size, and a phrase that finds a line in the scene. The script finds each scene in the built
+book and the line, and writes the CSV and a workbook whose # links to the scene sheet. --edit N says in the workbook
+which edit the book stood at (default: read from the newest row of ops.py).
+"""
 import csv, re, sys
-sys.path.insert(0,'/home/user/ctavolazzi/survivingthesingularity/manuscript/tools/edits-v6')
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
 import scene_sheet
-S='/tmp/claude-0/-home-user/69d20e1a-5739-59ee-bef1-b8c7c1891b5e/scratchpad'
-N='/home/user/ctavolazzi/survivingthesingularity/manuscript/novel/'
+N = str(HERE.parents[1] / "novel") + "/"
+EDIT = sys.argv[sys.argv.index("--edit") + 1] if "--edit" in sys.argv else max(n for n, *_ in __import__("ops").OPS)
 BOOK=sys.argv[1]
 sc=scene_sheet.scenes(BOOK)
 sheet=[r for r in csv.DictReader(open(N+'scene-sheet-2026-11-27.csv',newline=''))]
@@ -79,7 +91,7 @@ for rw in ws.iter_rows(min_row=2):
 ws.freeze_panes='B2'
 w2=wb.create_sheet('Read me')
 for t in ['Scenes from Chapter 16 on where people hit an obstacle and work it out on the page: %d of the 95 scenes in those chapters.' % (len(out)-1),
- 'Counted by Claude from the scene sheet on 29 Nov 2026, with the book at edit 494. Each # opens that scene\'s row in the scene sheet.',
+ 'Counted by Claude from the scene sheet on 29 Nov 2026; this build is at edit %s. Each # opens that scene\'s row in the scene sheet.' % EDIT,
  'Kind: "Argued and settled" is a disagreement talked through to a decision. "Taught" is one person showing another. "Fixed by hand" or "by asking" is a fix with little talk.',
  'Size: Small is a few lines inside a larger scene. Full is most of a scene.',
  'Not in this list: scenes where a problem is raised and not solved (the pay vote, the county vote, the arms), and scenes where one is solved in a sentence of summary (the boxes\' first week and the third build weekend in Chapter 19, Irene and Dale reworking the trust in Chapter 23, Frank\'s deal in Chapter 25).']:

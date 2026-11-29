@@ -6585,6 +6585,246 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      His: Grace's three sentences, nearly word for word. Mine: "So nobody gets paid," / "Everybody gets a little.",
      "out of the market sales", "a wage", "for grocery money".
 
+495. **Chapter 17: the Sunday table, a new scene between the first Friday dinner and the truck.** CT, 29 Nov (a new
+     chat, by voice): "when they say, Curtis, you have a problem with capitalism, and he's like, I don't have a
+     problem with capitalism, I have a problem with billionaires. It's a difference. And then they discuss it ... I
+     want it to be brief." "this is a get to know you scene ... we, as the readers, are getting to know what their
+     priorities are." "And that's enough, right? Like, we don't need to have the eating scene." Asked where it goes:
+     "Log the edits after you write them from your read of the text and context."
+     **Rebuilt the same day, with 496 and 497, on CT's word: "Rebuild 495 to 497 as One each."** What he had heard
+     back first: his "first big-time interaction" had been placed second, after the Friday dinner; his "brief" scene was
+     long; the tour was written as a break from the truck, which he had said he liked less. The choice was then worked
+     through five paths (`decisions/2026-11-29-ch17-sunday/`, `WRITING-INSTRUCTIONS.md` 15j). What "One each" is: the
+     second Sunday, 16 March by the calendar sheet, before the first Friday dinner; each side gives one thing and keeps
+     one (he gives the music question and keeps the arms; they give the truffle sniffer that never happened and Grace's
+     seven years, and keep what they hope he will be).
+     What moved:
+     - The whole Sunday (table, walk, truck, Lou and Grace in the kitchen) now sits after "Nobody had told him he could
+       come on Fridays, and he hadn't asked." and before "The co-op ate together every Friday." It opens "On his second
+       Sunday". The truck scene's own words are unchanged except "He hadn't noticed it at the dinner" (now "in the
+       kitchen").
+     - Priya and Curtis are met at the Sunday table, in the book's own sentences for them (the pencil, the county
+       commission, "She argued with the radio"; the gray ponytail, the basement, "the jolliest prophet of doom"). At the
+       Friday dinner Priya's line is now "That was Priya, at the far end, who hadn't said a thing since the check-in. It
+       was not like her."; "said a man with a gray ponytail" is "Curtis said"; and the paragraph opens "Curtis had kept
+       his glass on the table. He read the internet".
+     - The tour is the walk to the truck: the warehouse, the batteries, the ponies, then the equipment shed, then the
+       truck. Nobody leaves the truck and comes back.
+     - After the Friday dinner the book goes to the ride with Curtis: "A few days later, Curtis asked" (was "Two days
+       later", edit 410, which counted from the truck).
+     - Grace's aside at the Friday dinner, "He's got a thing about capitalism," (edit 415, Claude's wording, put there
+       so the ride had a setup) is now "You've seen how he gets," because Elijah has heard it at the Sunday table.
+     - The Klingon is "taH pagh taHbe'" (To be or not to be) and "Qapla'!" CT asked "Is there perhaps a better thing for
+       him to say in Klingon?"; the first line was Claude's offer and he has not ruled on it.
+     **Invented in the rebuild:** "He had heard them through that wall his first week, asking each other whether he was a
+     good idea, and he stopped on the step." (from the voices in the chapter's first paragraph); Lou's "The whole co-op
+     eats together on Fridays, in the shed. Come."; "A few days later"; "You've seen how he gets,".
+     Where: after the notebook page that closes the Friday dinner ("pushing away at the darkness that had invaded his
+     heart."), in place of "That Sunday Grace helped him clean out the truck." The scene is in the kitchen trailer with
+     Grace at the stove and Lou, Marta, Priya and Curtis at the table. Full text: `manuscript/tools/edits-v6/ops.py`,
+     the two rows numbered 495.
+     Moved, not repeated: "Common misconception! I don't hate the theory of capital, I hate billionaires." and "Elijah's
+     mind snapped to the two billionaires still saved in his phone" (edit 414) leave the ride with Curtis and open this
+     scene, with his "There's a difference." The ride now goes from "You don't knock out a wall till you know what it's
+     holding up." straight to "So go on. What's your solution, then, bud?" Elijah's "Curtis, you hate capitalism. Why
+     are you defending it?" is out.
+     His, word for word or nearly: Curtis, "Anybody who hoards that much wealth in the face of this much suffering is
+     not my friend."; the insect lines ("We've lost eighty percent of the insects ... Everything relies on them.");
+     Priya, "See, this is where we actually agree. Because while I do respect the power and necessity of monetary
+     policy", "I mean, Curtis, if nothing else, billions of people on the planet use it. That alone makes it worth
+     paying attention to, don't you think?", "Ugh. You don't understand anything, Curtis. How are you twice my age, and
+     yet you know half as much?"; Curtis, "I think it wouldn't be necessary if we were able to automate food production
+     so that everyone on the planet just had enough to eat." and "Lou, there wouldn't be such a thing as poverty if we
+     didn't worship money."; Lou, "I agree that monetary policy is important, and I agree that a lot of the bullshit we
+     have to deal with would be completely unnecessary if everyone had food and shelter", crime and "People stealing
+     just to eat", "do you want to tell that to the single mom who got herself and her family out of poverty by opening
+     a bakery?", and the *A Bug's Life* lines; Marta, "Yes, but until then, it's better to know how to use it than to
+     be the holiest monk at the food bank." and "Speaking of debt, Lou. At some point, we do need to address farm's
+     credit card usage." ("the farm's" on the page); Elijah's musician and code lines ("You look at symbols on a page
+     and your brain turns them into emotion."); Priya, "Huh. Never thought of it that way."; "What language was
+     that?"; Grace, "Klingon. Curtis speaks Klingon."; "Curtis!"; "Well, food's almost done. You guys ready to eat?";
+     Lou, "Grace, why don't you give him the tour?"; "I gotta clean out my truck anyway."; "Why don't we walk over
+     there?"; "Let me give you a hand." "Really?" "Yeah. I don't mind."
+     Context from CT, NOT for the page: "Right now, I want to change it so that it's more like they're trying to
+     teach him. They're trying to deprogram him." Elijah on the billionaires: "I don't want him to actually say that,
+     but that's the gist. He'll think it to himself." Marta "doesn't know that, and neither do most of the rest of
+     them. But there's some conjecture from the people who actually watched his videos that he was just some fucking
+     homeless guy figuring it out."
+     Mine: the opening (the smell of onions, who is in the trailer); "Just admit it, Curtis," before his line; what
+     Elijah remembers of Ruby and Gus (both facts are on the page in Chapters 10 and 11); Priya's correction; the small
+     actions (the spoon, the mug, the pencil, Lou's face, the forks); "She was the co-op's treasurer, and it was her job
+     to notice."; the old man's line is quoted from Chapter 15; the truck's first sentence reworded so she fetches the
+     bags on the way.
+     (The four paragraphs above describe the first placement; the note at the top of this entry says where it is now.)
+     **Invented, for CT to rule on:** Elijah's question that stops the table, "Does anybody here read music?" (CT gave
+     the moment, not the question). Priya's "Seventy-six. Flying insects, twenty-seven years, nature reserves in
+     Germany." (the study behind Curtis's number is Hallmann and others, 2017: 76 percent of flying insect biomass over
+     27 years in German nature reserves; Claude's recollection, not looked up in this chat). The two Klingon lines
+     (first "tlhIngan Hol Dajatlh'a'?", Do you speak Klingon?; now "taH pagh taHbe'", To be or not to be) and "Qapla'!"
+     (Success!). CT took "taH pagh taHbe'" on 29 Nov (edit 500).
+     **Collides with Chapter 34**, where Curtis says "I'm also a Trekkie" to "Blank faces, all the way down the
+     plywood" and "Nobody's seen Star Trek around here?" If Grace can name his Klingon here, the faces there are not
+     blank. Not changed. Recommendation: "Blank faces" becomes "Groans".
+     **Close to a line already in the book:** Priya, Chapter 26: "Anyone who hoards that much wealth and doesn't use it
+     to immediately try and solve problems like homelessness is just leveraging suffering for their own gain." Left as
+     it is; here she says they agree.
+     Open: "Twice my age" sets Priya's age against Curtis's for the first time. Grace's "You from the city? What's your
+     deal?" at the truck now comes an hour after he told the table he was a musician; left.
+
+496. **Chapter 17, the truck: Grace ribs him, then "Good Lord", then the farm seen whole for the first time.** CT, 29
+     Nov: "She needs to like lightly make fun of him. Like we're teasing out her sense of humor ... find something in
+     the truck that isn't embarrassing at all ... he gets defensive but not really ... she's like, I'm kidding, and
+     like smacks him, and she's like, good Lord. You must have been through a lot out there. And instead of like
+     minimizing it ... She'll empathize." "I don't think up until this point we've like properly described the scale of
+     the farm. And so this is our opportunity."
+     Where: after "Pepper spray and a big stick. And you lived like this for how long?" and before the blanket and the
+     amp. **In the rebuild** the view comes after the walk, so it reads "He had just walked through a good
+     piece of the place, and he still hadn't taken it in.", the warehouse line is "Curtis had clearly spent a lot of
+     effort on climate control." (CT: "Really whoever set it up clearly spent a lot of effort"), "three weeks" is "a
+     week and a half", and it ends "Grace ducked back into the cab. She pulled the blanket off the floor". Full text: `ops.py`, row 496.
+     His: "I'm kidding", the smack, "Good Lord.", "You must have been through a lot out there." "You wouldn't believe
+     me if I told you." "You know what I believe?" "Look at all that."; the view, in his words and order (the trees
+     "quite dense" along the creek, the pond "a little ways off", rolling hills to a set of foothills, one isolated
+     mountain that is not "a gigantic volcano" but "a sizable elevation", crop fields "plopped throughout" with their
+     lines, a cluster of trees shading the house inside it, the farm "spread out over" nearly a hundred acres, clusters
+     of four or five cottages with a barn and a silo that "hadn't been used in years ... classic", solar on roofs and
+     ground mounts, filtration systems, "a warehouse with a whole bunch of AC units", "clearly spent a lot of effort on
+     climate control", free-range animals where the hills roll, "rows and rows and rows of crops"); the kids heard and
+     not seen, "jumping on hay bales"; "after all that time spent behind a desk or in dingy little dive bars, having
+     people yell inches from your ear because everything's so loud. It was nice to be out there in the clean air ...
+     with the sounds and smells of animals"; Grace on the land ("originally 40 acres, starting from Lou's thing with
+     the 5 families ... an additional 40 acres ... because they got an endowment ... buying up little parcels ... as
+     the neighbors will sell to them. They just bought a really nice one with a big oak tree on it. And the kids love
+     that"); "Too long." "I'm joking, of course. I love it here. I don't really want to go anywhere else." "this is my
+     7th year." "Long story. I'll tell you about it another time, but I've been a farmer professionally for most of my
+     life. Didn't start that way, though." "Most people who do this kind of work grow up with it, but I learned it in my
+     20s." "I used to travel around to different people's farms in the Emerald Triangle".
+     Context from CT, NOT for the page: "We can say she was a trimmigrant without saying she was a trimmigrant."
+     Mine: the thing she ribs him about is the stick already on the page ("Does it have a name?" to "did it come with
+     the truck?"); "Look, there were a couple of nights down there"; "For three weeks he had kept his head down over a
+     broom and a pump"; "butte" for the mountain (the word used for a lone hill in eastern Washington); "irrigation"
+     for his "hydration systems"; "Is all of this the co-op?" "Just about."; "and help them with all kinds of tasks";
+     "Elijah had played enough gigs around Ukiah to know what got harvested up there every fall. He didn't ask."; "The
+     truck's not going anywhere, and Lou said to give you the tour."
+     **Open, CT has not ruled:** who owns the first forty acres. The book says the co-op stands on Irene Calder's
+     forty, leased month to month (Ch 20 "forty acres that weren't his", Ch 23, Ch 26 "the forty acres", the Appendix
+     "Irene's forty acres"), and Reuben's company offers on it. Grace's lines here do not say who owns what, so they do
+     not contradict those pages; they do make the farm nearly a hundred acres with cottages, a warehouse and a petting
+     zoo, which the later chapters never mention. Recommendation given to CT: the first forty is still Irene's, the
+     endowment forty and the parcels are owned.
+     Not on the page yet, in the Drive notes only ("03 Marta Okonkwo"): Marta "came in the second crop" with her
+     husband, came out on the farm, they still talk, a second marriage to a woman also ended, she and her ex-wife tried
+     to adopt. CT: "This could all be exposition that Grace gives to Elijah too ... But there's also other parts of the
+     story" where it could go.
+
+497. **Chapter 17: the tour (the automated starts, the truffle sniffer, the power, the ponies).** CT, 29 Nov: "I feel
+     like it would be a missed opportunity if we didn't have a scene with automation in the book." Told that Chapters
+     19 to 22 are the co-op building its first automation: "I don't want that anymore. I'm changing my mind about that.
+     Because this is billed as a solarpunk novel, so he's going to show up on a solarpunk farm. And they have this
+     automation running with the seedlings, but they don't have any, like, field automations. And that's where Elijah
+     comes in."
+     Where (first placement): inside the truck scene, as a break from the cleaning. **In the rebuild** it is the walk
+     from the kitchen trailer to the truck, as CT asked ("I like that better than they just, you know, take a break from
+     cleaning out the truck"), and it ends at the equipment shed: "That's the dry end," Grace said. "That was going to
+     be for your arms. I'm sorry about that. I really am." / The crates were sitting in a pole barn out past the grange,
+     and Lou had said Grace most of all. "Thanks," Elijah said. He kept his eyes on the swallows until the shed was
+     behind them. **Invented:** that exchange (the shed and its swallows are from Grace's email in Chapter 15; "Grace
+     most of all" is Lou's line in the barn). Full text: `ops.py`, row 497.
+     His: "rows and rows and rows" of starts "in various stages of development", "all motorized with sensors"; "Curtis
+     worked his ass off on this"; the truffle sniffer, "a little robot on wheels", pointed out and not handed over;
+     "one of the first big grants Marta got went to that. It's a truffle sniffer." "Really? Are you serious?" "Yeah, it
+     can detect truffles in the ground." "we had this one idea once upon a time"; "truffle starts in pine tree roots",
+     "saw it on YouTube and it looked really cool, so we got all hyped about it." "Did it work?" "Never happened. We
+     couldn't get the startup funding."; "Do you power all this off the ground mounts?" "Not all of it, no. We do still
+     have to buy some power"; "the rest of the time, we do, yes, run off of solar and battery. We have some of those big
+     ass wall batteries in that little shed over there. So don't go ramming your truck into it."; "Dang, that was my
+     plan." "Well, too bad, cowboy." "Ooh. Do you know how to ride a horse?"; the ponies ("These are full grown. They
+     will never get bigger than this."; hip high, babies "the size of dogs"; "This is the cutest goddamn thing I've ever
+     seen. What? You have a petting zoo with ponies?" "Yep, we sure do." "Lou wanted to set something up for the kids,
+     and it was either this or a big slide going down one of those hills over there. At the time, we didn't have enough
+     funding for both, so we took a vote on it, and the ponies won."); "Real life skills, not screen skills."; "If you
+     had a life like this, why would you ever want to know how to make a PDF and attach it to an email?"
+     Mine, offered and taken in the chat: "So it just sits here, lying fallow, till we come back around to it." (for
+     his "spin that idea back up again"); "in the winter, when the starts need heat and light and the sun barely shows
+     up"; "He gave a polite chuckle."; "She laughed back, lighter than his and a note higher."
+     Mine: the air out of the warehouse door; benches on tracks, a watering boom on a rail, sensors on stakes (what a
+     motorized propagation house has; not looked up in this chat); "Curtis built this?" and "Three weeks of sweeping
+     Marta's floor"; the pony leaning on his shin; the walk back.
+     **Invented:** a young father at the rail showing a little girl how to hold her hand flat under a carrot (CT:
+     "watching young parents teach their kids real skills, not screen skills").
+     **What this leaves to check in later chapters (not changed):** Chapter 19's forty boxes for the growers two
+     valleys over can stand as the cheap version for farms without a starter house, but nothing there says so. Chapter
+     26 says "By midnight Curtis had written the first ten lines of code of his life", so he built the starter house
+     without writing code. Lou's reason for hiding the arms, "this place isn't ready for that" (Ch 17), now sits beside
+     a warehouse of machines. The Ochoas start six thousand plugs in a hoop house (Ch 22) on a farm that has an
+     automated starter house.
+
+498. **Chapter 17: Curtis has been at the co-op a long time, and he worked on Priya's campaign.** CT, 29 Nov: "Curtis,
+     believe it or not, has been here the next longest. He worked on Priya's political campaign. That's how those two
+     know each other." Told the book said he joined the fall before: "Curtis, yes, we're going to change that."
+     Book now: "He had only joined the co-op the fall before."
+     Change to: "Believe it or not, he had been at the co-op longer than almost anybody. He had worked on Priya's
+     campaign for county commissioner, and that was how the two of them knew each other."
+     Mine: "longer than almost anybody" for "the next longest" (he did not say after whom).
+
+499. **Chapter 26: the co-op had its eye on the little rover before Elijah came.** CT, 29 Nov: "they've been talking
+     about it for a while. There can be a line that somebody delivers in a scene. We've been talking about it for a
+     while, but it's been a little ... politically challenging amongst some of the other residents of the co-op. And
+     then somebody can say that a little more directly, which is like the blank family doesn't like clankers. And
+     they'll be like, I think that's a Curtis line, right? Curtis. They admonish him again. Like, but we found this one
+     online right around the same time we were watching your videos. And we just sort of put two and two together."
+     "there's technically nothing stopping members of the farm from creating startups of their own. And since we have
+     the land ... And you have such a cool brain. And they'll laugh and they'll smile and they'll smirk ... Elijah's a
+     little, like, embarrassed. He ... adjusts the cuff of his shirt." "we thought maybe we could start small with one
+     of these and then just sort of scale up if it works. Somebody else will say Priya, probably." "And then Elijah
+     kind of gets excited. He gets that little look in his eye. And then he'll say, do you know about laser weeders?"
+     Where: the Friday table where the two machines are chosen. Book now: "The robot was Tyler's idea. He had two picked
+     out, and he brought both to the Friday table on his phone." Change to: the scene opens "The robot had been on the
+     table since before Elijah came.", Grace says the "politically challenging" line, Curtis says "The Ochoas don't like
+     clankers," and gets "Curtis!", Grace says they found it while watching his videos, and Tyler passes his phone with
+     the two machines. Lupe's "Could I pick it up?" and "If it does something stupid in my field, I want to be able to
+     carry it out." stand. Then Lou and Grace ("And since we have the land…" "And you have such a cool brain,"), Priya,
+     Elijah's "Do you know about laser weeders?", and Marta. Full text: `ops.py`, the two rows numbered 499.
+     Context from CT, NOT for the page: "This is the reason why they invited Elijah here." Of Priya: "she's right.
+     She's 100% right."
+     Mine: placing it in this scene, 14 months after he arrives, and not in Chapter 17 (Chapter 19 says he had "mostly
+     been doing chores" until the boxes); the family is the Ochoas (Lupe lost the plugs in Chapter 22 and is at this
+     table); Grace as the speaker of the first line and of "cool brain", Lou of the startups line; "Lupe Ochoa, two
+     chairs down from him, went on buttering her bread."; "Denny smirked into his glass."; "A year back Curtis had shut
+     a cooler lid and said *I thought we agreed*, and Elijah had never found out what about."; Marta's "One robot at a
+     time, spreadsheet,".
+     **This touches two things CT left open on 27 Nov** (the plants sheet, rows 46 and 73; the who-knows-what sheet,
+     D7): what Grace and Curtis had agreed on about Elijah, and why Lou had Grace write to him. Nobody on the page says
+     "this is why we invited you"; Grace's "put two and two together" and the cooler line point at it.
+     The price is not on the page. CT: "I think, $1,700 online." One reseller listing found 29 Nov shows a JetAuto Pro
+     Advanced kit at $1,399.99 (robotshop.com); prices differ by kit.
+     Out: "The robot was Tyler's idea." Tyler still has both machines on his phone and still says "It's solarpunk."
+     Sets up Curtis's "Laser weeder. Watch." that fall.
+
+500. **Chapter 34: "Blank faces" is "Groans".** CT, 29 Nov: "Use taH pagh taHbe' and change Blank faces to Groans".
+     Grace names Curtis's Klingon at the Sunday table in Chapter 17 (edit 495), so the table knows he is a Trekkie.
+     Book now: "Blank faces, all the way down the plywood." Change to: "Groans, all the way down the plywood."
+     Curtis's next line stands: "Oh, come on. Star Trek? Really? Nobody's seen Star Trek around here?"
+     CT, asked whether to change it after the groans: "'Nobody speaks Klingon around here' would be a better, more
+     self-aware line but I feel like readers will understand your line about Star Trek more". Kept as it is.
+     The same message rules on the Klingon in edit 495: "taH pagh taHbe'" (To be or not to be), already on the page.
+
+501. **Chapter 17: four line fixes in the second Sunday, from the final check.** Claude's, in a housekeeping pass CT
+     asked for on 29 Nov ("Bring everything up to par, clean code, tidy up, housekeeping pass"). `final_check.py` found
+     eight things in the new Sunday (edits 495 to 497), all in Claude's wording or placement; four are fixed here, the
+     other four marked in `final-check-ledger.csv` (Priya's three "She argued", moved as they were; the round of
+     reactions after Marta's credit card line; the old man's line quoted from Chapter 15; "Grace most of all" as a
+     callback).
+     - "One was a kid named Ruby, who had offered him a million dollars at an elevator." is now "One was Ruby, whose
+       great-grandfather froze peas, and who had tried to hire him for doing nothing." (the phrase was the third use
+       of "had offered him a million dollars at an elevator", after Chapters 12 and 18; the peas are Ruby's own line in
+       Chapter 10).
+     - The grasshopper line gets its speaker: '"I think that's why we have most of the problems we do," Lou said.'
+     - "She shrugged at the little machine." is "She tapped the little machine." (the third shrug or nod in the scene).
+     - "Grace ducked back into the cab. She pulled the blanket off the floor on the passenger side and stopped." is
+       "Grace ducked back into the cab, pulled the blanket off the floor on the passenger side, and stopped."
+     All Claude's words. `final_check.py gate`: READY at edit 501.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

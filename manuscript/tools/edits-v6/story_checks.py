@@ -80,9 +80,9 @@ WHEN = """
 41|2025-03-05|Wednesday 5 March 2025 (the route day, edit 480): the broom; then the same evening|worked
 42|2025-03-06|His first days: the fourth day is Saturday 8 March; the paid receipt Sunday 9 March (edit 453); Praether; the arms come Wednesday 12 March|worked
 43|2025-03-12|March 2025: the barn; his first Saturday (8 March), Marta and the grinder (edit 420); his first Sundays|worked
-44|2025-03-28|Friday 28 March 2025, three weeks after the broom: his first dinner; then the same dinner|worked
-45|2025-03-30|That Sunday; then the same day|stated
-46|2025-04-01|Two days later (after the Sunday of the truck; 'The following Tuesday' until edit 410)|worked
+44|2025-03-16|His second Sunday, 16 March 2025: the kitchen table, the walk, the truck (edit 495)|stated
+45|2025-03-28|Friday 28 March 2025, three weeks after the broom: his first dinner; then the same dinner|worked
+46|2025-04-01|A few days later, after the first Friday dinner (edit 495; 'Two days later' after the truck, and 'The following Tuesday' until edit 410)|worked
 47|2025-04-24|Late April 2025, Thursday to Monday, seven weeks after the broom|stated
 48|2025-04-01|Earlier that April, to May: the order, the two designs|stated
 49|2025-05-03|The first build weekend|worked
@@ -1149,6 +1149,11 @@ def plants(book, outdir, date):
 # so CT can see the page and decide. WHOSE is traced through the v5 Doc, EDITS.md, ops.py and drafts/ (whose_words.py,
 # then the record read); it covers the smell and taste lines only.
 SENSE_WHOSE = {
+    "The stairwell took the heat off the dryers below and carried it up with them, fabric softener and hot lint.": "Claude's (edit 489)",
+    "the smell of onions in butter reached Elijah on the pump house steps": "Claude's (edit 495)",
+    "The air that came out was cool and damp and smelled like a fresh bag of potting soil.": "Claude's (edit 497)",
+    "with the sounds and smells of animals": "CT's (edit 496)",
+    "Elijah was accosted by the air, the heat and the smell of it.": "CT's (edit 485)",
     "a hall that smelled like bleach and onions": "Claude's (edit 464)",
     "It tasted like the ocean with butter on it": "Claude's (edit 464)",
     "\"Why not? You don't like the taste?\"": "older text",

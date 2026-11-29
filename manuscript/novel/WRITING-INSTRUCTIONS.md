@@ -757,6 +757,31 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   its output can hide a whole class of error ("no longer match" was filtered out for a day). A blanket find and
   replace across the tools folder will also hit `ops.py`; name the files.
 
+## 15j. Learned 29 November (the second chat of the day: CT adds scenes to Chapter 17)
+
+- **Design before prose, from the sheets. [C]** CT dictated new scenes and said "Log the edits after you write them
+  from your read of the text and context." Claude wrote and logged five edits (495 to 499) from one read of Chapter 17,
+  then, asked to "pause, review, and reflect on what I said vs what you heard", found ten places it had drifted: his
+  "first big-time interaction" placed second, his "brief" scene grown long, his "combine our scenes" answered with
+  2,451 new words, the tour written as the break from the truck he said he liked less.
+- **How he then worked the choice.** "Carefully consider the options available to you for narrative design." "Look
+  over the edits, v10, and the spreadsheets and come back here after you've reflected more." Then, one message each:
+  "What would you do if you were to do the opposite of this?" "Now consider what the middle path is, the one between
+  these extremes that feels best to the reader?" "And what is the opposite middle path?" "Now find the path between
+  those two middles." Each step was better than the last because it was argued from the page: the map showed the
+  stretch already flat (six of seven scene ends at 3 or under), the days on the page gave a clock (the lien sale),
+  and the who-knows-what sheet gave the two things held back (his arms; what the table agreed he was for).
+- **The tool.** `manuscript/tools/edits-v6/design_paths.py --ch NN OUT/v6.txt` prints that evidence (the stretch and
+  its scores, the clock, what is held back and by whom, the open questions, who is first named where, the chapter's
+  firsts and onlys, any promise you name) and then the five paths as a worksheet. Run it before proposing where a
+  scene goes or how a stretch should feel. It gathers; the writing of the paths is still a judgment, and his words
+  and order come first.
+- On its first run it disagreed with Claude: the calendar sheet puts the storage receipt on Sunday 9 March, where
+  Claude had read "Two days later" as Monday. Check the day against the page before standing a scene on it.
+- A slip in the same hour: a script stopped on an assert and the shell line went on to commit, because the steps were
+  joined with a newline and not `&&` (the procedure file already warns of this). The commit held only the new tool
+  and was fixed in the next one.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

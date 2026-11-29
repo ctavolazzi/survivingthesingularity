@@ -1,0 +1,56 @@
+Criterion,Option,Score,Raw,How,Evidence,Where
+Keeps CT's order of events and his speakers,Sale day,pass,,judged,"Table, walk, truck, in his order.",
+Keeps CT's order of events and his speakers,Plain rest,pass,,judged,"Table, walk, truck, in his order.",
+Keeps CT's order of events and his speakers,His secret,pass,,judged,"Table, walk, truck, in his order.",
+Keeps CT's order of events and his speakers,Their secret,pass,,judged,"Table, walk, truck, in his order.",
+Keeps CT's order of events and his speakers,One each,pass,,judged,"Table, walk, truck, in his order.",
+Does not break a secret a later scene needs,Sale day,pass,,judged,He has already told Grace the arms are gone (Saturday). Nothing here tells her otherwise.,"Ch 17, line 1655"
+Does not break a secret a later scene needs,Plain rest,pass,,judged,The arms are not in the scenes at all.,
+Does not break a secret a later scene needs,His secret,pass,,judged,She says she is sorry about the arms and he says nothing. She still does not know.,who-knows-what A2
+Does not break a secret a later scene needs,Their secret,pass,,judged,The arms are not in the scenes at all.,
+Does not break a secret a later scene needs,One each,pass,,judged,Same as His secret: he keeps it.,who-knows-what A2
+Does not answer a question CT left open on purpose,Sale day,pass,,judged,Does not touch it.,
+Does not answer a question CT left open on purpose,Plain rest,pass,,judged,Does not touch it.,
+Does not answer a question CT left open on purpose,His secret,pass,,judged,Does not touch it.,
+Does not answer a question CT left open on purpose,Their secret,pass,,judged,Leans on it and does not answer it. One explaining line would fail this gate.,"plants sheet, Ch 17 'left open (CT, 27 Nov)'; who-knows-what D7"
+Does not answer a question CT left open on purpose,One each,pass,,judged,"The farm's hope is sensed, never said. One explaining line would fail this gate.",who-knows-what D7
+"It is early, and their first big interaction",Sale day,,4,measured,"Days after he arrives (Wednesday 5 March). Before the Friday dinner, so it is the first.",calendar sheet
+"It is early, and their first big interaction",Plain rest,,25,measured,"Days after he arrives. Two days after the Friday dinner, where 'So you're the video' already happened.","calendar sheet, scenes 44 and 45"
+"It is early, and their first big interaction",His secret,,11,measured,"Days after he arrives. Before the Friday dinner, so it is the first.",calendar sheet
+"It is early, and their first big interaction",Their secret,,25,measured,"Days after he arrives. After the Friday dinner, so it is the second.","calendar sheet, scenes 44 and 45"
+"It is early, and their first big interaction",One each,,11,measured,"Days after he arrives. Before the Friday dinner, so it is the first.",calendar sheet
+It is fun and restful to read,Sale day,2,,judged,The reader watches the ponies knowing the arms go to auction that afternoon. The fun becomes dread.,"Ch 17, 'Sunday. This Sunday.'"
+It is fun and restful to read,Plain rest,5,,judged,Nothing is wrong all day until the amp.,
+It is fun and restful to read,His secret,4,,judged,Safe day; the secret is touched twice and never drives it.,
+It is fun and restful to read,Their secret,3,,judged,He spends the day unsure whether he is being welcomed or sold; one clear patch at the ponies.,"Ch 17, 'Is this too good to be true?'"
+It is fun and restful to read,One each,4,,judged,"Safe day; both sides a little careful, and both ease off.",
+Each calm scene has a turn or something under it,Sale day,5,,judged,Every scene has the sale under it.,
+Each calm scene has a turn or something under it,Plain rest,1,,judged,The table has an argument but the tour has no clash at all; it adds two more low scenes to the flat run.,"map, Ch 17 scene ends 3, 3, 3, 3, 2"
+Each calm scene has a turn or something under it,His secret,4,,judged,The arms are under the walk and the truck; the table has only his being new.,
+Each calm scene has a turn or something under it,Their secret,4,,judged,The table gets a turn (his question is a comeback); the walk has his doubt under it.,
+Each calm scene has a turn or something under it,One each,5,,judged,"The table (careful, then his question lands), the walk (the dry end of the shed), the truck ('You wouldn't believe me') each have one.",
+"They are teaching him, and he likes what he sees",Sale day,2,,judged,The day is about his secret; there is little room for what they show him to land.,
+"They are teaching him, and he likes what he sees",Plain rest,2,,judged,"He likes what he sees, but nothing says anyone means to teach him.",
+"They are teaching him, and he likes what he sees",His secret,3,,judged,He likes what he sees; the teaching is only what the table argues in front of him.,
+"They are teaching him, and he likes what he sees",Their secret,4,,judged,The teaching is the undertow. The risk is that they read as handling him.,"Ch 17, 'I thought we agreed.'"
+"They are teaching him, and he likes what he sees",One each,4,,judged,"They show him a thing that failed (the truffle sniffer) and Grace gives him her own history; hopeful about him, not handling him.",
+The amp lands,Sale day,5,,judged,He snaps on the day he thinks he is losing the last thing he owns.,
+The amp lands,Plain rest,3,,judged,As it is now: a snap with no cause the reader can see that day.,"scene 45, map end 3"
+The amp lands,His secret,4,,judged,She has just said sorry about the arms; she asks for the next thing he is holding.,
+The amp lands,Their secret,3,,judged,As now; his doubt about them adds a little.,
+The amp lands,One each,5,,judged,It is where the two held-back things meet: she asks for the one thing he is not ready to give.,
+Marta's credit card line works as a clue to Lou,Sale day,2,,judged,"She says it before the charge could be on a statement. The page is also unsure of the day: 'Two days later' after Saturday is Monday, a day after the sale; the calendar sheet says Sunday 9 March.","Ch 17, line 1663; calendar sheet, scene 42"
+Marta's credit card line works as a clue to Lou,Plain rest,5,,judged,Three weeks after someone paid 'with a card'.,"Ch 17, line 1663"
+Marta's credit card line works as a clue to Lou,His secret,5,,judged,A week after someone paid 'with a card'.,"Ch 17, line 1663"
+Marta's credit card line works as a clue to Lou,Their secret,5,,judged,Three weeks after.,"Ch 17, line 1663"
+Marta's credit card line works as a clue to Lou,One each,5,,judged,A week after.,"Ch 17, line 1663"
+The Friday dinner gains from it,Sale day,4,,judged,"He has had one good day, so 'reskilling' is a fall. But the good day was shadowed.",
+The Friday dinner gains from it,Plain rest,2,,judged,The dinner stays his first meeting with them; nothing before it to fall from.,
+The Friday dinner gains from it,His secret,5,,judged,"One good day, he gets comfortable, then the Claypot word.",
+The Friday dinner gains from it,Their secret,4,,judged,The dinner becomes the setup for his comeback two days later.,
+The Friday dinner gains from it,One each,5,,judged,Same as His secret.,
+Lines already in the book that must change,Sale day,,6,measured,Curtis's introduction (127 words) and Priya's (92) move from the Friday dinner; 'He hadn't noticed it at the dinner'; 'That Sunday'; the paragraphs 'His first Saturday' and 'On Sundays at 9:40' come after it in the text; 'Two days later' needs its day settled.,"Ch 17, lines 1762, 1786, 1830, 1828, 1734 to 1737, 1663"
+Lines already in the book that must change,Plain rest,,1,measured,'That Sunday Grace helped him clean out the truck.' (already replaced by edit 495),"Ch 17, line 1828"
+Lines already in the book that must change,His secret,,4,measured,Curtis's and Priya's introductions move; 'He hadn't noticed it at the dinner'; 'That Sunday'.,"Ch 17, lines 1762, 1786, 1830, 1828"
+Lines already in the book that must change,Their secret,,1,measured,As Plain rest.,"Ch 17, line 1828"
+Lines already in the book that must change,One each,,4,measured,As His secret.,"Ch 17, lines 1762, 1786, 1830, 1828"

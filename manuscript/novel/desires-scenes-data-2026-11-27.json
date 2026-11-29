@@ -2270,6 +2270,171 @@
     "turn": "Lou makes the arms a secret from the farm, Elijah agrees, Marta keeps the shop quiet for his Sunday calls, and a visitor who wants a picture is sent off."
   },
   {
+    "sheet": 45,
+    "chapter": "Ch 17",
+    "people": [
+      "Curtis",
+      "Elijah",
+      "Grace",
+      "Lou",
+      "Marta",
+      "Priya"
+    ],
+    "wants": [
+      {
+        "person": "Priya",
+        "want": "Curtis to admit he has a problem with capitalism",
+        "quote": "Just admit it, Curtis,"
+      },
+      {
+        "person": "Curtis",
+        "want": "to be against billionaires, not capital",
+        "quote": "I don't hate the theory of capital, I hate billionaires."
+      },
+      {
+        "person": "Elijah",
+        "want": "to keep the billionaires in his phone to himself",
+        "quote": "Or is Curtis right? He kept his mouth shut."
+      },
+      {
+        "person": "Priya",
+        "want": "Curtis to take monetary policy seriously",
+        "quote": "That alone makes it worth paying attention to, don't you think?"
+      },
+      {
+        "person": "Curtis",
+        "want": "food production automated so everyone has enough to eat",
+        "quote": "automate food production so that everyone on the planet just had enough to eat."
+      },
+      {
+        "person": "Lou",
+        "want": "room left for the people money lifts out of poverty",
+        "quote": "But do you want to tell that to the single mom who got herself and her family out of poverty by opening a bakery?"
+      },
+      {
+        "person": "Marta",
+        "want": "the farm's credit card use addressed",
+        "quote": "we do need to address the farm's credit card usage."
+      },
+      {
+        "person": "Elijah",
+        "want": "to say how he sees things, after listening",
+        "quote": "Does anybody here read music?"
+      },
+      {
+        "person": "Lou",
+        "want": "Grace to show Elijah the farm",
+        "quote": "Grace, why don't you give him the tour?"
+      },
+      {
+        "person": "Grace",
+        "want": "to help him with the truck",
+        "quote": "Let me give you a hand."
+      },
+      {
+        "person": "Elijah",
+        "want": "to keep the arms from Grace",
+        "quote": "He kept his eyes on the swallows until the shed was behind them."
+      },
+      {
+        "person": "Grace",
+        "want": "to know what he has been through",
+        "quote": "You must have been through a lot out there."
+      },
+      {
+        "person": "Elijah",
+        "want": "to keep the notebook from Grace",
+        "quote": "He got the notebook out from under the seat before she did,"
+      },
+      {
+        "person": "Elijah",
+        "want": "to know Grace's perfume",
+        "quote": "But could I ask what kind of perfume you're wearing?"
+      },
+      {
+        "person": "Grace",
+        "want": "to know his deal",
+        "quote": "You from the city? What's your deal?"
+      },
+      {
+        "person": "Grace",
+        "want": "not to pry into anything he won't tell",
+        "quote": "I don't want to know anything you don't want to tell me,"
+      },
+      {
+        "person": "Grace",
+        "want": "to know nothing sharp is in the truck",
+        "quote": "All I need to know is, am I going to find anything sharp in here?"
+      },
+      {
+        "person": "Elijah",
+        "want": "to look prepared",
+        "quote": "There's also a big stick under the seat,"
+      },
+      {
+        "person": "Grace",
+        "want": "to look at the amp",
+        "quote": "\"Oh my God.\" She looked at him. \"Can I?\""
+      },
+      {
+        "person": "Elijah",
+        "want": "to be asked first",
+        "quote": "She asked me first, Elijah thought."
+      },
+      {
+        "person": "Grace",
+        "want": "to hear Elijah play",
+        "quote": "You have to play something."
+      },
+      {
+        "person": "Elijah",
+        "want": "not to play",
+        "quote": "I just don't wanna play, okay?"
+      },
+      {
+        "person": "Lou",
+        "want": "Grace out of this moment and into the kitchen",
+        "quote": "Grace, will you help me with something in the kitchen, please?"
+      },
+      {
+        "person": "Grace",
+        "want": "to know Elijah is okay",
+        "quote": "Are you good here?"
+      },
+      {
+        "person": "Lou",
+        "want": "Grace to be gentle with Elijah",
+        "quote": "Please be gentle with our guest."
+      },
+      {
+        "person": "Lou",
+        "want": "no forcing Elijah to play",
+        "quote": "We cannot force the music out of him."
+      },
+      {
+        "person": "Grace",
+        "want": "Elijah to play",
+        "quote": "I was just asking him if he wanted to play."
+      },
+      {
+        "person": "Grace",
+        "want": "to hear what Lou needs",
+        "quote": "Grace waited for him to say what he needed."
+      },
+      {
+        "person": "Grace",
+        "want": "to go and help Marta",
+        "quote": "I'm gonna go see if Marta needs any help."
+      },
+      {
+        "person": "Lou",
+        "want": "Grace off to help Marta, and Elijah left be",
+        "quote": "You do that,"
+      }
+    ],
+    "turn": "Grace asks Elijah to play the amp and he refuses, and Lou takes her to the kitchen, leaving Elijah at the tailgate. Lou asks Grace to be gentle with Elijah, and she leaves to help Marta."
+  },
+  {
     "sheet": 44,
     "chapter": "Ch 17",
     "people": [
@@ -2407,109 +2572,6 @@
     "turn": "Asked to tell it, Elijah gives the horse-ranch story, Denny turns it around and raises a glass to him, and Elijah lifts his an inch. Denny asks where he stands for six months, Curtis argues for a fence, and Marta answers with the Luddite floor; Elijah starts a names page that night and cannot think what to put for Grace."
   },
   {
-    "sheet": 45,
-    "chapter": "Ch 17",
-    "people": [
-      "Elijah",
-      "Grace",
-      "Lou",
-      "Marta"
-    ],
-    "wants": [
-      {
-        "person": "Elijah",
-        "want": "to keep the notebook from Grace",
-        "quote": "He got the notebook out from under the seat before she did,"
-      },
-      {
-        "person": "Elijah",
-        "want": "to know Grace's perfume",
-        "quote": "But could I ask what kind of perfume you're wearing?"
-      },
-      {
-        "person": "Grace",
-        "want": "to know his deal",
-        "quote": "You from the city? What's your deal?"
-      },
-      {
-        "person": "Grace",
-        "want": "not to pry into anything he won't tell",
-        "quote": "I don't want to know anything you don't want to tell me,"
-      },
-      {
-        "person": "Grace",
-        "want": "to know nothing sharp is in the truck",
-        "quote": "All I need to know is, am I going to find anything sharp in here?"
-      },
-      {
-        "person": "Elijah",
-        "want": "to look prepared",
-        "quote": "There's also a big stick under the seat,"
-      },
-      {
-        "person": "Grace",
-        "want": "to look at the amp",
-        "quote": "\"Oh my God.\" She looked at him. \"Can I?\""
-      },
-      {
-        "person": "Elijah",
-        "want": "to be asked first",
-        "quote": "She asked me first, Elijah thought."
-      },
-      {
-        "person": "Grace",
-        "want": "to hear Elijah play",
-        "quote": "You have to play something."
-      },
-      {
-        "person": "Elijah",
-        "want": "not to play",
-        "quote": "I just don't wanna play, okay?"
-      },
-      {
-        "person": "Lou",
-        "want": "Grace out of this moment and into the kitchen",
-        "quote": "Grace, will you help me with something in the kitchen, please?"
-      },
-      {
-        "person": "Grace",
-        "want": "to know Elijah is okay",
-        "quote": "Are you good here?"
-      },
-      {
-        "person": "Lou",
-        "want": "Grace to be gentle with Elijah",
-        "quote": "Please be gentle with our guest."
-      },
-      {
-        "person": "Lou",
-        "want": "no forcing Elijah to play",
-        "quote": "We cannot force the music out of him."
-      },
-      {
-        "person": "Grace",
-        "want": "Elijah to play",
-        "quote": "I was just asking him if he wanted to play."
-      },
-      {
-        "person": "Grace",
-        "want": "to hear what Lou needs",
-        "quote": "Grace waited for him to say what he needed."
-      },
-      {
-        "person": "Grace",
-        "want": "to go and help Marta",
-        "quote": "I'm gonna go see if Marta needs any help."
-      },
-      {
-        "person": "Lou",
-        "want": "Grace off to help Marta, and Elijah left be",
-        "quote": "You do that,"
-      }
-    ],
-    "turn": "Grace asks Elijah to play the amp and he refuses, and Lou takes her to the kitchen, leaving Elijah at the tailgate. Lou asks Grace to be gentle with Elijah, and she leaves to help Marta."
-  },
-  {
     "sheet": 46,
     "chapter": "Ch 17",
     "people": [
@@ -2628,16 +2690,6 @@
         "person": "Elijah",
         "want": "to know how long the arrangement lasts",
         "quote": "He asked how long the arrangement lasted."
-      },
-      {
-        "person": "Elijah",
-        "want": "to know why Curtis defends capitalism",
-        "quote": "Why are you defending it?"
-      },
-      {
-        "person": "Elijah",
-        "want": "to keep the billionaires in his phone to himself",
-        "quote": "he kept his mouth shut."
       },
       {
         "person": "Curtis",
@@ -4142,21 +4194,38 @@
     "chapter": "Ch 26",
     "people": [
       "Curtis",
+      "Denny",
       "Elijah",
+      "Grace",
       "Irene",
       "Lou",
       "Lupe",
+      "Marta",
       "Priya",
-      "Reuben",
       "Richard Praether",
       "Tyler",
       "Wren"
     ],
     "wants": [
       {
+        "person": "Grace",
+        "want": "the rover, after a while of the co-op talking about it",
+        "quote": "But we found this one online right around the same time we were watching your videos,"
+      },
+      {
+        "person": "Lou",
+        "want": "members free to start something of their own on the land",
+        "quote": "There's technically nothing stopping members of the farm from creating startups of their own,"
+      },
+      {
+        "person": "Elijah",
+        "want": "to go bigger than one rover",
+        "quote": "Do you know about laser weeders?"
+      },
+      {
         "person": "Tyler",
         "want": "a robot for the field, with two picked out",
-        "quote": "He had two picked out, and he brought both to the Friday table on his phone."
+        "quote": "He had two picked out, in fact, and he passed them both down the table."
       },
       {
         "person": "Lupe",
@@ -4164,7 +4233,7 @@
         "quote": "If it does something stupid in my field, I want to be able to carry it out."
       },
       {
-        "person": "Reuben",
+        "person": "Marta",
         "want": "a robot the co-op can pay for",
         "quote": "the little one was also the one they could pay for."
       },

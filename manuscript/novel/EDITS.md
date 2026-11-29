@@ -6825,25 +6825,37 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
        "Grace ducked back into the cab, pulled the blanket off the floor on the passenger side, and stopped."
      All Claude's words. `final_check.py gate`: READY at edit 501.
 
-502. **Chapter 17: the first forty acres is leased; Elijah asks, Grace answers.** CT, 29 Nov (the V11 session), on
-     the slip between Grace's "It was forty acres to start ... added another forty" (Ch 17) and the lease in Chapters
-     20, 21 and 23: "It's leased to start, the first 40 are still leased, the second 40 are owned, and the new parts
-     and pieces are also purchased"; "they want to buy the original 40 of course, but right now the arrangement is
-     still working for everyone so why rock the boat?" Then: "I don't think five families would build all this on a
-     lease unless the terms were ironclad". Offered: a solid lease with Walt Calder that went month to month when he
-     died (Ch 23: "The lease was month to month and had been since Walt died"). CT: "Yes let's include the reasonable
-     fix and have it delivered in a way that's organic and not forced. A question, and answer, that kind of thing".
-     Shown the exchange: "Yes".
-     - Book now: "Then we got an endowment and added another forty."
-     - Change to: "Then we got an endowment and bought another forty.", and after "The kids love that.":
-       "So you own all of it?" / "All but the first forty. That's Calder ground. Walt Calder gave us a real lease, the
-       long kind, on paper. Then he died, and it's been month to month with his wife Irene ever since." / "Month to
-       month? With all this sitting on it?" / "Irene likes us. She's never even raised the rent. We'd buy it, of
-       course. But it's working for everyone right now, so why rock the boat?"
-     His: the facts, and "working for everyone", "why rock the boat". Claude's wording: the rest. One change from what
-     he was shown: the beat "Grace picked the stick back up off the tailgate" is left out, because two lines later she
-     ducks into the cab and the amp is on the tailgate. Walt and Irene Calder are now named six chapters before
-     Chapter 23 (the plant for the buyer on her porch); "never even raised the rent" is Chapter 23's fact.
+502. **Chapters 17, 21 and 23: the first forty acres is on a ninety-nine-year lease from the start; no month to
+     month.** CT, 29 Nov (the V11 session), on the slip between Grace's "It was forty acres to start ... added another
+     forty" (Ch 17) and the lease in Chapters 20, 21 and 23: "It's leased to start, the first 40 are still leased, the
+     second 40 are owned, and the new parts and pieces are also purchased"; "they want to buy the original 40 of
+     course, but right now the arrangement is still working for everyone so why rock the boat?"; "I don't think five
+     families would build all this on a lease unless the terms were ironclad"; "Yes let's include the reasonable fix
+     and have it delivered in a way that's organic and not forced. A question, and answer, that kind of thing"; "No
+     month to month. They would have secured a standard 99 year lease"; "from the start that's why they decided to go
+     for it". On the lease carrying over to the trust (Walt, then Irene, then the trust as landlord): "Yes, that makes
+     sense, and I think that that's a good plot line." This entry replaces the first version of 502 (a lease that went
+     month to month when Walt died), which he turned down: "Why would the lease terms change?"
+     - Ch 17. Book now: "Then we got an endowment and added another forty." Change to: "... bought another forty.",
+       and after "The kids love that.": "So you own all of it?" / "All but the first forty. That's Calder ground. Walt
+       Calder signed us a ninety-nine-year lease, which is the only reason five families were willing to build on it.
+       He's gone now. His wife Irene has it." / "You never tried to buy it?" / "We'd love to. But it's working for
+       everyone right now, so why rock the boat?"
+     - Ch 21. "We rent from a neighbor, month to month." is "We rent from a neighbor."
+     - Ch 23. "The lease was month to month and had been since Walt died. Irene liked Marta and had never raised the
+       rent, and nobody ..." is "The lease ran ninety-nine years, and it had been written for hay ground and a packing
+       shed. Irene liked Marta and had never once held the co-op to the letter of it, and nobody ..."
+     - Ch 23, after "Irene had gotten her first letter five weeks ago.": "We've got a lease, though," Curtis said.
+       "Ninety-nine years." / "They can read it," Reuben said. "Irene has never opened that lease. A company with
+       lawyers will go through it a line at a time, and we've been outside the hay and the shed since the kitchen
+       trailer."
+     - Ch 23. "The co-op would get a lease long enough to plant trees on." is "The co-op would get a new lease, written
+       for what it really did on the ground."
+     His: the facts, the ninety-nine years, "why they decided to go for it" (as "the only reason five families were
+     willing to build on it"), "working for everyone", "why rock the boat". Claude's wording: the rest. Claude's
+     invention, flagged: the lease was written for hay ground and a packing shed, so a new owner's lawyers could hold
+     the co-op in breach (Chapter 23's danger now that the lease is long). Walt and Irene Calder are named six chapters
+     before Chapter 23.
 
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first

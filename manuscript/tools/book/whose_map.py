@@ -138,8 +138,20 @@ class Entry:
             j = self.joined.find(key, j + 1)
         return out
 
+    def mixed_brackets(self):
+        """[(start, end, text)] of each [...] that names both CT's words and Claude's (a note like "[the messages ...
+        are CT's words; the teacher's introduction ... are Claude's]"). Inside one, the nearest mark says nothing about a
+        quote; its clauses are read one by one instead."""
+        if not hasattr(self, "_mixed"):
+            self._mixed = []
+            for m in re.finditer(r"\[[^\[\]]{10,1500}\]", self.text):
+                b = m.group(0)
+                if CL_MARK.search(b) and CT_MARK.search(b):
+                    self._mixed.append((m.start(), m.end(), b))
+        return self._mixed
+
     def mark_at(self, off):
-        """The nearest mark before an offset: ('Claude'|'CT'|'book'|None, mark text)."""
+        """The nearest mark before an offset: ('Claude'|'CT'|'book'|'mixed'|None, mark text)."""
         if not hasattr(self, "_marks"):
             ms = []
             for kind, rx in (("CT", CT_MARK), ("book", BOOK_MARK), ("Claude", CL_MARK)):
@@ -152,6 +164,10 @@ class Entry:
         if k >= 0:
             # on the same start, Claude's mark wins (the sort puts it last)
             best = (self._marks[k][2], self._marks[k][3])
+            mp = self._marks[k][0]
+            for b0, b1, b in self.mixed_brackets():
+                if b0 <= mp < b1:
+                    return "mixed", b[:60]
         # a quote followed at once by "is Claude's" or "are Claude's" belongs to Claude
         after = self.text[off:off + 400]
         m = re.search(r"\"\s*(?:\([^)]*\)\s*)?(?:is|are|was|were) (Claude's|his|CT's)", after)
@@ -189,9 +205,22 @@ def segments(ent):
         ms += [(m.start(), kind) for m in rx.finditer(ent.text)]
     ms.sort()
     out = []
+    mixed = ent.mixed_brackets()
     for k, (pos, kind) in enumerate(ms):
+        if any(b0 <= pos < b1 for b0, b1, _b in mixed):
+            continue
         end = ms[k + 1][0] if k + 1 < len(ms) else len(ent.text)
         out.append((kind, ent.text[pos:end]))
+    for _b0, _b1, b in mixed:                 # each clause of a mixed note belongs to the mark inside it
+        for clause in re.split(r";|(?<=\.)\s+(?=(?:Claude|CT|His|Mine)\b)", b.strip("[]")):
+            cm, tm = CL_MARK.search(clause), CT_MARK.search(clause)
+            if cm and tm:                       # two marks in one clause: cut it at the later one
+                cut = max(cm.start(), tm.start())
+                first, second = clause[:cut], clause[cut:]
+                out.append(("Claude" if cm.start() < tm.start() else "CT", first))
+                out.append(("CT" if cm.start() < tm.start() else "Claude", second))
+            elif cm or tm:
+                out.append(("Claude" if cm else "CT", clause))
     return out
 
 
@@ -209,6 +238,8 @@ def classify_in_entry(ws, ent, sent):
         for off in ent.find(r):
             kd, mk = ent.mark_at(off)
             kinds.setdefault(kd, set()).add(mk)
+    kinds.pop(None, None)
+    kinds.pop("mixed", None)        # a quote inside a note that names both: read its clauses below
     if kinds:
         if "CT" in kinds or "book" in kinds:
             if "Claude" in kinds:
@@ -226,6 +257,8 @@ def classify_in_entry(ws, ent, sent):
             if n > best[kind][0]:
                 best[kind] = (n, item.strip()[:90])
     c, h = best["Claude"][0], max(best["CT"][0], best["book"][0])
+    if c >= 2 and h >= 2:
+        return "cannot tell", f"not quoted plainly; it matches items the entry gives to both: Claude's '{best['Claude'][1][:50]}' and his '{(best['CT'] if best['CT'][0] >= best['book'][0] else best['book'])[1][:50]}'"
     if c >= 2 and c > h:
         return "Claude", f"not quoted; it matches an item the entry lists as Claude's: '{best['Claude'][1]}'"
     if h >= 2 and h >= c:

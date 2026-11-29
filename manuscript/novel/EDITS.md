@@ -6205,6 +6205,14 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      harvest" (the page says the tall one "never touches the food", and the pledge covers the field to the box).
      "Board meeting" is his; the co-op's meeting is the next scene; the county "board" is Ch 30.
 
+467. **Chapter 8: black truffles for white.** CT, 29 Nov, answering the flag on edit 464 (the conference is in February
+     2024, and white truffle season ends about January): "Okay, yeah, if the white truffles are out of season, then we
+     need to have black truffles. I agree with that."
+     Now: "Kaluga caviar under the egg," Ruby said. "Uni butter on the bread. And black truffles."
+     One word changed; nothing else in the scene. Claude's, flagged: that black winter truffles are in season in
+     February (the Perigord black truffle is harvested in winter, about December to March).
+     CHAPTER 8 IS IN THE PUBLISHED SAMPLE: TODO.md says the free sample must be remade.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

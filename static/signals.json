@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:49:27Z",
+  "generated_at": "2026-11-29T21:13:58Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -15,8 +15,8 @@
         "Yuanjun Li"
       ],
       "summary": "Reinforcement learning has achieved remarkable success in sequential decision-making, but learning effective policies often requires substantial interaction experience. Model-based reinforcement learning alleviates this dependence by leveraging world models, which are typically used to support planning or policy optimization. In this paper, we investigate an alternative paradigm in which autonomous LLM-based coding agents directly synthesize control policies by reasoning over readable world models. By examining environment source code, these agents translate environmental knowledge into execut",
-      "category": "cs.AI",
-      "tag": "Research",
+      "category": "cs.MA",
+      "tag": "Agents",
       "published_at": "2026-11-25",
       "score": 12.5,
       "raw_score": 25,

@@ -24,6 +24,7 @@ const PAGE = /^[a-z0-9-]{0,20}$/;
 const REF = /^[a-z0-9./-]{0,80}$/;
 const BOT = /bot|crawl|spider|slurp|headless|lighthouse|preview|monitor|scan|fetch|curl|wget|python|java\/|go-http|axios|node|phantom|selenium|puppeteer|playwright/i;
 const MAX_SEQ = 120;
+const MAX_BATCH = 30;
 const MAX_MS = 6 * 60 * 60 * 1000;
 
 const db = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, {
@@ -49,23 +50,32 @@ Deno.serve(async (req) => {
   const ua = req.headers.get("user-agent") ?? "";
   if (ua.length < 20 || BOT.test(ua)) return done();
   try {
-    const body = JSON.parse((await req.text()).slice(0, 400));
-    const e = String(body.e ?? "");
-    const d = String(body.d ?? "");
-    if (!DETAIL.test(d)) return done();
-    if (COUNTED.has(e)) {
-      const { error } = await db.rpc("site_count", { e, d });
-      if (error) console.error(`[site-event] ${error.message}`);
-    }
+    const body = JSON.parse((await req.text()).slice(0, 4000));
     const v = String(body.v ?? "");
-    const s = Number(body.s);
-    const t = Number(body.t);
     const p = String(body.p ?? "");
     const r = String(body.r ?? "");
-    if (LOGGED.has(e) && VISIT.test(v) && Number.isInteger(s) && s >= 1 && s <= MAX_SEQ &&
-        Number.isInteger(t) && t >= 0 && t <= MAX_MS && PAGE.test(p) && REF.test(r)) {
-      const { error } = await db.rpc("site_visit_log", {
-        v, s, t, p, e, d, r, w: typeof body.w === "boolean" ? body.w : null, x: body.x === true,
+    // One thing ({e, d, s, t}) or several from the same visit ({ev: [[s, t, e, d], ...]}, sent every few seconds so a
+    // busy day stays far under the free plan's count of calls).
+    const list: unknown[][] = Array.isArray(body.ev) ? body.ev.slice(0, MAX_BATCH) : [[body.s, body.t, body.e, body.d]];
+    const rows: [number, number, string, string][] = [];
+    for (const item of list) {
+      if (!Array.isArray(item)) continue;
+      const s = Number(item[0]);
+      const t = Number(item[1]);
+      const e = String(item[2] ?? "");
+      const d = String(item[3] ?? "");
+      if (!DETAIL.test(d)) continue;
+      if (COUNTED.has(e)) {
+        const { error } = await db.rpc("site_count", { e, d });
+        if (error) console.error(`[site-event] ${error.message}`);
+      }
+      if (LOGGED.has(e) && Number.isInteger(s) && s >= 1 && s <= MAX_SEQ && Number.isInteger(t) && t >= 0 && t <= MAX_MS) {
+        rows.push([s, t, e, d]);
+      }
+    }
+    if (rows.length && VISIT.test(v) && PAGE.test(p) && REF.test(r)) {
+      const { error } = await db.rpc("site_visit_log_many", {
+        v, p, r, w: typeof body.w === "boolean" ? body.w : null, x: body.x === true, rows,
       });
       if (error) console.error(`[site-event] ${error.message}`);
     }

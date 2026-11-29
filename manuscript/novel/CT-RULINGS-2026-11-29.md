@@ -3,7 +3,7 @@
 CT, 29 Nov: "I want you to be saving my judgments as part of like the editing notes, wherever that would be appropriate."
 This file holds his answers to the open questions (numbered as they were put to him), in his words, and the beats he
 has given that are not in the book yet. Logged edits are in `EDITS.md`; this file is for what is ruled but needs no
-edit, and for what is waiting. The book is at edit 480.
+edit, and for what is waiting. The book is at edit 485.
 
 ## Rulings that changed the book (see EDITS.md)
 
@@ -63,6 +63,38 @@ edit, and for what is waiting. The book is at edit 480.
   about it right now"; the ISBN, "I'll get there"; the Google Doc, "let's not worry about that yet"; the merge to
   main, "no"; "47, yeah, you'll need to rename stuff. And 48, yeah. 49. Yeah, I agree."; the print price, edition and
   interior, "we need to not worry about that right now."
+- **Ruby's sandwich, asked back:** "There are real restaurants that cost that much, right? Like, this isn't out of pocket. I
+  know it's not usual, but like, that is a thing, yeah?" Yes: tasting menus in the US run to $975 a person (Atelier
+  Crenn), $550 (Sushi Noz), $615 (Guy Savoy); seen 29 Nov 2026. The sandwich version is still waiting on his yes.
+- **Grace's reply (Q18):** "sure, yeah, like, why don't you come out and just hang out with us for a while? That's the
+  energy I wanted to convey." Edit 481.
+- **The magazine:** "Colossal Magazine, I personally don't know what that is. I've never heard of that ... it would be
+  more impressive and hit the story beat better if it was something a little more well-known to the lay person that's
+  reading this." Not Colossal. Open.
+- **Ch 39, "the way people get the first time":** "cut the way people... Yeah, that makes sense." Edit 482.
+- **His middle name:** "His middle name is Gaelen." Edit 483.
+- **Who says "Small damn world":** "I don't think Lou should say that line. I disagree with your pick." It stays
+  "somebody" until he names one.
+- **The wait (Q26), A or B:** "Yeah, we don't really want to rebuild a bunch of chapters at this point. Not if we don't
+  have to. So number 9, sure, fine." A: the room scene goes in June 2026 and the four or five months count from it.
+  Not written yet.
+- **The two kitchen doors (Q17):** "No, that's not what I want ... I want him to be accosted by the air, the heat and
+  the smell of it, and then left outside the double doors. And then also left outside the room with the architect.
+  He's left outside of both." Both stay; edit 485.
+- **The gas cap (Q28) and the Chapter 13 sense lines (Q22):** "I don't know what you're talking about." (twice each).
+  Left as they are; not asked again.
+- **The gate line (Q32):** "You promised me humans first. Miss Delgado's a human. I don't know what you're talking about
+  there." Not in the book. Explained once more.
+- **Lou and the VA letter:** his beat is in the book, edit 484.
+- **The reveal in Chapter 19's second build weekend:** "Sure, I guess. I don't have a problem with that, but I feel like
+  you need to make a better case."
+- **"The arms or the bonfire?":** "I thought that was the same fight. I'm confused." They are two scenes: the table in
+  Chapter 34 (early October 2027) and the fire in Chapter 36 (the last night of the festival).
+- **Her prices:** "I told you I wanted you to look up comparables, because my imagination is fine, but I want you to
+  look up evidence for it." Found 29 Nov 2026: Patrick Mavros, 18K gold dragon pendant with ruby eyes $12,000 and
+  cufflinks $11,500; a gold and enamel singing bird box automaton, 10,000 pounds (Hannam's, 2021); Keith Newstead's
+  brass "Disco Cat" automaton, 1,820 pounds at Roseberys against an estimate of 250 to 350; Michel Bertrand automata,
+  about $5,000 to $38,000 at Theriault's; Brittany Nico Cox's unique silver automaton, listed at $165,000.
 - **Q9 (Claude's idea that the route's labels are her handwork):** "The number 9 thing, that doesn't really enhance the
   story." Dropped.
 - **Q7 (Claude's idea that Companion took her clients):** "I disagree with number 7 because it wouldn't take Grace's
@@ -135,3 +167,25 @@ year" is close to true now. Two ways to make four or five months true were put t
 ### Q22
 
 "22, I'm not really sure what you're talking about." Explained again; waiting.
+
+### Grace's money, her quad, and "everybody around here has extra talents" (29 Nov)
+
+Asked whether she quietly pays the route's gap: "No, she makes enough money from the farm to live off of. But, you know,
+she goes to festivals and she likes to take time away from the farm from time to time to go travel. And she can afford
+to buy some fancy toys. Maybe she owns a quad. That would be a cool wrinkle if we could show a few scenes where she
+gets on her quad and drives away, or he sees her out in the field riding her quad around, and he likes that. And she
+would have done some commissions to buy a few nicer things for the farm. And she could mention that she's not the only
+one around here with talents, and like, we may not always have a whole bunch of money, and we may not make a whole
+bunch of money from the food that we grow every year, but everybody around here has extra talents and they contribute
+in their own way, and we're glad you're here because we feel like you have talents that you can contribute here if you
+want to, but we also foster each other in ways and help each other learn, you know, like this. And then she can just
+list a few things that also help build this out. This person helped this other person learn this thing. This person
+helped this other person learn this thing. And this person just won't shut up. Like, Curtis just won't shut up about
+his things. We all have learned about pop culture from Curtis, whether we wanted to or not. Everybody speaks a
+different creative language, and we're, you know, she'll say, I feel really lucky to be surrounded by such interesting
+people. She'd be like, what if she has a master's in like art? She's like, when I went to art school for my master's, I
+met some cool people, but not like this."
+Against the page (not asked yet when this was saved): Chapter 26 says that if the pay vote passed Elijah "would be the
+one person at that table drawing a check", and Denny says "I'm unpaid" (Chapter 29), so "she makes enough money from
+the farm to live off of" needs a line about how; "I worked for a fire district. Before here." (Chapter 24) can stand
+beside a master's in art; there is no quad in the book.

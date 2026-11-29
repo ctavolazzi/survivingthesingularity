@@ -6362,6 +6362,59 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Tuesday", the proofs on the Tuesday before Thanksgiving, and the rest. The book has 18 "Tuesday" now, from 24.
      The day is his; the eight wordings follow from it and are Claude's.
 
+481. **Chapter 15: Grace's reply, "Why don't you come out and just hang out with us for a while?"** Open since 28 Nov: her
+     reply an hour after his reads like a second invitation after the merged email (edit 382). Asked what she would
+     reply with, and shown a trimmed version: "Grace's reply, sure, yeah, like, why don't you come out and just hang out
+     with us for a while? That's the energy I wanted to convey."
+     Was, the reply's second paragraph: We have a farm, and we'd like to have you on it. Obviously we know who you are,
+     but that's not the point. The point is, people up here think you'd bring a lot to the group, and we'd like to offer
+     you the chance to come stay with us for a little while, if you want to.
+     Now: Why don't you come out and just hang out with us for a while?
+     The rest of her reply is as it was ("Good. We already have a welder ...", "We don't expect you to take our word
+     for it ...", the gas money, "Blessings, Grace", the P.S.). His line, word for word; italic like the rest of the
+     message.
+
+482. **Chapter 39: "the way people get the first time" cut.** His new beats make Grace a maker of Instagram videos with about
+     sixty thousand followers (not in the book yet; `CT-RULINGS-2026-11-29.md`), and the line showed her on camera like
+     a first-timer. CT, 29 Nov: "Chapter 39, that thing, cut the way people... Yeah, that makes sense."
+     Now: A while later a face filled the screen. It was Grace, too close to the phone.
+
+483. **Chapter 39: his middle name is Gaelen in the unknown number's text.** Chapter 0 ("the Gaelen for his mother's Irish
+     side") and the Appendix say Gaelen; the text of edit 454 said Galen. CT, 29 Nov, with his standing rule ("Don't
+     change the spelling of anybody's name unless I specifically tell you to ... Make sure it's consistent."): "His
+     middle name is Gaelen."
+     Now: Elijah Gaelen Madrone.
+
+484. **Chapter 17: at Praether's mailbox, the hint that Lou served.** CT, 29 Nov, told Lou's service comes out in Chapter 32
+     ("I'm a veteran. Did you guys not know that?") and asked whether the Praether scene should hint at it: "I think the
+     Prather scene should hint that he served, and I think a way we can do that is by him picking up the letter on the
+     ground and then putting it back in the mailbox, and then he as they're like leaving, he does that, and he's like,
+     ah, the damn VA. He's like annoyed. He just puts the letter in the mailbox, and Lou will just make a comment and be
+     like, God, they're so useless. And Elijah wants to ask him about it, but he ultimately decides not to. And they
+     talk about something else instead. But Elijah at that point suspects that Lou may be a veteran, and it's not
+     confirmed until later. So the reader would, you know, the astute reader would suspect the same."
+     Was: "Yeah, maybe we shouldn't," Lou said. / Elijah put it in the mailbox and shut the little door, and they left
+     it there.
+     Now: "Ah, the damn VA," Lou said. He took it and put it in the mailbox and shut the little door. "God, they're so
+     useless." / Elijah wanted to ask him about that. He didn't.
+     Kept: Elijah picking the letter up ("Oh, maybe I should" ... "Oh. Maybe I shouldn't.") and Lou's line in the truck
+     about Richard and the Gulf, which is the something else they talk about.
+     His: both of Lou's lines, the letter going back in the mailbox, and Elijah not asking. Claude's reading, flagged:
+     that it is Lou who is annoyed and Lou who puts the letter back (his "he" could be either man; only Lou saying it
+     makes the hint). "He took it" and "Elijah wanted to ask him about that. He didn't." are Claude's wording.
+
+485. **Chapter 8: at the kitchen doors he is accosted by the air, and left outside.** Asked whether the two doors Ruby goes
+     through without him (the conference kitchen in Chapter 8, the Architect's kitchen in Chapter 9) should become one,
+     with Ruby walking him into the first: "No, that's not what I want. That's not how I want the sequence to go. Why
+     would he walk some random guy into the kitchen? That doesn't make sense. I want him to be accosted by the air, the
+     heat and the smell of it, and then left outside the double doors. And then also left outside the room with the
+     architect. He's left outside of both."
+     Both doors stay. The Chapter 8 scene had the hall's smell and the white jackets through the windows, and nothing
+     coming out when the doors swing.
+     Now: "Wait right there." / Ruby pushed through. Elijah was accosted by the air, the heat and the smell of it. Then
+     the doors wobbled behind Ruby and settled.
+     His words for the sentence; "Then" and "behind Ruby" are Claude's. CHAPTER 8 IS IN THE PUBLISHED SAMPLE.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

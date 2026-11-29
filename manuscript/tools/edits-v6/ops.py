@@ -2123,6 +2123,11 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (480, 'December twenty-eighth is the last box she gets.', 'December twenty-ninth is the last box she gets.'),
     (480, 'On Tuesday he packed.', 'On Wednesday he packed.'),
     (480, 'She was on the route. It was Tuesday.', 'She was on the route. It was Wednesday.'),
+    (481, "We have a farm, and we'd like to have you on it. Obviously we know who you are, but that's not the point. The point is, people up here think you'd bring a lot to the group, and we'd like to offer you the chance to come stay with us for a little while, if you want to.", "*Why don't you come out and just hang out with us for a while?*"),
+    (482, 'It was Grace, too close to the phone, the way people get the first time.', 'It was Grace, too close to the phone.'),
+    (483, 'Elijah Galen Madrone.', '*Elijah Gaelen Madrone.*'),
+    (484, '"Yeah, maybe we shouldn\'t," Lou said.\nElijah put it in the mailbox and shut the little door, and they left it there.', '"Ah, the damn VA," Lou said. He took it and put it in the mailbox and shut the little door. "God, they\'re so useless."\nElijah wanted to ask him about that. He didn\'t.'),
+    (485, 'Ruby pushed through. The doors wobbled behind him and settled.', 'Ruby pushed through. Elijah was accosted by the air, the heat and the smell of it. Then the doors wobbled behind Ruby and settled.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

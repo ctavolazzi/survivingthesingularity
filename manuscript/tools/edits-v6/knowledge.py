@@ -267,7 +267,7 @@ FACTS = [
         E("Table", "S", "Not a person?", note="one address takes every file at three in the morning"),
         E("Table", "K", "That's ours. That's the names column."),
     ]),
-    ("G8", "The unknown number", "A text from an unknown number has his full name, Elijah Galen Madrone; a second has an address in New York City and 11:59 PM, 12/31/2027. THE BOOK NEVER SAYS WHO SENT THEM (CT, 29 Nov: left open)", [
+    ("G8", "The unknown number", "A text from an unknown number has his full name, Elijah Gaelen Madrone; a second has an address in New York City and 11:59 PM, 12/31/2027. THE BOOK NEVER SAYS WHO SENT THEM (CT, 29 Nov: left open)", [
         E("Elijah", "K", "The phone was dry except for a single text from an unknown number, with his full name.", note="he decides to ignore it for now (edit 454)"),
     ]),
 ]

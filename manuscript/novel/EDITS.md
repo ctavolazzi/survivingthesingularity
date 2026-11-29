@@ -6288,6 +6288,13 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      grandfather lost sixty acres to a signature he couldn't read.") and Chapter 29 ("My grandfather signed a page he
      couldn't read."). The name is nowhere else in the book.
 
+474. **Chapter 1: the realtors drank on Thursdays.** CT, 29 Nov, on the question raised in the spreadsheet pass (the page said
+     Tuesdays; the toast in Chapter 0 is a Thursday, and the old guys' game is the same night every week, edit 459):
+     "The Thursdays, it's got to be Thursdays, because otherwise why would they be in the bar on Thanksgiving? We
+     already solved that one."
+     Now: But it was Monday, the realtors drank on Thursdays, and there wasn't anywhere else he went.
+     One word. CHAPTER 1 IS IN THE PUBLISHED SAMPLE: TODO.md says the free sample must be remade.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

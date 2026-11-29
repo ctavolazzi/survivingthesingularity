@@ -541,4 +541,5 @@ C=[
 (471, 'Ch 33', ['"That\'s my company," Reuben said. "One moment."\nHe got up and went out.', 'Reuben came back with a copy of the deed and laid it on the table.'], []),  # narrowed at edit 473 (the H is Harlan)
 (472, 'Ch 23, 29, 33 and 37', ['the day he signed. RVH Land, LLC. Same agent.', 'The grantee was RVH Land, LLC.', '"I sold it to them. My mother\'s place. RVH Land, LLC."', '"The three letters. RVH. That was us.', 'The man told him a name with three letters and an LLC on the end.'], ['The grantee had three letters and an LLC.']),
 (473, 'Ch 33', ['Reuben came back with a copy of the deed and laid it on the table. "The H is Harlan," he said. "My grandfather."'], []),
+(474, 'Ch 1', ["But it was Monday, the realtors drank on Thursdays, and there wasn't anywhere else he went."], ['the realtors drank on Tuesdays']),
 ]

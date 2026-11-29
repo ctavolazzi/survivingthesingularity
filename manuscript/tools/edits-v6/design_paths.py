@@ -231,7 +231,6 @@ def main():
     say("- Which question in section 4 does it answer early? Did CT leave that one open on purpose?")
 
     text = "\n".join(P) + "\n"
-    assert "—" not in text and "–" not in text.replace("–", "") or True
     if out_path:
         Path(out_path).write_text(text)
         print("wrote", out_path, f"({len(text.split()):,} words)")

@@ -118,60 +118,61 @@ WHEN = """
 79|2026-05|Two nights later|stated
 80|2026-05-22|A Friday in May 2026, before dinner: Miles Renner on the big screen|worked
 81|2026-06-12|Friday 12 June to 30 June 2026: the models go dark|stated
-82|2025-11-28|The Friday after Thanksgiving 2025 to July 2026: the pay|stated
-83|2026-08|August to October 2026: the pits|stated
-84|2026-10|October 2026: the laser weeder; Marta|stated
-85|2026-10|The night after: the amp at the pond|stated
-86|2026-10|October 2026: the first fire video; a week later|worked
-87|2026-10|The same morning, and that Friday|stated
-88|2026-10|To Friday 6 November 2026, after the midterms|stated
-89|2026-10-31|The end of October 2026, two weeks after the pond: the harvest fire (edit 441)|stated
-90|2026-11-10|October to November 2026: the weeks after the pond; the morning in his T-shirt|stated
-91|2026-11-10|That afternoon, in the shop: Marta's look|stated
-92|2026-11-20|Friday 20 November 2026; Thanksgiving is the 26th|stated
-93|2026-12-05|Saturday 5 December 2026: the well|stated
-94|2026-12-15|December 2026: the storm|stated
-95|2027-01|January 2027: the grange kitchen|stated
-96|2027-01|January 2027: the annual meeting|worked
-97|2027-01|A few nights after|stated
-98|2027-02|The night before the county meeting|stated
-99|2027-02|The county meeting|worked
-100|2027-02|The third week of the apprenticeship|stated
-101|2027-02-12|February 2027, a Friday: the plan|stated
-102|2027-02-15|The Monday after, and two days later|stated
-103|2027-02-16|That week|stated
-104|2027-02-20|Saturday 20 February 2027: the tea|worked
-105|2027-02-21|Sunday 21 February: Marta, the brake|stated
-106|2027-02-28|Sunday 28 February, Monday 1 March (the pit), and that Friday|worked
-107|2027-03|March 2027, on the dairy|worked
-108|2027-03|March 2027: five small things|stated
-109|2027-03-28|Late March 2027|stated
-110|2027-04-01|The first of April 2027, the pit: Priya's ankle|stated
-111|2027-04-01|Thursday 1 April 2027 to the next Friday|stated
-112|2027-04-10|April to June 2027: the juniper|stated
-113|2027-06|June to Friday 9 July 2027|stated
-114|2027-07-09|Friday dinner, 9 July 2027; then the same evening|worked
-115|2027-07-16|The next Friday|stated
-116|2027-10-02|Early October 2027, a Saturday to Tuesday: the tractor|stated
-117|2027-10-11|The afternoon before the October meeting|stated
-118|2027-10-12|A Tuesday in the middle of October 2027: the meeting; then the same night|stated
-119|2027-10-13|Six the next morning|stated
-120|2027-10-13|That night|stated
-121|2027-10-23|The Saturday before the festival|stated
-122|2027-10-26|The Tuesday of festival week (edit 480)|stated
-123|2027-10-30|The last night of the festival: the fire|worked
-124|2027-11-01|The week after; he packs on Wednesday 10 November 2027 (edit 480)|worked
-125|2027-11-10|The same Wednesday|stated
+82|2026-06-27|The last market Saturday in June 2026: Grace's room over the laundromat (edit 489)|stated
+83|2025-11-28|The Friday after Thanksgiving 2025 to July 2026: the pay|stated
+84|2026-08|August to October 2026: the pits|stated
+85|2026-10|October 2026: the laser weeder; Marta|stated
+86|2026-10|The night after: the amp at the pond|stated
+87|2026-10|October 2026: the first fire video; a week later|worked
+88|2026-10|The same morning, and that Friday|stated
+89|2026-10|To Friday 6 November 2026, after the midterms|stated
+90|2026-10-31|The end of October 2026, two weeks after the pond: the harvest fire (edit 441)|stated
+91|2026-11-10|October to November 2026: the weeks after the pond; the morning in his T-shirt|stated
+92|2026-11-10|That afternoon, in the shop: Marta's look|stated
+93|2026-11-20|Friday 20 November 2026; Thanksgiving is the 26th|stated
+94|2026-12-05|Saturday 5 December 2026: the well|stated
+95|2026-12-15|December 2026: the storm|stated
+96|2027-01|January 2027: the grange kitchen|stated
+97|2027-01|January 2027: the annual meeting|worked
+98|2027-01|A few nights after|stated
+99|2027-02|The night before the county meeting|stated
+100|2027-02|The county meeting|worked
+101|2027-02|The third week of the apprenticeship|stated
+102|2027-02-12|February 2027, a Friday: the plan|stated
+103|2027-02-15|The Monday after, and two days later|stated
+104|2027-02-16|That week|stated
+105|2027-02-20|Saturday 20 February 2027: the tea|worked
+106|2027-02-21|Sunday 21 February: Marta, the brake|stated
+107|2027-02-28|Sunday 28 February, Monday 1 March (the pit), and that Friday|worked
+108|2027-03|March 2027, on the dairy|worked
+109|2027-03|March 2027: five small things|stated
+110|2027-03-28|Late March 2027|stated
+111|2027-04-01|The first of April 2027, the pit: Priya's ankle|stated
+112|2027-04-01|Thursday 1 April 2027 to the next Friday|stated
+113|2027-04-10|April to June 2027: the juniper|stated
+114|2027-06|June to Friday 9 July 2027|stated
+115|2027-07-09|Friday dinner, 9 July 2027; then the same evening|worked
+116|2027-07-16|The next Friday|stated
+117|2027-10-02|Early October 2027, a Saturday to Tuesday: the tractor|stated
+118|2027-10-11|The afternoon before the October meeting|stated
+119|2027-10-12|A Tuesday in the middle of October 2027: the meeting; then the same night|stated
+120|2027-10-13|Six the next morning|stated
+121|2027-10-13|That night|stated
+122|2027-10-23|The Saturday before the festival|stated
+123|2027-10-26|The Tuesday of festival week (edit 480)|stated
+124|2027-10-30|The last night of the festival: the fire|worked
+125|2027-11-01|The week after; he packs on Wednesday 10 November 2027 (edit 480)|worked
 126|2027-11-10|The same Wednesday|stated
-127|2027-11-10|Two days south; the rose garden; Manny's|stated
-128|2027-11-15|Mid November 2027: Bidwell hears he left (edit 442)|worked
-129|2027-11-25|Thursday 25 November 2027|stated
-130|2027-11-23|Tuesday 23 to Thursday 25 November 2027; at six on Thanksgiving he drives to the Bear Flag with the phone off (edits 454, 462)|stated
-131|2027-11-25|Thanksgiving night, the Bear Flag|stated
-132|2027-11-25|The same night|stated
-133|2027-12|December 2027 to April 2028|stated
+127|2027-11-10|The same Wednesday|stated
+128|2027-11-10|Two days south; the rose garden; Manny's|stated
+129|2027-11-15|Mid November 2027: Bidwell hears he left (edit 442)|worked
+130|2027-11-25|Thursday 25 November 2027|stated
+131|2027-11-23|Tuesday 23 to Thursday 25 November 2027; at six on Thanksgiving he drives to the Bear Flag with the phone off (edits 454, 462)|stated
+132|2027-11-25|Thanksgiving night, the Bear Flag|stated
+133|2027-11-25|The same night|stated
+134|2027-12|December 2027 to April 2028|stated
 """
-BACK_ON_PURPOSE = {36, 48, 52, 56, 65, 66, 82, 130}  # book order as it stands at edit 463 (was keyed to an older count)  # scenes the book tells out of order
+BACK_ON_PURPOSE = {36, 48, 52, 56, 65, 66, 83, 131}  # book order as it stands at edit 489 (was keyed to an older count)  # scenes the book tells out of order
 
 
 def D(y, m, d):
@@ -1091,6 +1092,7 @@ PLANTS = {
     "What will Curtis find for the co-op to sell?": ("paid", "It was Curtis who had landed it."),
     "What fills the empty line under Curtis's name?": ("paid", "Lou: enough to exist, he wrote. Ours."),
     "How is the buyer of Ma's farm Reuben's company?": ("never", "my company|RVH"),
+    "Did Grace turn him down in her room?": ("paid", "I did not tell you to..."),
     "Will they go to the coast together?": ("never", "coast|on a trip|ocean"),
     "Why won't Priya talk about growing up in Fresno?": ("never", "Fresno|childhood|grew up"),
     "What did the machine say?": ("paid", '"Hello," the voice said, under the bar noise.'),

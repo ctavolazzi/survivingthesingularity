@@ -4342,6 +4342,62 @@
     "turn": "Elijah does not drive to his mother in hospital; Grace goes without him, and the aide calls the next morning to say she is all right."
   },
   {
+    "sheet": 135,
+    "chapter": "Ch 26",
+    "people": [
+      "Elijah",
+      "Grace"
+    ],
+    "wants": [
+      {
+        "person": "Grace",
+        "want": "to show him where she lives",
+        "quote": "You want to see it?"
+      },
+      {
+        "person": "Elijah",
+        "want": "somebody to talk to about the book",
+        "quote": "Nobody up here will talk to me about this book."
+      },
+      {
+        "person": "Grace",
+        "want": "him to see what she makes, and laugh",
+        "quote": "Like marriage."
+      },
+      {
+        "person": "Grace",
+        "want": "him to know she was written about",
+        "quote": "They wrote about me,"
+      },
+      {
+        "person": "Grace",
+        "want": "to see what he does with where she came from",
+        "quote": "Who would have known that a girl with an absent mother and a pilled-out father would ever make it so far?"
+      },
+      {
+        "person": "Elijah",
+        "want": "to know what one sells for, without asking",
+        "quote": "Oh, no, I'm just admiring your work."
+      },
+      {
+        "person": "Grace",
+        "want": "him to know he is wanted there for what he can do",
+        "quote": "We're glad you're here, because we feel like you have talents you can contribute, if you want to."
+      },
+      {
+        "person": "Elijah",
+        "want": "to tell her what he sees in her",
+        "quote": "And it's one of the least interesting things about you."
+      },
+      {
+        "person": "Elijah",
+        "want": "a way out of the room once he has said it",
+        "quote": "Well, I should probably get going."
+      }
+    ],
+    "turn": "He tells her she is beautiful and that it is the least of her; she thanks him, calls him Mr. Spreadsheet, and agrees he should probably go."
+  },
+  {
     "sheet": 80,
     "chapter": "Ch 26",
     "people": [
@@ -4365,7 +4421,7 @@
       },
       {
         "person": "Elijah",
-        "want": "not to be the one drawing a check",
+        "want": "not to be the one drawing a wage",
         "quote": "Greedy little grub, Melody would have said"
       },
       {
@@ -5440,7 +5496,7 @@
       {
         "person": "Denny",
         "want": "pay for the bench work he has done unpaid",
-        "quote": "I've been on that bench seven days a week for nothing."
+        "quote": "I've been on that bench seven days a week for grocery money."
       },
       {
         "person": "Elijah",

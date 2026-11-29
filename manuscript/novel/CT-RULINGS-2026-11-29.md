@@ -3,7 +3,9 @@
 CT, 29 Nov: "I want you to be saving my judgments as part of like the editing notes, wherever that would be appropriate."
 This file holds his answers to the open questions (numbered as they were put to him), in his words, and the beats he
 has given that are not in the book yet. Logged edits are in `EDITS.md`; this file is for what is ruled but needs no
-edit, and for what is waiting. The book is at edit 488.
+edit, and for what is waiting. The book is at edit 494. The held beats below were written into the book on 29 Nov as edits 489 to 494 (the room
+scene, the bed scene, the Claypot tease, the quad, the animals, grocery store money), on his "Yes, you should write
+them."
 
 ## Rulings that changed the book (see EDITS.md)
 

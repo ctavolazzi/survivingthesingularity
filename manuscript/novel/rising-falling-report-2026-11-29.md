@@ -1,4 +1,4 @@
-# How the storylines rise and fall (edits 1 to 488)
+# How the storylines rise and fall (edits 1 to 494)
 
 One early spike (Chapter 13), a long low middle, then six of Chapters 31 to 38 hit 10. It closes at 7 (Chapter 39) and 4 (Epilogue).
 

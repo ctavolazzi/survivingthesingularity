@@ -1875,6 +1875,30 @@
   ]
  },
  {
+  "scene": 135,
+  "sound": [
+   "Down in the laundromat a dryer buzzed, and somebody fed quarters into a machine."
+  ],
+  "touch": [
+   "he felt her collarbone pressing into his back",
+   "Her door stuck, and she put her hip into it."
+  ],
+  "smell": [
+   "The stairwell took the heat off the dryers below and carried it up with them, fabric softener and hot lint."
+  ],
+  "taste": [],
+  "sight": [
+   "Its red eyes shimmered with the light from the window.",
+   "a row of rocks on the sill in order of size",
+   "Her eyebrows were going up and down."
+  ],
+  "physics": [
+   "The stairwell took the heat off the dryers below and carried it up with them",
+   "the mouse lifted a teapot and poured, and set it down, and lifted it and poured again"
+  ],
+  "food_or_drink_not_tasted": []
+ },
+ {
   "scene": 80,
   "sound": [],
   "touch": [

@@ -194,6 +194,17 @@ FACTS = [
         E("Elijah", "K", '"I\'m a veteran," he said.'),
         E("Grace", "K", '"I\'m a veteran," he said.'),
     ]),
+    ("D14", "Grace and Elijah", "Grace is an artist: crank figures in brass and steel, a write-up in Smithsonian, about sixty thousand followers, commissions up to twelve thousand dollars, a master's from Central Washington (edit 489)", [
+        E("Grace", "K", "They wrote about me,", before=True),
+        E("Lou", "K", "Our fearless spiritual leader,", before=True, note="he was in the audience at her lecture"),
+        E("Elijah", "K", "Holy shit. You were in the Smithsonian?"),
+    ]),
+    ("D15", "Grace and Elijah", "Elijah worked at Claypot, on Companion (edit 491: Grace learns it on the build line)", [
+        E("Elijah", "K", "The pipeline he had built ran without him now.", before=True),
+        E("Marta", "K", "made by us and not Claypot"),
+        E("Curtis", "K", "Working at Claypot."),
+        E("Grace", "K", "You worked at Claypot?"),
+    ]),
     ("D4", "Grace and Elijah", "Elijah loves her and has never said it; the note in the amp", [
         E("Elijah", "K", "He loved her. He had not said it to her yet"),
         E("Grace", "K", "It said I love you too, in his handwriting"),

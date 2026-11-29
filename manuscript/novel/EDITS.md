@@ -6452,6 +6452,139 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Ruby said. / "God, that's more than my rent back home."
      His order and his lines. CHAPTER 8 IS IN THE PUBLISHED SAMPLE.
 
+489. **Chapter 26: a new scene, Grace's room over the laundromat (June 2026).** CT's beats of 29 Nov, all of them word for
+     word in `CT-RULINGS-2026-11-29.md` ("Grace the artist ...", "The reveal", "Her prices", "Grace's money, her quad ...",
+     "Where she went to art school", "How she came to the co-op", and his answers: Smithsonian, Central Washington, the
+     month). Told to write the held pieces before V10: "Yes, you should write them."
+     Where: after the June 2026 shutdown ("There were tomatoes.") and before "Grace had brought his pay to the table",
+     so the paragraph that follows ("Even though she *thought* she'd made it clearer than an alpine day ...") reads back
+     on it. About 1,700 words. Scene sheet row 135.
+     His, in his order: her room and its nest of things; *The Singularity Is Near* by name, and the two of them excited
+     about it; *How to Win Friends and Influence People*, and his own *48 Laws of Power* ("which one am I, the pot or
+     the kettle?"); the crank figures three or four inches tall, the robots that dance and the tea poured on a loop;
+     "These are incredible ... I've never seen anything like it"; her collarbone pressing into his back; "Yes", the
+     eyebrows; "I took all these atoms of metal and trapped them in the form of a mouse"; "And I dressed him in
+     finery and cursed him to repeat the same action over and over and over again for all of time"; "Like marriage.";
+     the belly laugh, the look held, him looking away first to her nose and her top lip, her eyes on the bookshelf; the
+     magazine with the torn scrap of paper, "They wrote about me. I'm in this."; "Holy shit. You were in the
+     Smithsonian?" / "Not in the actual museum itself. But in the magazine, yes."; "Grace, this is crazy." / "Yeah. I
+     know."; "Who would have known that a girl with an absent mother and a pilled-out father would ever make it so
+     far?", and him looking back down at the article without a word; the article's two sentences read aloud while she
+     mouths them; "I'm actually up to about sixty now ... Give or take ... I did my time." / "Did your time," he
+     repeated. "Not currently doing?" / "I mean, I dabble. The farm keeps me busy. And I like real life people more
+     than internet ones." / "Elijah couldn't tell if this was a compliment or a dig."; "Are you done?" / "No, not
+     quite."; the names he knew were expensive; looking for a price, "If you're looking for a price, you won't find
+     one." / "Oh, no, I'm just admiring your work." / "everybody wants to know how much I sell them for. Once they find
+     out I was in the fucking Smithsonian." / "I'd be lying if I said I wasn't curious."; the prices and "Twelve
+     thousand?", the cough, the month, the rubies, garnets, emerald and gold, "a hop, skip and a jump",
+     "idiosyncrasies"; the mouse with red stone eyes; "I mostly do commissions"; the talents speech, Curtis who won't
+     shut up, "Everybody speaks a different creative language", "I feel really lucky ...", the master's; "You went to
+     art school? Where at?", the shifts, the scholarships, the fellowship; "So how did you get connected with this
+     whole co-op outfit?", the professor, the lecture, "Our fearless spiritual leader ... Lou." / "No way." / "Yep ...",
+     the residency; "not the weirdest way someone's ever hit on me, but definitely original"; the axe murder line, a
+     silly face, "At least it'll be somewhere beautiful."; "You are so incredibly beautiful", her neck going back,
+     "And it's one of the least interesting things about you.", her shoulders, the small flirty look, "Well, thank
+     you.", "Mr. Spreadsheet.", "Well, I should probably get going." / "Yeah. You probably should."
+     Claude's, flagged: the way in (the market Saturday in Ardell, breaking down the stall, "I'm right up there ...
+     You want to see it?"); the stairwell's dryer heat and her door; what is in the room (the quilt and pillows, the
+     jar of feathers, the orange slices, the rocks, the workbench, the lamp, the vise, the soldering iron on the only
+     chair); the four lines about Kurzweil ("Twice ... I argued with it", "Nobody up here has read it. Curtis read the
+     back.") and the summary of their talk; "Can I?" / "Go ahead."; the waistcoat and its hand-cut buttons; "four
+     pages"; "She ran a finger along the shelf"; "The farm covers the basics. These buy the fun stuff. The quad. A few
+     nicer things for the farm." (for his "she makes enough money from the farm to live off of ... fancy toys ... a
+     quad ... a few nicer things for the farm"); the three people she lists (Tyler and the crimper, Ch 19; Frank and
+     Tyler's soldering, Ch 25; Marta and his welds, Ch 24) and "Marta's got me breaking welds." / "That's how it
+     starts."; "If I want to."; "She said it to the workbench" for his "a little embarrassed"; the dryer buzzing and
+     the quarters, for the change he asked for before the hit-on-me line; "She crossed her eyes at him" for the silly
+     face; the last line down the stairs. He does not think "she shot me down" on the page (CT: "we don't need to say
+     this").
+     INVENTED FACTS: that the market stall is where they are that day; everything in her room named above; that she
+     has read Kurzweil twice; that the article ran four pages. From his answers and look-ups: Smithsonian magazine;
+     Central Washington University in Ellensburg (its MFA has a jewelry and metalsmithing concentration); twelve
+     thousand dollars and a month's work.
+     Against the page: her room over the laundromat in Ardell is in Chapter 27 already; the pond kiss (Ch 25) stands,
+     and "she didn't knock again" a few lines on is left as it is.
+
+490. **Chapter 27: the bed scene, "It was like four or five months" and "Why are men?"** CT, 29 Nov (his Q26 beat and the
+     kiss beat, both in `CT-RULINGS-2026-11-29.md`): "she over exaggerates to say a year, and he says it wasn't a year,
+     it was like 4 or 5 months. And she's like, it was forever ... my hairs are starting to gray ... oh, come on ... I
+     will never be able to bear children ... I'll be a spinstress by the time you finally make up your mind." And:
+     "besides, I thought you didn't like me ... Didn't like you? You thought I didn't like you? How? ... back in your
+     room, when I said you were beautiful, you told me to get lost ... I did not tell you to, oh my God. And put her
+     hand on her forehead and then just like shake her hands to the sky. Why are men? And then she'll throw her arms
+     around his neck up high above his shoulders and then just lay a big old kiss on him." Then: "tickling's the wrong
+     move for the bed scene. Play fighting, you betcha." He chose the way that moves no chapters ("number 9, sure,
+     fine"): the four or five months count from the room scene of June 2026 (edit 489) to this morning in November.
+     Was: "A year. A whole year, Elijah." Now his lines, in his order, around the three that were already there and
+     stay (the rule about not messing things up where he works, "I think we're past that now", "I don't hear you
+     complaining"). Marta's "She kissed you at that pond a year ago" (Pondwater) stands: the pond is still a year back.
+     His: every spoken line, the hand on her forehead, the hands shaken, the arms up high around his neck, the kiss.
+     Mine: "She rolled onto her back", "She sat up", "at the ceiling" for his "to the sky" (they are in bed), and the
+     play fight ("What came after was mostly wrestling, his hands on her wrists and her pillow upside his head, and
+     for a minute it was a fair fight.").
+
+491. **Chapter 19: Grace learns he worked at Claypot, and he catches her on the videos. Chapter 6: the big video names
+     Claypot.** CT, 29 Nov: "Elijah doesn't tell her that he worked for Claypot. Doesn't tell her that he worked on
+     Companion until the scene where they're working on the microcontrollers. And that shit comes out ... Elijah's like
+     kind of blindsided and a little annoyed too, kind of perplexed. He's like, you said you in your email you watched
+     my videos. And Grace would be like, I mean, yeah, I watched the big one. I watched a few of the others ... I say I
+     worked for Claypot in the video, in the big one ... you didn't actually watch the videos, did you? And she
+     stammers, I mean, I watched like some of them. And Curtis can just laugh and laugh and laugh and laugh." And: "she
+     can have a problem with it as an artist"; "so you didn't really watch it 50 times. And she's like, well, Curtis
+     did. And Priya too, but for a different reason ... Priya, watch my videos? ... I thought she didn't even like me.
+     Grace could go, yeah, she has that effect on people."
+     Where: the first build weekend in Chapter 19 (April 2025), when "they were all in that line", before Reuben comes
+     in. The second weekend ends cold on Patricia, and Marta has already said "made by us and not Claypot" at the
+     whiteboard. Her email keeps "about fifty times".
+     His: every line of the exchange from "You said in your email" on, Curtis laughing, and that her trouble with
+     Companion is an artist's. Mine: Curtis's question that brings it out, "Grace's crimper stopped", "The Companion
+     people?", "I did.", "Half the artists I know got fed into that thing." / "I know.", "Elijah frowned at her",
+     "Grace opened her mouth and shut it again", Priya writing and not looking up, "Grace was still a little red".
+     So that his line is true, Chapter 6's video now says "So where I worked, at Claypot, we built a machine that makes
+     pictures." (two words added). INVENTED: "Half the artists I know" (the first sign on the page that she moves among
+     artists; the room scene, edit 489, is where he learns it). CHAPTER 6 IS IN THE PUBLISHED SAMPLE.
+
+492. **Chapters 20 and 26: Grace's quad.** CT, 29 Nov: "Maybe she owns a quad. That would be a cool wrinkle if we could show
+     a few scenes where she gets on her quad and drives away, or he sees her out in the field riding her quad around,
+     and he likes that." Told the two places Claude would put it: "The quad in two places, sure."
+     Chapter 20, after the paragraph about the thirty beds of drip tape: Most afternoons Grace came down the farm road on
+     her quad with a cooler strapped to the rack, standing on the pegs over the ruts. Elijah found a reason to straighten
+     up every time.
+     Chapter 26, after his line "Watching Grace work the land would do that to just about anyone.": Evenings she rode the
+     fence line on the quad with her braid out behind her, and he liked that more than he let on.
+     His: the quad, him seeing her on it and liking it. Mine: both sentences' wording; the cooler, the pegs, the ruts and
+     the fence line are INVENTED. The room scene (edit 489) says her commissions bought it.
+
+493. **Chapter 16: animals, when he first gets out of the truck.** CT, 29 Nov: "We haven't talked about animals really at
+     all ... The sound of animals is something we should include. The smell of animals is definitely something we should
+     include, especially when Elijah's first on the farm. And we need to put some numbers in there. A couple chicken
+     coops you can see off in the distance, some sheep, you know, the standard farm animals. Like, this is a legit
+     outfit. It's a real working farm." On the counts: "I don't care about either of those ... You can estimate."
+     Now, after "Elijah parked on the gravel with the engine light still on and the amp on the floor of the cab.": The
+     smell got to him before he had the door all the way open: sheep, and chicken litter, and turned dirt under both. It
+     pushed into a cab that had smelled like him for five months. Off past the beds stood two chicken coops, and a dozen
+     or so sheep had the slope behind them. A rooster was going off about something.
+     His: animals to smell, hear and count, the coops off in the distance, the sheep. Mine: the wording. ESTIMATES, on
+     his say: two coops (about a hen and a half a person keeps forty people in eggs, so fifty or sixty hens) and "a dozen
+     or so" sheep. The cab's own smell is his line from Chapter 15 ("the smell of a car you've been living in").
+     The book had no farm animals before this: one dog at Friday dinner, Curtis's six eggs, a leg of lamb in Chapter 38.
+
+494. **Chapters 17, 26 and 31: every household gets a little grocery store money.** CT, 29 Nov, told the page had nobody at
+     the co-op drawing a check: "I don't agree with that ... everybody needs to be getting paid at least a little
+     spending money, like room and board included, sure ... they produce most of what they use, and they use most of
+     what they produce. But there's things you can't get there, and so they need grocery store money. They need to go to
+     the grocery store. You can't produce everything yourself." On the amount: "I don't care ... You can estimate." No
+     amount is on the page.
+     Chapter 17, after Grace's "It's grants, mostly ... something new we can sell.": "So nobody gets paid," Elijah said.
+     / "Everybody gets a little. We produce most of what we use, and we use most of what we produce. But there's things
+     you can't get here, so every household gets some grocery store money out of the market sales. You can't produce
+     everything yourself."
+     Chapter 26: "the one person at that table drawing a wage" (was "a check").
+     Chapter 31, Denny: "I've been on that bench seven days a week for grocery money." (was "for nothing"). His reason
+     for taking the Spokane job stands: Elijah was voted a wage and he was not. "I'm unpaid" (Ch 29) stays.
+     His: Grace's three sentences, nearly word for word. Mine: "So nobody gets paid," / "Everybody gets a little.",
+     "out of the market sales", "a wage", "for grocery money".
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

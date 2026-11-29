@@ -275,3 +275,9 @@ dog at Friday dinner, the six eggs Curtis leaves, and a leg of lamb traded from 
   enough. You can estimate. That's at least, 30, 40 people, and we would need enough to feed all of them, and they
   would be taking care of animals together on a large plot of land. You can probably look up numbers for things like
   this and extrapolate from there." Claude estimates, flags each as an estimate, and does not ask again.
+
+### The bed scene ends in play fighting, not tickling (29 Nov)
+
+"I feel like tickling's the wrong move for the bed scene. Play fighting, you betcha. Tickling, kind of immature. Not for
+two 40-year-olds. And they're not 40, you know what I mean, though." This overrides the end of his Q26 beat above
+("And then he starts tickling her or something"): no tickling; they play fight.

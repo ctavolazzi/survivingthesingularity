@@ -2,25 +2,38 @@
  {
   "scene": 1,
   "sound": [
+   "Wes laughed.",
    "parked in a lot with the engine ticking, phone propped on the wheel",
    "his voice was shaking a little, and he didn't care"
   ],
   "touch": [
    "There was a sticky bar top at the Bear Flag",
    "put his hand flat against the trunks of the madrone trees",
-   "pressing hard enough to emboss the next three pages"
+   "He had dirt under his nails before he could write his name.",
+   "His heart rate would climb in those demos",
+   "the vertigo of watching the impossible get a Jira ticket",
+   "pressing hard enough to emboss the next three pages",
+   "something between a laugh and a chill"
   ],
   "smell": [],
   "taste": [],
   "sight": [
-   "Whole functions, blooming out of nothing, faster than anyone could type",
-   "the smooth red bark that peels back every summer"
+   "the smooth red bark that peels back every summer",
+   "a white page with a text box and a blinking cursor",
+   "Whole functions, blooming out of nothing, faster than anyone could type"
   ],
   "physics": [
+   "It can burn to the ground and come back from the root.",
+   "With that paper release they'd thrown nitro all over the industry.",
+   "watched it dissolve them in seconds, politely, in complete sentences",
    "Code poured down the screen in ribbons and the canyon closed under his feet",
-   "watched it dissolve them in seconds, politely, in complete sentences"
+   "while the ice melted in their drinks",
+   "sliding a bar napkin with his email address across the wood"
   ],
   "food_or_drink_not_tasted": [
+   "he was drinking a free beer and trying to teach himself JavaScript",
+   "David's father sat with his usual club soda and lime",
+   "Now he could afford the occasional caviar",
    "just sat there sipping a beer with his hands nowhere near the keys"
   ]
  },
@@ -375,25 +388,33 @@
  {
   "scene": 20,
   "sound": [
-   "It was a bowling tournament, with the sound off."
+   "It was a bowling tournament, with the sound off.",
+   "Elijah laughed. He thought they were back.",
+   "He was using the voice he used when he had to cut somebody off."
   ],
   "touch": [
-   "His face had gone hot.",
-   "pushed it around with one finger",
    "he rubbed his face with both hands",
-   "His stomach dropped before the rest of the sentence even got there."
+   "His stomach dropped before the rest of the sentence even got there.",
+   "pushed it around with one finger",
+   "His face had gone hot.",
+   "he was about to cry at the Bear Flag in front of a bowling tournament",
+   "He slapped a twenty down.",
+   "Elijah took the bill and zipped his jacket."
   ],
   "smell": [],
   "taste": [],
   "sight": [
-   "There was a little piece of lime on the bar.",
-   "took one look at Elijah, and laid the knife down"
+   "took one look at Elijah, and laid the knife down",
+   "He scrolled to the picture and held it up.",
+   "There was a little piece of lime on the bar."
   ],
   "physics": [
-   "David slid it back across the wood with two fingers.",
-   "He pushed the phone another inch across the wood."
+   "had carried the two of them through a couple thousand nights at that bar, and they had just used all three up in about ninety seconds",
+   "He pushed the phone another inch across the wood.",
+   "David slid it back across the wood with two fingers."
   ],
   "food_or_drink_not_tasted": [
+   "David drank.",
    "Then they sat there and finished their beers.",
    "It was the longest beer he had ever had in that room."
   ]
@@ -781,43 +802,85 @@
  {
   "scene": 39,
   "sound": [
-   "He held it up between them and squeaked it once.",
+   "She was in the chair by the window with the radio going.",
+   "He watched it not ring and played the voicemail.",
+   "He played one chord. It was in tune.",
+   "a kid with a ukulele was playing for change outside the coffee place, badly, and doing all right",
+   "In the blue light he heard David.",
    "an old man came up the sidewalk, talking to himself",
-   "He played one chord. It was in tune."
+   "He held it up between them and squeaked it once.",
+   "The old man squeaked it again",
+   "\"Ah,\" the old man said. It was more of a sound than a word.",
+   "A bus went by.",
+   "Elijah laughed. It surprised him.",
+   "the old man made the sound again",
+   "\"I wanted to help,\" Elijah said. It came out bitter.",
+   "before he got to the corner he was arguing with somebody again"
   ],
   "touch": [
    "At first light he woke with the windshield fogged and his neck bent wrong.",
+   "On the fifth he was hungry at ten in the morning, receipt or no receipt.",
+   "He had to find a bathroom twice before noon.",
+   "He was on the last hole of his belt by Christmas.",
+   "She patted his hand.",
    "On the sidewalk his left hand kept closing on nothing.",
+   "the cab got too hot to sit in",
+   "He scratched under his beard.",
+   "Elijah held it by the edges",
+   "Then he laughed, and slapped Elijah on the shoulder.",
+   "\"I hate it. Makes my heart bump.\"",
+   "Elijah felt his face go hot.",
    "He tapped Elijah's knee with one finger.",
-   "the cab got too hot to sit in"
+   "Elijah was hungry."
   ],
   "smell": [
    "By then the cab had the smell of a car you've been living in: smoke, a wet jacket, and the delivery bag, which had held on to just about every order he'd ever carried.",
    "You stop noticing it after a while, but everyone else sure does, right away."
   ],
   "taste": [
+   "\"Why not? You don't like the taste?\"",
    "It was too sweet, same as always, and he could have eaten ten more."
   ],
   "sight": [
    "a place on Fourth Street with guitars hanging in the window like hams",
+   "He looked like a wizard who had been out in the weather a long time.",
    "It was a photograph, soft at the corners."
   ],
   "physics": [
    "the little white carts that rolled down the sidewalk on six wheels",
-   "then she smiled, and the room came up a little"
+   "The truck ate twenty of it.",
+   "something to stand on if the floor went out",
+   "It was still going around with his face on it and the three words under it.",
+   "A million dollars would have pushed the far end of that room out past where he could see it.",
+   "then she smiled, and the room came up a little",
+   "He lay there until the windshield went gray."
   ],
   "food_or_drink_not_tasted": [
-   "By the end of the week it would be four dollars and a sleeve of crackers."
+   "By the end of the week it would be four dollars and a sleeve of crackers.",
+   "Elijah had eaten about a thousand of them between deliveries."
   ]
  },
  {
   "scene": 40,
   "sound": [
+   "The phone buzzed on the dash.",
+   "He played it in the truck with the door shut.",
+   "She had a laugh that came all at once",
    "somewhere behind her a dog was losing its mind about something",
-   "He wiped his eyes and turned up the radio"
+   "somewhere in there he laughed out loud, alone in the cab",
+   "Then he snorted",
+   "He wiped his eyes and turned up the radio",
+   "Willie Nelson was singing \"On the Road Again.\""
   ],
   "touch": [
-   "It had gone soft from being folded, warm from the old man's coat"
+   "Honey. It landed somewhere under his ribs.",
+   "Not seeing him sat in his chest longer than it should have.",
+   "because his body had finally figured out it was allowed to be hungry",
+   "It had gone soft from being folded, warm from the old man's coat",
+   "He hit the wheel with his free hand, once, hard. It hurt, and that didn't help either.",
+   "Elijah felt it in his chest",
+   "something in him felt a tug",
+   "He had yelled at God and got rained on."
   ],
   "smell": [],
   "taste": [
@@ -825,75 +888,112 @@
   ],
   "sight": [
    "Somebody held a chicken up to the camera and nobody explained it",
-   "a big quiet woman with reading glasses on a chain"
+   "a big quiet woman with reading glasses on a chain",
+   "Somewhere past Cloverdale the check-engine light came on."
   ],
   "physics": [
+   "warmed a corner of the stove in his heart that hadn't been lit in a hot minute",
    "his shoulders came down off his ears by degrees",
-   "the snort turned into a laugh, and the laugh got away from him"
+   "the snort turned into a laugh, and the laugh got away from him",
+   "All his pent-up pain started rolling out of his lungs at once."
   ],
   "food_or_drink_not_tasted": [
-   "The second one he ate slowly, because it might have to last"
+   "The second one he ate slowly, because it might have to last",
+   "people leaned in and out of the frame with their mouths full"
   ]
  },
  {
   "scene": 41,
   "sound": [
+   "heard it come out of his mouth in Ruby's voice, quick and light",
+   "she talked straight through him",
    "In the quiet the plasma table ticked as it cooled",
    "She kicked the trailer tongue, hard, and it clanged down",
-   "It went soft and warm, like a hand on a kid's forehead"
+   "It went soft and warm, like a hand on a kid's forehead",
+   "laughed, a big surprised laugh with her head back"
   ],
   "touch": [
+   "She pulled her glove off, finger by finger.",
    "took his forearm in her hand, just held it, how some people shake hands",
-   "Her hand squeezed his arm."
+   "Her hand squeezed his arm.",
+   "wiping her hands with a rag"
   ],
   "smell": [],
   "taste": [],
   "sight": [
    "There was a plasma table in the middle of a cut, throwing sparks in a fan",
+   "The hand tools were shadow-boarded so carefully they looked like an evidence display.",
    "The sun had faded it almost to pink"
   ],
   "physics": [
+   "Maria next door needs her rack to survive a snow load.",
+   "She said the word like a fish she was throwing back.",
+   "It got into everything.",
    "It went through him like a shot of something",
-   "It got into everything."
+   "They were passing pans out of it hand to hand",
+   "he had a light step, instead of pounding the ground like so many men his size"
   ],
-  "food_or_drink_not_tasted": []
+  "food_or_drink_not_tasted": [
+   "\"I had a thing in Ukiah.\""
+  ]
  },
  {
   "scene": 42,
   "sound": [
-   "a rattle in his voice like a can of paint being turned over",
-   "Lou let out a big laugh that went off like a shot",
    "he caught pieces of them through the wall of the kitchen trailer",
-   "Lou leaned on the horn until a man came out on his porch"
+   "Lou let out a big laugh that went off like a shot",
+   "Lou leaned on the horn until a man came out on his porch",
+   "a rattle in his voice like a can of paint being turned over",
+   "That was when Praether laughed.",
+   "They laughed."
   ],
   "touch": [
-   "he smacked Elijah on the back hard enough to knock him off balance",
+   "The first night he slept fourteen hours.",
    "It gets a little cold in there at night",
+   "Lou leaned his elbow on the top rail.",
+   "Elijah's mouth went flat, and he let a breath out through his nose.",
+   "he smacked Elijah on the back hard enough to knock him off balance",
+   "They shook on it.",
+   "Praether wiped his eye with a knuckle.",
    "The paper had gone soft with rain"
   ],
   "smell": [
-   "The smoke lay down flat across the yard and got into everything.",
-   "the smell of turned fields came in through the vents"
+   "the smell of turned fields came in through the vents",
+   "The smoke lay down flat across the yard and got into everything."
   ],
-  "taste": [],
+  "taste": [
+   "They just want to know that it's safe, tastes good, and comes at a price they can afford."
+  ],
   "sight": [
-   "overalls, a checkered shirt, and a white beard he had plainly cut himself",
-   "The old man's yard was covered in foliage and rust buckets"
+   "On the screen a robot arm about the size of a desk lamp was picking up a block and setting it down.",
+   "The old man's yard was covered in foliage and rust buckets",
+   "overalls, a checkered shirt, and a white beard he had plainly cut himself"
   ],
   "physics": [
-   "The smoke lay down flat across the yard and got into everything"
+   "The county road slid by outside the passenger window of the flatbed",
+   "The smoke lay down flat across the yard and got into everything",
+   "all they're trying to do is bore a little wormhole into your mind and steal your thoughts",
+   "The mailbox leaned on its post at the end of the fence, where the boards gave out."
   ],
   "food_or_drink_not_tasted": [
-   "Grace parked a plate in front of him at the kitchen trailer twice a day"
+   "They fed him.",
+   "Grace parked a plate in front of him at the kitchen trailer twice a day",
+   "She started eating."
   ]
  },
  {
   "scene": 43,
   "sound": [
-   "a tie-down let go with a bang"
+   "a tie-down let go with a bang",
+   "The shop was quiet at 9:40 that Sunday, and every Sunday after.",
+   "got back nothing but the sound of the radio and a half-sleepy \"Barry?\""
   ],
   "touch": [
-   "Elijah felt the heat of embarrassment wash over him"
+   "it felt like setting down something heavy",
+   "He got up slowly and brushed off his knees.",
+   "Elijah felt the heat of embarrassment wash over him",
+   "The aide held the phone by his mother's ear.",
+   "With a now-familiar heaviness in his heart"
   ],
   "smell": [
    "the barn had kept its own air, cold gear oil and the mysterious musk of an unknown small mammal or twelve"
@@ -903,49 +1003,84 @@
    "Praether was down flat on his porch boards before the strap finished falling",
    "Somebody left a pair of work gloves on his step"
   ],
-  "physics": [],
+  "physics": [
+   "When Lou rolled it back",
+   "Lou had the first crate up on the forks"
+  ],
   "food_or_drink_not_tasted": []
  },
  {
   "scene": 44,
   "sound": [
+   "People groaned.",
    "Nobody said anything for a second. The dog sneezed.",
+   "A couple of people laughed.",
+   "People laughed, and a few glasses went up.",
+   "Tonight he was reading aloud from his phone",
+   "the voice she'd used for Curtis didn't change",
+   "and heard, too late, the shape of the word in his mouth",
    "The table went quiet. A couple of forks stopped.",
    "Lou chuckled, trying to get others to laugh along with him, but only a few did",
-   "while listening to the frogs at the pond nearby"
+   "and a chair scraped back",
+   "Around the two of them people started talking again, about the cornbread, about anything.",
+   "Her voice stayed level, the tone she used for load ratings.",
+   "while listening to the frogs at the pond nearby",
+   "A chuckle came over him"
   ],
   "touch": [
+   "\"Gassy,\" said Denny, and got hit with a dish towel.",
+   "Elijah remembered his own tower computer and the $2,000 electrical bill, and winced.",
+   "his shoulders relaxed a few inches",
    "Elijah's hand had gone cold on his glass",
-   "a hand closed around Elijah's forearm and held it"
+   "Grace leaned in close to Elijah, and he felt his face get a little warm.",
+   "a hand closed around Elijah's forearm and held it",
+   "he went to bed that night feeling full"
   ],
   "smell": [],
   "taste": [],
   "sight": [
+   "somebody's dog working the crowd",
    "cracking walnuts into a bowl the whole time without once looking at his hands",
    "Denny picked up his water glass and held it out over the table"
   ],
   "physics": [
+   "chugs electricity like it's free",
+   "He turned his water glass a quarter turn",
    "the quiet got heavier for it",
-   "He turned his water glass a quarter turn"
+   "I asked him how many times I have to climb this ladder before you stop moving it.",
+   "Retraining works when the water rises somewhere else.",
+   "She slid the bowl back from the edge, where the dog had reached an ambitious nose.",
+   "with the light of this new community pushing away at the darkness that had invaded his heart"
   ],
   "food_or_drink_not_tasted": [
-   "had been eating through the whole exchange like a woman refueling a machine",
-   "They got to him before the cornbread did"
+   "The co-op ate together every Friday.",
+   "They got to him before the cornbread did",
+   "Does anybody want seconds?",
+   "had been eating through the whole exchange like a woman refueling a machine"
   ]
  },
  {
   "scene": 45,
   "sound": [
-   "it carried across the gravel, and it stopped her hands"
+   "sorted the cab the way she sorted the walk-in, out loud",
+   "She laughed.",
+   "He played till the porch light went off and then he'd sing without it.",
+   "It came out louder than he meant.",
+   "it carried across the gravel, and it stopped her hands",
+   "said one word, \"Musicians,\" the same way you might say termites"
   ],
   "touch": [
+   "She backed out of the cab with an armful of clothes.",
+   "his nervous system was beginning to let down its guard",
    "She ran her thumb over the crushed corner",
+   "Lou was coming across from the beds with a crate on his hip.",
    "nodded, and patted her on the shoulder"
   ],
   "smell": [
    "Somewhere in there he caught a smell he didn't quite recognize.",
    "It cut straight through what five months had done to the cab",
-   "She smelled great, better than anyone he'd ever smelled before"
+   "She smelled great, better than anyone he'd ever smelled before",
+   "Perhaps a new perfume?"
   ],
   "taste": [],
   "sight": [
@@ -953,8 +1088,10 @@
    "putting the blanket back over the amp and tucking in the corners"
   ],
   "physics": [
-   "The smile didn't get all the way up",
-   "set it down on the tailgate very carefully, like it might go off"
+   "something that can blow back right in your face",
+   "Inside his psyche something started to turn.",
+   "set it down on the tailgate very carefully, like it might go off",
+   "The smile didn't get all the way up"
   ],
   "food_or_drink_not_tasted": [
    "She got a glass down and filled it at the sink and drank some of it"
@@ -964,71 +1101,115 @@
   "scene": 46,
   "sound": [
    "a washing machine hit the uneven part of its spin",
-   "It was the hitch voice."
+   "phoned Grace, on speaker",
+   "It was the hitch voice.",
+   "Rosa said with a hearty laugh",
+   "Out loud, it sounded like a complaint.",
+   "Curtis shut the cooler lid. Nobody said anything else.",
+   "He laughed."
   ],
   "touch": [
+   "Her right wrist was in a brace.",
+   "like going back to swim in a river you know well",
+   "She touched his arm.",
    "It went through him like current",
+   "It was a plain, warm, affectionate touch, and it was one of the first he'd felt in a long while.",
    "The warm place on Elijah's arm stayed warm"
   ],
   "smell": [],
-  "taste": [],
+  "taste": [
+   "Rosa asked for the less spicy one, if they had it."
+  ],
   "sight": [
    "Curtis held his by the gate like it might break",
+   "a sheriff's cruiser idling in the shade of the feed store",
    "Curtis lifted two fingers off the wheel, the way everybody in the valley did"
   ],
   "physics": [
+   "Elijah felt an explanation gathering in his throat",
    "He downshifted for the grade",
-   "Elijah felt an explanation gathering in his throat"
+   "the trauma of recent events coursing through him",
+   "Nobody designed it. It grew.",
+   "You don't knock out a wall till you know what it's holding up.",
+   "Elijah's mind snapped to the two billionaires still saved in his phone",
+   "flattened the sheet against the steering wheel"
   ],
-  "food_or_drink_not_tasted": []
+  "food_or_drink_not_tasted": [
+   "I've been eating your food for a month and nobody's handed me a bill either."
+  ]
  },
  {
   "scene": 48,
   "sound": [
-   "she rapped once and let herself in",
    "Somebody knocked, softly, around six each night",
+   "she rapped once and let herself in",
+   "Sal cried for a week.",
+   "\"I didn't hear her.\"",
    "He could hear the radio.",
+   "She didn't do the warm voice.",
+   "\"Marta knocks like a cop,\" she said, and chuckled.",
    "Out by the pond, the birds were chirping magnificently"
   ],
   "touch": [
    "with a late cold snap coming through his jacket",
-   "He stood in the doorway after she left, in the cold",
+   "The cold followed him back to the room",
+   "Nothing but cortisol and tabs.",
+   "She turned it in her hands.",
+   "She tapped the closed lid.",
    "She bent, with a hand on her bad shoulder",
-   "The cold followed him back to the room"
+   "He stood in the doorway after she left, in the cold",
+   "In Stockton it had cost seventeen dollars to stand under hot water and take stock, alone.",
+   "held it out to him with both hands"
   ],
   "smell": [],
   "taste": [
+   "Grace cooked as good or better than anyone he'd ever met",
    "\"The soup was good,\" he said."
   ],
   "sight": [
+   "a live dashboard, black background, red numbers, auto-refreshing",
    "gray, wired, the laptop light on his face",
    "There were three quart jars on the step, lined up against the wall, lids on"
   ],
   "physics": [
+   "And the compelling crackpots of the world rose to meet his demand.",
    "the part of Elijah that had once found comfort in numbers plugged straight into it",
+   "The picture was so big there was no place in it small enough for him to stand.",
+   "Grace will carry you till her arms give out",
    "The panic came back in waves for weeks"
   ],
   "food_or_drink_not_tasted": [
-   "She had poured herself coffee in one of his mugs"
+   "on Fridays he ate at the plywood tables and stayed for the arguing",
+   "She had poured herself coffee in one of his mugs",
+   "They'd have coffee and fix one thing before noon.",
+   "At noon he put the tools down and went to eat."
   ]
  },
  {
   "scene": 49,
   "sound": [
-   "slid it open. It rattled."
+   "slid it open. It rattled.",
+   "said \"Huh,\" which from her was practically a parade"
   ],
   "touch": [
+   "Grace hugged Priya, and then Curtis, and then Priya again.",
+   "tapping the first one",
+   "Elijah's shoulders dropped a little.",
+   "measuring relays out of Marta's coffee can one at a time",
    "She ran a finger along one of the traces",
    "Marta turned one over in her hands"
   ],
   "smell": [],
   "taste": [],
   "sight": [
-   "printed in plastic the color of a school bus",
-   "the whole thing sealed in resin, sleek as a river stone"
+   "the whole thing sealed in resin, sleek as a river stone",
+   "Resistors in envelopes, a coil of wire, a coffee can of old relays.",
+   "printed in plastic the color of a school bus"
   ],
   "physics": [
-   "Marta hooked the bottom drawer of the parts cabinet with her boot"
+   "Marta hooked the bottom drawer of the parts cabinet with her boot",
+   "The first design had already eaten the better part of a month",
+   "Finally he came up for air."
   ],
   "food_or_drink_not_tasted": [
    "Marta came in with her coffee and looked the drawing over for a long time"
@@ -1076,15 +1257,23 @@
  },
  {
   "scene": 52,
-  "sound": [],
-  "touch": [],
+  "sound": [
+   "they don't squeak when you move your hand"
+  ],
+  "touch": [
+   "They're smooth"
+  ],
   "smell": [],
   "taste": [],
   "sight": [
-   "his Telecaster was in the window on Fourth Street",
-   "Denny delivered them in apple boxes"
+   "Denny delivered them in apple boxes",
+   "Marta pinned the repair emails to the corkboard the way other shops hang their first dollar.",
+   "his Telecaster was in the window on Fourth Street"
   ],
-  "physics": [],
+  "physics": [
+   "the folder was thick enough to prop a door",
+   "Both valves failed shut."
+  ],
   "food_or_drink_not_tasted": []
  },
  {
@@ -1257,7 +1446,9 @@
  },
  {
   "scene": 60,
-  "sound": [],
+  "sound": [
+   "\"Hm,\" Bidwell said."
+  ],
   "touch": [
    "put one finger on the hole, lightly"
   ],
@@ -1267,7 +1458,9 @@
    "a spread of red parcels, fifty-three of them, growing toward each other like a rash",
    "looked at the hole from about a foot away, as if it might be a printing error"
   ],
-  "physics": [],
+  "physics": [
+   "growing toward each other like a rash"
+  ],
   "food_or_drink_not_tasted": []
  },
  {
@@ -1436,10 +1629,14 @@
  {
   "scene": 134,
   "sound": [
+   "Curtis said so, loudly.",
+   "His voice came out wrong.",
    "They both laughed."
   ],
   "touch": [
+   "Elijah was rinsing crates ten feet away.",
    "His chest had gone tight before he knew why.",
+   "Grace leaned on the top rail.",
    "Grace put her head on his shoulder.",
    "he brought a hand up and petted her hair"
   ],
@@ -1447,9 +1644,12 @@
   "taste": [],
   "sight": [
    "The sun was getting low over the ridge.",
-   "they watched the sun go down behind the ridge"
+   "they watched the sun go down behind the ridge",
+   "The light was nearly gone."
   ],
-  "physics": [],
+  "physics": [
+   "they'd pave over the whole Everglades if they could"
+  ],
   "food_or_drink_not_tasted": []
  },
  {
@@ -1565,20 +1765,29 @@
  {
   "scene": 131,
   "sound": [
+   "the next line came out soft and serious",
    "Everybody groaned.",
+   "Her voice stayed flat.",
    "The table cheered."
   ],
   "touch": [
+   "His fork was still in his hand, and he set it down.",
+   "His eyes filled before the cake reached the table.",
    "The latches were cold.",
+   "She touched the low string with one finger.",
+   "Elijah's chin started to go. He held it.",
    "Then he lifted it out of the case and hugged it."
   ],
   "smell": [],
   "taste": [],
   "sight": [
-   "a sunburst one, its maple neck worn pale at the first few frets"
+   "a sunburst one, its maple neck worn pale at the first few frets",
+   "He tipped it to the light and read the headstock."
   ],
   "physics": [
-   "Wren walked beside her with both hands cupped around the flames"
+   "Wren walked beside her with both hands cupped around the flames",
+   "The candles went out on his second try.",
+   "Denny turned his glass a quarter turn and let it be."
   ],
   "food_or_drink_not_tasted": [
    "a cake, the candles going"
@@ -1813,44 +2022,71 @@
  {
   "scene": 132,
   "sound": [
+   "He played the Gillian Welch song, the one Grace had made him play twice at the pond.",
+   "people were calling out for more",
    "The whole fire laughed.",
    "Everybody around the fire who knew it sang along",
-   "It moved slowly and didn't make a sound."
+   "the ones who didn't came in loud on the last word of every line",
+   "Tyler brought out a speaker and put on louder, dancier stuff",
+   "Elijah laughed.",
+   "It moved slowly and didn't make a sound.",
+   "Down by the fire somebody turned the speaker off.",
+   "A breath went out through his nose, almost a laugh.",
+   "Marta yelled, from the tables"
   ],
   "touch": [
    "where the heat didn't reach",
+   "His fingers were slow on the changes, and nobody minded.",
+   "his hands remembered where to go without being told",
    "She put her head on his shoulder.",
    "A little lump came up in his throat, and he swallowed.",
-   "His face went hot in the dark."
+   "His face went hot in the dark.",
+   "His eyes were wet"
   ],
   "smell": [],
   "taste": [],
   "sight": [
+   "Kids were chasing each other through the stubble with flashlights",
    "Low over the north ridge the sky had gone green.",
-   "Kids were chasing each other through the stubble with flashlights"
+   "the whole field had a shine on it"
   ],
-  "physics": [],
+  "physics": [
+   "Lou lit the pile at the bottom of the east field",
+   "the body looked like it had been dragged through hell and back",
+   "She got up and half danced off toward the lights."
+  ],
   "food_or_drink_not_tasted": [
+   "the people who'd been at the cider got up",
    "Come get your pie before it goes cold!"
   ]
  },
  {
   "scene": 87,
   "sound": [
-   "she said, into the pillow"
+   "the sound of an electric guitar came down from the shouse and across the gravel",
+   "The first few bars came slowly.",
+   "He stumbled once and kept going, and after that the song opened up.",
+   "she said, into the pillow",
+   "Elijah chuckled."
   ],
   "touch": [
    "A peck here, a stolen tongue kiss there.",
+   "she stopped with one on her hip",
+   "The crate stayed on Grace's hip until the song was over.",
+   "she woke up wearing his T-shirt",
    "walked her fingers over his chest",
    "Then she dragged them back and started scratching, playing with his chest hairs."
   ],
   "smell": [],
   "taste": [],
   "sight": [
-   "with her legs hanging off the edge of the bed",
-   "They danced on a hillside every few nights for a month"
+   "It was the Telecaster, plugged in at last.",
+   "They danced on a hillside every few nights for a month",
+   "with her legs hanging off the edge of the bed"
   ],
-  "physics": [],
+  "physics": [
+   "It took everything in her not to push him."
+  ],
   "food_or_drink_not_tasted": []
  },
  {
@@ -2469,24 +2705,35 @@
  },
  {
   "scene": 116,
-  "sound": [],
+  "sound": [
+   "They both laughed."
+  ],
   "touch": [
+   "You don't control when you get hungry. You don't control when you have to pee.",
+   "Lou put a hand on his shoulder.",
+   "For half a second it was a bar, a hand like a gavel, and three glasses going up.",
    "It was a heavy hand, warm, with dirt in every line of it",
    "Elijah's eyes stung, which was embarrassing",
+   "Lou put his other hand on the other shoulder.",
+   "He gave him a little shake when he said it. It wasn't rough.",
    "Elijah stood there in the man's hands and felt about nine years old"
   ],
   "smell": [],
   "taste": [],
   "sight": [
+   "standing at the head of the lower beds with a coffee, looking over the kale",
    "He stepped back and gave a big slow shrug, palms up",
    "the long rows of squash still sitting out in the field with nobody to pick them"
   ],
   "physics": [
+   "He took a kind of step back inside his own head.",
+   "He had him square, eyes to eyes",
    "It went through Elijah like being rocked",
-   "He had him square, eyes to eyes"
+   "And he walked over and turned on the water."
   ],
   "food_or_drink_not_tasted": [
-   "Lou drank some coffee."
+   "Lou drank some coffee.",
+   "Lou picked his coffee up off the post, drank some, and set it back."
   ]
  },
  {
@@ -2541,56 +2788,109 @@
  {
   "scene": 120,
   "sound": [
-   "She said it loud. It went out over the field.",
+   "Grace was laughing at something Curtis had said.",
    "Behind them somebody started a song, and people laughed at how it started",
+   "She said it loud. It went out over the field.",
+   "He had never heard her sound like that, in either voice.",
+   "The second it was out, he heard how it sounded.",
+   "Her voice cracked.",
+   "She wasn't shouting anymore. She was pleading.",
+   "He said it quietly.",
+   "He heard himself say it before he could stop it.",
    "Elijah's voice was barely a whisper"
   ],
   "touch": [
+   "Wren fainted at the cider press on the busiest day",
    "Elijah watched her from the far side, through the heat",
+   "By ten he and Grace were both a little drunk.",
+   "Grace took his sleeve and pulled him away from the others",
    "out toward the dark, where the grass was wet",
    "She pressed her fist against her own chest, hard",
-   "She pulled away so hard she stumbled"
+   "It landed in his stomach.",
+   "On your floor, with your head in my hands.",
+   "It went through him clean.",
+   "He grabbed her arm.",
+   "She pulled away so hard she stumbled",
+   "\"Don't touch me.\"",
+   "His hands had come up by themselves, open, his elbows at his sides, palms toward her.",
+   "Her chin quivered only for a moment, threatening tears that didn't come."
   ],
   "smell": [
    "its smoke came out low over the field and smelled like moss"
   ],
   "taste": [],
   "sight": [
-   "watching her silhouette grow smaller and smaller",
-   "Her hand came up between them, palm out"
+   "The color went out of her face.",
+   "Her hand came up between them, palm out",
+   "watching her silhouette grow smaller and smaller"
   ],
   "physics": [
+   "The squash came in and the apples came off",
+   "swelled up like a grapefruit on the second day",
+   "It had been growing there all summer, prunings and pallet wood and the old fence.",
+   "When it went up she stepped back",
    "Something in his chest shut, quietly, like a latch",
-   "swelled up like a grapefruit on the second day"
+   "Her face closed."
   ],
   "food_or_drink_not_tasted": [
-   "There was Denny's cider, which was stronger than Denny admitted",
-   "four hundred strangers ate pie in the yard"
+   "four hundred strangers ate pie in the yard",
+   "There was Denny's cider, which was stronger than Denny admitted"
   ]
  },
  {
   "scene": 121,
   "sound": [
-   "then he sat there until the hum went out of the amp",
    "One night he put the truck song on, low, the way she had",
+   "he heard her say That's your mother",
+   "He played the opening of \"The Weight,\" and missed the change into the chorus, and went back and got it.",
+   "He played it to the end anyway, rusty, with the door open and the room empty",
+   "then he sat there until the hum went out of the amp",
+   "A grinder was going up at the shop.",
+   "The sound of running water came up from the east field.",
+   "the bell by the shed, which he had rung himself one Saturday before it was light",
+   "Big tears, and then big heaving sobs",
+   "Elijah cried harder.",
+   "The phone rang while Elijah was still on the step.",
+   "Devendra had gone quiet on the line.",
+   "Devendra's voice was very even, how it got when he had practiced",
    "There was a breath on the line",
-   "Devendra's voice was very even, how it got when he had practiced"
+   "and then he heard Lou",
+   "Devendra almost laughed."
   ],
   "touch": [
+   "He stood holding that one a while before he set it down",
+   "His hands had forgotten more than he thought.",
    "twenty-one pounds and every sticker, and stood there holding it",
-   "He stood holding that one a while before he set it down"
+   "He snapped the pouch shut",
+   "Elijah's eyes had filled.",
+   "Lou put a hand on his shoulder, gently. Elijah tensed up right away. Lou felt it and kept the hand there anyway.",
+   "Elijah dropped his shoulder and moved out from under the hand.",
+   "the tears were welling up again",
+   "Lou put his arms around him. Elijah froze.",
+   "Lou was big, and his arms went all the way around, so Elijah could only raise his own from the elbows.",
+   "he put his hands on Lou and hugged him back",
+   "Lou just held him.",
+   "Lou placed one of his big hands on the back of Elijah's head, as gentle as could be, and ran the other down his back."
   ],
-  "smell": [],
+  "smell": [
+   "Oak smoke drifted down off the roof behind him and settled over the compost he had turned that week."
+  ],
   "taste": [],
   "sight": [
+   "Going on three years, and everything he owned fit in the bed of the Ranger with room left over.",
    "He folded it in quarters, like a set list, lifted the corner of the blanket",
    "Lou slid the key into his shirt pocket and buttoned the pocket over it"
   ],
   "physics": [
+   "It took him a minute to tune it, and it slipped",
    "he shut the door and set the damper low, so it would last",
-   "It took him a minute to tune it, and it slipped"
+   "Oak smoke drifted down off the roof behind him and settled over the compost",
+   "all of the emotions of the last few years cascading out of him",
+   "I pushed it to the top."
   ],
-  "food_or_drink_not_tasted": []
+  "food_or_drink_not_tasted": [
+   "At Friday dinner there was a place for him and people passed him things."
+  ]
  },
  {
   "scene": 122,
@@ -2660,13 +2960,16 @@
  },
  {
   "scene": 133,
-  "sound": [],
+  "sound": [
+   "the reader said again, in a different tone"
+  ],
   "touch": [
    "Bidwell put one finger on the map, lightly."
   ],
   "smell": [],
   "taste": [],
   "sight": [
+   "The hole was still in it.",
    "Bidwell's eyebrows clenched together. He pursed his lips."
   ],
   "physics": [],
@@ -2675,56 +2978,104 @@
  {
   "scene": 125,
   "sound": [
+   "He said it gently, for Curtis.",
    "It was one sound, forty phones on plywood, like a truck going over a cattle guard",
    "for a minute the only sound in the shouse was the stove",
    "so the room heard it like an echo in a canyon",
+   "Denny backed his up and played a line again, and Reuben played a different line over the top of him",
+   "a kid at the far end kept saying what, what is it",
+   "It was calm, and it took its time.",
+   "with the phone close to her ear",
+   "She hadn't raised her voice.",
+   "talking fast, already spending it",
+   "had gone quiet and close",
+   "Patricia started to cry.",
+   "Patricia was blowing her nose in a cloth napkin",
+   "Frank said them half a beat early, in his inventory voice, for the kid to follow",
+   "Rosa said it loudest.",
    "It went ragged, right there, the two words on top of each other",
    "You could hear her under the rest",
-   "She got as far as the chorus before her voice went"
+   "he said it very fast, like a boy",
+   "The stove ticked.",
+   "She started to sing.",
+   "She got as far as the chorus before her voice went",
+   "said one thing into it, short, the way you leave a message on a machine"
   ],
   "touch": [
-   "Priya felt it in her fingers and didn't look",
    "She kissed Grace on both cheeks and called Curtis mijo",
-   "She put her hand over the screen"
+   "Her hand was on her chest.",
+   "rubbing his eyes",
+   "He had the carving knife in his hand and had forgotten it.",
+   "Her jaw was tight.",
+   "She put her hand over the screen",
+   "Tyler went red to the ears.",
+   "Patricia wiped her face with the back of her hand",
+   "patted the bench beside her",
+   "Some people took a hand right away and some took a second.",
+   "She held on anyway.",
+   "Marta had Tyler's hand on one side and Priya's on the other.",
+   "Priya felt it in her fingers and didn't look",
+   "Nobody let go right away. Then Grace did.",
+   "with her back against the woodbox",
+   "Her hand went to the leather pouch on the side of the amp, the way you reach for a pick",
+   "She put her hand over her mouth",
+   "She held her thumb on the key until the words were gone, one letter at a time"
   ],
   "smell": [],
   "taste": [],
   "sight": [
-   "high on the ridge a small light was breathing, slow and steady",
-   "She was looking at an empty plate with a fork squared next to it"
+   "the floor plan with its little green nerves, as if it had turned its head",
+   "She was looking at an empty plate with a fork squared next to it",
+   "high on the ridge a small light was breathing, slow and steady"
   ],
   "physics": [
+   "which she set down on the table like a dare",
    "with the sound all the way up, and the voice filled the room",
-   "And then the table came apart. Nobody moved a chair."
+   "And then the table came apart. Nobody moved a chair.",
+   "It came out of her all at once, like something she'd been holding in her mouth.",
+   "They kept the food moving."
   ],
   "food_or_drink_not_tasted": [
    "a pan of tamales she had been up since four making",
    "He carried the lamb out himself and set it down",
    "She had a plate with a little of everything on it",
+   "\"Pass the lamb,\" Rosa said.",
    "Frank passed the potatoes after it, and Irene started the rolls down the other side",
+   "\"Somebody eat the damn squash.\"",
    "uncorked it and poured one glass"
   ]
  },
  {
   "scene": 126,
   "sound": [
+   "He heard grub when he did it.",
+   "He read his mother the book.",
+   "He read it over the radio",
+   "He did not ask anybody to turn it down.",
+   "The lamp did not say anything. He had thought it might.",
    "A cart had gone by in the hall",
    "The phone started going off on the seat before he was out of the lot",
-   "He read it over the radio"
+   "It went off again anyway."
   ],
   "touch": [
-   "She patted the cover"
+   "She patted the cover",
+   "At six he tucked a copy in his jacket",
+   "when he held the button down"
   ],
   "smell": [],
   "taste": [],
   "sight": [
-   "slowed where the madrones stood in the dark",
-   "It was dust. It was dust at fifty."
+   "It was dust. It was dust at fifty.",
+   "The screen went black",
+   "slowed where the madrones stood in the dark"
   ],
   "physics": [
-   "square-sided, a spade-width at a time"
+   "square-sided, a spade-width at a time",
+   "It pushed right through.",
+   "You don't need to stop for something you're carrying with you."
   ],
   "food_or_drink_not_tasted": [
+   "They ate at two on Thursday, in the dining room, off two trays.",
    "The turkey came cut up",
    "There was a paper cup of vanilla on hers, with a wooden spoon, and she started with that"
   ]
@@ -2732,45 +3083,80 @@
  {
   "scene": 127,
   "sound": [
-   "He started to laugh, and then he was crying a little"
+   "It came out hard, and there was nothing hard under it.",
+   "It took Elijah a second to get his voice.",
+   "he said, through his teeth",
+   "He had never said it out loud in this room.",
+   "He had yelled about them at the roof of a truck.",
+   "He started to laugh, and then he was crying a little",
+   "He couldn't change what was humming on his mother's ground."
   ],
   "touch": [
    "It had the same sticky wood and the same neon bear",
-   "He turned the glass a quarter turn on the wood"
+   "got Elijah in a big bear hug",
+   "David put his hands on Elijah's shoulders.",
+   "Elijah smacked his hand on the bar top.",
+   "It had a new split in the vinyl.",
+   "He turned the glass a quarter turn on the wood",
+   "David leaned on the bar with both hands"
   ],
   "smell": [],
   "taste": [],
   "sight": [
-   "gone yellow, hung a little crooked between the liquor license and a dollar bill",
-   "a man in his thirties with a horse"
+   "a man in his thirties with a horse",
+   "David held the glass up to the light.",
+   "gone yellow, hung a little crooked between the liquor license and a dollar bill"
   ],
   "physics": [
+   "In one moment, the last few years flashed through his mind like a bullet train on an exponential growth curve.",
    "slid the four ones back across with two fingers",
-   "one glass had gone down on this stretch of wood, and three had gone up"
+   "Elijah pushed the ones back.",
+   "one glass had gone down on this stretch of wood, and three had gone up",
+   "I've been carrying them around for five years.",
+   "Eleven notebooks rested on it."
   ],
   "food_or_drink_not_tasted": []
  },
  {
   "scene": 128,
   "sound": [
+   "with the sound off and the captions on",
+   "the one every phone in the country had gone off about that evening",
+   "David turned it up anyway, two notches",
+   "the voice said, under the bar noise",
+   "He had never heard anybody say it out loud.",
+   "David turned it down one notch.",
+   "A voice through a closed kitchen door, and the water going down.",
+   "She had a video going in the corner of the screen with the sound low.",
    "The sound came thin out of the little speaker",
+   "David said quietly",
    "He heard Grace. Under all the others.",
-   "the neon bear buzzed over his head",
-   "the voice said, under the bar noise"
+   "the neon bear buzzed over his head"
   ],
   "touch": [
+   "a pen in her teeth",
+   "He could feel exactly where it would start.",
+   "Elijah zipped his jacket.",
+   "held the button down until it lit",
    "the cold got into his collar",
+   "He stood there and breathed it in.",
    "It was brisk, and it went all the way down, and he felt alive"
   ],
   "smell": [],
   "taste": [],
   "sight": [
+   "It was a Go board, black stones and white.",
    "An empty place at the corner, with a fork squared next to the plate",
    "The title was in block letters, pressed hard"
   ],
   "physics": [
-   "Something started in his chest and came up slow",
-   "the picture tipped toward the tarp and went black"
+   "The thought of Manny's well, down four feet, sent the smile back where it came from.",
+   "A while later a face filled the screen.",
+   "He had strapped that thing to a hand truck once like it was a refrigerator.",
+   "the picture tipped toward the tarp and went black",
+   "on the same stretch of wood where he'd once slid a napkin across",
+   "Elijah put two fingers up, and David slung two right back.",
+   "Something started in his chest and came up slow"
   ],
   "food_or_drink_not_tasted": [
    "He drank half and tipped like a man who used to get tipped"
@@ -2779,20 +3165,29 @@
  {
   "scene": 129,
   "sound": [
+   "The lamp still said goodnight to her, and he still let it.",
    "It wouldn't hold a tune for a whole song",
+   "He tuned it between verses.",
+   "He played the opening of \"The Weight.\"",
    "He missed the change into the chorus, the way he had in the empty room",
+   "Then he played something else.",
+   "He played it as far as it went, and stopped.",
    "He listened to it once. He didn't fix anything."
   ],
   "touch": [
+   "he dug a pit behind Manny's barn",
+   "pressed the red button",
    "turned the phone face down on the step"
   ],
   "smell": [],
   "taste": [],
   "sight": [
    "with one word on it in pencil, circled",
-   "The stove, lit, with a pot on it"
+   "The stove, lit, with a pot on it",
+   "with the porch light off and the phone face up on the board beside him"
   ],
   "physics": [
+   "The visitor book filled up.",
    "a crack in the top that somebody had glued and clamped badly"
   ],
   "food_or_drink_not_tasted": []

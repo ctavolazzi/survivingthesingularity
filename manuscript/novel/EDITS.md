@@ -6145,6 +6145,66 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      would be the last of the season or kept. Black winter truffles are in season then. His word stays until he says.
      CHAPTER 8 IS IN THE PUBLISHED SAMPLE: TODO.md says the free sample must be remade.
 
+465. **Marta is the treasurer.** CT, 29 Nov, giving his beats for the women's robot scene: "Marta is the treasurer. So she is
+     very concerned with where the money comes from, but she's the one that also writes all the grants, gets the money
+     for the place. She's very good with numbers and facts and figures." Told the page says "Reuben kept the books": "Yes,
+     Marta is the treasurer. That is absolutely what I want. I don't know who the fuck Ruben is, honestly. I'm not even
+     sure what scenes he's in." Every line where Reuben handles the co-op's money now names Marta (fourteen changes):
+     Ch 26, the birthday, "Marta had his date of birth on a payroll form, and Marta told Grace" (edit 435's line); Ch 26,
+     "Marta kept the books, and she said the little one was also the one they could pay for"; Ch 26, "Marta cut the
+     first check that week"; Ch 28, "a line on Marta's budget"; Ch 29, "Reuben ran the agenda. Marta gave the year's
+     numbers: the lease, and the trust's monthly check to Irene Calder."; Ch 29, "Marta drew a second column"; Ch 32,
+     the shortfall: "Marta brought the ledger to Grace", "He isn't sleeping, Marta.", "Marta gave her the week.", Irene's
+     "Tell Marta I don't mind waiting", "Marta showed him the ledger the minute he asked."; Ch 34, "Marta took the money
+     first. She kept the books"; Ch 37, Lou's payroll card: "Marta set it up off the forms ... She says it's legal, and
+     she made me read the pamphlet."; Ch 39, "Marta had cut him one every month since the vote". Words mine, to his
+     ruling. Reuben keeps the paper: the permits (Ch 19), the land trust and its language (Ch 23), running the meetings
+     and the agenda, the deed to Ma's farm ("I've had this a year and a half", Ch 29), the whiteboard count (Ch 34, 36).
+     Marta writing the grants was already on the page (Ch 17). Ch 37 and 39 are in the lightest-touch zone; each is one
+     name and its pronouns. In Ch 32 Marta, not Reuben, now gives Grace the week to sit on the shortfall: she is
+     protective of Grace on the page ("treat my baby girl right"), so it holds; flagged.
+
+466. **Chapter 34: the women decide on the tall rover, and Marta brings it to the meeting.** CT, 29 Nov: "it must pass the
+     Bechdel test. So the scene ... is that the women on the farm are the ones that bring the bigger robots to the farm
+     by allocating budget, and that Marta is the treasurer ... her and some of the other women are the ones that
+     notice that the other rover is broken, and they're not talking about the boys dealing with the rover. They're not
+     talking about boys at all. They're talking about the mechanics of how they're going to get the yield for the
+     numbers that year. They're talking about finances. And Marta will say ... while she agrees that it would probably
+     be a good idea eventually to get something for the farm, she's not convinced of the utility of it or of the
+     politics among everyone ... she just doesn't know if it's worth it to spend that kind of money on like a laser
+     weeder or a gantry system that can go over a bed ... She just doesn't think that that's the right move right now.
+     And then these other women can convince her with no references to men ... And then they tell the farm, okay,
+     I'll tell them. And Marta's like, no, I'll bring it up at the next board meeting. They're like, okay, cool.
+     You'll take care of that. And I'll receive the robots, and the other one's like, and I can do this or I can do
+     that ... I think that scene could end with, let's order one." Told the scene already stands in Chapter 34 (Priya,
+     Marta, Grace and Irene in Irene's kitchen the afternoon before the October meeting) and differs on four points,
+     asked whether to rewrite it to his beats with Marta as treasurer: "Yes".
+     The scene keeps its four women, Irene's kitchen and the apple pots, Priya's sheet and numbers, the pledge, Marta's
+     robot welder, Grace on the route families, Wren and Lupe, and Irene's "You tell them they've still got a say".
+     Changed: (a) it opens on the broken rover: "The little one's down," Priya said, before her coat was off. "Since
+     Saturday. The back left wheel won't take a command. It sits at the end of bed four and blinks at you." / "Again,"
+     Marta said. / "Again. So we're weeding four beds by hand, on top of the squash." Priya laid her sheet flat on the
+     oilcloth ... "the number from the bottom of Marta's page". (b) Marta's objection, before her welder story: Marta
+     kept the co-op's books and wrote most of its grants, and she read the sheet the way she read a weld, looking for
+     where it would crack. Her right arm was held in close against her side. / "If it does sixty boxes, it pays for
+     itself, and I'd want one eventually," she said. "But that number at the top is the cooler grant and half of what
+     we've set aside for repairs. I'm not convinced a laser weeder or a frame on wheels does what the video says it
+     does. And I'm not convinced this table's ready to watch it try. Not this year." (c) The end, after they sign:
+     "Okay," Priya said. "I'll tell them." / "No," Marta said. "I'll bring it up at the next board meeting." / "Okay,
+     cool. You'll take care of that." Priya folded the sheet in half. "And I'll receive the robots." / "And I'll go
+     talk to Lupe," Grace said. / Irene's "You do that ... My hands are done for the day." / Marta got up and stirred
+     it. "Let's order one," she said. (d) At the meeting: "Priya had one sheet of paper ..." is now "Then Marta brought
+     up the tall one. Priya had the sheet, and Marta and Grace had signed it under her."
+     His: the broken rover noticed by the women, the talk of yield and money, Marta's objection (eventually yes;
+     utility, the politics, a laser weeder or a gantry over a bed, not now), "I'll tell them" / "No, I'll bring it up at
+     the next board meeting" / "Okay, cool. You'll take care of that." / "And I'll receive the robots", Grace's task,
+     and "Let's order one." Mine: who says each line (Priya tells, receives; Grace talks to Lupe, a woman, in place of
+     "break the news to the crew", which he ruled out; Marta orders), the broken wheel, "Again", the cooler grant and
+     the repair money, the weld line, folding the sheet, Marta stirring the pot. BECHDEL: no man is talked about; the
+     only man named in the scene is gone (the sheet's number is now from Marta's page). LEFT OUT, flagged: "help
+     harvest" (the page says the tall one "never touches the food", and the pledge covers the field to the box).
+     "Board meeting" is his; the co-op's meeting is the next scene; the county "board" is Ch 30.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

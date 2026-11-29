@@ -214,10 +214,10 @@ FACTS = [
         E("Grace", "K", "But there's a reason why I asked you to reach out to him.", as_of="Chapter 15"),
     ]),
     ("D8", "The table", "The April payment to Irene came up short, and Grace sat on it for a week", [
-        E("Reuben", "K", '"Give me a week," Grace said.'),
+        E("Marta", "K", '"Give me a week," Grace said.', note="the treasurer (edit 465)"),
         E("Grace", "K", '"Give me a week," Grace said.'),
         E("Others", "K", "Irene told her to pay it when she could, honey", note="Irene"),
-        E("Elijah", "K", '"Tell Reuben I don\'t mind waiting," she said.'),
+        E("Elijah", "K", '"Tell Marta I don\'t mind waiting," she said.'),
         E("Table", "K", "That Friday he brought the ledger to the table himself.", exclude=["Denny"]),
     ]),
     ("D9", "The table", "Patricia has used AI for her own reports every day for three years", [

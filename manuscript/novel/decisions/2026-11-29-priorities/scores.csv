@@ -1,0 +1,56 @@
+Criterion,Option,Score,Raw,How,Evidence,Where
+Cuts nothing until CT says which,Chapter 17 first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+Cuts nothing until CT says which,Cut list first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+Cuts nothing until CT says which,Consistency first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+Cuts nothing until CT says which,Flat stretch first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+Cuts nothing until CT says which,PDF first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+Never cuts a scene to hit a number,Chapter 17 first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+Never cuts a scene to hit a number,Cut list first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+Never cuts a scene to hit a number,Consistency first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+Never cuts a scene to hit a number,Flat stretch first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+Never cuts a scene to hit a number,PDF first,pass,,judged,A plan for where to start; it cuts nothing and chooses no scene to cut.,
+The story is logically consistent,Chapter 17 first,4,,judged,"Settles the two collisions the Chapter 17 write-up names first: Grace's 'forty acres to start, Lou and five families' against Irene Calder's forty on a month-to-month lease (Ch 20, 23, 26, Appendix); nothing after Ch 17 knows the hundred acres, cottages or ponies. Leaves Gaelen/Galen and the hoarding lines for later.","Drive Doc 'StS: the Chapter 17 Sunday chat (29 Nov)', Still open"
+The story is logically consistent,Cut list first,2,,judged,"Each row is checked against the plants, who-knows-what and objects sheets, so a cut won't break anything. But it fixes no existing collision, and none of its 97 rows covers edits 495 to 501.",CUT-LIST-2026-11-29.md (made at edit 494)
+The story is logically consistent,Consistency first,5,,judged,"Takes every open collision first: the forty acres, the receipt's day, the hoarding lines, Gaelen/Galen, what Ch 19 to 26 must learn.",CT-RULINGS-2026-11-29.md; Chapter 17 write-up
+The story is logically consistent,Flat stretch first,3,,judged,"Covers Ch 19 to 26, where the forty-acre collision lands, but reads for pace, not for facts.",
+The story is logically consistent,PDF first,1,,judged,Builds the book as it is; settles nothing.,
+Takes out bloat and drag,Chapter 17 first,4,,judged,"Ch 17 is 10,023 words, the longest chapter (7,670 at V10). The 3,489-word second Sunday has never been read for cuts. CT on it: 'I want it to be brief'; the write-up says the table 'still long'.",scene-sheet-2026-11-27.csv at edit 501; Chapter 17 write-up
+Takes out bloat and drag,Cut list first,3,,judged,"Its own review found about 795 words (about 6 pages) that hold up, against a gap of about 7,300 words.",TODO.md; sessions/LOG.md 29 Nov
+Takes out bloat and drag,Consistency first,1,,judged,Cuts nothing by design.,
+Takes out bloat and drag,Flat stretch first,5,,judged,Where the drag is measured: 31 of the 44 scenes in Ch 17 to 26 and Pondwater end at 3 or under on the map (53 of 134 in the whole book). 34 of the 97 cut rows are in this stretch.,rising-falling-2026-11-29.csv; CUT-LIST-2026-11-29.md
+Takes out bloat and drag,PDF first,1,,judged,Cuts nothing.,
+The characters stay full-bodied,Chapter 17 first,3,,judged,"The second Sunday is where Priya and Curtis are first met, and it carries Marta, Lou and Curtis's Klingon. Tightening it touches introductions; CT's lines stay his to cut.","Chapter 17 write-up, edit 495"
+The characters stay full-bodied,Cut list first,4,,judged,"Row by row, each with the case for keeping it; his words and the 32 problem scenes are protected by rule.",CUT-LIST-PROMPT.md
+The characters stay full-bodied,Consistency first,5,,judged,Removes nothing.,
+The characters stay full-bodied,Flat stretch first,2,,judged,"18 of the 32 problem scenes (the people working things out, which CT protects) sit in Ch 17 to 26. Cutting for pace there puts the most protected scenes in play.",problem-scenes-2026-11-29.csv
+The characters stay full-bodied,PDF first,5,,judged,Changes nothing.,
+Tightens the plot lines and arcs,Chapter 17 first,4,,judged,The Sunday sets up the farm thread and three people's arcs; aligning Ch 19 to 26 with it tightens the farm and land threads.,
+Tightens the plot lines and arcs,Cut list first,3,,judged,Mostly sentence and paragraph cuts; arcs come up only row by row.,
+Tightens the plot lines and arcs,Consistency first,3,,judged,"Fixes the facts the threads stand on, but does not shape an arc.",
+Tightens the plot lines and arcs,Flat stretch first,5,,judged,GOALS.md: every chapter from 20 to 36 'costs somebody something'. The run of low scene ends in Ch 17 to 21 is the arcs standing still.,GOALS.md; rising-falling-2026-11-29.csv
+Tightens the plot lines and arcs,PDF first,1,,judged,Tightens nothing.,
+Less overhead going into V10,Chapter 17 first,4,,judged,"Closes four of the eight Chapter 17 questions (forty acres, receipt day, table length, Claude's invented lines) and the newest unread text.",Chapter 17 write-up
+Less overhead going into V10,Cut list first,4,,judged,Closes the top item in TODO.md.,TODO.md
+Less overhead going into V10,Consistency first,4,,judged,Closes about six open questions.,
+Less overhead going into V10,Flat stretch first,3,,judged,Large: opens many candidates before any are closed.,
+Less overhead going into V10,PDF first,2,,judged,"Answers the page-number question, but the PDF is rebuilt again after any cut.",
+Nothing done now that a pending ruling undoes,Chapter 17 first,4,,judged,Settles the forty acres before cutting or fixing Ch 19 to 26.,
+Nothing done now that a pending ruling undoes,Cut list first,2,,judged,"34 rows sit in Ch 17 to 26, where the forty-acre ruling and a tighter Ch 17 can overtake them; the list was already overtaken once by edits 495 to 501.",
+Nothing done now that a pending ruling undoes,Consistency first,5,,judged,Rulings come before any change.,
+Nothing done now that a pending ruling undoes,Flat stretch first,2,,judged,The forty-acre ruling lands in Ch 19 to 26 in the middle of the pass.,
+Nothing done now that a pending ruling undoes,PDF first,1,,judged,Rebuilt after every round of cuts.,
+Leaves Chapters 0 to 19 alone,Chapter 17 first,2,,judged,Chapter 17 is inside 0 to 19 (CT reopened it on 29 Nov).,
+Leaves Chapters 0 to 19 alone,Cut list first,3,,judged,54 of its 97 rows are in Chapters 0 to 19.,CUT-LIST-2026-11-29.md
+Leaves Chapters 0 to 19 alone,Consistency first,4,,judged,Touches Ch 17 only to make one fact agree.,
+Leaves Chapters 0 to 19 alone,Flat stretch first,3,,judged,Ch 17 to 19 are inside the stretch.,
+Leaves Chapters 0 to 19 alone,PDF first,5,,judged,Touches nothing.,
+Questions CT must answer before work starts,Chapter 17 first,,2,measured,The forty acres; the receipt's day.,
+Questions CT must answer before work starts,Cut list first,,1,measured,How to get page numbers.,
+Questions CT must answer before work starts,Consistency first,,6,measured,"Forty acres, receipt day, hoarding lines, Gaelen/Galen, the gate line, what Ch 19 to 26 must learn.",
+Questions CT must answer before work starts,Flat stretch first,,1,measured,"The forty acres, if a cut touches the land.",
+Questions CT must answer before work starts,PDF first,,1,measured,His go for the PDF.,
+Words it reads for cuts,Chapter 17 first,,10023,measured,Chapter 17 at edit 501.,scene-sheet-2026-11-27.csv at edit 501
+Words it reads for cuts,Cut list first,,7925,measured,"Every span on the list, at edit 494.",scene-sheet-2026-11-27.csv at edit 501
+Words it reads for cuts,Consistency first,,0,measured,Cuts nothing.,scene-sheet-2026-11-27.csv at edit 501
+Words it reads for cuts,Flat stretch first,,39082,measured,Chapters 17 to 26 with Pondwater and the Meanwhile after 23.,scene-sheet-2026-11-27.csv at edit 501
+Words it reads for cuts,PDF first,,0,measured,Cuts nothing.,scene-sheet-2026-11-27.csv at edit 501

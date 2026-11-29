@@ -1,0 +1,12 @@
+Criterion,Kind,Weight,Better,Whose,The words
+Cuts nothing until CT says which,gate,,,CT,"""Cut nothing until I say which."" (CUT-LIST-PROMPT.md)"
+Never cuts a scene to hit a number,gate,,,CT,"""Never cut a scene to hit a number."" ""I don't care how long it gets I want it to be good."""
+The story is logically consistent,score,5,,CT,"29 Nov: ""My current objective is to ensure logical consistency in the narrative design."""
+"Takes out bloat and drag",score,5,,CT,"29 Nov: ""reduce bloat, take out things that drag the pacing"""
+The characters stay full-bodied,score,4,,CT,"29 Nov: ""I want the characters to still feel full-bodied"" ... ""NOT to the point where the book loses its character"""
+Tightens the plot lines and arcs,score,4,,CT,"29 Nov: ""generally tighten up the plot lines and character arcs"""
+Less overhead going into V10,score,4,,CT,"29 Nov: ""the point where we have less overhead to sort through moving forward into v10's pressing"""
+Nothing done now that a pending ruling undoes,score,3,,Claude,"WRITING-INSTRUCTIONS 15j: design from the sheets before prose. CT, 23 Nov: ""When his choice collides with other text, fix the other text."""
+Leaves Chapters 0 to 19 alone,score,2,,CT,"""Chapters 0 to 19 are done."" (He reopened Chapter 17 himself on 29 Nov, edits 495 to 501.)"
+Questions CT must answer before work starts,score,2,low,Claude,"""One short question at a time."" Counted from the open items."
+Words it reads for cuts,score,2,high,Claude,"Counted from the scene sheet at edit 501. More words read is more room to find cuts, not a cut."

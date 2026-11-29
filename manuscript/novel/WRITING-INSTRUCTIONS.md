@@ -807,8 +807,13 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
 
 - **The land (CT, 29 Nov):** "It's leased to start, the first 40 are still leased, the second 40 are owned, and the new
   parts and pieces are also purchased"; "they want to buy the original 40 of course, but right now the arrangement is
-  still working for everyone so why rock the boat?" Any line about the farm's ground follows this: the first forty is
-  Irene Calder's, rented month to month; the endowment forty and the parcels are owned.
+  still working for everyone so why rock the boat?"; "No month to month. They would have secured a standard 99 year
+  lease"; "from the start that's why they decided to go for it". Any line about the farm's ground follows this.
+- **Would a person do that, for a deal as much as for a gesture. [C]** Claude offered three mechanisms in a row for a
+  weak lease (it changed when Walt died; it ran out; it had a few years left) to protect a later chapter's problem. CT
+  turned each down from how people act: "I don't think five families would build all this on a lease unless the terms
+  were ironclad"; "It wouldn't run out". When his sense of what people would do collides with a page, change the page
+  that leans on the unlikely thing; do not invent a reason for the unlikely thing.
 
 ## 16. Corrections of 26 November, as they happened
 

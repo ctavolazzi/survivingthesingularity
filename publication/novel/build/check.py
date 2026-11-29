@@ -36,6 +36,12 @@ def sections_for(scope):
     return secs
 
 
+def listed(secs):
+    """The sections the table of contents names: every one but a "Meanwhile" (CT, 29 Nov: they stay in the book
+    and "not show up in the table of contents"). The same rule as build.py's."""
+    return [s for s in secs if s["kind"] != "meanwhile"]
+
+
 def expected_lines(scope):
     """The manuscript text in output order. The copyright page is the one addition."""
     secs = sections_for(scope)
@@ -44,7 +50,7 @@ def expected_lines(scope):
     lines += [plain(b["runs"]) for b in MODEL["title_block"]]
     lines += MODEL["copyright_lines"]
     lines.append("Contents")
-    lines += [t["text"] for t, s in zip(MODEL["toc"], MODEL["sections"]) if s["title"] + s["id"] in keep]
+    lines += [t["text"] for t, s in zip(MODEL["toc"], listed(MODEL["sections"])) if s["title"] + s["id"] in keep]
     for s in secs:
         lines.append(s["title"])
         lines += [plain(b["runs"]) for b in s["blocks"] if b["t"] in ("p", "h2")]
@@ -274,6 +280,7 @@ def check_file(name, spec):
     ok = lambda cond, good, bad=None: (res["pass"] if cond else res["fail"]).append(good if cond else (bad or good))
     exp = expected_lines(spec["scope"])
     titles = structure_expect(spec["scope"])
+    in_toc = [s["title"] for s in listed(sections_for(spec["scope"]))]   # what the contents names: no Meanwhile
     chapters = [t for t in titles if t.startswith("Chapter ")]
     nums = [int(re.match(r"Chapter (\d+)", t).group(1)) for t in chapters]
     n_img = sum(1 for s in sections_for(spec["scope"]) for b in s["blocks"] if b["t"] == "img")
@@ -290,7 +297,7 @@ def check_file(name, spec):
         diffs = word_diff(words(exp), words(got))
         ok(not diffs, f"text matches the manuscript word for word ({len(words(exp)):,} words)",
            "TEXT DIFFERS: " + " | ".join(diffs))
-        ok(e["toc"] == titles, f"clickable contents: {len(e['toc'])} entries, same as the manuscript's list",
+        ok(e["toc"] == in_toc, f"clickable contents: {len(e['toc'])} entries, every section but the Meanwhiles",
            f"contents list differs: {e['toc'][:5]}")
         ok(e["headings"][-len(titles):] == titles and nums == list(range(nums[0], nums[-1] + 1)),
            f"{chap_label}; each section is its own file (chapter break)", "headings differ from manuscript")
@@ -321,9 +328,9 @@ def check_file(name, spec):
            "TEXT DIFFERS: " + " | ".join(diffs))
         ok(d["headings"] == ["Contents"] + titles and nums == list(range(nums[0], nums[-1] + 1)),
            f"{chap_label}, as Heading 1 with a page break before each", "headings differ from manuscript")
-        ok(d["toc_links"] == len(titles) and d["toc_links_resolve"],
+        ok(d["toc_links"] == len(in_toc) and d["toc_links_resolve"],
            f"clickable contents: {d['toc_links']} links, all land on a heading",
-           f"contents links: {d['toc_links']} of {len(titles)}")
+           f"contents links: {d['toc_links']} of {len(in_toc)}")
         ok(d["italic_chars"] == src_em, f"italics kept ({src_em:,} italic characters)",
            f"italics differ: {d['italic_chars']} vs {src_em}")
         ok(d["images"] == n_img, (f"{n_img} pictures in place" if n_img else "no pictures inside the book"), f"pictures: {d['images']} of {n_img}")
@@ -340,7 +347,7 @@ def check_file(name, spec):
             res["fail"].append(f"TEXT DIFFERS near: manuscript \"{a[max(0, i - 40):i + 40]}\" / file \"{b[max(0, i - 40):i + 40]}\"")
         marks = [t for _, t, _ in p["bookmarks"] if t in titles or t == "Contents"]
         tops = [t for d_, t, _ in p["bookmarks"] if d_ == 0]
-        ok([t for t in tops if t != "Contents"] == titles and nums == list(range(nums[0], nums[-1] + 1)),
+        ok([t for t in tops if t != "Contents"] == in_toc and nums == list(range(nums[0], nums[-1] + 1)),
            f"{chap_label} (PDF bookmarks)", f"bookmarks differ: {tops[:6]}")
         starts = {}
         for d_, t, pg in p["bookmarks"]:
@@ -356,8 +363,8 @@ def check_file(name, spec):
            f"no indent after a scene break on {len(flat_after)} of {breaks}, first on pages {flat_after[:6]}")
         offset = 1 if spec["layout"] == "reader" and (WORK / "cover.jpg").exists() else 0
         real = [pg + 1 for d_, t, pg in p["bookmarks"] if d_ == 0 and t != "Contents"]
-        ok(p["links"] >= len(titles) and p["toc_nums"] == real,
-           f"contents page: {len(titles)} linked entries, and every page number shown matches the page the section starts on",
+        ok(p["links"] >= len(in_toc) and p["toc_nums"] == real,
+           f"contents page: {len(in_toc)} linked entries, and every page number shown matches the page the section starts on",
            f"contents page numbers wrong: shown {p['toc_nums'][:6]}, real {real[:6]}")
         ok(not p["fonts_not_embedded"], f"all {p['fonts']} fonts embedded", f"not embedded: {p['fonts_not_embedded']}")
         want_img = n_img + (1 if spec["layout"] == "reader" and (WORK / "cover.jpg").exists() else 0)

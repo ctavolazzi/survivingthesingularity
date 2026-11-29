@@ -199,10 +199,16 @@ def structure(paras):
         sections.append({"id": f"sec-{n + 1:02d}", "kind": kind, "title": heading,
                          "title_runs": blocks[start]["runs"],
                          "chapter": int(m.group(1)) if m else None, "blocks": clean})
-    if [t["text"] for t in toc] != [s["title"] for s in sections]:
+    # CT, 29 Nov: a "Meanwhile" stays in the book where it is, under its own heading, and is not in the table of
+    # contents ("Don't delete them, just make them not show up in the table of contents"). The manuscript's own
+    # Contents list may name them or not; the built list never does. model["toc"] pairs with listed(sections).
+    names = [t["text"] for t in toc]
+    if names == [s["title"] for s in sections]:
+        toc = [t for t, s in zip(toc, sections) if s["kind"] != "meanwhile"]
+    elif names != [s["title"] for s in listed(sections)]:
         die("the Contents list in the manuscript does not match the headings:\n" + "\n".join(
             f"  list: {a!r}  heading: {b!r}" for a, b in
-            zip([t["text"] for t in toc], [s["title"] for s in sections]) if a != b))
+            zip(names, [s["title"] for s in sections]) if a != b))
     # CT, 26 Nov: the About page becomes the Thank You, and "Recognize Your Power" is the last line of the
     # book (v6 edit 186). The bio stays in book.json for the back cover.
     bio = CFG.get("about_author") if CFG.get("about_author_in_book", True) else None
@@ -214,6 +220,11 @@ def structure(paras):
     return {"copyright_lines": copyright_lines(), "opening": opening,
             "title_display": title, "title_block": title_block, "author": author,
             "toc": toc, "sections": sections, "images": nimg, "pictures_left_out": left_out}
+
+
+def listed(sections):
+    """The sections the table of contents names: every one but a "Meanwhile" (CT, 29 Nov)."""
+    return [s for s in sections if s["kind"] != "meanwhile"]
 
 
 def ingest(source):
@@ -254,13 +265,14 @@ def sample_sections(model):
 
 def toc_pairs(model, sections):
     """Pair each line of the manuscript's Contents list with its section, in order."""
-    titles = [s["title"] for s in model["sections"]]
+    named = listed(model["sections"])
+    titles = [s["title"] for s in named]
     if [t["text"] for t in model["toc"]] != titles:
         die("the Contents list in the manuscript does not match the headings:\n" + "\n".join(
             f"  list: {a!r}  heading: {b!r}" for a, b in
             zip([t["text"] for t in model["toc"]], titles) if a != b))
     keep = {s["id"] for s in sections}
-    return [(t, s) for t, s in zip(model["toc"], model["sections"]) if s["id"] in keep]
+    return [(t, s) for t, s in zip(model["toc"], named) if s["id"] in keep]
 
 
 def body_html(sections, with_classes=True):
@@ -275,7 +287,9 @@ def body_html(sections, with_classes=True):
             cls += ["recto", "pageone"]
             first = False
         out.append(f'<section class="{" ".join(cls)}">' if with_classes else "")
-        out.append(f'<h1 class="sec" id="{s["id"]}">{inline(s["title_runs"])}</h1>')
+        # "unlisted" keeps a Meanwhile out of the e-book's menu; the PDF's bookmarks leave it out in common.css
+        out.append(f'<h1 class="{"sec unnumbered unlisted" if s["kind"] == "meanwhile" else "sec"}" id="{s["id"]}">'
+                   f'{inline(s["title_runs"])}</h1>')
         for b in s["blocks"]:
             if b["t"] == "p":
                 out.append(f"<p>{inline(b['runs'])}</p>")

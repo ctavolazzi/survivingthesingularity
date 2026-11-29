@@ -20,6 +20,7 @@ section.act h1 { font-size: 1.9em; padding-top: 45%; }
 .art { margin: 1.1em 0; text-align: center; break-inside: avoid; }
 .art img { width: {{ARTW}}; }
 
+section.meanwhile h1 { bookmark-level: none; }  /* CT, 29 Nov: a Meanwhile is in the book, not in the contents or the bookmarks */
 section.titlepage { text-align: center; bookmark-level: none; }
 section.opening { text-align: center; bookmark-level: none; }
 section.opening p { text-indent: 0; text-align: center; padding-top: 40%; font-size: 1.3em; }

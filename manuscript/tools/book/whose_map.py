@@ -11,7 +11,8 @@ says about whose they are. It finds and labels; it does not judge a cut.
 
 For each sentence (a run of at least four words) it finds:
 - the logged edit whose replacement text holds it (ops.py, edits 87 on), by shared five-word runs, the best match
-  and, on a tie, the newest edit;
+  and, on a tie, the newest edit; a sentence that already stands in the base Doc word for word is old text the edit
+  only carried along (a replaced span often takes its neighbours with it), and is read as base text;
 - whether it is in CT's own Doc of 19 Nov (FINAL-StS-Manuscript.md), which counts as his (the rule of pass one);
 - whether it is in the v5 Doc (the base), and if so whether an entry for edits 1 to 86 in EDITS.md quotes it, or the
   record of 23 and 24 Nov (manuscript/NOVEL-PROCESS-2026-11-23.md) does;
@@ -379,7 +380,7 @@ def main():
             elif r_ct >= 0.5:
                 row.update(origin=f"edit {best}" if best_r >= 0.5 else "v5 Doc", whose="CT",
                            evidence=f"in his dictation as the record keeps it ({r_ct:.0%} of its runs)")
-            elif best and best_r >= 0.5:
+            elif best and best_r >= 0.5 and r_v5 < 0.8:      # in the base Doc already: the edit only carried it
                 e = best
                 row["origin"] = f"edit {e}"
                 if e not in E:

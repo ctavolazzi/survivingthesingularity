@@ -1,0 +1,16 @@
+[
+ {
+  "chapter": "Chapter 1: A Bet for Lamb",
+  "line": 192,
+  "cut": "He still looked stressed.",
+  "first_line": 192,
+  "first": "Elijah didn't relax.",
+  "kind": "one beat several ways",
+  "why": "Right after \"Elijah didn't relax.\" (which answers Devendra's \"Relax.\"), \"He still looked stressed.\" says the same thing again from outside his head and adds no fact, listener, punch, callback or habit; the question after it carries the beat.",
+  "after": "Elijah didn't relax. How long until this whole office was a rounding error?",
+  "fix": "",
+  "whose": "CT",
+  "whose_evidence": "Edit 257 (EDITS.md): CT's own message quotes \"He still looked stressed. How long until this whole office was a rounding error?\"; \"Elijah didn't relax.\" kept from the book. Earlier entry 10 (Chapter 1 list) called it Claude's wording of CT's beat, but CT re-dictated it on 27 Nov, so weak.",
+  "strength": "weak"
+ }
+]

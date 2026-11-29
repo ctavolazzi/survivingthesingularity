@@ -1,5 +1,7 @@
 # The repeat pass: candidates (29 Nov 2026)
 
+**Superseded the same evening by the whole-book dataset, `repeat-dataset-2026-11-29.csv`** (26 candidates, every chapter; CT ruled "None" on the four below and asked for the dataset). This file keeps the reasoning for Chapters 17 to 26.
+
 Built at edit 501 (all 502 check rows pass). Rules: `REPEAT-PASS.md`. Nothing is cut until CT says which.
 
 ## Chapter 17 (10,027 words)

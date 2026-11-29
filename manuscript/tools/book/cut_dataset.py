@@ -8,7 +8,8 @@ over the v10 edition of the book". The rule is his (manuscript/novel/REPEAT-PASS
 nothing new. Readers find candidates; this script checks and measures them. It never cuts.
 
 For each candidate (the JSON the readers write, fields in REPEAT-PASS.md) it:
-- proves the words to cut are in the book exactly once, on the line given (or finds the line), and that the telling
+- proves the words to cut are in the book exactly once (or exactly once on the line given, when the same words
+  stand elsewhere too), and that the telling
   that stays is in the book; a candidate that fails is set aside in --rejects with the reason;
 - counts the words saved (less any "keeps", words inside the span that stay), and the share of a large print page (words per page measured from the PDF);
 - finds the page in the large print PDF, by matching the words to the PDF's text page by page;
@@ -61,6 +62,18 @@ def page_of(pages, text):
         if len(hits) == 1:
             return hits[0]
     return ""
+
+
+def page_in_paragraph(pages, para, cut):
+    """When the words to cut are too short or too common to place: the page of their paragraph that holds them."""
+    start = page_of(pages, para)
+    if not start:
+        return ""
+    k = norm(cut)[:30]
+    for p in (start, start + 1, start + 2):
+        if p <= len(pages) and k in pages[p - 1]:
+            return p
+    return start
 
 
 def sheet_quotes():
@@ -143,14 +156,16 @@ def main():
     for c in cands:
         cut, first = c.get("cut", ""), c.get("first", "")
         why_out = None
-        if text.count(cut) != 1:
-            why_out = f"the words to cut are in the book {text.count(cut)} times"
+        given = int(c.get("line") or 0)
+        on_line = 0 < given <= len(lines) and lines[given - 1].count(cut) == 1
+        if text.count(cut) != 1 and not on_line:
+            why_out = f"the words to cut are in the book {text.count(cut)} times, and not once on line {given}"
         elif first and first not in text:
             why_out = "the telling that stays is not in the book word for word"
         if why_out:
             rejects.append({**c, "rejected": why_out})
             continue
-        ln = next(i for i, l in enumerate(lines, 1) if cut in l)
+        ln = given if on_line else next(i for i, l in enumerate(lines, 1) if cut in l)
         fl = next((i for i, l in enumerate(lines, 1) if first and first in l), "")
         es = src.get(ln) or []
         if es:
@@ -172,7 +187,7 @@ def main():
         touches = sorted({f"{s}: {lab}" for s, lab, q in quotes if q in nc or (len(nc) >= 30 and nc in q)})
         words = len(cut.split()) - len((c.get("keeps") or "").split())   # "keeps": words inside the span that stay
         rows.append({
-            "Page (V10, edit 501)": page_of(pages, cut),
+            "Page (V10, edit 501)": page_of(pages, cut) or page_in_paragraph(pages, lines[ln - 1], cut),
             "Chapter": head,
             "Scene #": sc[0],
             "Line": ln,

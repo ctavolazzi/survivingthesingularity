@@ -1,0 +1,44 @@
+[
+ {
+  "chapter": "Chapter 6: Two Minutes and Eleven Seconds",
+  "line": 484,
+  "cut": ", because she always sent two",
+  "first_line": 457,
+  "first": "One was his mother, who had a chat all to herself because she answered every message twice.",
+  "kind": "fact twice",
+  "why": "The two timestamped messages already show the habit set up 27 lines earlier, so the explaining clause adds no new fact, listener or weight; it is the narrator's gloss, not her habit of speech.",
+  "after": "His mother had written at 6:10. I watched it. You look thin. And then at 6:12: Is that your amp? You should be playing.",
+  "fix": "",
+  "whose": "CT",
+  "whose_evidence": "in FINAL-StS-Manuscript.md (line 1430: \"And then at 6:12, because she always sent two:\")",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 921,
+  "cut": "Every version sounded like a guy who wanted something. ",
+  "first_line": 921,
+  "first": "He couldn't write a billionaire without wanting something, and for the life of him, he still couldn't figure out what he wanted.",
+  "kind": "one beat several ways",
+  "why": "Two sentences in a row say every draft read as wanting something; the next sentence says it again and adds the turn (he can't figure out what he wanted), so the first adds nothing; no new fact, speaker, refrain or setup.",
+  "after": "He looked at that one for a whole minute. He couldn't write a billionaire without wanting something, and for the life of him, he still couldn't figure out what he wanted.",
+  "fix": "",
+  "whose": "CT",
+  "whose_evidence": "in FINAL-StS-Manuscript.md (line 2090, both sentences); the second sentence's current wording is CT's per edit 149 (\"Change to [CT's words]\")",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 11: It's Always a Strap",
+  "line": 923,
+  "cut": "The savings were for emergencies, and ",
+  "first_line": 923,
+  "first": "He put some away, sure, for an emergency fund, but not enough.",
+  "kind": "fact twice",
+  "why": "Edit 371 put CT's emergency-fund line two sentences ahead of the older one, so the setup is now told twice; the joke (he was the emergency) still lands off the first telling; no new fact or perspective.",
+  "after": "We're all maybe a little overly optimistic with our finances when we're crushing it. At some point he noticed he was the emergency. He was getting paid a little through the Creator Fund, but not enough to survive.",
+  "fix": "Capitalize the next word, \"at\" to \"At\": \"At some point he noticed he was the emergency.\"",
+  "whose": "CT",
+  "whose_evidence": "in FINAL-StS-Manuscript.md (line 2094, \"The savings were for emergencies ...\"); edit 371: the emergency-fund line is \"CT's words throughout\" and \"The book's 'The savings were for emergencies ...' sentence is kept, after his emergency-fund line\"",
+  "strength": "weak"
+ }
+]

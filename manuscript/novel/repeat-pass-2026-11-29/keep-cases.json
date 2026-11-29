@@ -1,0 +1,158 @@
+[
+ {
+  "line": 192,
+  "keep_case": "Reason 2, weakly: 'didn't relax' answers Devendra's 'Relax,' and 'looked stressed' moves to how he seems from outside. But both say the same thing, one right after the other, and 'looked' slips out of Elijah's point of view.",
+  "holds": "no",
+  "breaks": ""
+ },
+ {
+  "line": 484,
+  "keep_case": "Reason 4: it pays off the setup 27 lines earlier (she answered every message twice), and the warm aside is the narrator's voice. Against it: the second message at 6:12 already pays it off without being told.",
+  "holds": "close",
+  "breaks": "Nothing grammatical; the payoff turns silent instead of flagged."
+ },
+ {
+  "line": 921,
+  "keep_case": "Reason 3: it builds from the drafts he deleted to a rule (can't write a billionaire without wanting something) to the twist (he doesn't know what he wants). It also echoes Bidwell's 'Nobody just wants that' at the end of the chapter before.",
+  "holds": "close",
+  "breaks": "The paragraph jumps from one draft text straight to the rule, losing the step that judges the drafts."
+ },
+ {
+  "line": 923,
+  "keep_case": "Reason 3: 'The savings were for emergencies, and ... he was the emergency' is the joke's setup and punchline in one sentence. The 'emergency fund' line sits two sentences back, with an aside in between.",
+  "holds": "close",
+  "breaks": "The punchline survives, but its setup is two sentences away and the rhythm is weaker."
+ },
+ {
+  "line": 1121,
+  "keep_case": "Reason 3: the cliche is a warm narrator push before the plain denial. But 'It wasn't that he didn't care' says the same thing on its own, right after it.",
+  "holds": "no",
+  "breaks": ""
+ },
+ {
+  "line": 1313,
+  "keep_case": "Reason 7: it is the only sentence that turns inward and names the weight he feels when no answer comes, which leads into the crying. The next line describes only the outside world (engine, branch, no voice).",
+  "holds": "close",
+  "breaks": "Nothing grammatical; 'It' has a weak antecedent anyway."
+ },
+ {
+  "line": 1518,
+  "keep_case": "Reason 2: this is a second reading, after the food bank and the twenty, so the same pull returns to a changed man. The sentence also gives the next sentence its subject: 'Elijah felt it in his chest' refers back to the 'something' here.",
+  "holds": "close",
+  "breaks": "'Elijah felt it in his chest' loses what 'it' refers to and would need rewording."
+ },
+ {
+  "line": 1543,
+  "keep_case": "Reasons 1 and 7: after the metaphor and 'he couldn't explain it,' this is the plain answer. 'That was most of it' turns the feeling into his reason for going, and the arms are the rest of it. That is new: why he decides.",
+  "holds": "yes",
+  "breaks": "'And if it went bad, there were always the arms' loses the 'most of it' it completes."
+ },
+ {
+  "line": 1617,
+  "keep_case": "Reason 3 at most: a closing tag on the description. But 'He moved gently' and 'he had a light step' already say it, and the cliche adds nothing.",
+  "holds": "no",
+  "breaks": ""
+ },
+ {
+  "line": 1674,
+  "keep_case": "Reason 4: it nods back to the surreal run of billionaires and rich men's parties. But it says he isn't fazed, and the next line ('What is even happening') and 'I must be dreaming' say he is, so it contradicts the passage.",
+  "holds": "no",
+  "breaks": "Nothing; cutting it removes a contradiction."
+ },
+ {
+  "line": 1828,
+  "keep_case": "Reason 2: this is the hilltop panorama, so the warehouse he just walked through comes back as one landmark among the solar panels and irrigation, and 'the long warehouse' points back on purpose. The Curtis sentence is weaker, since Grace already said Curtis built it.",
+  "holds": "close",
+  "breaks": "The list of modern things loses one item; the grammar holds."
+ },
+ {
+  "line": 2002,
+  "keep_case": "Reason 1: it gives new facts. Priya's master's degree in soil science and Denny routing forty trucks appear nowhere else in the book; the quoted 'I could route forty trucks ... before the coffee was done' is not in this text. The list is also Elijah taking stock of his new people. Checked against the page: the forty trucks line is in the book (line 1923, Denny at the first Friday dinner), and the master's degree is not cut (it stays as its own sentence). What does stand: CT asked for this list of examples (edit 417), though from the backstory files, not from the page.",
+  "holds": "close (checked: the reader said yes on a misread)",
+  "breaks": "'They all had much more to them than met the eye' loses the 'They' it refers to."
+ },
+ {
+  "line": 2289,
+  "keep_case": "Reason 4: a dry wink back to Denny's 'You put my face on the one I said no to?' to show the co-op made a rule out of Elijah's mistake. But 'Denny could say no to the camera' already makes that echo; this sentence explains the echo.",
+  "holds": "close",
+  "breaks": ""
+ },
+ {
+  "line": 3205,
+  "keep_case": "Reason 6: the narrator's money paragraph explains the mechanism ('the last one,' so no more grants coming). But June is said by Elijah two lines before and by Grace seven lines after, and 'lived on grants' stays.",
+  "holds": "no",
+  "breaks": ""
+ },
+ {
+  "line": 3362,
+  "keep_case": "Reasons 3 and 5: after the laugh, Marta lands the point in her careful, hedged way ('reasonable to assume'), and 'from this point forward' is the permanence the sibling analogy was building toward. 'And it always will' already carries that.",
+  "holds": "close",
+  "breaks": "Nothing; 'And it always will,' she said, stands as a reply."
+ },
+ {
+  "line": 3372,
+  "keep_case": "Reason 1, barely: it shows why they leave before Priya says it. But Priya's line and the next paragraph both say it, so this gives the same beat a third time.",
+  "holds": "no",
+  "breaks": ""
+ },
+ {
+  "line": 3383,
+  "keep_case": "Reason 1, barely: it could show that Grace tenses first and then both of them. But 'tense' then 'tensed' right after reads as a stumble, not an order of events.",
+  "holds": "no",
+  "breaks": ""
+ },
+ {
+  "line": 3677,
+  "keep_case": "Reason 2: the narrator plants it as a plain fact ('again' says it keeps happening), then Denny recasts it as what his bench costs his family. But cutting it would let Denny's line do both jobs and hit harder.",
+  "holds": "close",
+  "breaks": "Nothing; 'Yvonne's car was gone' still plants it."
+ },
+ {
+  "line": 4214,
+  "keep_case": "Reason 6: a new scene after a break, two weeks later, at a full meeting, so a short reminder of why Marta speaks to the money fits. It also anchors 'the bottom of the page' to her books, not to Priya's sheet in the next paragraph.",
+  "holds": "yes",
+  "breaks": "'The bottom of the page' loses its referent and could be read as Priya's sheet."
+ },
+ {
+  "line": 4215,
+  "keep_case": "Reason 6: it carries the kitchen signing into the board meeting. But the signing happened 15 lines earlier, and 'Then Marta brought up the tall one' already pays off 'I'll bring it up at the next board meeting.'",
+  "holds": "no",
+  "breaks": ""
+ },
+ {
+  "line": 4370,
+  "keep_case": "Reasons 2 and 4: this is Elijah applying Lou's man-who-refuses idea to himself, put in terms of names (calling back his names page). Lou's spoken line then asks something else: how it goes right, which leads to ALC.",
+  "holds": "yes",
+  "breaks": "Lou's question loses the silent turn it answers, and Elijah's realization disappears."
+ },
+ {
+  "line": 4384,
+  "keep_case": "Reasons 3 and 6: 'Lou's two sentences' names something, and quoting it right there completes it 45 lines and a chapter break after Lou said it. It shows the line as something he carries before he says it to Grace, a new listener.",
+  "holds": "close",
+  "breaks": "'Lou's two sentences' is left unexplained until he speaks them; that can work as a delay."
+ },
+ {
+  "line": 4985,
+  "keep_case": "Reason 6: 'Food first' is its own headed section in an essay that people skim, and this sentence is the premise behind 'Our society should be able to promise that.' But the sourced UN line says the same thing 12 lines earlier.",
+  "holds": "close",
+  "breaks": "Nothing grammatical; the section's claim then rests on the earlier quote."
+ },
+ {
+  "line": 5009,
+  "keep_case": "'Already spending it' is a callback to the Chapter 38 table, like 'with Curtis on his feet' in the Naturalists entry. Checked: the cut is only ', already spending it'; 'and the two newest households' stays.",
+  "holds": "close (checked: the reader saw a wider span)",
+  "breaks": ""
+ },
+ {
+  "line": 5010,
+  "keep_case": "Reason 4: each appendix entry calls back the Thanksgiving image of its group, 300 lines later, and the Naturalists entry keeps its own. It is only an image, though, and the names stay.",
+  "holds": "close",
+  "breaks": "The entry stops matching the Naturalists entry, which keeps its image."
+ },
+ {
+  "line": 5011,
+  "keep_case": "Reasons 1 and 4: 'had enough changing' qualifies Rosa within 'no strong feelings either way,' and 'They kept the food moving' deliberately echoes the scene's own line that names this group's role. The definition above already explains the group, though.",
+  "holds": "close",
+  "breaks": "The entry loses its echo and stops matching the Naturalists entry."
+ }
+]

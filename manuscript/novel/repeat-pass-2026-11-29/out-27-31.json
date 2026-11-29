@@ -1,0 +1,72 @@
+[
+ {
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "line": 3205,
+  "cut": ", and the last one would run out in June",
+  "first_line": 3203,
+  "first": "\"The route's got no money past June.\"",
+  "kind": "fact twice",
+  "why": "Elijah says the route has no money past June two lines earlier and Grace answers \"I know\"; the narration's only new fact is that the route runs on grants, which stays; no new perspective, punch, callback or needed reminder (Grace says June again at line 3212).",
+  "after": "The co-op lived on four things: the CSA boxes, what Patricia's network bought, a stall at the farmers market in Ardell, and lately the channel. The route lived on grants. \"That inbox could pay for the route. All of it. Forever.\"",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "edit 206 (drafts/chapter-27.md: \"No new words of CT's on the page. Everything new is Claude's.\"); not in FINAL-StS-Manuscript.md",
+  "strength": "clear"
+ },
+ {
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "line": 3362,
+  "cut": " \"From this point forward, it's reasonable to assume that artificial intelligence will always be better at math than humans.\"",
+  "first_line": 3354,
+  "first": "\"It means AI is better than humanity at math.\"",
+  "kind": "one beat several ways",
+  "why": "\"And it always will\" already lands the sibling analogy (3359, \"they're always going to outcompete you\"); the next sentence restates it in flatter words, same speaker, same listeners, no new fact.",
+  "after": "\"And it always will,\" she said. So it can do everything I did at Claypot and more, Elijah thought.",
+  "fix": "",
+  "whose": "CT",
+  "whose_evidence": "edit 229: \"His words: every line of dialogue except the ones named below\"; this line is not named as Claude's, and CT's dictation quoted there gives \"Marta can explain, and it always will\" (the second sentence may be smoothed dictation)",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "line": 3372,
+  "cut": ", and also just to get back to what they'd been doing",
+  "first_line": 3374,
+  "first": "That was how people had been reacting so far. I gotta get back to my job. I can't think about this.",
+  "kind": "one beat several ways",
+  "why": "The same beat (they go back to work) is said in narration here, then by Priya at 3373, then generalized at 3374; this clause adds nothing the next two lines do not, and 3374 keeps the wider point (\"so far\").",
+  "after": "People got up grumbling. They walked off to go think about it. \"I gotta get back to work,\" Priya said.",
+  "fix": "",
+  "whose": "CT",
+  "whose_evidence": "edit 229 lists \"people grumbling and walking off\" among his words",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 27: Blueprints of a Wall",
+  "line": 3383,
+  "cut": "Grace got tense. ",
+  "first_line": 3383,
+  "first": "Both of their bodies tensed up, and their shoulders went up.",
+  "kind": "one beat several ways",
+  "why": "The next sentence says both of them tensed, which includes Grace; the first sentence adds no fact, perspective or weight.",
+  "after": "Elijah was taken aback. He furrowed his brow, confused. \"I staked my life on it.\" Both of their bodies tensed up, and their shoulders went up. \"Elijah.\"",
+  "fix": "",
+  "whose": "CT",
+  "whose_evidence": "edit 229 lists \"both bodies tensing\" as his and does not name \"Grace got tense.\" among Claude's wording; not in FINAL-StS-Manuscript.md (the scene is from 26 Nov)",
+  "strength": "clear"
+ },
+ {
+  "chapter": "Chapter 31: Six Eggs on the Floor",
+  "line": 3677,
+  "cut": "; she was on nights again",
+  "first_line": 3680,
+  "first": "Yvonne's on nights so I can do it.",
+  "kind": "fact twice",
+  "why": "Denny says it three lines later with the reason (\"so I can do it\"), and Chapter 29 (line 3485) already told that she works nights; the narration's \"car was gone\" stays to set the porch, so the clause adds nothing.",
+  "after": "Two days later Denny waved him up onto his porch. Yvonne's car was gone. \"I called Spokane back,\" Denny said.",
+  "fix": "End the sentence with a period after \"gone\".",
+  "whose": "Claude",
+  "whose_evidence": "edit 210 (drafts/chapter-31.md: \"No new words of CT's on the page. Everything new is Claude's.\"); not in FINAL-StS-Manuscript.md",
+  "strength": "weak"
+ }
+]

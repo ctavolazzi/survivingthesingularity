@@ -1,0 +1,72 @@
+[
+ {
+  "chapter": "Chapter 36: This Is the Gate",
+  "line": 4384,
+  "cut": " You can't change anyone's mind. People have to change their own.",
+  "first_line": 4390,
+  "first": "You can't change anybody's mind, Grace. They have to change their own.",
+  "kind": "one beat several ways",
+  "why": "Lou's two sentences are said by Lou at 4339 and 4341 and by Elijah to Grace six lines later; the narration quoting them between adds no fact, perspective or punch (tests 1 to 7 all no), and 'Lou's two sentences' still points back to them.",
+  "after": "He had been carrying Lou's two sentences around for two weeks. Somewhere in the orchard it had quit feeling like losing.",
+  "fix": "",
+  "whose": "CT",
+  "whose_evidence": "in FINAL-StS-Manuscript.md (line 5448, italic, with 'for a week'; 'two weeks' came later); whose_words: v5 Doc base text, no logged edit",
+  "strength": "clear"
+ },
+ {
+  "chapter": "Afterword",
+  "line": 4985,
+  "cut": " Enough food is grown every year to feed everyone alive and more.",
+  "first_line": 4973,
+  "first": "The United Nations says it flatly: \"today's global food production is enough to feed everyone on the planet.\" (Source: United Nations Global Issues: Food)",
+  "kind": "fact twice",
+  "why": "The same fact, enough food is grown to feed everyone, is stated twelve lines earlier with its source (and 'We already have abundance' just before that); the second, unsourced telling adds nothing new, though it does restate the premise to open the Food first section.",
+  "after": "I want adequate food available to everyone, regardless of income or employment. Our society should be able to promise that to us all.",
+  "fix": "",
+  "whose": "CT",
+  "whose_evidence": "in FINAL-StS-Manuscript.md (line 6296); whose_words: v5 Doc base text, no logged edit",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Appendix",
+  "line": 5009,
+  "cut": ", already spending it",
+  "first_line": 4706,
+  "first": "Tyler and the two newest households were leaning in together, talking fast, already spending it.",
+  "kind": "summary of a scene",
+  "why": "The appendix needs only who belongs to each side; 'already spending it' repeats the Chapter 38 scene word for word and adds no fact (tests 1 to 7 no, though it may serve as a reminder of the scene).",
+  "after": "At the table: Tyler and the two newest households.",
+  "fix": "",
+  "whose": "cannot tell",
+  "whose_evidence": "whose_words: v5 Doc base text, no logged edit; the side names and definitions are CT's (FINAL-StS-Manuscript.md lines 167 to 170) but the 'At the table' lines are not in FINAL; the phrase itself is CT's in Chapter 38 (FINAL line 5910)",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Appendix",
+  "line": 5010,
+  "cut": ", arms folded, in the middle where they always sat",
+  "first_line": 4706,
+  "first": "And in the middle, where they'd always been, Marta and Priya and Reuben sat with their arms folded.",
+  "kind": "summary of a scene",
+  "why": "Restates the Chapter 38 picture of the three in the middle with arms folded; the appendix entry already names them and defines the side, so the tail adds no fact or perspective.",
+  "after": "At the table: Marta, Priya and Reuben.",
+  "fix": "",
+  "whose": "cannot tell",
+  "whose_evidence": "whose_words: v5 Doc base text, no logged edit; not in FINAL-StS-Manuscript.md",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Appendix",
+  "line": 5011,
+  "cut": ", who had had enough changing and asked for the lamb. They kept the food moving.",
+  "first_line": 4736,
+  "first": "They were the fourth table. They kept the food moving.",
+  "kind": "summary of a scene",
+  "why": "Rosa's 'enough changing' and 'Pass the lamb' (4733, 4735) and the line 'They kept the food moving' are repeated from Chapter 38 with nothing new; the entry already names the people and defines the side.",
+  "after": "At the table: Denny, Frank, Irene, Lou and Rosa.",
+  "fix": "end the entry with a period after Rosa",
+  "whose": "cannot tell",
+  "whose_evidence": "whose_words: v5 Doc base text, no logged edit; not in FINAL-StS-Manuscript.md",
+  "strength": "weak"
+ }
+]

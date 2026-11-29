@@ -94,6 +94,7 @@ Drive id `1GcbbKyCLdajeN6QeSEOXWrGsXjPD85hTJAh24mla8H4`; mode: in-place; made fr
 - `decisions/2026-11-29-priorities/options.csv`: decide.py's input: the written-out options
 - `decisions/2026-11-29-priorities/criteria.csv`: decide.py's input: the criteria
 - `decisions/2026-11-29-priorities/scores.csv`: decide.py's input: the scores
+- `repeat-dataset-2026-11-29.csv`: the repeat pass as a dataset (CT, 29 Nov: "a dataset of a cut list of things we COULD cut"); made by cut_dataset.py from repeat-pass-2026-11-29/
 
 ## Bringing a workbook up to date
 

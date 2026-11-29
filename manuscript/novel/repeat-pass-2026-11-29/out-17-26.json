@@ -1,0 +1,59 @@
+[
+ {
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1828,
+  "cut": ", and the long warehouse with its whole bunch of AC units. Curtis had clearly spent a lot of effort on climate control",
+  "first": "She took him the long way, down past a long warehouse with a whole bunch of AC units along its side",
+  "kind": "fact twice",
+  "why": "He walked through that warehouse and heard Curtis built it forty lines earlier; the view adds no new fact about it.",
+  "after": "There were filtration and irrigation systems. Out where the hills started to roll, animals ranged free inside the fences.",
+  "fix": "a period after \"irrigation systems\"",
+  "whose": "CT",
+  "whose_evidence": "edit 496: his dictated list of the view",
+  "strength": "clear",
+  "ct": "None (29 Nov): stays for now"
+ },
+ {
+  "chapter": "Chapter 17: Twice Certified",
+  "line": 1674,
+  "cut": "It felt like a scene from a movie, but at this point Elijah had experienced enough of those that this really didn't faze him.",
+  "first": "I must be dreaming, Elijah thought. There is no way this is really happening.",
+  "kind": "one beat several ways",
+  "why": "The same beat (this can't be real) is made by the next line and again on arrival; this one also says he is not fazed when the next two say he is.",
+  "after": "Then the two of them drove out to ask the man together. What is even happening, Elijah thought.",
+  "fix": "\"What is even happening, he thought\" becomes \"Elijah thought\" (the last man named would be Lou)",
+  "whose": "CT",
+  "whose_evidence": "edit 396: his dictated beat",
+  "strength": "clear",
+  "ct": "None (29 Nov): stays for now"
+ },
+ {
+  "chapter": "Chapter 18: Gary and Sal",
+  "line": 2002,
+  "cut": "Denny could route forty trucks in his head. Priya had a master's degree in soil science and had come within two hundred votes of the county commission. Curtis had written repair quotes for twenty-one years. Marta welded for a living and knew the history of the Luddites cold.",
+  "first": "I could route forty trucks in my head before the coffee was done.",
+  "kind": "summary of a scene",
+  "why": "Every fact but Priya's master's degree was shown in Chapter 17 a few pages earlier; keep the master's degree (the cut leaves \"Priya had a master's degree in soil science.\").",
+  "after": "Elijah had learned a lot about his new community. Priya had a master's degree in soil science. They all had much more to them than met the eye.",
+  "fix": "keep \"Priya had a master's degree in soil science.\" as its own sentence",
+  "whose": "mixed: the two framing sentences CT's, the four examples Claude's",
+  "whose_evidence": "edit 417: CT asked for examples from the backstory files; Claude used facts already on the page",
+  "strength": "clear",
+  "ct": "None (29 Nov): stays for now",
+  "keeps": "Priya had a master's degree in soil science."
+ },
+ {
+  "chapter": "Chapter 21: Forty-One Views",
+  "line": 2289,
+  "cut": " Nobody had to ask where that line came from.",
+  "first": "\"You put my face on the one I said no to?\"",
+  "kind": "fact twice",
+  "why": "Denny said no and Elijah took the cut down six lines earlier; the sentence restates it.",
+  "after": "Denny could say no to the camera any day he wanted. / That evening Denny recorded a short correction to the repair card.",
+  "fix": "",
+  "whose": "cannot tell",
+  "whose_evidence": "in the v5 Doc with no logged edit; not in FINAL-StS-Manuscript.md",
+  "strength": "clear",
+  "ct": "None (29 Nov): stays for now"
+ }
+]

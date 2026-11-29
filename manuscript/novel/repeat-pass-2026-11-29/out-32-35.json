@@ -1,0 +1,44 @@
+[
+ {
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4214,
+  "cut": "She kept the books, and ",
+  "first_line": 4188,
+  "first": "Marta kept the co-op's books and wrote most of its grants",
+  "kind": "fact twice",
+  "why": "Twenty-six lines after Irene's kitchen told us Marta keeps the books, the meeting says it again; no new fact, speaker or listener (it is narration), no refrain or payoff, and no reminder is needed that soon.",
+  "after": "Marta took the money first. For the first time since the land went into the trust there was something left at the bottom of the page.",
+  "fix": "Capitalize \"for\" to \"For\".",
+  "whose": "Claude",
+  "whose_evidence": "Written in edit 213 (drafts/chapter-34.md: \"Reuben took the money first. He kept the books\"); edit 465 changed it to Marta, and its EDITS.md entry says \"Words mine, to his ruling\". The first telling is Claude's too (edit 466, \"Mine: ... the weld line\").",
+  "strength": "weak"
+ },
+ {
+  "chapter": "Chapter 34: A Guy With Arms",
+  "line": 4215,
+  "cut": "Priya had the sheet, and Marta and Grace had signed it under her. ",
+  "first_line": 4200,
+  "first": "Marta took the pencil and signed under Priya's name with her elbow tucked in. Grace sat with it until the pot ticked again, and signed under Marta.",
+  "kind": "summary of a scene",
+  "why": "The narration retells the signing the kitchen scene showed fifteen lines earlier; it gives no new fact or perspective, is not a refrain or payoff, and the reader needs no reminder.",
+  "after": "Then Marta brought up the tall one. The little rover had watered and weeded four beds for two seasons.",
+  "fix": "None needed; the next sentence's \"They wanted the tall one now\" then reads as the three women from the scene before. If CT wants it plainer, \"They\" could name them.",
+  "whose": "Claude",
+  "whose_evidence": "Edit 213 wrote \"Priya had one sheet of paper, and Marta and Grace had signed it under her\" (drafts/chapter-34.md); EDITS.md entry 466, point (d), rewords it to this, and that entry lists (d) under neither CT's words nor as his.",
+  "strength": "clear"
+ },
+ {
+  "chapter": "Chapter 35: Two Walnuts in One Fist",
+  "line": 4370,
+  "cut": "He had filled eleven notebooks with the people who would launch the machine. The ones who wouldn't, given the chance? He didn't know a single name.",
+  "first_line": 4371,
+  "first": "\"You've got eleven notebooks of the ways it goes wrong, Thoreau,\" Lou said. \"You got anything in there about how it goes right?\"",
+  "kind": "one beat several ways",
+  "why": "Elijah thinks the beat (eleven notebooks, all on the bad side) and Lou says it aloud in the next line, which does it better and leads to his answer; the thought adds no fact, is not a refrain, and Ch 35 already used eleven notebooks once (line 4332).",
+  "after": "Elijah sat with it. \"You've got eleven notebooks of the ways it goes wrong, Thoreau,\" Lou said.",
+  "fix": "",
+  "whose": "Claude",
+  "whose_evidence": "Not in the v5 Doc or FINAL-StS-Manuscript.md; written in edit 214 (drafts/chapter-35.md: \"No new words of CT's on the page\"). Lou's line that stays is in the v5 Doc.",
+  "strength": "weak"
+ }
+]

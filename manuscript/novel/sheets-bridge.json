@@ -34,7 +34,11 @@
             "quoteCol": "On the page"
           }
         }
-      ]
+      ],
+      "sources": {
+        "scene-sheet-2026-11-27.csv": "c928bfd220be9dc277d1edf8e5948f83e871f34a06bbb69c736eedc641b9ff6d",
+        "numbers-to-check-2026-11-29.csv": "3e7e96805559f9e66447b1f1ac93b7b745dabdfab041ca195892d268602d6b11"
+      }
     },
     {
       "key": "story-checks",
@@ -141,7 +145,25 @@
           "source": "senses-2026-11-27.csv",
           "made": "story_checks.py senses (from senses-data-2026-11-27.json)"
         }
-      ]
+      ],
+      "sources": {
+        "knowledge-sheet-2026-11-27.csv": "ad9822260b0ef9d8b836384930a0c0a4886a3b62e5ad1325fed427114875a281",
+        "knowledge-flags-2026-11-27.csv": "a7597f533e3916e7e44ce6c71f28e582e17d5ddab341ab44efabc8c3c1324117",
+        "knowledge-evidence-2026-11-27.csv": "498ec1328605e6fa11be5f4f99bff55b6587f5a7aa92d9ae37ac1e2fa84b39eb",
+        "calendar-2026-11-27.csv": "fe1ad04b23e39a61a39d3010ecb10287eeb70940215cc7ed3ae808253a333c1a",
+        "calendar-checks-2026-11-27.csv": "4ec5b382af42ff276eeae7332ad53e79b62aa22af7d11ec1e60e472a31ec0630",
+        "conversations-2026-11-27.csv": "442b6743c7d6dfd8ec75b610a75c7e0b47965deb6221b8f13924145821c731ee",
+        "conversation-pairs-2026-11-27.csv": "b0d386bf6367ddcdab2ab850a3d152beb720f0ca9ef8c5e3afdb59296631d9bb",
+        "conversation-lines-2026-11-27.csv": "64473268bcf4ed9abc081c8e04eb2804c7df6359f860dfcb6c86feea51ba40dd",
+        "desires-characters-2026-11-27.csv": "540a94385600487bce07ddbb56e241908e8bfeb374c492fa761a7988bc846ad0",
+        "desires-scenes-2026-11-27.csv": "fe5ae2837810559183ba1c60937ecfb7ca0c1caef88dccfe672420476a6d5037",
+        "conversations-layer-two-2026-11-27.csv": "b1d0be416fb8fcc9179e6e763a7d2013806f4b6c40297992f47a70a307c61287",
+        "money-figures-2026-11-27.csv": "2125dd5147a99c7e2801c72f11fc27ab091d1e77555c3f6d9f2f9f728f19b6d5",
+        "money-checks-2026-11-27.csv": "273199d35ab9dbd13ed3d4a3f03f191b8ae3abe15efea0be5093503a03f26ae9",
+        "objects-2026-11-27.csv": "7bbe4fd7007fde4086c9e020e82cb738ef3b1ac3adb1deafd563624581243175",
+        "plants-payoffs-2026-11-27.csv": "d5b6d98e7ea45eb2d62440428cffb21241f04280a6e701afc6e08e75ab12fe7f",
+        "senses-2026-11-27.csv": "ab683ac44726dcb9df7420d868f6a71ff6e1095c1f52c69b71b5858dc29b6076"
+      }
     },
     {
       "key": "map",
@@ -190,6 +212,10 @@
           "sheet": "The rule",
           "made": "by hand"
         }
+      ],
+      "dependsOn": [
+        "scene-sheet",
+        "story-checks"
       ]
     },
     {
@@ -218,7 +244,10 @@
           "made": "problem_scenes.py"
         }
       ],
-      "padRead": true
+      "padRead": true,
+      "dependsOn": [
+        "scene-sheet"
+      ]
     },
     {
       "key": "ch17-sunday",
@@ -237,7 +266,10 @@
           "made": "pieces.py, then notes merged by hand"
         }
       ],
-      "padRead": true
+      "padRead": true,
+      "sources": {
+        "ch17-sunday-pieces-2026-11-29.csv": "ddc376279c2878d4b5c0b8ed4bb654e68b8e7776a9d664d4999d5e4fa7ba6d84"
+      }
     }
   ],
   "regen": [
@@ -363,6 +395,11 @@
         "knowledge-flags-2026-11-27.csv",
         "knowledge-evidence-2026-11-27.csv"
       ]
+    },
+    {
+      "special": "problem_scenes",
+      "csv": "problem-scenes-2026-11-29.csv",
+      "xlsx": "problem-scenes-2026-11-29.xlsx"
     }
   ],
   "repoOnly": [
@@ -413,6 +450,95 @@
     {
       "file": "character-lines-2026-11-28.xlsx",
       "why": "the xlsx twin of character-lines-2026-11-28.csv; no Drive copy"
+    },
+    {
+      "file": "pieces/ch17-second-sunday.csv",
+      "why": "pieces.py's raw output for the Sunday; the Drive sheet is ch17-sunday-pieces-2026-11-29.csv"
+    },
+    {
+      "file": "pieces/ch17-second-sunday-notes.csv",
+      "why": "pieces.py's notes for the Sunday, merged by hand into ch17-sunday-pieces-2026-11-29.csv"
+    },
+    {
+      "file": "decisions/2026-11-29-ch17-sunday/options.csv",
+      "why": "decide.py's input: the written-out options"
+    },
+    {
+      "file": "decisions/2026-11-29-ch17-sunday/criteria.csv",
+      "why": "decide.py's input: the criteria"
+    },
+    {
+      "file": "decisions/2026-11-29-ch17-sunday/scores.csv",
+      "why": "decide.py's input: the scores"
+    }
+  ],
+  "pointers": [
+    {
+      "workbook": "map",
+      "tab": "Scenes",
+      "quoteCol": "A line from the page",
+      "lineCol": "Line"
+    },
+    {
+      "workbook": "map",
+      "tab": "Storylines",
+      "quoteCol": "A line from the page",
+      "lineCol": "Line"
+    },
+    {
+      "workbook": "map",
+      "tab": "People",
+      "quoteCol": "A line from the page",
+      "lineCol": "Line"
+    },
+    {
+      "workbook": "problems",
+      "tab": "Problems worked out",
+      "quoteCol": "A line from the page",
+      "lineCol": "Line"
+    },
+    {
+      "workbook": "ch17-sunday",
+      "tab": "Pieces",
+      "opensCol": "Opens with",
+      "lineCol": "Line in the built book"
+    }
+  ],
+  "sceneRange": {
+    "workbook": "map",
+    "tab": "Scenes",
+    "idCol": "#",
+    "worstCol": "Worst: line",
+    "endCol": "End: line"
+  },
+  "twins": [
+    {
+      "csv": "rising-falling-2026-11-29.csv",
+      "xlsx": "rising-falling-2026-11-29.xlsx",
+      "sheet": "Scenes"
+    },
+    {
+      "csv": "problem-scenes-2026-11-29.csv",
+      "xlsx": "problem-scenes-2026-11-29.xlsx",
+      "sheet": "Problems worked out"
+    },
+    {
+      "csv": "character-arcs-2026-11-28.csv",
+      "xlsx": "character-arcs-2026-11-28.xlsx",
+      "sheet": "Scene by scene",
+      "syncXlsx": true
+    },
+    {
+      "csv": "character-arcs-by-person-2026-11-28.csv",
+      "xlsx": "character-arcs-2026-11-28.xlsx",
+      "sheet": "By person",
+      "syncXlsx": true
+    },
+    {
+      "csv": "character-lines-2026-11-28.csv",
+      "xlsx": "character-lines-2026-11-28.xlsx",
+      "sheet": "Lines to add (pick)",
+      "syncXlsx": true
     }
   ]
 }

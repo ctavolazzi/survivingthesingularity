@@ -86,6 +86,11 @@ Drive id `1GcbbKyCLdajeN6QeSEOXWrGsXjPD85hTJAh24mla8H4`; mode: in-place; made fr
 - `final-check-sheet.csv`: final_check.py's findings
 - `character-arcs-2026-11-28.xlsx`: the xlsx twin of character-arcs-2026-11-28.csv; no Drive copy
 - `character-lines-2026-11-28.xlsx`: the xlsx twin of character-lines-2026-11-28.csv; no Drive copy
+- `pieces/ch17-second-sunday.csv`: pieces.py's raw output for the Sunday; the Drive sheet is ch17-sunday-pieces-2026-11-29.csv
+- `pieces/ch17-second-sunday-notes.csv`: pieces.py's notes for the Sunday, merged by hand into ch17-sunday-pieces-2026-11-29.csv
+- `decisions/2026-11-29-ch17-sunday/options.csv`: decide.py's input: the written-out options
+- `decisions/2026-11-29-ch17-sunday/criteria.csv`: decide.py's input: the criteria
+- `decisions/2026-11-29-ch17-sunday/scores.csv`: decide.py's input: the scores
 
 ## Bringing a workbook up to date
 

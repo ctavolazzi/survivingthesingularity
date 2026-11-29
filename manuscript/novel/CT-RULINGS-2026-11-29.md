@@ -283,3 +283,11 @@ dog at Friday dinner, the six eggs Curtis leaves, and a leg of lamb traded from 
 "I feel like tickling's the wrong move for the bed scene. Play fighting, you betcha. Tickling, kind of immature. Not for
 two 40-year-olds. And they're not 40, you know what I mean, though." This overrides the end of his Q26 beat above
 ("And then he starts tickling her or something"): no tickling; they play fight.
+
+### The repeat pass (29 Nov, evening)
+
+"I think we should start with the first thing only, looking for things said twice, but ONLY if it's things that are
+repeated without adding any new value. For example, if something is said twice, but the second time it's with a shift
+in a new perspective, or if it's intentionally repeated for punch and the weight of the impact of the repeated
+phrasing, or other storytelling reasons, then repetition should stay for now. BUT if it's something that's just
+repeated without adding any new value?? that's a candidate for a cut." The instructions made from it: `REPEAT-PASS.md`.

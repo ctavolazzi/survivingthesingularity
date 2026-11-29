@@ -3,7 +3,7 @@
 CT, 29 Nov: "I want you to be saving my judgments as part of like the editing notes, wherever that would be appropriate."
 This file holds his answers to the open questions (numbered as they were put to him), in his words, and the beats he
 has given that are not in the book yet. Logged edits are in `EDITS.md`; this file is for what is ruled but needs no
-edit, and for what is waiting. The book is at edit 479.
+edit, and for what is waiting. The book is at edit 480.
 
 ## Rulings that changed the book (see EDITS.md)
 
@@ -49,6 +49,20 @@ edit, and for what is waiting. The book is at edit 479.
   on the page: Chapter 17 (the drive out, "I got ordnance out here", the brush hog deal, "I speak wingnut", the VA
   letter, Lou's "Richard went over to the Gulf in ninety-one"), and Praether again in Chapter 26 at the mailbox. Lou
   says "I'm a veteran. Did you guys not know that?" in Chapter 32.
+- **Q38, the other "Tuesday" lines:** "Yeah, the route runs on Tuesdays, sure, but there's too many Tuesdays. So I say we
+  should make the route run on a different day. Wednesday, perhaps?" The route runs on Wednesdays (edit 480).
+- **Q39, "Grace cooked" for "Rosa cooked" (Ch 18):** "Yeah, Rosa's the woman on the route, but Rosa should join the
+  co-op and cook, right? Doesn't she cook? I'm so confused. Grace cooks. Grace is a great cook. Fantastic cook. She
+  cooks for the farm a lot. But she also does work out in the field. She's a farmer. She does it all." Both are on the
+  page: Grace cooks in spring 2025 (Ch 18), and Rosa makes Thanksgiving dinner in 2026, "her first for the farm"
+  (Ch 27), and is at the table in Chapters 29, 30 and 38.
+- **Q40, Claude's invented details in edits 397 to 466:** "40. That's fine." Kept.
+- **Showing them solve problems (said again, under 41):** "I feel like we just need to show them solving problems. We
+  need to show them disagreeing and then figuring things out."
+- **Q42 to Q50, release and housekeeping:** the free sample and the pronoun pass in Chapters 0 to 10, "don't worry
+  about it right now"; the ISBN, "I'll get there"; the Google Doc, "let's not worry about that yet"; the merge to
+  main, "no"; "47, yeah, you'll need to rename stuff. And 48, yeah. 49. Yeah, I agree."; the print price, edition and
+  interior, "we need to not worry about that right now."
 - **Q9 (Claude's idea that the route's labels are her handwork):** "The number 9 thing, that doesn't really enhance the
   story." Dropped.
 - **Q7 (Claude's idea that Companion took her clients):** "I disagree with number 7 because it wouldn't take Grace's

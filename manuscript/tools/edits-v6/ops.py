@@ -2115,6 +2115,14 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (477, '"No, you\'re not."\nShe looked away, at the dark field, at nothing.', '"No, you\'re not."\n"Why did you pretend to be poor?"\nShe looked away, at the dark field, at nothing.'),
     (478, 'Denny stopped turning his glass. "Praether\'s," he said. "Since your first week."', 'Denny stopped turning his glass. "Praether\'s," he said. "Since your first week."\nTyler looked at the floor.'),
     (479, 'gone back to nodding. Elijah did not like the corporate bobbleheading,', 'gone back to nodding. He did not like the corporate bobbleheading,'),
+    (480, '"She\'s on the route. It\'s Tuesday."', '"She\'s on the route. It\'s Wednesday."'),
+    (480, 'It just shows up on Tuesday."', 'It just shows up on Wednesday."'),
+    (480, 'a hundred and forty boxes on Tuesday,', 'a hundred and forty boxes on Wednesday,'),
+    (480, 'The route still ran on Tuesdays,', 'The route still ran on Wednesdays,'),
+    (480, 'He told Grace on the Monday of festival week,', 'He told Grace on the Tuesday of festival week,'),
+    (480, 'December twenty-eighth is the last box she gets.', 'December twenty-ninth is the last box she gets.'),
+    (480, 'On Tuesday he packed.', 'On Wednesday he packed.'),
+    (480, 'She was on the route. It was Tuesday.', 'She was on the route. It was Wednesday.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

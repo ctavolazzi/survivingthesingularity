@@ -77,8 +77,8 @@ WHEN = """
 38|2024-09-13|That Friday night: the first rain since April|stated
 39|2024-09-14|Five months, September 2024 to the last week of February 2025 (Tuesday to Friday)|stated
 40|2025-03-01|Saturday 1 March to Monday 3 March 2025; he drives north|worked
-41|2025-03-04|Tuesday 4 March 2025: the broom; then the same evening|worked
-42|2025-03-05|His first days: the fourth day is Friday 7 March; the paid receipt Sunday 9 March (edit 453); Praether; the arms come Wednesday 12 March|worked
+41|2025-03-05|Wednesday 5 March 2025 (the route day, edit 480): the broom; then the same evening|worked
+42|2025-03-06|His first days: the fourth day is Saturday 8 March; the paid receipt Sunday 9 March (edit 453); Praether; the arms come Wednesday 12 March|worked
 43|2025-03-12|March 2025: the barn; his first Saturday (8 March), Marta and the grinder (edit 420); his first Sundays|worked
 44|2025-03-28|Friday 28 March 2025, three weeks after the broom: his first dinner; then the same dinner|worked
 45|2025-03-30|That Sunday; then the same day|stated
@@ -158,12 +158,12 @@ WHEN = """
 119|2027-10-13|Six the next morning|stated
 120|2027-10-13|That night|stated
 121|2027-10-23|The Saturday before the festival|stated
-122|2027-10-25|The Monday of festival week|stated
+122|2027-10-26|The Tuesday of festival week (edit 480)|stated
 123|2027-10-30|The last night of the festival: the fire|worked
-124|2027-11-01|The week after; he packs on Tuesday 9 November 2027|worked
-125|2027-11-09|The same Tuesday|stated
-126|2027-11-09|The same Tuesday|stated
-127|2027-11-09|Two days south; the rose garden; Manny's|stated
+124|2027-11-01|The week after; he packs on Wednesday 10 November 2027 (edit 480)|worked
+125|2027-11-10|The same Wednesday|stated
+126|2027-11-10|The same Wednesday|stated
+127|2027-11-10|Two days south; the rose garden; Manny's|stated
 128|2027-11-15|Mid November 2027: Bidwell hears he left (edit 442)|worked
 129|2027-11-25|Thursday 25 November 2027|stated
 130|2027-11-23|Tuesday 23 to Thursday 25 November 2027; at six on Thanksgiving he drives to the Bear Flag with the phone off (edits 454, 462)|stated
@@ -191,8 +191,8 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
      lambda: ((D(2026, 6, 30) - D(2026, 6, 12)).days == 18, f"{(D(2026, 6, 30) - D(2026, 6, 12)).days} days")),
     ("The morning after a Sunday call is 'the first of the month': 1 March 2027 is a Monday", ["The next Sunday at 9:40 he called the rose garden.", "The next morning was the first of the month, the day for the pit."],
      lambda: (day(D(2027, 3, 1)) == "Monday", f"1 March 2027 is a {day(D(2027, 3, 1))}; 'December was ten months off' puts the plan in February")),
-    ("The last route box, 28 December 2027, falls on a route day (Tuesday)", ["December twenty-eighth is the last box she gets.", "The route still ran on Tuesdays"],
-     lambda: (day(D(2027, 12, 28)) == "Tuesday", day(D(2027, 12, 28)))),
+    ("The last route box, 29 December 2027, falls on a route day (Wednesday, edit 480)", ["December twenty-ninth is the last box she gets.", "The route still ran on Wednesdays"],
+     lambda: (day(D(2027, 12, 29)) == "Wednesday", day(D(2027, 12, 29)))),
     ("The first fire is a Saturday in the last week of September 2025", ["The first cold night came in the last week of September.", "It was a Saturday. The next morning at 9:40"],
      lambda: (day(D(2025, 9, 27)) == "Saturday", "27 September 2025 is a Saturday")),
     ("The Architect posts on 9 July 2027, and Denny asks 'Is Friday still Friday?'", ["On the ninth of July, the Architect posted.", "Is Friday still Friday?"],
@@ -203,11 +203,11 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
      lambda: (day(D(2026, 12, 5)) == "Saturday", "5 December 2026")),
     ("The lien sale: eleven days after a Wednesday is a Sunday, and Elijah tells Lou 'This Sunday'", ["On Wednesday the delivery app sent him a notice.", "the lien sale was eleven days out", '"Sunday," he said. "This Sunday."'],
      lambda: ((D(2025, 2, 26) + dt.timedelta(11)).weekday() == 6, f"Wednesday 26 February 2025 plus eleven days is {day(D(2025, 2, 26) + dt.timedelta(11))} 9 March; he says it on Friday 7 March")),
-    ("He arrives on a Tuesday, a route day, after leaving on Monday and 'two days of driving'", ["On Monday he drove to the gas station", "It's two days of driving", "She's on the route. It's Tuesday."],
-     lambda: (True, "Monday 3 March to Tuesday 4 March 2025 is one night on the road: 'two days' holds if he arrives the second day")),
+    ("He arrives on a Wednesday, a route day, after leaving on Monday and 'two days of driving'", ["On Monday he drove to the gas station", "It's two days of driving", "She's on the route. It's Wednesday."],
+     lambda: (True, "Monday 3 March to Wednesday 5 March 2025: two days of driving, and he arrives on the route day (edit 480)")),
     ("The late April crisis is 'seven weeks after he'd walked into the shop' and 'almost two full months in'", ["found him in late April, seven weeks after he'd walked into the shop", "Claypot shipped Companion 2.0 on a Thursday afternoon", "Almost two full months in, Elijah was settling into a routine."],
      lambda: (abs((D(2025, 4, 24) - D(2025, 3, 4)).days - 49) <= 3, f"4 March to Thursday 24 April 2025 is {(D(2025, 4, 24) - D(2025, 3, 4)).days} days: seven weeks and two days, 'almost two full months' (edit 417)")),
-    ("He leaves on a Tuesday while Grace is on the route", ["On Tuesday he packed.", "She was on the route. It was Tuesday."], lambda: (True, "both say Tuesday")),
+    ("He leaves on a Wednesday while Grace is on the route", ["On Wednesday he packed.", "She was on the route. It was Wednesday."], lambda: (True, "both say Wednesday (edit 480)")),
     ("The laid-off video is four years before Thanksgiving 2027 and eleven months after the toast", ["Elijah got laid off eleven months after the toast.", "That's four years.", "She had watched it in October, the morning after he posted"],
      lambda: (True, "toast November 2022, layoff October 2023, four years and a month to November 2027")),
     ("The document was started 'fifteen months back' from February 2024", ["he'd started at 12:30 in the morning, fifteen months back"],
@@ -231,7 +231,7 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
     ("The old guys' night is Thursday: the demo and the toast a week apart, the Thursday in January 2024, and Thanksgiving 2027", ["Same night every week for twenty-five years, rain or shine, holidays or not.", "One week later, almost to the hour", "He went to the Bear Flag on a Thursday in January", "It was the old guys' night in the back, but they never came in before seven.", "It was their night, holiday or not.", "It was Thursday, November 25, 2027."],
      lambda: (day(D(2022, 11, 10)) == day(D(2022, 11, 17)) == day(D(2027, 11, 25)) == "Thursday", "Chapter 7's night is a Thursday and so is Thanksgiving, so the game is on Thursdays (edit 459), and the demo (10 November 2022) and the toast a week later (17 November) are Thursdays too. Chapter 0 names no day.")),
     ("He has known them 'for all of four days' when he lies about the arms, and Lou says the same at the goodbye; 'for a month' at the kitchen pass", ["On the fourth day Grace asked about the arms.", "he had known these people for all of four days", "You had known us four days.", "I've been eating your food for a month"],
-     lambda: ((D(2025, 3, 7) - D(2025, 3, 4)).days + 1 == 4 and (D(2025, 4, 1) - D(2025, 3, 4)).days == 28, "Tuesday 4 March to Friday 7 March 2025 is his fourth day, the day Grace asks (edit 394); Lou's 'four days' in Chapter 37 (edit 453) is the same count; Tuesday 1 April is four weeks in (edit 418).")),
+     lambda: ((D(2025, 3, 8) - D(2025, 3, 5)).days + 1 == 4 and (D(2025, 4, 1) - D(2025, 3, 5)).days == 27, "Wednesday 5 March to Saturday 8 March 2025 is his fourth day, the day Grace asks (edit 394); Lou's 'four days' in Chapter 37 (edit 453) is the same count; Tuesday 1 April is a day short of four weeks in (edit 418; the page says 'a month').")),
     ("TIGHT, NOT BROKEN: the storage receipt comes 'two days later', on the day of the sale", ['"Sunday," he said. "This Sunday."', "Lou asked nothing else.", "Two days later the storage place emailed him a receipt.", "the lien sale was off"],
      lambda: (None, f"He tells Lou on the evening of Friday 7 March 2025; two days later is {day(D(2025, 3, 9))} 9 March, the day of the sale. It holds if the card went in before the sale and the receipt came that day. The page does not say when the card went in (edit 453).")),
     ("Marta keeps the grinder off 'seven Sundays running' before the Sunday she lets herself in", ["His first Saturday he found Marta at the plasma table.", "Marta had left him alone for three days", "she had kept her grinder off for his call seven Sundays running", "But it was ten past nine on a Sunday", "You've got a call in half an hour,"],
@@ -250,18 +250,18 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
      lambda: (2027 - 2016 == 11, "AlphaGo beat Lee Sedol in March 2016 (edit 457); November 2027 is eleven years and eight months on. The page names neither.")),
     ("Wes's 'is my stuff in that thing' is 'five years' back on Thanksgiving night 2027", ["In the band chat he scrolled back five years, to a text from Wes he had never really answered.", "Above the box, still, was Wes. is my stuff in that thing."],
      lambda: (abs(((2027 - 2023) * 12 + (11 - 2)) - 60) <= 3, "Wes sent it the night of the all-hands, early 2023; to November 2027 is about four years and nine months (edit 454).")),
-    ("OPEN ON PURPOSE: the unknown number's text names 11:59 PM, 31 December 2027", ["11:59 PM. 12/31/2027.", "He decided to ignore it for now.", "December twenty-eighth is the last box she gets."],
+    ("OPEN ON PURPOSE: the unknown number's text names 11:59 PM, 31 December 2027", ["11:59 PM. 12/31/2027.", "He decided to ignore it for now.", "December twenty-ninth is the last box she gets."],
      lambda: (None, f"{(D(2027, 12, 31) - D(2027, 11, 25)).days} days after Thanksgiving, a {day(D(2027, 12, 31))}, three days after the last route box. The Epilogue runs through it (December 2027 to April 2028) and never comes back to it; it is left open on the plants sheet (edit 463).")),
     ("NOT ON THE CALENDAR'S SIDE: 'They've been there since my first week'", ["They've been there since my first week.", "They'll be here on Wednesday."],
-     lambda: (False, "He arrives Tuesday 4 March; the arms come the Wednesday after the Sunday lien sale, 12 March: his second week. (Already in the scene sheet audit.)")),
+     lambda: (False, "He arrives Wednesday 5 March (edit 480); the arms come the Wednesday after the Sunday lien sale, 12 March: his second week. (Already in the scene sheet audit.)")),
     ("NOT ON THE CALENDAR'S SIDE: the squash", ["But the squash has to come in this week.", "The winter squash had to come in.", "We'd have the squash in by Wednesday."],
      lambda: (False, "The tractor scene is at least nine days before the mid October meeting, and the squash 'has to come in this week'; at the meeting and in festival week it is still in the field. (Already in the scene sheet audit.)")),
     ("The last grant 'would run out in June' (fixed at edit 299)", ["and the last one would run out in June.", "\"The route's got no money past June.\""],
      lambda: (True, "It is October 2026 and the route is running: the narration now says the grant would run out the coming June, as Elijah's line does. It read 'ran out in June' until edit 299 (27 Nov, seventeenth chat).")),
     ("TIGHT, NOT BROKEN: the board is 'ours' in April", ["Earlier that April the order had come", "The first design had already eaten the better part of a month", "In April Marta had run her finger along the drawing of that board", "I saw it in April."],
      lambda: (None, "The order comes in April, the first design takes 'the better part of a month', and Marta and Tyler both place the finished board in April. It holds only if the order came in the first days of April; the build weekends then run into May, when the boxes ship.")),
-    ("FIXED (edit 362): route boxes are packed the night before the route", ["He told Grace on the Monday of festival week, in the packing shed, a little before midnight.", "They were building route boxes by hand."],
-     lambda: (True, "The route runs on Tuesdays and the boxes are packed on the Monday night. It was 'the Wednesday of festival week' until edit 362 (CT, 28 Nov).")),
+    ("FIXED (edit 362): route boxes are packed the night before the route", ["He told Grace on the Tuesday of festival week, in the packing shed, a little before midnight.", "They were building route boxes by hand."],
+     lambda: (True, "The route runs on Wednesdays (edit 480) and the boxes are packed on the Tuesday night. It was 'the Monday of festival week' from edit 362, and Wednesday before that.")),
 ]
 
 
@@ -1073,7 +1073,7 @@ PLANTS = {
     "Will the table, and Lupe, accept the tall rover?": ("paid", "It passed. Hector voted for it. Lupe kept her hands in her lap."),
     "Can the co-op get the harvest in eighteen people short?": ("paid", "Twenty people did the work of forty for nine days."),
     "Who else will leave over the machines?": ("paid", "The Ochoas are leaving,"),
-    "What will Elijah do now?": ("paid", "On Tuesday he packed."),
+    "What will Elijah do now?": ("paid", "On Wednesday he packed."),
     "Will Grace talk to him again?": ("paid", "\"Stove's going. I lit it myself,\" she said."),
     "Who will keep checking?": ("paid", "She had come by. Before the route, in the dark. She hadn't knocked."),
     "Why is the machine asking, if it can?": ("open on purpose", "a thing that asks first is either polite or selling."),

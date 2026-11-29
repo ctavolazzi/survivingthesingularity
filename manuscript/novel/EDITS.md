@@ -6343,6 +6343,25 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      enjoy the money.
      One word. CHAPTER 0 IS IN THE PUBLISHED SAMPLE: TODO.md says the free sample must be remade.
 
+480. **The route runs on Wednesdays.** CT, 29 Nov, on the other "Tuesday" lines (24 in the book): "Yeah, the route runs on
+     Tuesdays, sure, but there's too many Tuesdays. So I say we should make the route run on a different day.
+     Wednesday, perhaps?" Checked against the calendar first; it holds, with these eight lines:
+     - Ch 16: "She's on the route. It's Wednesday." He leaves on Monday and it is "two days of driving", so he now
+       arrives on Wednesday 5 March 2025 (was Tuesday the 4th). His fourth day, when Grace asks about the arms, is
+       Saturday the 8th; the page names no weekday there.
+     - Ch 33: "It just shows up on Wednesday." and "a hundred and forty boxes on Wednesday,"
+     - Ch 34: "The route still ran on Wednesdays," (the meeting that paragraph opens on is still "a Tuesday night in
+       the middle of October").
+     - Ch 36: "He told Grace on the Tuesday of festival week, in the packing shed" (the boxes are packed the night
+       before the route: it was Monday since edit 362, and Wednesday before that).
+     - Ch 36: "December twenty-ninth is the last box she gets." (28 December 2027 is a Tuesday; the 29th is the
+       Wednesday.)
+     - Ch 37: "On Wednesday he packed." and "She was on the route. It was Wednesday." He leaves on Wednesday 10
+       November 2027 (was Tuesday the 9th).
+     Not route days, left alone: Marta's Tuesdays for her shoulder, Ray dying on a Tuesday night, "not to be scared on a
+     Tuesday", the proofs on the Tuesday before Thanksgiving, and the rest. The book has 18 "Tuesday" now, from 24.
+     The day is his; the eight wordings follow from it and are Claude's.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

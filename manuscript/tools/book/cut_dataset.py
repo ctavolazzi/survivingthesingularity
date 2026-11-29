@@ -100,25 +100,50 @@ def sheet_quotes():
     return out
 
 
+SPLIT = r"(?<=[.!?\"])\s+(?=[A-Z\"*])"
+
+
+def first_of(t, n=40):
+    """The first sentence of a paragraph, or the first few until there are n characters."""
+    out = ""
+    for x in re.split(SPLIT, t.strip()):
+        out = (out + " " + x).strip()
+        if len(out) >= n:
+            break
+    return out
+
+
+def last_of(t, n=40):
+    out = ""
+    for x in reversed(re.split(SPLIT, t.strip())):
+        out = (x + " " + out).strip()
+        if len(out) >= n:
+            break
+    return out
+
+
 def page_after(lines, ln, cut):
     """The page as it would read with the cut, from the book: the sentence before the cut and the sentence after it,
-    joined (the whole sentence, when the cut is inside one). A cut of a whole paragraph shows the paragraphs either
-    side, split by " / "."""
+    joined (the whole sentence, when the cut is inside one). Where the cut opens or ends a paragraph, or is the whole
+    paragraph, the next or the last paragraph shows too, after or before " / "."""
     para = lines[ln - 1]
     i = para.find(cut)
     if i < 0:
         return ""
     before, after = para[:i], para[i + len(cut):]
+    prev = next((lines[k] for k in range(ln - 2, -1, -1) if lines[k].strip()), "")
+    nxt = next((lines[k] for k in range(ln, len(lines)) if lines[k].strip()), "")
     if not before.strip() and not after.strip():
-        prev = next((lines[k] for k in range(ln - 2, -1, -1) if lines[k].strip()), "")
-        nxt = next((lines[k] for k in range(ln, len(lines)) if lines[k].strip()), "")
-        sb = re.split(r"(?<=[.!?\"])\s+(?=[A-Z\"*])", prev)[-1]
-        sa = re.split(r"(?<=[.!?\"])\s+(?=[A-Z\"*])", nxt)[0]
-        return f"{sb} / {sa}"
-    joined = (before.rstrip() + " " + after.lstrip()).strip() if before.strip() and after.strip() else (before + after).strip()
+        return f"{last_of(prev)} / {first_of(nxt)}"
+    if not before.strip():
+        return f"{last_of(prev)} / {first_of(after)}"
+    if not after.strip():
+        return f"{last_of(before)} / {first_of(nxt)}"
+    a = after.lstrip()
+    joined = before.rstrip() + ("" if a[:1] in ".,;:!?" else " ") + a
     pos = len(before.rstrip())
     spans, k = [], 0
-    for m in re.finditer(r"(?<=[.!?\"*])\s+(?=[A-Z\"*])", joined):
+    for m in re.finditer(SPLIT, joined):
         spans.append((k, m.start()))
         k = m.end()
     spans.append((k, len(joined)))

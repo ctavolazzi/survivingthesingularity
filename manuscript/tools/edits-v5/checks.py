@@ -332,7 +332,7 @@ C=[
              'the lesson came back around. Elijah had grown up on a working farm',
              'Weather that seemed like it might never clear up. The other meaning of his name'],  # its "nodding. Elijah worked out" item dropped at edit 290 (CT's line follows "nodding." now)
  ['came back around. The other meaning of his name']),
-(290, 'Ch 0', ['gone back to nodding. Elijah did not like the corporate bobbleheading, but he did enjoy the money.'], []),  # narrowed at edit 291 (CT's next line follows it)
+(290, 'Ch 0', ['did not like the corporate bobbleheading, but he did enjoy the money.'], []),  # narrowed at edit 291, and at edit 479 ("He did not like")
 (291, 'Ch 0', ["enjoy the money. His father always said he had a champagne appetite on a beer budget. Now he could afford the occasional caviar, and he often caught himself wishing he could rub that in his father's face. Elijah worked out of a satellite office"], []),
 # edit 437 (CT) put the Telecaster passage before 'They danced on a hillside'; the row stops at 'just about everything.'
 (292, 'Ch 27', ['taking the scenic route. Once they started they just never stopped talking. Topics crossed intellectual property lines, ranging from ancient texts to which aisle was their favorite in the grocery store. There was something about Grace that made him want to know what she thought of just about everything.'], []),
@@ -544,4 +544,7 @@ C=[
 (474, 'Ch 1', ["But it was Monday, the realtors drank on Thursdays, and there wasn't anywhere else he went."], ['the realtors drank on Tuesdays']),
 (475, 'Ch 11', ['He was getting paid a little through the Creator Fund, but not enough to survive.', 'the app started going all in on Chinese-made e-commerce drop shipping, which Elijah just did not want to do.', 'he suddenly had no income at all, which was scary. He canceled'], []),
 (476, 'Ch 36', ["He watched them until they were gone and didn't know if he had helped her."], ["which one of them he'd helped"]),
+(477, 'Ch 36', ['"No, you\'re not."\n"Why did you pretend to be poor?"\nShe looked away, at the dark field, at nothing.'], []),
+(478, 'Ch 34', ['"Since your first week."\nTyler looked at the floor.'], []),
+(479, 'Ch 0', ['gone back to nodding. He did not like the corporate bobbleheading, but he did enjoy the money.'], ['Elijah did not like the corporate bobbleheading']),
 ]

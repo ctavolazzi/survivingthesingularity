@@ -6319,6 +6319,30 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Now: He watched them until they were gone and didn't know if he had helped her.
      The words are Claude's. "Them" in "watched them" is the Subaru's lights, as before.
 
+477. **Chapter 36: Grace says "Why did you pretend to be poor?" at the bonfire.** CT described her anger this way on 27 Nov
+     (the knowledge sheet's first finding: neither the table scene nor the fire has her say it). Asked on 29 Nov
+     whether she should say it at the table, at the fire, or not at all, with the fire recommended: "33. Okay, I
+     agree."
+     Where: in the fight, after "Look. I thought you were one of us." / "I am." / "No, you're not." / She shook her
+     head. / "No, you're not."
+     Now: "Why did you pretend to be poor?" Then "She looked away, at the dark field, at nothing." and "How could I be
+     so stupid?" as before. He does not answer it.
+     His: the line. Mine: where it sits. She does not know he tried to sell the arms, and she does know he has left
+     his pay uncashed (the knowledge sheet, A5 and A8); the line is her anger, not the narrator's verdict.
+
+478. **Chapter 34: Tyler looks at the floor.** The knowledge sheet's second finding: Tyler sent Elijah to Praether's for "a
+     couple of big crates" (Ch 17, and Ch 19 reminds the reader), and at the table in Chapter 34 he hears "Praether's
+     pole barn" and shows nothing. Asked on 29 Nov whether to add a look: "34. Yes, I agree."
+     Now, after Denny's "Praether's," he said. "Since your first week.": Tyler looked at the floor.
+     The words are Claude's. Nothing else changed.
+
+479. **Chapter 0: "He did not like the corporate bobbleheading".** Open since 27 Nov: "Elijah did not like the corporate
+     bobbleheading" (his line, edit 290) sits just before "Elijah worked out of a satellite office", and Claude had
+     offered "He did not like". CT, 29 Nov: "36. Okay, sure."
+     Now: He'd underlined it twice and gone back to nodding. He did not like the corporate bobbleheading, but he did
+     enjoy the money.
+     One word. CHAPTER 0 IS IN THE PUBLISHED SAMPLE: TODO.md says the free sample must be remade.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

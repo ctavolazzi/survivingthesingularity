@@ -3,7 +3,7 @@
 CT, 29 Nov: "I want you to be saving my judgments as part of like the editing notes, wherever that would be appropriate."
 This file holds his answers to the open questions (numbered as they were put to him), in his words, and the beats he
 has given that are not in the book yet. Logged edits are in `EDITS.md`; this file is for what is ruled but needs no
-edit, and for what is waiting. The book is at edit 476.
+edit, and for what is waiting. The book is at edit 479.
 
 ## Rulings that changed the book (see EDITS.md)
 
@@ -40,6 +40,15 @@ edit, and for what is waiting. The book is at edit 476.
 - **Q32, a line at the gate (Ch 36) picking up "put humans first" (Ch 27):** "32. Maybe. You gotta make a good case for
   that." A case and one line were put to him; waiting.
 - **Q28, the gas cap (Ch 25):** "I don't understand what you're talking about there." Explained again; waiting.
+- **Q33, "Why did you pretend to be poor?":** "33. Okay, I agree." At the bonfire (edit 477).
+- **Q34, Tyler and "Praether's pole barn":** "34. Yes, I agree." A look added (edit 478).
+- **Q35, "Grace printed your cover page," Priya said (Ch 17):** "35. Yes, I agree." Stays.
+- **Q36, "He did not like the corporate bobbleheading" (Ch 0):** "36. Okay, sure." Edit 479.
+- **Q37, thin places:** "Hold on. I thought we had written like a whole exchange for when they talk to Prather and get
+  permission to put the arms in his barn. I liked that exchange. That was how we learned that Lou is a veteran." It is
+  on the page: Chapter 17 (the drive out, "I got ordnance out here", the brush hog deal, "I speak wingnut", the VA
+  letter, Lou's "Richard went over to the Gulf in ninety-one"), and Praether again in Chapter 26 at the mailbox. Lou
+  says "I'm a veteran. Did you guys not know that?" in Chapter 32.
 - **Q9 (Claude's idea that the route's labels are her handwork):** "The number 9 thing, that doesn't really enhance the
   story." Dropped.
 - **Q7 (Claude's idea that Companion took her clients):** "I disagree with number 7 because it wouldn't take Grace's

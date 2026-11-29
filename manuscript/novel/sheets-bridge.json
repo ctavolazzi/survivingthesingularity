@@ -169,7 +169,7 @@
       "key": "map",
       "title": "Surviving the Singularity: rising and falling action",
       "titleTemplate": "{base} (edits 1 to {edit})",
-      "id": "1mNgxzz2IpzwYrJ9waIxDGvu20x-ggIwDRQgJd6Z22ig",
+      "id": "1R_fw8d2Gdob87GNXjGzIYOohcrhh68g5zQPBfAFeHDc",
       "heldAt": 501,
       "mode": "remake",
       "format": "xlsx",
@@ -178,37 +178,37 @@
       "tabs": [
         {
           "name": "Curve",
-          "gid": 2105095133,
+          "gid": 1019042146,
           "sheet": "Curve",
           "made": "formulas over the Scenes tab, with the line chart"
         },
         {
           "name": "Scenes",
-          "gid": 672480215,
+          "gid": 1197585860,
           "sheet": "Scenes",
           "made": "rising-falling-2026-11-29.csv (scores are Claude's reading) plus a link to each scene's row here and in the Desires tab"
         },
         {
           "name": "Storylines",
-          "gid": 1318861662,
+          "gid": 1619260526,
           "sheet": "Storylines",
           "made": "by hand"
         },
         {
           "name": "People",
-          "gid": 2021425148,
+          "gid": 351124366,
           "sheet": "People",
           "made": "by hand"
         },
         {
           "name": "Gaps",
-          "gid": 725867256,
+          "gid": 1046301009,
           "sheet": "Gaps",
           "made": "by hand"
         },
         {
           "name": "The rule",
-          "gid": 1580412032,
+          "gid": 96618138,
           "sheet": "The rule",
           "made": "by hand"
         }
@@ -216,7 +216,10 @@
       "dependsOn": [
         "scene-sheet",
         "story-checks"
-      ]
+      ],
+      "sources": {
+        "rising-falling-2026-11-29.xlsx": "7bfea6fa96b9dbdfd26f35d235d09773bae86921155c9d8cdc8807cce7cd8865"
+      }
     },
     {
       "key": "problems",
@@ -247,7 +250,10 @@
       "padRead": true,
       "dependsOn": [
         "scene-sheet"
-      ]
+      ],
+      "sources": {
+        "problem-scenes-2026-11-29.xlsx": "177776188a4e45e6613a30d28d270cc8b65c5f247fb70a94544cd62934d06ec3"
+      }
     },
     {
       "key": "ch17-sunday",

@@ -1187,7 +1187,26 @@ def cmd_selftest(a, reg):
               "format": "csv", "tabs": [{"name": "Money: figures", "gid": 9, "source": "a.csv"}]}
         build_csv_xlsx(wc, tmp / "c.xlsx", nov)
         assert openpyxl.load_workbook(tmp / "c.xlsx").sheetnames == ["Money- figures"], "a colon in a tab name must not stop staging"
-        print("selftest: 12 checks pass")
+        assert fnorm('=SUM( A1 , B1 )') == fnorm('=SUM(A1,B1)') and fnorm('=A1&" "&B1') != fnorm('=A1&""&B1'), "spaces count inside quotes only"
+        assert LINK.match('=HYPERLINK( "https://docs.google.com/spreadsheets/d/W/edit#gid=5&range=A4" , "3" )'), "a link with spaces is still a link"
+        # an extra tab in Drive (a leftover "Copy of") and a changed tab order are problems
+        extra = read(good)
+        extra["content"]["sheets"].append({"properties": {"sheetId": 8, "title": "Copy of A", "gridProperties": {"rowCount": 1000, "columnCount": 26}}, "data": [{"rowData": [{"values": [S("x")]}]}]})
+        json.dump(extra, open(tmp / "r.json", "w"))
+        args = A(); args.key = "t"; args.read = str(tmp / "r.json"); args.edit = 9; args.novel = str(nov); args.json = None
+        import contextlib, io
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            code = cmd_verify(args, reg2)
+        assert code == 1 and "leftover copy" in buf.getvalue(), "an extra tab should fail"
+        # a record needs the very read that was verified
+        rd = tmp / "r1.json"; json.dump(read(good), open(rd, "w"))
+        args = A(); args.key = "t"; args.read = str(rd); args.edit = 9; args.novel = str(nov); args.json = str(tmp / "v.json")
+        with contextlib.redirect_stdout(io.StringIO()):
+            assert cmd_verify(args, reg2) == 0
+        v = json.load(open(tmp / "v.json"))
+        assert v["readSha256"] == sha(rd) and v["sources"] == {"a.csv": sha(nov / "a.csv")}, "verify ties itself to the read and the sources"
+        print("selftest: 17 checks pass")
         return 0
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

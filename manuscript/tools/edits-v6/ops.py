@@ -2110,6 +2110,8 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (472, '"The three letters. That was us.', '"The three letters. RVH. That was us.'),
     (473, 'Reuben came back with a copy of the deed and laid it on the table.', 'Reuben came back with a copy of the deed and laid it on the table. "The H is Harlan," he said. "My grandfather."'),
     (474, 'But it was Monday, the realtors drank on Tuesdays,', 'But it was Monday, the realtors drank on Thursdays,'),
+    (475, 'and at some point he noticed he was the emergency. He canceled', 'and at some point he noticed he was the emergency. He was getting paid a little through the Creator Fund, but not enough to survive. Then the Creator Fund began to dry up, and the app started going all in on Chinese-made e-commerce drop shipping, which Elijah just did not want to do. So instead of getting paid passively to make his videos, he suddenly had no income at all, which was scary. He canceled'),
+    (476, "and didn't know which one of them he'd helped.", "and didn't know if he had helped her."),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

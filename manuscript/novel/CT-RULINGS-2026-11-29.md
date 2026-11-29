@@ -3,7 +3,7 @@
 CT, 29 Nov: "I want you to be saving my judgments as part of like the editing notes, wherever that would be appropriate."
 This file holds his answers to the open questions (numbered as they were put to him), in his words, and the beats he
 has given that are not in the book yet. Logged edits are in `EDITS.md`; this file is for what is ruled but needs no
-edit, and for what is waiting. The book is at edit 474.
+edit, and for what is waiting. The book is at edit 476.
 
 ## Rulings that changed the book (see EDITS.md)
 
@@ -30,6 +30,16 @@ edit, and for what is waiting. The book is at edit 474.
 - **Q23, the "been in the room" echo (Ch 33):** "23, that's fine." Left.
 - **Q24, he cries twice in Ch 37:** "24 is fine." Both stay.
 - **Q25, he cashes the co-op check though he has the payroll card (Ch 39):** "25. Yeah, okay." Stays.
+- **Q27, the four polish-pass lines (Ch 4, Ch 5):** "Okay, 27. Yeah, that's fine. Fix the unclear thing for sure." The
+  four stay; the Ch 36 line was fixed (edit 476).
+- **Q29, "Marta had heard it as a murder" (Ch 39):** "29. Yeah, I like that." Stays.
+- **Q30, the Creator Fund:** "No, I kind of disagree with that ..." His line went in (edit 475).
+- **Q31, Grace's Hinge profile and "spinstress":** "31, I agree, the new room scene does that job better for sure. But,
+  you know, there's still some humor that I was infusing there that you just read about." Parked as scenes; the
+  "spinstress" humor is in his Q26 beat below.
+- **Q32, a line at the gate (Ch 36) picking up "put humans first" (Ch 27):** "32. Maybe. You gotta make a good case for
+  that." A case and one line were put to him; waiting.
+- **Q28, the gas cap (Ch 25):** "I don't understand what you're talking about there." Explained again; waiting.
 - **Q9 (Claude's idea that the route's labels are her handwork):** "The number 9 thing, that doesn't really enhance the
   story." Dropped.
 - **Q7 (Claude's idea that Companion took her clients):** "I disagree with number 7 because it wouldn't take Grace's

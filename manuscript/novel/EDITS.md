@@ -6295,6 +6295,30 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      Now: But it was Monday, the realtors drank on Thursdays, and there wasn't anywhere else he went.
      One word. CHAPTER 1 IS IN THE PUBLISHED SAMPLE: TODO.md says the free sample must be remade.
 
+475. **Chapter 11: the Creator Fund pays a little, then dries up.** CT, 29 Nov, on his own held line ("No bills, except my phone,
+     which at this point more or less pays for itself with the Creator Fund", out of the book since the arms moved),
+     told Claude would drop it: "No, I kind of disagree with that. Like, he should be getting paid a little bit through
+     the Creator Fund, but not enough to survive. And then at some point, we could just say this in an easy line. Like,
+     at some point, the Creator Fund began to dry up, and the app started going all in on Chinese-made e-commerce drop
+     shipping, which Elijah just did not want to do. And like, that's so fair, you know. So instead of just getting paid
+     passively to make his videos enough to, you know, have some income, he suddenly had no income at all whatsoever,
+     which is scary."
+     Where: Chapter 11, spring 2024, in the paragraph about his savings, after "at some point he noticed he was the
+     emergency." and before "He canceled a bunch of subscriptions".
+     Now: He was getting paid a little through the Creator Fund, but not enough to survive. Then the Creator Fund began
+     to dry up, and the app started going all in on Chinese-made e-commerce drop shipping, which Elijah just did not
+     want to do. So instead of getting paid passively to make his videos, he suddenly had no income at all, which was
+     scary.
+     His words, in his order. Mine: "Then" for "at some point" (the sentence before it already has "at some point"),
+     "was scary" for "is scary", and "whatsoever" left off. The app is not named, as elsewhere in the book.
+
+476. **Chapter 36: "which one of them he'd helped" made plain.** One of the polish-pass lines held since 26 Nov (who is
+     "them"?). CT, 29 Nov, told the other four polish lines could stay and this one should be fixed: "Okay, 27. Yeah,
+     that's fine. Fix the unclear thing for sure."
+     Was: He watched them until they were gone and didn't know which one of them he'd helped.
+     Now: He watched them until they were gone and didn't know if he had helped her.
+     The words are Claude's. "Them" in "watched them" is the Subaru's lights, as before.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

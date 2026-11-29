@@ -249,6 +249,24 @@ and makes his final edits there. The next edit is 139. Log it the same way (numb
 to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/book/ops.py`, and check it
 against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 
+## Where things stand (edit 501, pass two done, 29 Nov, night)
+
+- **The book is unchanged at edit 501.** A fresh read of the base Doc built it with all 502 check rows passing (123,038
+  words; `build.json` sha256 75a484b8...). Next edit 502. No edit was logged.
+- **Pass two, Claude's connective words, is a dataset** (CT: "Cut nothing: you are building a dataset of options, and I
+  decide later"): `claude-words-dataset-2026-11-29.csv`, 19 candidates, 152 words, about 1.1 large print pages; one
+  more set aside as a setup. Test and method: `CLAUDE-WORDS-PASS.md`; readers' findings, the record check of each row,
+  the case for keeping each and the set-aside row: `claude-words-pass-2026-11-29/`. Registered in `sheets-bridge.json`
+  (repo only); `sheets_bridge.py check` ends ALL PASS.
+- **Whose words, by code:** `manuscript/tools/book/whose_map.py` labels every sentence CT, Claude or cannot tell from the
+  record (EDITS.md marks, the drafts' bold, his 19 Nov Doc, his dictation, his scenes of 26 and 27 Nov); `whose_map.py
+  entry N` prints one entry. Two of its faults were found by readers and fixed (a note naming both of them, edit 196;
+  old text an edit carried along, edit 214).
+- **Page numbers** come from a local rebuild of the edit-501 large print PDF (874 pages, the same count as the Drive
+  copy, 7 bytes apart in size); the Drive PDF was not downloaded, and nothing was uploaded.
+- **Waiting for a later pass, listed in `TODO.md`, not fixed:** the forty acres, Curtis and the CEO, Lou's Friday
+  invitation, Rosa's wrist, "more times than he could count", the eight questions, Gaelen or Galen.
+
 ## Where things stand (edit 501, V10 pressed, 29 Nov, evening)
 
 - **The PDF CT has is V10 at edit 501**, pressed on his word ("Press the v10 PDF before you rename anything"):

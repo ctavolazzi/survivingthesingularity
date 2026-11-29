@@ -255,6 +255,11 @@ def calendar(book, outdir, date):
     if len(sc) != len(when):
         sys.exit(f"The book has {len(sc)} scenes and WHEN has {len(when)}: a scene was added, cut or split. Fix WHEN.")
     rows, prev = [], ""
+    # WHEN and BACK_ON_PURPOSE are keyed by book order (n). The sheet's "#" is the scene sheet's own number, so every
+    # story sheet names a scene the same way (29 Nov, the spreadsheet pass); "Book order" keeps n.
+    sheet_no = [r["#"] for r in scene_sheet.rows_of(os.path.join(outdir, "scene-sheet-2026-11-27.csv"))]
+    if len(sheet_no) != len(sc):
+        sys.exit("The scene sheet and the book have different scene counts: rebuild the sheet first.")
     for n, (head, k, paras) in enumerate(sc, 1):
         sort, label, how = when[n]
         words = []
@@ -268,7 +273,7 @@ def calendar(book, outdir, date):
             back = "on purpose" if n in BACK_ON_PURPOSE else "CHECK"
         if how != "back":
             prev = max(prev, sort) if n in BACK_ON_PURPOSE else sort
-        rows.append([n, head, k, " ".join(paras[0].split()[:9]), label, sort, {"stated": "on the page", "worked": "worked out", "back": "back story"}[how], back, "; ".join(words)])
+        rows.append([sheet_no[n - 1], n, head, k, " ".join(paras[0].split()[:9]), label, sort, {"stated": "on the page", "worked": "worked out", "back": "back story"}[how], back, "; ".join(words)])
     checks = []
     for what, quotes, fn in CHECKS:
         for q in quotes:
@@ -277,16 +282,16 @@ def calendar(book, outdir, date):
         ok, detail = fn()
         checks.append([what, {True: "holds", False: "does not hold", None: "read it"}[ok], detail, " | ".join(quotes)])
     os.makedirs(outdir, exist_ok=True)
-    for name, header, data in [("calendar", ["#", "Chapter", "Scene", "Opens with", "When", "Sort date", "How we know", "Steps back in time", "Time words on the page"], rows),
+    for name, header, data in [("calendar", ["#", "Book order", "Chapter", "Scene", "Opens with", "When", "Sort date", "How we know", "Steps back in time", "Time words on the page"], rows),
                                ("calendar-checks", ["The check", "Verdict", "Why", "The lines it rests on"], checks)]:
         with open(os.path.join(outdir, f"{name}-{date}.csv"), "w", newline="") as f:
             w = csv.writer(f)
             w.writerow(header)
             w.writerows(data)
-    bad = [r for r in rows if r[7] == "CHECK"]
+    bad = [r for r in rows if r[8] == "CHECK"]
     print(f"{len(rows)} scenes dated; {len(checks)} checks: " + ", ".join(f"{v} {sum(1 for c in checks if c[1] == v)}" for v in ("holds", "does not hold", "read it")))
     for r in bad:
-        print("  steps back without a reason:", r[0], r[1], "|", r[4])
+        print("  steps back without a reason:", r[0], r[2], "|", r[5])
 
 
 # ---------------------------------------------------------------- conversations (layer one: what a script can count)
@@ -313,6 +318,9 @@ SENSES = {
 
 def conversations(book, outdir, date):
     sc = scene_sheet.scenes(book)
+    sheet_no = [r["#"] for r in scene_sheet.rows_of(os.path.join(outdir, "scene-sheet-2026-11-27.csv"))]
+    if len(sheet_no) != len(sc):
+        sys.exit("The scene sheet and the book have different scene counts: rebuild the sheet first.")
     scene_rows, pair, lines_by = [], {}, {}
     chapters, total, named = [], 0, 0
     for n, (head, k, paras) in enumerate(sc, 1):
@@ -373,7 +381,7 @@ def conversations(book, outdir, date):
         talk = sum(len(q.split()) for p in paras for q in QUOTE.findall(norm(p)))
         words = sum(len(p.split()) for p in paras)
         order = sorted(speakers.items(), key=lambda x: -x[1])
-        scene_rows.append([n, head, k, " ".join(paras[0].split()[:8]), words, f"{100 * talk // max(words, 1)}%", len(seq),
+        scene_rows.append([sheet_no[n - 1], n, head, k, " ".join(paras[0].split()[:8]), words, f"{100 * talk // max(words, 1)}%", len(seq),
                            "; ".join(f"{w} {c}" for w, c in order), seq.count("?")] + senses)
     os.makedirs(outdir, exist_ok=True)
 
@@ -383,12 +391,12 @@ def conversations(book, outdir, date):
             w.writerow(header)
             w.writerows(rows)
 
-    write("conversations", ["#", "Chapter", "Scene", "Opens with", "Words", "In quotes", "Lines of talk", "Who speaks (lines)", "Lines with no speaker found"] + list(SENSES), scene_rows)
+    write("conversations", ["#", "Book order", "Chapter", "Scene", "Opens with", "Words", "In quotes", "Lines of talk", "Who speaks (lines)", "Lines with no speaker found"] + list(SENSES), scene_rows)
     prow = [[a, b, d["n"], len(d["scenes"]), d["ch"][0], d["ch"][-1], ", ".join(d["ch"])] for (a, b), d in sorted(pair.items(), key=lambda x: -x[1]["n"])]
     write("conversation-pairs", ["Who", "With", "Lines traded", "Scenes", "First", "Last", "Where"], prow)
     who_order = sorted(lines_by, key=lambda w: -sum(lines_by[w].values()))
     write("conversation-lines", ["Who", "All"] + chapters, [[w, sum(lines_by[w].values())] + [lines_by[w].get(c, "") for c in chapters] for w in who_order])
-    unk = sum(r[8] for r in scene_rows)
+    unk = sum(r[9] for r in scene_rows)
     print(f"{len(scene_rows)} scenes, {total} lines of talk: {named} with a name beside them, {total - named - unk} placed by pronoun or by turns, {unk} not placed ({100 * unk // total}%); {len(pair)} pairs")
     return pair, lines_by, chapters
 

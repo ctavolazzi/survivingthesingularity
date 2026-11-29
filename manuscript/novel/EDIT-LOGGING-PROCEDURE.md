@@ -49,7 +49,7 @@ Don't push back on: his taste, his word choices, his style, or a decision he has
 9. Commit (one change, plain message) and push to `claude/singularity-publication-build-kparqk` (CT, 25 Nov:
    "Push to kparqk, like the procedure says"), whatever branch the chat itself was given.
 10. Do NOT update the Drive copy after each edit (CT, 25 Nov: it costs tokens). Refresh "StS edit list, edits 1 to N
-   (mirror of GitHub)" (id 1JWFIq1TRihTO1rV7a-neDu_iFT7wZNKTjiIW3rN6_4Y, edits 1 to 385, made 28 Nov at the close of the final review chat, in "StS Publication Files"; https://docs.google.com/document/d/1JWFIq1TRihTO1rV7a-neDu_iFT7wZNKTjiIW3rN6_4Y; the 348, 347 and 295 copies are "OLD:") once, at the end of the session. Upload EDITS.md as text/plain: a markdown upload turns the edit numbers into an auto-numbered list (27 Nov).
+   (mirror of GitHub)" (id 11c4J4YJLcgqCuEb6AcNpyswwUltLoalWEI6QjZ5DF98, edits 1 to 466, made 29 Nov at the close of the spreadsheet pass, in "StS Publication Files"; https://docs.google.com/document/d/11c4J4YJLcgqCuEb6AcNpyswwUltLoalWEI6QjZ5DF98; the 385, 348, 347 and 295 copies are "OLD:") once, at the end of the session. Upload EDITS.md as text/plain: a markdown upload turns the edit numbers into an auto-numbered list (27 Nov).
    It is remade from a text file (the connector cannot replace a Doc's text without retyping it), so the id
    changes each time: the newest one is here, and the old copy gets "OLD:" in its title and a pointer at the top.
 11. Reply in two or three lines: the number, what it says, anything of Claude's wording, one open question at most.
@@ -257,7 +257,16 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 - Build changes since V9: the first paragraph after a heading is indented (`css/common.css`, `css/epub.css`, and the
   "First Paragraph" style in `build.py`).
 - The pronoun pass he asked to have extrapolated to the other chapters is not done (Chapter 13 is; edit 373).
-- **Drive is at edit 385:** the scene sheet's "Scenes" tab and the 14 story-check tabs that changed (same ids, both
+- **Drive is at edit 466 (29 Nov, the spreadsheet pass):** the scene sheet's "Scenes" tab and all 16 story-check tabs
+  (same ids and gid links, both workbooks retitled "(edits 1 to 466)", brought up by the staging-file method and read
+  back: last rows and new rows 130 and 134 match the CSVs); the edit list mirror "StS edit list, edits 1 to 466 (mirror
+  of GitHub)" (`11c4J4YJLcgqCuEb6AcNpyswwUltLoalWEI6QjZ5DF98`), the 385 copy "OLD:" with a pointer at its top; and the
+  map, "Surviving the Singularity: rising and falling action (edits 1 to 466)"
+  (`1yv120ADxvF2FUvkKrfk2NBe9sx1N9seypafgLj1jMQk`, from `rising-falling-2026-11-29.xlsx`: the Curve chart, each scene's #
+  linking to its row in the scene sheet and to its Desires row). Staging file left in Drive, not trashed: "OLD: staging
+  copy (story sheets at edit 466, 29 Nov)" (`1lFqNnXBzUOeffJa18DZBkekDc6XLm2glPgfEOWlZ2O4`). Neither manuscript Doc was
+  changed.
+- **Drive was at edit 385 (28 Nov):** the scene sheet's "Scenes" tab and the 14 story-check tabs that changed (same ids, both
   retitled "(edits 1 to 385)", brought up by the staging-file method and read back), and the edit list mirror "StS edit
   list, edits 1 to 385 (mirror of GitHub)" (`1JWFIq1TRihTO1rV7a-neDu_iFT7wZNKTjiIW3rN6_4Y`); the 348 copy is "OLD:" with
   a pointer at its top. Staging files left in Drive, not trashed: "OLD: staging copy (story sheets at edit 371, 28

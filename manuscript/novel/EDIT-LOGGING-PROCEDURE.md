@@ -255,8 +255,24 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   the first Friday dinner), the calendar, conversations, desires, layer two, money, objects, plants, senses, who knows
   what, problem scenes, character arcs, the map (its line numbers moved to the new book; scene 45's scores kept from
   the truck scene, patched, not scored again), and the final check.
-- **Drive's sheets are still at edit 488** (the scene sheet workbook, the story checks workbook, the map). The edit list
-  mirror is at edit 501. The PDF CT has is V10 (edit 494).
+- **Every Drive sheet is at edit 501 (29 Nov, the sheets bridge chat), verified cell by cell (`sheets_bridge.py
+  verify`: 0 cells differ in all five).** The scene sheet and the story checks workbook were brought up in place (same
+  ids and gids; the scene sheet's "Numbers to check" tab now carries the scene sheet's current numbers, not the ones from
+  before edits 237 to 240), and so was the problems sheet. The map was remade whole (a chart and cross-tab formulas
+  cannot be copied tab by tab): `1mNgxzz2IpzwYrJ9waIxDGvu20x-ggIwDRQgJd6Z22ig`; the 488 map is "OLD:" in Older builds
+  with a pointer in its title. The Chapter 17 Sunday sheet was already current. Staging files, left, not trashed, in
+  Older builds: "OLD: staging copy (scene-sheet, problems, story-checks at edit 501)". The edit list mirror is at edit
+  501. The PDF CT has is V10 (edit 494). Neither manuscript Doc was changed.
+- **The sheets bridge (new, 29 Nov, CT: "a code bridge ... carefully and thoroughly connected and up to date").**
+  `manuscript/novel/sheets-bridge.json` (every workbook's Drive id, every tab's gid and the file that makes it, the edit
+  it holds), `manuscript/tools/edits-v6/sheets_bridge.py` (`status`, `check`, `links`, `stage`, `copies`, `plan`,
+  `verify`, `record`, `export`, `selftest`) and `SHEETS-BRIDGE.md` (the registry as a page). It never calls Google;
+  Claude does the Drive calls and saves each result to a file. What it found the first time it ran: the map's Desires
+  links for scenes 44 and 45 opened the wrong rows in GitHub (the second Sunday moved 45 ahead of 44; fixed in the xlsx,
+  `links --fix`); the "Numbers to check" tab named scenes by the numbering from before edits 237 to 240, and one of its
+  quoted lines had been changed by edit 299 (now a file, `numbers-to-check-2026-11-29.csv`, tested by `check`); and the
+  three knowledge tabs in Drive had been edited by hand at 488 to drop four doubled facts the repository's CSVs still
+  held (the 501 CSVs have none). `check OUT/v6.txt --regen` ends ALL PASS at edit 501.
 - New tools: `design_paths.py`, `decide.py`, `pieces.py` (`REFERENCE.md`).
 
 ## Where things stand (V10, 29 Nov)

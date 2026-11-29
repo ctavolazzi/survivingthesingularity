@@ -9,8 +9,9 @@
 // It stores no IP address, no cookie and no account. Robots are kept out three ways: the site sends nothing until a
 // person has touched, typed or moved the pointer (and never from an automated browser); a request must come from the
 // site itself (Origin); and anything that calls itself a bot is dropped here. Events and details outside the lists
-// below are dropped. Source: survivingthesingularity, sql/edge-functions/site-event/; notes: _workbench,
-// business/site-counts.md.
+// below are dropped. Since 2026-11-29 it runs in its own Supabase organization (StS-book, project tcj-tracking,
+// iqyzjeqqityyjxsvecva) so a flood here can never touch the project that emails the PDFs (StS-redux). Source:
+// survivingthesingularity, sql/edge-functions/site-event/; notes: _workbench, business/site-counts.md.
 import { createClient } from "jsr:@supabase/supabase-js@2";
 
 const ORIGINS = new Set(["https://thecoffeejesus.com", "https://www.thecoffeejesus.com"]);

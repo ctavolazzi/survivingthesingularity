@@ -1,3 +1,5 @@
+-- Since 2026-11-29 these live in the project tcj-tracking (organization StS-book), applied there as one migration,
+-- site_tracking. The copies in StS-redux are no longer written to.
 -- 020: what each visit to thecoffeejesus.com did, in order (CT, 2026-11-29: "where did they scroll to? What did they
 -- click? What did they actually do?"). Applied to StS-redux on 2026-11-29 through the Supabase connector (migration
 -- name site_visit_events). One row per thing done. "visit" is a random number made in the open tab and never saved on

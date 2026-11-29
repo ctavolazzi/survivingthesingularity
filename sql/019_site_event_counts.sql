@@ -1,3 +1,5 @@
+-- Since 2026-11-29 these live in the project tcj-tracking (organization StS-book), applied there as one migration,
+-- site_tracking. The copies in StS-redux are no longer written to.
 -- 019: anonymous counts for thecoffeejesus.com (CT, 2026-11-29). Applied to StS-redux on 2026-11-29 through the
 -- Supabase connector (migration name site_event_counts). One row per day, event and detail, holding only a number. No
 -- visitor, no IP address, no id of any kind. Written only by the edge function site-event (sql/edge-functions/site-event).

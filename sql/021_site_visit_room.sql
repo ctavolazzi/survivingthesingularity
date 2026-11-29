@@ -1,3 +1,5 @@
+-- Since 2026-11-29 these live in the project tcj-tracking (organization StS-book), applied there as one migration,
+-- site_tracking. The copies in StS-redux are no longer written to.
 -- 021: ceilings for the visit log, so a flood can never fill the free database (which also holds the PDF orders).
 -- Applied to StS-redux on 2026-11-29 through the Supabase connector (migration name site_visit_room).
 -- True while there is room: under 50,000 rows in the last day and the table under 100 MB in all.

@@ -6263,6 +6263,23 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      of his two lines so he is not writing on his folder after "One moment." INVENTED: nothing about where he gets the
      copy from. The collisions listed under edit 470 are not reconciled and still wait on CT.
 
+472. **The LLC gets a name in its later mentions: RVH Land, LLC.** CT, 29 Nov, told Reuben's "That's my company" (edit 470)
+     does not square with the buyer being Bidwell's: "They're the same LLC. There's no contradiction there. We just need
+     to give it a name so they can mention it by name. And the 3 letters is fine. We don't need to change that part when
+     Elijah hears it. But when they list it later, it needs an actual name. But there's no contradiction there. They're
+     the same company." Asked for the name, with "RVH Land, LLC" offered and the four later mentions listed: "Yes".
+     Chapter 13 unchanged ("a name with three letters and an LLC on the end"), and so is the rain in Chapter 14.
+     Chapter 23: "... the day he signed. RVH Land, LLC. Same agent."
+     Chapter 29: "The grantee was RVH Land, LLC."
+     Chapter 33: "I sold it to them. My mother's place. RVH Land, LLC." Then "Small damn world," and Reuben's "That's
+     my company."
+     Chapter 37: Devendra: "The three letters. RVH. That was us." ("three letters on a closing paper" after it stays.)
+     The name is Claude's, on his yes. INVENTED: "RVH Land" (the R and V are Reuben Vance's; the H is not explained).
+     His ruling stands as he gave it: Reuben's company and the buyer are one company. Not changed, and not asked
+     again: Bidwell's "I have eleven companies up there" and his reader's "A man named Vance" (Meanwhile after Ch 23),
+     Reuben's "I'm asking why I had to go and look" (Ch 29), and the trust written against "a string of companies with
+     one mailing address" (Ch 23).
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

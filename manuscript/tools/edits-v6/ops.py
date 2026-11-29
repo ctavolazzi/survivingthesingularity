@@ -2104,6 +2104,10 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (470, 'I didn\'t want anybody up here to know."\nReuben nodded, once,', 'I didn\'t want anybody up here to know."\n"Small damn world," somebody said.\n"That\'s my company," Reuben said. "One moment."\nReuben nodded, once,'),
     (471, '"Small damn world," somebody said.\n"That\'s my company," Reuben said. "One moment."\nReuben nodded, once, and wrote something on the tab of his folder.', 'Reuben nodded, once, and wrote something on the tab of his folder.\n"Small damn world," somebody said.\n"That\'s my company," Reuben said. "One moment."\nHe got up and went out.'),
     (471, 'That\'s what she was working on."\nPriya had her pencil out.', 'That\'s what she was working on."\nReuben came back with a copy of the deed and laid it on the table.\nPriya had her pencil out.'),
+    (472, 'where he had put them the day he signed. Three letters and an LLC. Same agent.', 'where he had put them the day he signed. RVH Land, LLC. Same agent.'),
+    (472, 'The grantee had three letters and an LLC.', 'The grantee was RVH Land, LLC.'),
+    (472, 'My mother\'s place. Three letters and an LLC."', 'My mother\'s place. RVH Land, LLC."'),
+    (472, '"The three letters. That was us.', '"The three letters. RVH. That was us.'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

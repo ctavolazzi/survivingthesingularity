@@ -792,6 +792,11 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   candidate." So the map of whose words each sentence is gets built by code from the record first, and a reader's
   candidate the map does not show as Claude's is set aside.
 
+- **Safe to cut is the question, not whose words (CT, 29 Nov, after pass two):** "we don't really need it know whose
+  words they are, we need to know if we can safely cut it or not". Pass two spent most of its effort proving authorship
+  and could not judge a third of the book. For a could-cut list, test the line (fact, setup, orientation, confusing,
+  weight, and the page reading whole); note whose it is when the record says, but do not gate on it.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

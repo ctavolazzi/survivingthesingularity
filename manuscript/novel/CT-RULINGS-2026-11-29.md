@@ -306,3 +306,10 @@ ready, with one change, that a yes on orientation (question 3) or on the weight 
 when the reader names the exact thing (what the reader would be lost about without the line, or what weight the action
 alone does not carry); and that the list will be short, because only lines the record proves are Claude's can be on
 it. CT: "Ok proceed".
+
+### Whose words is not the gate; safe to cut is (29 Nov, night, after pass two)
+
+Told that about a third of the book could not be judged in pass two because nothing records whose words it is: "That's
+fine we don't really need it know whose words they are, we need to know if we can safely cut it or not".
+So a could-cut row is judged by whether it is safe to cut (nothing leans on it, the page reads whole), not by who
+wrote it. Still his: "My words stay my words. Never reword to shorten."

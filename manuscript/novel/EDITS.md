@@ -6825,6 +6825,26 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
        "Grace ducked back into the cab, pulled the blanket off the floor on the passenger side, and stopped."
      All Claude's words. `final_check.py gate`: READY at edit 501.
 
+502. **Chapter 17: the first forty acres is leased; Elijah asks, Grace answers.** CT, 29 Nov (the V11 session), on
+     the slip between Grace's "It was forty acres to start ... added another forty" (Ch 17) and the lease in Chapters
+     20, 21 and 23: "It's leased to start, the first 40 are still leased, the second 40 are owned, and the new parts
+     and pieces are also purchased"; "they want to buy the original 40 of course, but right now the arrangement is
+     still working for everyone so why rock the boat?" Then: "I don't think five families would build all this on a
+     lease unless the terms were ironclad". Offered: a solid lease with Walt Calder that went month to month when he
+     died (Ch 23: "The lease was month to month and had been since Walt died"). CT: "Yes let's include the reasonable
+     fix and have it delivered in a way that's organic and not forced. A question, and answer, that kind of thing".
+     Shown the exchange: "Yes".
+     - Book now: "Then we got an endowment and added another forty."
+     - Change to: "Then we got an endowment and bought another forty.", and after "The kids love that.":
+       "So you own all of it?" / "All but the first forty. That's Calder ground. Walt Calder gave us a real lease, the
+       long kind, on paper. Then he died, and it's been month to month with his wife Irene ever since." / "Month to
+       month? With all this sitting on it?" / "Irene likes us. She's never even raised the rent. We'd buy it, of
+       course. But it's working for everyone right now, so why rock the boat?"
+     His: the facts, and "working for everyone", "why rock the boat". Claude's wording: the rest. One change from what
+     he was shown: the beat "Grace picked the stick back up off the tailgate" is left out, because two lines later she
+     ducks into the cab and the amp is on the tailgate. Walt and Irene Calder are now named six chapters before
+     Chapter 23 (the plant for the buyer on her porch); "never even raised the rent" is Chapter 23's fact.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

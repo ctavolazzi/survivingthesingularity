@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Who knows what, and when: the knowledge sheet, built from lines in the book.
 
-    python3 manuscript/tools/edits-v6/knowledge.py OUT/v6.txt OUTDIR [--date 2026-11-27]
+    python3 manuscript/tools/book/knowledge.py OUT/book.txt OUTDIR [--date 2026-11-27]
 
 FACTS below is the only thing written by hand. A fact is something at least one person in the book does
 not know or gets wrong. Each event is (who, state, quote, options): the quote is the exact line where the

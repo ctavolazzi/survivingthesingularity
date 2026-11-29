@@ -35,7 +35,7 @@ reads it is `src/lib/novel/bridge.js` ("the bridge"), which also holds the compe
 - **CT writes in his Google Doc, "FINAL StS Manuscript."** That is the one he edits.
 - **The copy here is `FINAL-StS-Manuscript.md`.** It is the whole Doc, pulled in and checked
   against the Doc paragraph by paragraph. Its commit history is the version history.
-- **The newest copy is on the version branch, `book/<version>`.** `VERSION` holds the name. `main`
+- **The newest copy is on the version branch, `book/<version>`.** `REPO-COPY-VERSION` holds the name (it was `VERSION` until 29 Nov; it numbers this method's repository copies, not the book's version, which is in `manuscript/tools/book/version.py`). `main`
   holds the last checkpoint and can be behind.
 
 To see where everything stands, run this from anywhere in the repository:
@@ -48,7 +48,7 @@ python3 manuscript/tools/book.py status
 
 The Doc can have moved since the last copy was made, because CT edits it by hand.
 
-1. Get onto the current book: `git fetch origin book/$(cat manuscript/novel/VERSION)` and bring
+1. Get onto the current book: `git fetch origin book/$(cat manuscript/novel/REPO-COPY-VERSION)` and bring
    that branch's work onto yours.
 2. Read the Doc with the Docs connector's `read_doc`. The result is saved to a file.
 3. `python3 manuscript/tools/book.py verify <saved-read.json>` says whether the Doc and the copy
@@ -94,7 +94,7 @@ Writing to the Doc needs CT's say-so in so many words, every time. So a session 
 | Path | What it is |
 |---|---|
 | `FINAL-StS-Manuscript.md` | The whole Doc: his planning notes, the novel, and the notes for the next book. |
-| `VERSION` | The name of the version being written. |
+| `REPO-COPY-VERSION` | The name of this method's repository copy (v0.12). Not the book's version: that is `manuscript/tools/book/version.py`. |
 | `CHANGES.md` | One entry for each version, newest first, then the full record of the pass of 19 November. |
 | `characters/` | A folder for each character. `characters/README.md` lists them. |
 | `dictation-2026-11-19-morning.md` | CT's dictation of that morning, word for word. None of it is in the book yet. |

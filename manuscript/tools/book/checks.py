@@ -1,8 +1,10 @@
-"""Checks for the v5 edit list (manuscript/novel/EDITS.md) against a read of the v5 Doc.
+"""A check row for every logged edit (manuscript/novel/EDITS.md), 1 onward. build_book.py tests every row on the built
+book; verify.py tests them against a read of any Doc. (Until 29 Nov this file was edits-v5/checks.py, from the days
+when it held only the v5 Doc's edits.)
 
 Each row: (edit number, where, text that must be in the Doc as accepted, text that must be gone).
 Row 90 is the follow-ups of 2026-11-25 (bill $2,011.46, rate hike, San Jose, notary).
-Run: python3 manuscript/tools/edits-v5/verify.py READ.json
+Run: python3 manuscript/tools/book/verify.py READ.json
 """
 # (edit, where, [must be present in accepted text], [must be absent from accepted text])
 C=[

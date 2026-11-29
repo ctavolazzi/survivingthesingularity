@@ -1,12 +1,12 @@
 """Break any stretch of the book into its pieces and write them as a spreadsheet.
 
-    python3 manuscript/tools/edits-v6/pieces.py OUT/v6.txt --ch 17              the chapter, scene by scene
-    python3 manuscript/tools/edits-v6/pieces.py OUT/v6.txt --ch 17 --by beat    the chapter, beat by beat
-    python3 manuscript/tools/edits-v6/pieces.py OUT/v6.txt --scene 17.3         one scene (chapter.scene), beat by beat
-    python3 manuscript/tools/edits-v6/pieces.py OUT/v6.txt --act 2              a part of the book, chapter by chapter
-    python3 manuscript/tools/edits-v6/pieces.py OUT/v6.txt --book               the whole book, chapter by chapter
-    python3 manuscript/tools/edits-v6/pieces.py OUT/v6.txt --person Grace       every scene a person is in
-    python3 manuscript/tools/edits-v6/pieces.py OUT/v6.txt --lines 1742-1862    any stretch, beat by beat
+    python3 manuscript/tools/book/pieces.py OUT/book.txt --ch 17              the chapter, scene by scene
+    python3 manuscript/tools/book/pieces.py OUT/book.txt --ch 17 --by beat    the chapter, beat by beat
+    python3 manuscript/tools/book/pieces.py OUT/book.txt --scene 17.3         one scene (chapter.scene), beat by beat
+    python3 manuscript/tools/book/pieces.py OUT/book.txt --act 2              a part of the book, chapter by chapter
+    python3 manuscript/tools/book/pieces.py OUT/book.txt --book               the whole book, chapter by chapter
+    python3 manuscript/tools/book/pieces.py OUT/book.txt --person Grace       every scene a person is in
+    python3 manuscript/tools/book/pieces.py OUT/book.txt --lines 1742-1862    any stretch, beat by beat
         [--by act|chapter|scene|beat]   [--name a-slug]   [--notes FILE.csv]   [--out FILE.csv]
 
 Written 29 Nov 2026 from the sheet made by hand for the second Sunday in Chapter 17
@@ -34,7 +34,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 NOVEL = HERE.parents[1] / "novel"
-sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent / "edits-v5"))
+sys.path.insert(0, str(HERE))
 from story_checks import PEOPLE_C, WOMEN, NAME_RE, QUOTE     # the book's cast, and how a line of talk is given a speaker
 
 SECTION = re.compile(r"^(Chapter \d+: .*|Meanwhile|Pondwater|Epilogue)$")

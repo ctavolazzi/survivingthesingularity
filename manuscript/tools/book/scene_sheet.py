@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Check the scene sheet against the built book, so the sheet cannot fall behind the edits.
 
-    python3 manuscript/tools/edits-v6/scene_sheet.py check OUT/v6.txt manuscript/novel/scene-sheet.csv
-    python3 manuscript/tools/edits-v6/scene_sheet.py scene OUT/v6.txt 52          print scene 52 as it is in the book
-    python3 manuscript/tools/edits-v6/scene_sheet.py sheet GSHEET.json manuscript/novel/scene-sheet.csv
+    python3 manuscript/tools/book/scene_sheet.py check OUT/book.txt manuscript/novel/scene-sheet.csv
+    python3 manuscript/tools/book/scene_sheet.py scene OUT/book.txt 52          print scene 52 as it is in the book
+    python3 manuscript/tools/book/scene_sheet.py sheet GSHEET.json manuscript/novel/scene-sheet.csv
                                                     compare a saved read of the Google Sheet with the CSV, cell for cell
 
-OUT/v6.txt is what make_v6.py writes: the book with every logged edit. GSHEET.json is the saved result of the Sheets
+OUT/book.txt is what build_book.py writes: the book with every logged edit. GSHEET.json is the saved result of the Sheets
 connector's get_values on the tab "Scenes".
 
 `check` tests what a script can test. It does not read for meaning. It reports:

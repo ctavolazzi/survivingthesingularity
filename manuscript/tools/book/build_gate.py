@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Is the book ready to be composed into the next build?
 
-    python3 manuscript/tools/edits-v6/build_gate.py OUT/v6.txt [--todo manuscript/novel/TODO.md]
+    python3 manuscript/tools/book/build_gate.py OUT/book.txt [--todo manuscript/novel/TODO.md]
 
 Reads build-gate.json (beside this file): lines that must be gone from the text and lines that must be in it before
 the next build is made, each with the chapter and the reason. Prints what is still open and exits 1 if anything is.

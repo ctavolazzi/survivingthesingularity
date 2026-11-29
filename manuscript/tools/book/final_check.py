@@ -8,21 +8,21 @@ It only finds. A person judges each finding and writes each fix by hand, by WRIT
 dictated lines are left as he said them. Scope is Chapter 11 to the Epilogue unless --from says otherwise (Chapters 0
 to 10 are the published sample).
 
-    B=OUT/v6.txt     (make_v6.py's book, every logged edit applied)
-    python3 manuscript/tools/edits-v6/final_check.py run   $B V5_READ.json [--from 11]
+    B=OUT/book.txt     (build_book.py's book, every logged edit applied)
+    python3 manuscript/tools/book/final_check.py run   $B BASE_READ.json [--from 11]
           every check; writes manuscript/novel/final-check-sheet.csv and prints the counts
-    python3 manuscript/tools/edits-v6/final_check.py batch $B [V5_READ.json] --check he [--from 11] [--size 6] [--skip 0] [--all] [--worst]
+    python3 manuscript/tools/book/final_check.py batch $B [BASE_READ.json] --check he [--from 11] [--size 6] [--skip 0] [--all] [--worst]
           the next open findings of one check, each in its context, ready to judge (with the read, whose words)
-    python3 manuscript/tools/edits-v6/final_check.py titles $B
+    python3 manuscript/tools/book/final_check.py titles $B
           every chapter title and where its words land in the chapter, for a person to read
-    python3 manuscript/tools/edits-v6/final_check.py show  $B ID
-    python3 manuscript/tools/edits-v6/final_check.py mark  ID --verdict kept|changed|his|on-purpose|wrong [--edit N] [--note "..."]
+    python3 manuscript/tools/book/final_check.py show  $B ID
+    python3 manuscript/tools/book/final_check.py mark  ID --verdict kept|changed|his|on-purpose|wrong [--edit N] [--note "..."]
           one line in manuscript/novel/final-check-ledger.csv; a judged finding stops being listed as open
-    python3 manuscript/tools/edits-v6/final_check.py gate  $B [--from 11]
+    python3 manuscript/tools/book/final_check.py gate  $B [--from 11]
           exit 1 while any finding has no verdict: the door the V9 PDF goes through
-    python3 manuscript/tools/edits-v6/final_check.py pdf   FILE.pdf
+    python3 manuscript/tools/book/final_check.py pdf   FILE.pdf
           in the built PDF: is the paragraph after every scene break indented
-    python3 manuscript/tools/edits-v6/final_check.py selftest
+    python3 manuscript/tools/book/final_check.py selftest
           proves each check on CT's own examples: it fires on the page as he found it, and not after his fix
 
 THE CHECKS, each from something CT said on 28 Nov while reading:
@@ -669,7 +669,7 @@ def cmd_pdf(a):
 
 # ---------------------------------------------------------------- self-test: CT's own catches, before and after
 def _book(tmp, chapters):
-    """A small book in v6.txt's shape. chapters: [(number, title, [scene, ...])], a scene being a list of paragraphs."""
+    """A small book in book.txt's shape. chapters: [(number, title, [scene, ...])], a scene being a list of paragraphs."""
     lines = ["Chapter 0: Contents line", "", "Chapter 0: Nothing", "Nothing happens here.", "", "Act One: The Bar"]
     for n, title, scs in chapters:
         lines.append("Chapter %d: %s" % (n, title))
@@ -678,7 +678,7 @@ def _book(tmp, chapters):
                 lines.append("")
             lines += sc
     lines += ["About This Book", "The end."]
-    p = os.path.join(tmp, "v6.txt")
+    p = os.path.join(tmp, "book.txt")
     open(p, "w", encoding="utf-8").write("\n".join(lines))
     return Book(p)
 

@@ -476,6 +476,18 @@
     {
       "file": "decisions/2026-11-29-ch17-sunday/scores.csv",
       "why": "decide.py's input: the scores"
+    },
+    {
+      "file": "decisions/2026-11-29-priorities/options.csv",
+      "why": "decide.py's input: the written-out options"
+    },
+    {
+      "file": "decisions/2026-11-29-priorities/criteria.csv",
+      "why": "decide.py's input: the criteria"
+    },
+    {
+      "file": "decisions/2026-11-29-priorities/scores.csv",
+      "why": "decide.py's input: the scores"
     }
   ],
   "pointers": [

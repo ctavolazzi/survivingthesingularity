@@ -1,7 +1,7 @@
 """The scenes where people hit a problem and work it out on the page (CT, 29 Nov: "I want to see people solve
 problems").
 
-    python3 manuscript/tools/edits-v6/problem_scenes.py OUT/v6.txt OUT.csv OUT.xlsx [--edit N]
+    python3 manuscript/tools/book/problem_scenes.py OUT/book.txt OUT.csv OUT.xlsx [--edit N]
 
 R below is written by hand: one row per scene (the scene sheet's #), with the problem, how it is worked out, who
 changes, the kind, the size, and a phrase that finds a line in the scene. The script finds each scene in the built

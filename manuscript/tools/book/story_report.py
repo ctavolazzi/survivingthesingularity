@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Measure the story, so an evaluation starts from counts and not from memory.
 
-    python3 manuscript/tools/edits-v6/story_report.py OUT/v6.txt > metrics.md
+    python3 manuscript/tools/book/story_report.py OUT/book.txt > metrics.md
 
-It prints Markdown tables from make_v6.py's v6.txt: length and dialogue by chapter, who is on the page where, where
+It prints Markdown tables from build_book.py's book.txt: length and dialogue by chapter, who is on the page where, where
 each thread opens and closes and its longest silence, the tics CT has ruled on, smells, scenes with only women
 speaking, long speeches, and the numbers that have to agree. It judges nothing. A person reads the chapters and judges.
 """

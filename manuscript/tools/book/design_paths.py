@@ -1,6 +1,6 @@
 """Lay out the evidence for a narrative design choice, then the five paths to weigh.
 
-    python3 manuscript/tools/edits-v6/design_paths.py --ch 17 [OUT/v6.txt] [--window 1]
+    python3 manuscript/tools/book/design_paths.py --ch 17 [OUT/book.txt] [--window 1]
             [--promise "equipment shed" --promise solarpunk] [--out FILE.md]
 
 Written 29 Nov 2026 from the chat where CT added scenes to Chapter 17 and then walked Claude through the choice:
@@ -208,7 +208,7 @@ def main():
                     say(f"- line {i + 1}: …{cut(l[max(0, k - 80):], 200)}" if i is not None else "- " + l)
                 say("")
     else:
-        say("## 6 and 7\n\nGive the built text (OUT/v6.txt) to list the chapter's firsts and onlys and to trace promises.\n")
+        say("## 6 and 7\n\nGive the built text (OUT/book.txt) to list the chapter's firsts and onlys and to trace promises.\n")
 
     # 8. the paths
     say("## 8. The five paths\n")

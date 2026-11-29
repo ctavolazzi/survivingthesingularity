@@ -1,7 +1,7 @@
 """A decision matrix for a narrative choice. Run it after the evidence is gathered (design_paths.py) and the options
 are written out. It does not pick. It says which option the table favors and what that turns on.
 
-    python3 manuscript/tools/edits-v6/decide.py manuscript/novel/decisions/FOLDER [--out report.md]
+    python3 manuscript/tools/book/decide.py manuscript/novel/decisions/FOLDER [--out report.md]
 
 The folder holds three CSV files (three tabs of one spreadsheet):
 

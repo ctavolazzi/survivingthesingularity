@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Look things up in the current book without reading it.
 
-The book is make_v6.py's v6.txt (the v5 Doc plus every logged edit). Each hit is printed with its chapter and line.
+The book is build_book.py's book.txt (the v5 Doc plus every logged edit). Each hit is printed with its chapter and line.
 
-    python3 manuscript/tools/edits-v6/find_in_book.py OUT/v6.txt find "regex" ["regex" ...] [--ch 0-19] [--width 160]
-    python3 manuscript/tools/edits-v6/find_in_book.py OUT/v6.txt claims CLAIMS.json
-    python3 manuscript/tools/edits-v6/find_in_book.py OUT/v6.txt chapters
+    python3 manuscript/tools/book/find_in_book.py OUT/book.txt find "regex" ["regex" ...] [--ch 0-19] [--width 160]
+    python3 manuscript/tools/book/find_in_book.py OUT/book.txt claims CLAIMS.json
+    python3 manuscript/tools/book/find_in_book.py OUT/book.txt chapters
 
 find     every line that matches every regex given (case ignored), trimmed around the first match.
 claims   CLAIMS.json is a list of {"claim": "...", "look": ["regex", ...], "ch": "0-19" (optional)}.

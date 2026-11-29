@@ -43,7 +43,7 @@ def git(*args, check=True):
 
 
 def version():
-    return open(NOVEL + 'VERSION').read().strip()
+    return open(NOVEL + 'REPO-COPY-VERSION').read().strip()
 
 
 # ---- the Doc as Markdown

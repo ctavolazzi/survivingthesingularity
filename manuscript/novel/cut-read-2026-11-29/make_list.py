@@ -11,7 +11,7 @@ import json, re, sys
 
 SP = '/tmp/claude-0/-home-user/9074465d-82e3-5b46-8906-194abed8f040/scratchpad'
 rows = json.load(open(SP + '/work/flat3.json'))
-book = open(SP + '/out/v6.txt').read().split('\n')
+book = open(SP + '/out/book.txt').read().split('\n')
 heads = json.load(open(SP + '/work/heads2.json'))
 
 

@@ -706,12 +706,12 @@ def default_source():
 def edit_gate(source, accept, skip, cover_only):
     """Stop the build unless every edit in manuscript/novel/EDITS.md is in the source.
 
-    Uses manuscript/tools/edits-v5/verify.py. A Google Docs JSON read must show every edit accepted, or at
+    Uses manuscript/tools/book/verify.py. A Google Docs JSON read must show every edit accepted, or at
     least suggested when building with --accept-suggestions. A .docx cannot be checked, so it needs
     --skip-edit-gate. Cover-only builds are not gated."""
     if skip or cover_only:
         return
-    verify = Path(__file__).resolve().parents[3] / "manuscript/tools/edits-v5/verify.py"
+    verify = Path(__file__).resolve().parents[3] / "manuscript/tools/book/verify.py"
     if not str(source).endswith(".json"):
         sys.exit("Edit gate: only a Google Docs JSON read can be checked against the v5 edit list. "
                  "Build from a fresh read_doc JSON, or pass --skip-edit-gate.")

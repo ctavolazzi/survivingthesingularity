@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """The free sample as plain text, for the page at thecoffeejesus.com/book-sample.
 
-    python3 manuscript/tools/edits-v6/sample_md.py OUT/v6.docx --before 11 > BODY.md
+    python3 manuscript/tools/book/sample_md.py OUT/book.docx --before 11 > BODY.md
 
-OUT/v6.docx is make_v6.py's .docx (run with --no-pictures). --before N stops at the heading of Chapter N,
+OUT/book.docx is build_book.py's .docx (run with --no-pictures). --before N stops at the heading of Chapter N,
 so "--before 11" gives the front matter through Chapter 10 and the "Meanwhile" after it: the same cut as the
 sample PDF. The title block and the Contents list are left out (the site builds its own from the headings).
 

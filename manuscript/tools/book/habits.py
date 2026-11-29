@@ -6,18 +6,18 @@ code that you could call for like maybe some randomized ideas ... instead of rea
 one, you could just read through all of them at once, but with some sort of code that searches for patterns that
 we've already identified." How the pass is run, and its rules, are in manuscript/novel/HABITS-PASS.md.
 
-    B=OUT/v6.txt   (make_v6.py's book, every logged edit applied)
-    python3 manuscript/tools/edits-v6/habits.py sheet   $B V5_READ.json     write habits-sheet.csv (every instance)
-    python3 manuscript/tools/edits-v6/habits.py piles   $B [--from 12]      the pile-ups, in book order, one line each
-    python3 manuscript/tools/edits-v6/habits.py batch   $B --from 12 [--size 8] [--skip 0] [--seed 1]
+    B=OUT/book.txt   (build_book.py's book, every logged edit applied)
+    python3 manuscript/tools/book/habits.py sheet   $B BASE_READ.json     write habits-sheet.csv (every instance)
+    python3 manuscript/tools/book/habits.py piles   $B [--from 12]      the pile-ups, in book order, one line each
+    python3 manuscript/tools/book/habits.py batch   $B --from 12 [--size 8] [--skip 0] [--seed 1]
                                                                             the next pile-ups in full: each line in its
                                                                             paragraph, whose words, and three moves dealt
-    python3 manuscript/tools/edits-v6/habits.py deal    "the way ..." [--row 41] [--seed 1] [-n 3]
+    python3 manuscript/tools/book/habits.py deal    "the way ..." [--row 41] [--seed 1] [-n 3]
                                                                             three moves for one habit, at random
-    python3 manuscript/tools/edits-v6/habits.py use     --row 41 --move the-way.how --before "..." --after "..." [--status proposed]
+    python3 manuscript/tools/book/habits.py use     --row 41 --move the-way.how --before "..." --after "..." [--status proposed]
                                                                             write one line to the ledger
-    python3 manuscript/tools/edits-v6/habits.py count                       how often each move has been used, against its cap
-    python3 manuscript/tools/edits-v6/habits.py repeats $B [--min 5] [--top 60]
+    python3 manuscript/tools/book/habits.py count                       how often each move has been used, against its cap
+    python3 manuscript/tools/book/habits.py repeats $B [--min 5] [--top 60]
                                                                             exact phrases the book uses more than once
 
 The habits and their patterns are story_report.py's TICS, less day names. Scope: Chapter 11 to the Epilogue (CT: "0

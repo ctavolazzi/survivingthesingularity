@@ -1,6 +1,6 @@
 """Do the story sheets agree with the book and with each other?
 
-    python3 manuscript/tools/edits-v6/sheets_agree.py OUT/v6.txt manuscript/novel [--map MAP.csv]
+    python3 manuscript/tools/book/sheets_agree.py OUT/book.txt manuscript/novel [--map MAP.csv]
 
 Written 29 Nov 2026 for CT's spreadsheet pass ("make sure they're all coherent"). It reads what the other tools
 wrote and checks, by code, the things one sheet says about another:

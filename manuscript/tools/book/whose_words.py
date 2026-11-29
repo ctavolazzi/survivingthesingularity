@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Whose words is a line? Trace a phrase from the built book back to where it came from.
 
-    python3 manuscript/tools/edits-v6/whose_words.py V5_READ.json "phrase" ["phrase" ...]
+    python3 manuscript/tools/book/whose_words.py BASE_READ.json "phrase" ["phrase" ...]
 
 For each phrase it says whether it is in the v5 Doc (the base text), in an ops row (so a logged edit
 put it there), which edit in EDITS.md quotes it and whether that entry is marked [CT], and which

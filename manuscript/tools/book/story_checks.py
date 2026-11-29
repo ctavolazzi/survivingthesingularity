@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Story checks: sheets that test the book against itself. Built from the page, like knowledge.py.
 
-    python3 manuscript/tools/edits-v6/story_checks.py calendar OUT/v6.txt OUTDIR [--date 2026-11-27]
+    python3 manuscript/tools/book/story_checks.py calendar OUT/book.txt OUTDIR [--date 2026-11-27]
 
 calendar  Every scene on a date, every time word the scene holds, and a list of checks a calendar can
           settle (weekdays, intervals, ages). Writes calendar-DATE.csv and calendar-checks-DATE.csv.

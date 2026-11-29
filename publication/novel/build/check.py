@@ -171,7 +171,7 @@ def read_docx(path):
 def scene_break_indents(pdf):
     """(pages where the paragraph after a scene break has no first-line indent, number of breaks seen). CT, 28 Nov
     2026: "after the dots, the next paragraph doesn't have a tab." Read from `pdftotext -layout`: a page's margin is
-    the least indent among its long lines. The same test is manuscript/tools/edits-v6/final_check.py pdf."""
+    the least indent among its long lines. The same test is manuscript/tools/book/final_check.py pdf."""
     txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
     pages = [p.split("\n") for p in txt.split("\f")]
     want = BREAK.replace(" ", "")

@@ -6,9 +6,9 @@ something that will just scan the book for those instances." It lists, chapter b
 narration's sentences keep opening the same way. It only finds them; a person fixes each one by hand (change the
 openings and joins only; every fact, name and line of dialogue stays), and CT's own words are left as he said them.
 
-    python3 manuscript/tools/edits-v6/openers.py OUT/v6.txt [--ch 20-36] [--run 3] [--subject-run 5] [--quiet]
+    python3 manuscript/tools/book/openers.py OUT/book.txt [--ch 20-36] [--run 3] [--subject-run 5] [--quiet]
 
-The book is make_v6.py's v6.txt (find_in_book.py reads it the same way). For each sentence of narration (a sentence
+The book is build_book.py's book.txt (find_in_book.py reads it the same way). For each sentence of narration (a sentence
 that does not open inside quotation marks) it takes the first word. It reports:
 
   same-word run   three or more narration sentences in a row that open with the same word ("He ... He ... He").

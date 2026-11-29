@@ -122,4 +122,4 @@ on my go.
 If I approved a cut and you logged it as an edit, the sheets have changed: run the generators (the "Rebuilt by"
 commands in `REFERENCE.md` section 2), run `sheets_bridge.py status`, bring each Drive workbook it says is behind up to
 date by the recipe at the top of `sheets_bridge.py` (`REFERENCE.md` 4.7, step 4a), and make
-`sheets_bridge.py check OUT/v6.txt --regen` end ALL PASS before you commit. If I approved nothing, no sheet changes.
+`sheets_bridge.py check OUT/v6.txt` end ALL PASS before you commit. If I approved nothing, no sheet changes.

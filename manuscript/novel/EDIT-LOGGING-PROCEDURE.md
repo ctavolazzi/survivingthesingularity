@@ -256,23 +256,31 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
   what, problem scenes, character arcs, the map (its line numbers moved to the new book; scene 45's scores kept from
   the truck scene, patched, not scored again), and the final check.
 - **Every Drive sheet is at edit 501 (29 Nov, the sheets bridge chat), verified cell by cell (`sheets_bridge.py
-  verify`: 0 cells differ in all five).** The scene sheet and the story checks workbook were brought up in place (same
-  ids and gids; the scene sheet's "Numbers to check" tab now carries the scene sheet's current numbers, not the ones from
-  before edits 237 to 240), and so was the problems sheet. The map was remade whole (a chart and cross-tab formulas
-  cannot be copied tab by tab): `1mNgxzz2IpzwYrJ9waIxDGvu20x-ggIwDRQgJd6Z22ig`; the 488 map is "OLD:" in Older builds
-  with a pointer in its title. The Chapter 17 Sunday sheet was already current. Staging files, left, not trashed, in
-  Older builds: "OLD: staging copy (scene-sheet, problems, story-checks at edit 501)". The edit list mirror is at edit
-  501. The PDF CT has is V10 (edit 494). Neither manuscript Doc was changed.
+  verify`: 0 cells differ in all five).** The scene sheet, the story checks workbook and the problems sheet were
+  brought up in place (same ids and gids). The map was remade whole, twice (a chart and cross-tab formulas cannot be
+  copied tab by tab; the second time because the pointer check found 39 stale `line N` numbers in its Storylines and
+  People tabs): it is `1R_fw8d2Gdob87GNXjGzIYOohcrhh68g5zQPBfAFeHDc`; the 488 map and the first 501 map are "OLD:" in
+  Older builds, each with a pointer in its title. The Chapter 17 Sunday sheet was already current. Staging files, left,
+  not trashed, in Older builds: "OLD: staging copy (... at edit 501)". The edit list mirror is at edit 501. The PDF CT
+  has is V10 (edit 494). Neither manuscript Doc was changed.
 - **The sheets bridge (new, 29 Nov, CT: "a code bridge ... carefully and thoroughly connected and up to date").**
   `manuscript/novel/sheets-bridge.json` (every workbook's Drive id, every tab's gid and the file that makes it, the edit
-  it holds), `manuscript/tools/edits-v6/sheets_bridge.py` (`status`, `check`, `links`, `stage`, `copies`, `plan`,
-  `verify`, `record`, `export`, `selftest`) and `SHEETS-BRIDGE.md` (the registry as a page). It never calls Google;
-  Claude does the Drive calls and saves each result to a file. What it found the first time it ran: the map's Desires
-  links for scenes 44 and 45 opened the wrong rows in GitHub (the second Sunday moved 45 ahead of 44; fixed in the xlsx,
-  `links --fix`); the "Numbers to check" tab named scenes by the numbering from before edits 237 to 240, and one of its
-  quoted lines had been changed by edit 299 (now a file, `numbers-to-check-2026-11-29.csv`, tested by `check`); and the
-  three knowledge tabs in Drive had been edited by hand at 488 to drop four doubled facts the repository's CSVs still
-  held (the 501 CSVs have none). `check OUT/v6.txt --regen` ends ALL PASS at edit 501.
+  it holds and the hash of each source file it was verified from), `manuscript/tools/edits-v6/sheets_bridge.py`
+  (`status`, `check`, `links`, `pointers`, `twins`, `stage`, `copies`, `plan`, `verify`, `record`, `export`, `selftest`)
+  and `SHEETS-BRIDGE.md` (the registry as a page). It never calls Google; Claude does the Drive calls and saves each
+  result to a file. Two independent readers went through it and their bugs are fixed. What it found the first time it
+  ran, all fixed: the map's Desires links for scenes 44 and 45 opened the wrong rows (the second Sunday moved 45 ahead
+  of 44); the "Numbers to check" tab named scenes by the numbering from before edits 237 to 240 and quoted a line edit
+  299 had changed (now `numbers-to-check-2026-11-29.csv`); the three knowledge tabs in Drive had been trimmed by hand at
+  488 (the 501 CSVs have no doubled facts); 39 `line N` pointers in the map's Storylines and People tabs; the problems
+  sheet's "of the 95 scenes" (94 live scenes; the typed 95 counted the cut row; now counted); the character arcs xlsx
+  five scenes behind its CSV. `check OUT/v6.txt` ends ALL PASS at edit 501.
+- **Left, said plainly (the bridge prints it as a note):** the map's Scenes tab has a "Worst: line" and an "End: line"
+  for each scene, line numbers from an older build: 96 and 113 of 134 are outside or not at the end of their own scene.
+  No tool reads them and the old line was not recorded, so nothing here can move them to the right place. CT's call:
+  recompute them (the End line is the scene's last line; the Worst line would be a reader's pass) or drop the two
+  columns. Also open: `scene_sheet.py check` lists scene 107's empty Threads cell, ten names a scene never uses, and
+  two numbers it does not hold; those lists have always been for a reader.
 - New tools: `design_paths.py`, `decide.py`, `pieces.py` (`REFERENCE.md`).
 
 ## Where things stand (V10, 29 Nov)

@@ -69,6 +69,13 @@ The history of each correction is in "Writing a beat for CT" in `manuscript/nove
 - Unpack a clever line into the plain thing it means. Written messages are italic. Flag every fact you invent.
 - When he corrects a line, add what was learned to `WRITING-INSTRUCTIONS.md` in the same turn.
 
+### How CT writes, and how Claude writes (30 November)
+
+**Before writing or judging any line of the novel, read `manuscript/novel/HOW-CT-WRITES.md`.** It is the difference
+under all the rules, from everything he has said and dictated: he starts from people, keeps the subtext off the page,
+names the plain feeling, lets people talk loose and funny, checks against how life works, sets things up, plays the
+scene with bodies and real things. Claude starts from the plot, writes the subtext down, explains, summarizes.
+
 ### Seeing a scene (CT, 30 November, on his rewrite of the Chapter 38 dinner)
 
 He said of the farm chapters Claude generated: "It's just a series of events ... There's no implications. There's no

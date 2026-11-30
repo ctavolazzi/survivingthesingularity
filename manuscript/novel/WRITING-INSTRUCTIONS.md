@@ -10,7 +10,7 @@ audit.
 the chat of 26 Nov. A rule marked **[C]** is Claude's working rule, drawn from his corrections or from line-editing
 practice; he has not said it himself, and his word beats it.
 
-Read this whole file before writing a line for the book. Then `PLAN-CHAPTERS-20-TO-36.md` (what happens) and
+Read this whole file before writing a line for the book, and `HOW-CT-WRITES.md` (the difference between how he writes and how Claude writes, 30 Nov). Then `PLAN-CHAPTERS-20-TO-36.md` (what happens) and
 `EDIT-LOGGING-PROCEDURE.md` (how an edit is logged and checked). The endgame runs from `REFERENCE.md` (how),
 `GOALS.md` (what done is) and `TODO.md` (what is next).
 

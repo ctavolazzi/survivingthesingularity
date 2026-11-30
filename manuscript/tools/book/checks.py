@@ -544,7 +544,7 @@ C=[
 (472, 'Ch 23, 29, 33 and 37', ['the day he signed. RVH Land, LLC. Same agent.', 'The grantee was RVH Land, LLC.', '"I sold it to them. My mother\'s place. RVH Land, LLC."', '"The three letters. RVH. That was us.', 'The man told him a name with three letters and an LLC on the end.'], ['The grantee had three letters and an LLC.']),
 (473, 'Ch 33', ['Reuben came back with a copy of the deed and laid it on the table. "The H is Harlan," he said. "My grandfather."'], []),
 (474, 'Ch 1', ["But it was Monday, the realtors drank on Thursdays, and there wasn't anywhere else he went."], ['the realtors drank on Tuesdays']),
-(475, 'Ch 11', ['He was getting paid a little through the Creator Fund, but not enough to survive.', 'the app started going all in on Chinese-made e-commerce drop shipping, which Elijah just did not want to do.', 'he suddenly had no income at all, which was scary. He canceled'], []),
+(475, 'Ch 11', ['He was getting paid a little through the Creator Fund, but not enough to survive.', 'the app started going all in on Chinese-made e-commerce drop shipping, which Elijah just did not want to do.', 'he suddenly had no income at all, which was scary.'], []),
 (476, 'Ch 36', ["He watched them until they were gone and didn't know if he had helped her."], ["which one of them he'd helped"]),
 (477, 'Ch 36', ['"No, you\'re not."\n"Why did you pretend to be poor?"\nShe looked away, at the dark field, at nothing.'], []),
 (478, 'Ch 34', ['"Since your first week."\nTyler looked at the floor.'], []),
@@ -648,4 +648,5 @@ C=[
 (576, 'Ch 38', ['"What does this mean?" Irene said.'], ['"What does this mean?" Rosa said.']),
 (577, 'Ch 38', ['my own door." She picked up her fork. "You told me a bajillion robots couldn\'t replace me. Was that true or wasn\'t it?"'], ["You told me it doesn't change my dinner."]),
 (578, 'Ch 39', ['He set the glass down, came around the bar and got Elijah in'], ['It came out hard, and there was nothing hard under it. He set the glass down']),
+(579, 'Ch 11', ['He applied for jobs, and it was tough. It was the layoff apocalypse, and it had happened to everybody.', "way more qualified than Elijah, with ten, twenty, thirty years of experience, couldn't find work.", 'Companies had overhired during COVID and they reduced their workforce.', 'what a lot of high-level engineers were doing, which was DoorDash.'], []),
 ]

@@ -2237,6 +2237,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (576, '"What does this mean?" Rosa said.', '"What does this mean?" Irene said.'),
     (577, "You told me it doesn't change my dinner.", "You told me a bajillion robots couldn't replace me."),
     (578, 'It came out hard, and there was nothing hard under it. He set the glass down', 'He set the glass down'),
+    (579, 'which was scary. He canceled a bunch of subscriptions', "which was scary.\nHe applied for jobs, and it was tough. It was the layoff apocalypse, and it had happened to everybody. Even extremely qualified people, way more qualified than Elijah, with ten, twenty, thirty years of experience, couldn't find work. Companies had overhired during COVID and they reduced their workforce. And besides, there just wasn't really demand for people with those kinds of skills, even in the startup world. You either started your own thing or did what a lot of high-level engineers were doing, which was DoorDash.\nHe canceled a bunch of subscriptions"),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

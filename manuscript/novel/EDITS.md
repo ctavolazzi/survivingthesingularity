@@ -7272,6 +7272,34 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      every other paragraph. Checked by a test build: page 11's "The night Elijah Madrone ended three careers" is indented
      and every PDF check passes. In the next PDF.
 
+579. **Chapter 11: he applies for jobs, and it is the layoff apocalypse.** CT, 30 Nov, after V11, dictated: "I want to throw in
+     another new line into the version 11 PDF where he's applying for jobs and it's tough, but it's the fucking layoff
+     apocalypse that happened to everybody. So like even extremely qualified people, way more qualified than Elijah, with
+     10, 20, 30 years of experience can't find work. Companies overhired during COVID and they reduced their workforce.
+     And besides, there's just not really demand for people with those kinds of skills, even in the startup world. You
+     either start your own thing or do what a lot of high-level engineers are doing, which is like, it's going to be a :
+     DoorDash." Asked where, Claude said Chapter 11, in the paragraph about why he is broke (edits 371 and 475), before he
+     gives up the apartment; CT: "Great, love it."
+     Where: Chapter 11, spring 2024, a paragraph of its own after "... he suddenly had no income at all, which was scary."
+     and before "He canceled a bunch of subscriptions ...", which now starts its own paragraph.
+     Now:
+
+     > He applied for jobs, and it was tough. It was the layoff apocalypse, and it had happened to everybody. Even extremely qualified people, way more qualified than Elijah, with ten, twenty, thirty years of experience, couldn't find work. Companies had overhired during COVID and they reduced their workforce. And besides, there just wasn't really demand for people with those kinds of skills, even in the startup world. You either started your own thing or did what a lot of high-level engineers were doing, which was DoorDash.
+
+     His words, in his order, put in the past tense. Left off: "fucking" (the narration does not swear; the book's
+     swearing is all in speech and texts) and "So like". Mine: "It was" and "and it had" joining his "it's tough, but
+     it's the ... layoff apocalypse that happened to everybody"; "which was DoorDash" for the dictation break "which is
+     like, it's going to be a : DoorDash".
+     Flagged for CT: (1) the next sentence still says "if he didn't find another job, which he really didn't want to do"
+     (his words, edit 371), right after he has applied for them; (2) the book has not named a delivery company until
+     now: Chapter 15 says "the delivery app".
+
+     Build change, 30 Nov (not a numbered edit; the words of the book do not change): CT, with a screenshot of the V11
+     contents page: "why are the meanwhile titles still in the table of contents?" and "I want them in the book. I want
+     it to say meanwhile. I just don't want it to show up in the table of contents." `toc_pairs` in
+     `publication/novel/build/build.py` leaves the Meanwhile scenes off the contents page of the PDFs and the Word file;
+     the five headings and their PDF bookmarks stay; `check.py` checks for it. The EPUB's own contents still lists them.
+
 Corrected in place, 26 Nov (eighth chat): edit 205, Praether's lines as "an homage to pop culture for moments like
 these", with the twist delivered by Grace at the mailbox (CT). Praether puts one finger up: "Mark my words." "Beware
 the military!" stays, with "They never built one thing in their lives ... they come around with a check. Somebody

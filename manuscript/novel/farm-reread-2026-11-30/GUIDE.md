@@ -5,7 +5,7 @@ step by step." It replaces `FARM-READ-PROMPT.md` as the way this work is done. I
 each step spelled out. Do the steps in order. Do not skip a step because it looks obvious.
 
 Who does the reads (CT, 30 Nov): "I want the other model to do the reads." The model that wrote this guide read
-Chapter 16 only. Chapter 17 was read by the second model (Sonnet 5.5, 30 Nov). Start at Chapter 18.
+Chapter 16 only. Chapter 17 was read by the second model (Sonnet 5.5, 30 Nov). Chapters 18 to 22 were read by the second model the same day. Start at Chapter 23.
 
 ## 1. The job, in CT's words
 
@@ -227,11 +227,11 @@ From the first read (120 agents, 30 Nov) and from Chapter 16 in the re-read. Do 
 |---|---|---|---|
 | Chapter 16: The Red Bin | `ch16.md` | yes | yes (30 Nov) |
 | Chapter 17: Twice Certified | `ch17.md` | yes | |
-| Chapter 18: Gary and Sal | | | |
-| Chapter 19: Eleven, One, Zero | | | |
-| Chapter 20: The Bottom of the Column | | | |
-| Chapter 21: Forty-One Views | | | |
-| Chapter 22: Two Slashes | | | |
+| Chapter 18: Gary and Sal | `ch18.md` | yes | |
+| Chapter 19: Eleven, One, Zero | `ch19.md` | yes | |
+| Chapter 20: The Bottom of the Column | `ch20.md` | yes | |
+| Chapter 21: Forty-One Views | `ch21.md` | yes | |
+| Chapter 22: Two Slashes | `ch22.md` | yes | |
 | Chapter 23: Owner or Occupant, and the Meanwhile after it | | | |
 | Chapter 24: A Chair a Foot Closer | | | |
 | Chapter 25: Long Enough to Laminate | | | |

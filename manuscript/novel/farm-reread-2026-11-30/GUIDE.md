@@ -5,7 +5,7 @@ step by step." It replaces `FARM-READ-PROMPT.md` as the way this work is done. I
 each step spelled out. Do the steps in order. Do not skip a step because it looks obvious.
 
 Who does the reads (CT, 30 Nov): "I want the other model to do the reads." The model that wrote this guide read
-Chapter 16 only. Chapter 17 was read by the second model (Sonnet 5.5, 30 Nov). Chapters 18 to 22 were read by the second model the same day. Start at Chapter 23.
+Chapter 16 only. Chapter 17 was read by the second model (Sonnet 5.5, 30 Nov). Chapters 18 to 22 were read by the second model the same day. Chapters 23 to 26 and Pondwater were read the same day. Start at Chapter 27.
 
 ## 1. The job, in CT's words
 
@@ -232,11 +232,11 @@ From the first read (120 agents, 30 Nov) and from Chapter 16 in the re-read. Do 
 | Chapter 20: The Bottom of the Column | `ch20.md` | yes | |
 | Chapter 21: Forty-One Views | `ch21.md` | yes | |
 | Chapter 22: Two Slashes | `ch22.md` | yes | |
-| Chapter 23: Owner or Occupant, and the Meanwhile after it | | | |
-| Chapter 24: A Chair a Foot Closer | | | |
-| Chapter 25: Long Enough to Laminate | | | |
-| Chapter 26: The Indignant Worm | | | |
-| Pondwater | | | |
+| Chapter 23: Owner or Occupant, and the Meanwhile after it | `ch23.md` | yes | |
+| Chapter 24: A Chair a Foot Closer | `ch24.md` | yes | |
+| Chapter 25: Long Enough to Laminate | `ch25.md` | yes | |
+| Chapter 26: The Indignant Worm | `ch26.md` | yes | |
+| Pondwater | `pondwater.md` | yes | |
 | Chapter 27: Blueprints of a Wall | | | |
 | Chapter 28: Hello, Ridge | | | |
 | Chapter 29: Ink and Pencil | | | |

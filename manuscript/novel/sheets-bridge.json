@@ -14,7 +14,7 @@
       "title": "Surviving the Singularity: scene sheet",
       "titleTemplate": "{base} (edits 1 to {edit})",
       "id": "13hXnHxprSx-IGW_-TOFzeJFHIpzWyicHx_NtTgaya7o",
-      "heldAt": 501,
+      "heldAt": 578,
       "mode": "in-place",
       "format": "csv",
       "tabs": [
@@ -36,8 +36,8 @@
         }
       ],
       "sources": {
-        "scene-sheet-2026-11-27.csv": "c928bfd220be9dc277d1edf8e5948f83e871f34a06bbb69c736eedc641b9ff6d",
-        "numbers-to-check-2026-11-29.csv": "3e7e96805559f9e66447b1f1ac93b7b745dabdfab041ca195892d268602d6b11"
+        "scene-sheet-2026-11-27.csv": "a5232076013cc292638478de6a7bc2aab037f80c10786f1bda84588b0472e978",
+        "numbers-to-check-2026-11-29.csv": "8297dffe79d1a051c191f193a7c36179a42296941534a7ab96a7bcb0b14b8687"
       }
     },
     {
@@ -45,7 +45,7 @@
       "title": "Surviving the Singularity: story checks",
       "titleTemplate": "{base} (edits 1 to {edit})",
       "id": "11zW0LizfKqEXEmFIrTQ5MpeuW7rLtg9C5mrqm1zjsf8",
-      "heldAt": 501,
+      "heldAt": 578,
       "mode": "in-place",
       "format": "csv",
       "tabs": [
@@ -149,28 +149,28 @@
       "sources": {
         "knowledge-sheet-2026-11-27.csv": "ad9822260b0ef9d8b836384930a0c0a4886a3b62e5ad1325fed427114875a281",
         "knowledge-flags-2026-11-27.csv": "a7597f533e3916e7e44ce6c71f28e582e17d5ddab341ab44efabc8c3c1324117",
-        "knowledge-evidence-2026-11-27.csv": "498ec1328605e6fa11be5f4f99bff55b6587f5a7aa92d9ae37ac1e2fa84b39eb",
-        "calendar-2026-11-27.csv": "fe1ad04b23e39a61a39d3010ecb10287eeb70940215cc7ed3ae808253a333c1a",
-        "calendar-checks-2026-11-27.csv": "4ec5b382af42ff276eeae7332ad53e79b62aa22af7d11ec1e60e472a31ec0630",
-        "conversations-2026-11-27.csv": "442b6743c7d6dfd8ec75b610a75c7e0b47965deb6221b8f13924145821c731ee",
-        "conversation-pairs-2026-11-27.csv": "b0d386bf6367ddcdab2ab850a3d152beb720f0ca9ef8c5e3afdb59296631d9bb",
-        "conversation-lines-2026-11-27.csv": "64473268bcf4ed9abc081c8e04eb2804c7df6359f860dfcb6c86feea51ba40dd",
-        "desires-characters-2026-11-27.csv": "540a94385600487bce07ddbb56e241908e8bfeb374c492fa761a7988bc846ad0",
-        "desires-scenes-2026-11-27.csv": "fe5ae2837810559183ba1c60937ecfb7ca0c1caef88dccfe672420476a6d5037",
-        "conversations-layer-two-2026-11-27.csv": "b1d0be416fb8fcc9179e6e763a7d2013806f4b6c40297992f47a70a307c61287",
-        "money-figures-2026-11-27.csv": "2125dd5147a99c7e2801c72f11fc27ab091d1e77555c3f6d9f2f9f728f19b6d5",
-        "money-checks-2026-11-27.csv": "273199d35ab9dbd13ed3d4a3f03f191b8ae3abe15efea0be5093503a03f26ae9",
-        "objects-2026-11-27.csv": "7bbe4fd7007fde4086c9e020e82cb738ef3b1ac3adb1deafd563624581243175",
-        "plants-payoffs-2026-11-27.csv": "d5b6d98e7ea45eb2d62440428cffb21241f04280a6e701afc6e08e75ab12fe7f",
-        "senses-2026-11-27.csv": "ab683ac44726dcb9df7420d868f6a71ff6e1095c1f52c69b71b5858dc29b6076"
+        "knowledge-evidence-2026-11-27.csv": "57698ff553681a6f0fb023dc8276b41199b3822f3d7fbf4fc5eba3bd7fa89273",
+        "calendar-2026-11-27.csv": "9ebd3957670cc6eb3da6f86b33a42dd7295df57b14d065def3081b1495b74833",
+        "calendar-checks-2026-11-27.csv": "5f3717f49508403e50637e00de79c77f8f08c62226942f3f9cd9c463fb5cab79",
+        "conversations-2026-11-27.csv": "6641e7e482132651a7b17d8dbd78eb14bdf9d9726474d0b97d02a4af26be42f0",
+        "conversation-pairs-2026-11-27.csv": "8628dedf0bacc8911d5358b2af50f2297bebab83212097724f3ab1f04892eb54",
+        "conversation-lines-2026-11-27.csv": "757e838170613f863ecae2a0261960ca6b62499e9915685ebc3241f9deda5347",
+        "desires-characters-2026-11-27.csv": "3e8f824d924515ce653f864ef8908b93c69536d6766129bde30ab67f0e211420",
+        "desires-scenes-2026-11-27.csv": "f1ba0eea624ff0ad35edc426615019814aff37b7268b5b7bbd873c2ebb191b1c",
+        "conversations-layer-two-2026-11-27.csv": "30220e41b41842f81f58403bcf867afd1fbe0a5c632d5ec5021feecfd54f23fe",
+        "money-figures-2026-11-27.csv": "2e9ca8888cc1bea37fc0c591e7af426fc94bcc87ffea33b3ab62f7d78194954f",
+        "money-checks-2026-11-27.csv": "d9a7ed32f004c2b5089b45d3f3c430cac3dea1a77e2f1fde0b2f729d9f4433a1",
+        "objects-2026-11-27.csv": "18ef6b5724852f53bce72bed1b41ebd7baa8099e89ed9b2d9c62ff8164e2c2ef",
+        "plants-payoffs-2026-11-27.csv": "d597f15f294f914e44f68257da53a2ec8f569affe3c2cb1e79528666a193a14f",
+        "senses-2026-11-27.csv": "7df43fbbe42f309f1bc7b07007c98ba9e4e62361e50f55d44574dd5084d75af6"
       }
     },
     {
       "key": "map",
       "title": "Surviving the Singularity: rising and falling action",
       "titleTemplate": "{base} (edits 1 to {edit})",
-      "id": "1R_fw8d2Gdob87GNXjGzIYOohcrhh68g5zQPBfAFeHDc",
-      "heldAt": 501,
+      "id": "1AbTNwBDLzqKUkYFh0pIG_Miqj39CZSZqiu0Q-T62ch8",
+      "heldAt": 578,
       "mode": "remake",
       "format": "xlsx",
       "xlsx": "rising-falling-2026-11-29.xlsx",
@@ -178,37 +178,37 @@
       "tabs": [
         {
           "name": "Curve",
-          "gid": 1019042146,
+          "gid": 1790023451,
           "sheet": "Curve",
           "made": "formulas over the Scenes tab, with the line chart"
         },
         {
           "name": "Scenes",
-          "gid": 1197585860,
+          "gid": 896533838,
           "sheet": "Scenes",
           "made": "rising-falling-2026-11-29.csv (scores are Claude's reading) plus a link to each scene's row here and in the Desires tab"
         },
         {
           "name": "Storylines",
-          "gid": 1619260526,
+          "gid": 1746703749,
           "sheet": "Storylines",
           "made": "by hand"
         },
         {
           "name": "People",
-          "gid": 351124366,
+          "gid": 178466928,
           "sheet": "People",
           "made": "by hand"
         },
         {
           "name": "Gaps",
-          "gid": 1046301009,
+          "gid": 1847703816,
           "sheet": "Gaps",
           "made": "by hand"
         },
         {
           "name": "The rule",
-          "gid": 96618138,
+          "gid": 1377942872,
           "sheet": "The rule",
           "made": "by hand"
         }
@@ -218,7 +218,7 @@
         "story-checks"
       ],
       "sources": {
-        "rising-falling-2026-11-29.xlsx": "7bfea6fa96b9dbdfd26f35d235d09773bae86921155c9d8cdc8807cce7cd8865"
+        "rising-falling-2026-11-29.xlsx": "c32e7beef5402811a7d7f69dd2f8fcc4eff1405b8c5739b3081b913bd1c2a5fa"
       }
     },
     {
@@ -260,7 +260,7 @@
       "title": "StS Chapter 17: the second Sunday, piece by piece",
       "titleTemplate": "{base} (29 Nov, edits 495 to {edit})",
       "id": "1GcbbKyCLdajeN6QeSEOXWrGsXjPD85hTJAh24mla8H4",
-      "heldAt": 501,
+      "heldAt": 578,
       "mode": "in-place",
       "format": "csv",
       "folder": "publication",
@@ -274,7 +274,7 @@
       ],
       "padRead": true,
       "sources": {
-        "ch17-sunday-pieces-2026-11-29.csv": "ddc376279c2878d4b5c0b8ed4bb654e68b8e7776a9d664d4999d5e4fa7ba6d84"
+        "ch17-sunday-pieces-2026-11-29.csv": "7ad679f2279d9e710c4e4cdf613e314c279452c61469e3ba27ce7f23ae1dccc3"
       }
     }
   ],

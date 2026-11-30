@@ -6905,6 +6905,366 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      - Change to: "Her wrist was good enough to work on again."
      Claude's wording, on his yes.
 
+507. **Chapter 0: "He went in believing in what he was doing."** The V11 batch: dataset row 3 (cut; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He went in believing in what he was doing." is cut.
+     - Why: It says again what the paragraph's first sentence says, and the next paragraph spells the belief out. THE FREE SAMPLE MUST BE REMADE.
+
+508. **Chapter 0: "Nobody was cheating."** The V11 batch: dataset row 6 (cut; both readers; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Nobody was cheating." is cut.
+     - Why: The paragraph says there was no trick four ways (no trick, no man behind the curtain, nobody cheating, no 'Actually Indians' typing behind the scenes); this is the thinnest of the four. THE FREE SAMPLE MUST BE REMADE.
+
+509. **Chapter 0: "Not very well at first, but Elijah had not only watched its capacity ..."** The V11 batch: dataset row 7 (swap; both readers; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Not very well at first, but Elijah had not only watched its capacity to think get better, he had helped it, a lot faster than he thought possible." becomes "Not very well at first, but it got better a lot faster than he thought possible, and he had helped."
+     - Why: The sentence is knotted: "had not only watched its capacity to think get better" is the long way round, and "a lot faster than he thought possible" ends up hanging off "helped it". THE FREE SAMPLE MUST BE REMADE.
+
+510. **Chapter 0: "Elijah couldn't remember, at 12:30 a.m., whether"** The V11 batch: dataset row 14 (cut; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Elijah couldn't remember, at 12:30 a.m., whether" becomes "Elijah couldn't remember whether"
+     - Why: the hour is given three lines up and again right after. THE FREE SAMPLE MUST BE REMADE.
+
+511. **Chapter 1: "He still looked stressed."** The V11 batch: dataset row 18 (tell-shown; one reader; pass one (repeats); whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He still looked stressed." is cut.
+     - Why: "Elijah didn't relax" and his thought right after already show it, and "looked" steps outside his head in a scene told from inside it. THE FREE SAMPLE MUST BE REMADE.
+
+512. **Chapter 1: "Elijah knew that tone. It wasn't from work. It was from the back of ..."** The V11 batch: dataset row 19 (swap; both readers; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Elijah knew that tone. It wasn't from work. It was from the back of the bus" becomes "Elijah knew that tone from the back of the bus"
+     - Why: A mirrored "It wasn't X. It was Y." that takes three sentences to place the tone; the bus memory does the work by itself. THE FREE SAMPLE MUST BE REMADE.
+
+513. **Chapter 1: "After everything that had just happened, he wanted to crack"** The V11 batch: dataset row 20 (combine; both readers; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "After everything that had just happened, he wanted to crack" becomes "He wanted to crack"
+     - Why: Both say he will find out first hand; the second adds only the picture of cracking one open, and "After everything that had just happened" is vague. THE FREE SAMPLE MUST BE REMADE.
+
+514. **Chapter 1: "He queued another run anyway, because he was stubborn, and it shut ..."** The V11 batch: dataset row 21 (tell-shown; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He queued another run anyway, because he was stubborn, and it shut off hard." becomes "He queued another run anyway, and it shut off hard."
+     - Why: Names the trait right after 'anyway' has shown it. THE FREE SAMPLE MUST BE REMADE.
+
+515. **Chapter 1: "for a week while he processed things, kept up"** The V11 batch: dataset row 22 (cut; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "for a week while he processed things, kept up" becomes "for a week, kept up"
+     - Why: Vague, therapy-office wording; the week off and "tried not to go off the deep end" already say he was working through it. THE FREE SAMPLE MUST BE REMADE.
+
+516. **Chapter 3: "The vertigo didn't come from any one paper. It came when"** The V11 batch: dataset row 26 (swap; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "The vertigo didn't come from any one paper. It came when" becomes "The vertigo came when"
+     - Why: A mirrored 'didn't come from X. It came when Y.' pair; 'when he stopped reading and worked out where it was all going' already says that no single paper did it. THE FREE SAMPLE MUST BE REMADE.
+
+517. **Chapter 3: "To her it was a kindness."** The V11 batch: dataset row 29 (tell-shown; both readers; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "To her it was a kindness." is cut.
+     - Why: It says she meant the joke kindly, which her fever voice shows and the next two sentences ('She wasn't trying to hurt him. She never was.') say again. THE FREE SAMPLE MUST BE REMADE.
+
+518. **Chapter 7: "David didn't say anything to that. He let his eyes drop"** The V11 batch: dataset row 41 (tell-shown; one reader; pass two (Claude's connective words); whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "David didn't say anything to that. He let his eyes drop" becomes "David let his eyes drop"
+     - Why: It says David went quiet just before the sentence that shows him go quiet. THE FREE SAMPLE MUST BE REMADE.
+
+519. **Chapter 8: "He was no stranger to that kind of look."** The V11 batch: dataset row 48 (swap; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He was no stranger to that kind of look." becomes "He knew that kind of look."
+     - Why: A stock phrase; the plain verb says the same thing, and the joke in the next line still lands. THE FREE SAMPLE MUST BE REMADE.
+
+520. **Chapter 8: "It was presented incredibly."** The V11 batch: dataset row 52 (tell-shown; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "It was presented incredibly." is cut.
+     - Why: A judging word after the paragraph has already shown the plating: three layers, wafer-thin bread, one quail egg on top. THE FREE SAMPLE MUST BE REMADE.
+
+521. **Chapter 9: "She read it out flat, the way she had read the list."** The V11 batch: dataset row 58 (swap; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "She read it out flat, the way she had read the list." becomes "She read it out flat, same as the list."
+     - Why: The third "the way" in the scene; the plain version keeps the point that she gives his big question the same flat voice as the list. THE FREE SAMPLE MUST BE REMADE.
+
+522. **Chapter 9: "opened and shut, the one the caterers used, and a cold draft"** The V11 batch: dataset row 59 (swap; both readers; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "opened and shut, the one the caterers used, and a cold draft" becomes "opened and shut, and a cold draft"
+     - Why: the caterers used the swinging door, so the phrase points at the wrong door. THE FREE SAMPLE MUST BE REMADE.
+
+523. **Chapter 10: "Elijah froze. He was really standing there. He was being"** The V11 batch: dataset row 62 (cut; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Elijah froze. He was really standing there. He was being" becomes "Elijah froze. He was being"
+     - Why: A vague line (standing where, really how?) between "Elijah froze." and the sentence that says what is really happening; the record (edit 53) has it as Claude's join. THE FREE SAMPLE MUST BE REMADE.
+
+524. **Chapter 10: "The doors closed on him standing in all that white."** The V11 batch: dataset row 63 (swap; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "The doors closed on him standing in all that white." becomes "The doors closed on Ruby standing in all that white."
+     - Why: "him" reads as Elijah, who is inside the elevator. THE FREE SAMPLE MUST BE REMADE.
+
+525. **Chapter 11: "checked the straps one last time, even though the trip was over."** The V11 batch: dataset row 71 (cut; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "checked the straps one last time, even though the trip was over." becomes "checked the straps one last time."
+     - Why: Explains the joke: they have just backed up to the dock, and 'one last time' already says the checking is past any use.
+
+526. **Chapter 12: "He wasn't going to walk back through the door with nothing to show ..."** The V11 batch: dataset row 72 (combine; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He wasn't going to walk back through the door with nothing to show for it. If he came home empty, all he'd be doing there was eating her food." becomes "If he walked back through the door with nothing to show for it, all he'd be doing there was eating her food."
+     - Why: a combine: two sentences in a row said he won't come home empty.
+
+527. **Chapter 13: "That couldn't have been further from the truth. It wasn't that he ..."** The V11 batch: dataset row 79 (cut; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "That couldn't have been further from the truth. It wasn't that he didn't care. He just" becomes "That couldn't have been further from the truth. He just"
+     - Why: the denial was said twice; your first one stays.
+
+528. **Chapter 14: "The phone was quiet, and the quiet let everything else in."** The V11 batch: dataset row 86 (cut; pass two (Claude's connective words); whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "The phone was quiet, and the quiet let everything else in." becomes "The phone was quiet."
+     - Why: the next sentence already makes the move.
+
+529. **Chapter 14: "the way the yelling had, all the way"** The V11 batch: dataset row 90 (swap; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "the way the yelling had, all the way" becomes "like the yelling had, all the way"
+     - Why: "the way" twice in four words.
+
+530. **Chapter 15: "realized just how haggard he'd become."** The V11 batch: told and not shown, row 1 of show-tell-gaps-2026-11-29.csv; the added sentence is Claude's. CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "realized just how haggard he'd become." becomes "realized just how haggard he'd become. His cheeks had gone in, and the eyes belonged to somebody older."
+     - Why: new sentence, mine.
+
+531. **Chapter 15: "He could have taken it. It wasn't enough money, and"** The V11 batch: dataset row 93 (swap; both readers; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He could have taken it. It wasn't enough money, and" becomes "He could have taken the scrap money. It wasn't enough, and"
+     - Why: "it" was two paragraphs from the scrap offer.
+
+532. **Chapter 15: "Elijah didn't want to pile more onto David's plate."** The V11 batch: dataset row 95 (cut; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Elijah didn't want to pile more onto David's plate." is cut.
+     - Why: the next sentence says it better.
+
+533. **Chapter 16: "Going off wasn't the plan. All he'd meant"** The V11 batch: dataset row 104 (cut; pass two (Claude's connective words); whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Going off wasn't the plan. All he'd meant" becomes "All he'd meant"
+     - Why: It says what the next sentence says; edit 160 wrote it to vary the openers, rewording the 19 Nov Doc's He hadn't meant to, so his beat stays carried by All he'd meant to say was hello.
+
+534. **Chapter 16: "Lou's steps were light as a feather."** The V11 batch: dataset row 108 (cut; both readers; pass one (repeats); whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Lou's steps were light as a feather." is cut.
+     - Why: the third telling of his light step.
+
+535. **Chapter 17: "a big laugh that went off like a shot, and he smacked"** The V11 batch: dataset row 110 (swap; one reader; whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "a big laugh that went off like a shot, and he smacked" becomes "a big, sudden laugh, and he smacked"
+     - Why: "like a shot" was used a page earlier for Grace's hand.
+
+536. **Chapter 17: "Two days later the storage place emailed him a receipt."** The V11 batch: the Chapter 17 Sunday chat's open question on the receipt's day. CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Two days later the storage place emailed him a receipt." becomes "The next morning the storage place emailed him a receipt."
+     - Why: he tells Lou the sale is "This Sunday" on a Saturday; two days later was the day after the sale.
+
+537. **Chapter 17: "It felt like a scene from a movie, but at this point Elijah had ..."** The V11 batch: dataset row 113 (cut; pass one (repeats); the 29 Nov cut list (edit 494); whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "It felt like a scene from a movie, but at this point Elijah had experienced enough of those that this really didn't faze him. / What is even happening, he thought." becomes "What is even happening, Elijah thought."
+     - Why: it says he isn't fazed, and the next two lines say he is.
+
+538. **Chapter 17: "He had worked on Priya's campaign for county commissioner, and that"** The V11 batch: dataset row 118 (swap; both readers; whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He had worked on Priya's campaign for county commissioner, and that" becomes "He had worked on Priya's campaign, and that"
+     - Why: Repeats the office named three sentences earlier ("Priya had run for county commissioner once").
+
+539. **Chapter 17: "right back at him, made an exasperated face and leaned back"** The V11 batch: dataset row 119 (tell-shown; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "right back at him, made an exasperated face and leaned back" becomes "right back at him and leaned back"
+     - Why: Names the face her eye roll and her "Ugh." already show.
+
+540. **Chapter 17: "A few people on the farm had watched enough of his videos to wonder ..."** The V11 batch: told and not shown, row 2 of show-tell-gaps-2026-11-29.csv; the added sentence is Claude's. CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "A few people on the farm had watched enough of his videos to wonder if he was just some homeless guy figuring it out, and they had kept it to themselves." becomes "A few people on the farm had watched enough of his videos to wonder if he was just some homeless guy figuring it out, and they had kept it to themselves. At the stove Grace looked over her shoulder at him, and went back to her pots."
+     - Why: new sentence, mine.
+
+541. **Chapter 19: ""You had AI write it," she said. It wasn't a question."** The V11 batch: dataset row 140 (cut; both readers; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - ""You had AI write it," she said. It wasn't a question." becomes ""You had AI write it," she said."
+     - Why: A stock tag: the period inside her line and 'Patricia dropped her hands' already make it an accusation, and the book uses the same tag again at line 2535.
+
+542. **Chapter 19: "He had done that arithmetic at the whiteboard, and then he had kept ..."** The V11 batch: dataset row 142 (cut; pass two (Claude's connective words); whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He had done that arithmetic at the whiteboard, and then he had kept going." is cut.
+     - Why: It recaps the whiteboard scene the reader saw sixty lines earlier, right after the sentence that already names the board as the reason he says nothing.
+
+543. **Chapter 19: "Nobody could have told you why the four lines worked, and Elijah was ..."** The V11 batch: dataset row 145 (combine; one reader; whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Nobody could have told you why the four lines worked, and Elijah was in no position to complain about that." is cut.
+     - Why: a combine: the closing line of the scene says it and is the payoff.
+
+544. **Chapter 20: "All the dirt under his nails couldn't make up for how egg-headed it ..."** The V11 batch: dataset row 148 (cut; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "All the dirt under his nails couldn't make up for how egg-headed it was." is cut.
+     - Why: the same joke twice.
+
+545. **Chapter 21: "It looked like everything around it."** The V11 batch: dataset row 154 (cut; both readers; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "It looked like everything around it." is cut.
+     - Why: Says in one line what line 2276 shows in detail: the same urgent pauses, the same little promises withheld.
+
+546. **Chapter 21: "Several wrote that a friend had sent the link."** The V11 batch: dataset row 155 (cut; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Several wrote that a friend had sent the link." is cut.
+     - Why: Repeats the sentence before it, "Then people started sending it to each other.".
+
+547. **Chapter 22: "By noon it was on the board."** The V11 batch: dataset row 166 (swap; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "By noon it was on the board." becomes "By the time they broke up, it was on the board."
+     - Why: the clock ran backward: the next line is "before breakfast".
+
+548. **Chapter 24: ""See the sparkle," she said. It wasn't a question. "It sat"** The V11 batch: dataset row 172 (cut; both readers; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - ""See the sparkle," she said. It wasn't a question. "It sat" becomes ""See the sparkle," she said. "It sat"
+     - Why: A stock tag, already used for Patricia at L2124; "See the sparkle," has no question mark and reads as an order on its own.
+
+549. **Chapter 24: "So Marta welded the spine of his house, and Elijah did the part he ..."** The V11 batch: dataset row 173 (cut; pass two (Claude's connective words); whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "So Marta welded the spine of his house, and Elijah did the part he knew. Before the insulation went in, he laced" becomes "So Marta welded the spine of his house. Before the insulation went in, Elijah laced"
+     - Why: The clause announces the sensor work that the next sentence shows.
+
+550. **Chapter 25: "He scratched his head and pulled a long breath in through his nose. ..."** The V11 batch: dataset row 176 (cut; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He scratched his head and pulled a long breath in through his nose. On the way out, his hand" becomes "He pulled a long breath in through his nose. As he let it out, his hand"
+     - Why: two head gestures in one beat; "On the way out" read as him leaving the room.
+
+551. **Chapter 25: "She lit up and tried to hide it. She squinted"** The V11 batch: dataset row 178 (tell-shown; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "She lit up and tried to hide it. She squinted" becomes "She squinted"
+     - Why: the squint and the corner of her mouth show both halves.
+
+552. **Chapter 25: "He had lost a register and had all week now"** The V11 batch: dataset row 181 (swap; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He had lost a register and had all week now" becomes "He had lost the register job and had all week now"
+     - Why: Clever where plain would do: "lost a register" reads for a second like he lost a cash register, when it means the job at one.
+
+553. **Chapter 26: "Elijah looked at the Telecaster. Then he lifted it out of the case ..."** The V11 batch: dataset row 191 (swap; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Elijah looked at the Telecaster. Then he lifted it out of the case and hugged it." becomes "Elijah lifted the Telecaster out of the case and hugged it."
+     - Why: the "He looked. Then he" pattern.
+
+554. **Chapter 26: ""PorusAI. They threw him out and took him back inside of a week.""** The V11 batch: dataset row 194 (combine; both readers; whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - ""PorusAI. They threw him out and took him back inside of a week."" becomes ""PorusAI.""
+     - Why: a combine: the narration has just told the firing and the rehiring.
+
+555. **Chapter 26: "really do it right." She ran a finger along the shelf. "I use mostly"** The V11 batch: dataset row 196 (cut; pass two (Claude's connective words); whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "really do it right." She ran a finger along the shelf. "I use mostly" becomes "really do it right. I use mostly"
+     - Why: It is a small gesture that only bridges two parts of one speech of hers about her work.
+
+556. **Chapter 26: "keep doing that part monthly."** The V11 batch: dataset row 199 (swap; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "keep doing that part monthly." becomes "keep doing that part."
+     - Why: "on the first of the month" follows.
+
+557. **Chapter 27: "The route lived on grants, and the last one would run out in June."** The V11 batch: dataset row 207 (cut; pass one (repeats); whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "The route lived on grants, and the last one would run out in June." becomes "The route lived on grants."
+     - Why: June is said two lines before and seven lines after.
+
+558. **Chapter 27: "Whoever it was had cut Marta's note off the drawings."** The V11 batch: dataset row 208 (cut; both readers; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Whoever it was had cut Marta's note off the drawings." is cut.
+     - Why: it gave away what Marta finds three lines later.
+
+559. **Chapter 27: "corner of the drawing, where her note had been."** The V11 batch: dataset row 209 (tell-shown; pass two (Claude's connective words); whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "corner of the drawing, where her note had been." becomes "corner of the drawing."
+     - Why: It tells the reader what Marta is looking at one beat before she says it herself, the third telling in four lines (weak: it could be counted as a repeat, which the repeat pass already covered and did not list).
+
+560. **Chapter 27: "They walked off to go think about it, and also just to get back to ..."** The V11 batch: dataset row 216 (cut; both readers; pass one (repeats); whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "They walked off to go think about it, and also just to get back to what they'd been doing." is cut.
+     - Why: Priya's "I gotta get back to work" and the paragraph after it ("I gotta get back to my job. I can't think about this.") give the same beat, more sharply.
+
+561. **Chapter 27: "Grace got tense. Both of their bodies"** The V11 batch: dataset row 218 (cut; one reader; pass one (repeats); whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Grace got tense. Both of their bodies" becomes "Both of their bodies"
+     - Why: Said twice in a row: 'Grace got tense. Both of their bodies tensed up'.
+
+562. **Chapter 27: "He didn't have to be asked. Irene ran her towels on Sunday. He came ..."** The V11 batch: dataset row 219 (tell-shown; pass two (Claude's connective words); whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He didn't have to be asked. Irene ran her towels on Sunday. He came back" becomes "Irene ran her towels on Sunday. Tyler came back"
+     - Why: Priya did ask him, a few lines up.
+
+563. **Chapter 28: "Sunday's update had changed"** The V11 batch: dataset row 225 (swap; both readers; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Sunday's update had changed" becomes "The update had changed"
+     - Why: a day name that only marks time.
+
+564. **Chapter 29: "The room took it seriously. People could follow the math and argue ..."** The V11 batch: told and not shown, row 5 of show-tell-gaps-2026-11-29.csv; the added sentence is Claude's. CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "The room took it seriously. People could follow the math and argue with it." becomes "The room took it seriously. People could follow the math and argue with it. Priya stopped him once to ask where the fuel number came from, and he showed her."
+     - Why: new sentence, mine.
+
+565. **Chapter 29: "She didn't say who."** The V11 batch: dataset row 228 (tell-shown; pass two (Claude's connective words); whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "She didn't say who." is cut.
+     - Why: "Somebody quits" already does not say who and Hector's look says who it might be, so the line explains the gap between them; it also repeats the shape of Reuben's "He didn't name anyone." three lines up.
+
+566. **Chapter 30: "Priya thought about that. "Then one name," she said."** The V11 batch: dataset row 238 (tell-shown; pass two (Claude's connective words); whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Priya thought about that. "Then one name," she said." becomes ""Then one name," Priya said."
+     - Why: It says Priya weighed Grace's point just before her changed advice shows she did; CT's ask to show people learning from each other (CT-RULINGS, "Showing them solve problems") is still met by the advice itself (weak: the pause is also a beat of rhythm).
+
+567. **Chapter 31: "That was how it was done here."** The V11 batch: dataset row 243 (cut; both readers; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "That was how it was done here." is cut.
+     - Why: The two sentences after it say the same custom with a picture (the city stops answering, here they pass you the squash), and it puts a second "here" right before "Here it was no".
+
+568. **Chapter 31: "from the way his neck felt"** The V11 batch: dataset row 245 (swap; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "from the way his neck felt" becomes "from how his neck felt"
+     - Why: your own fix for "the way".
+
+569. **Chapter 32: "Nobody got a plan from him."** The V11 batch: dataset row 247 (cut; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Nobody got a plan from him." is cut.
+     - Why: The next sentence says the same thing (he told a Friday table he was done bringing plans), and the list before it already shows him doing the grounds work instead.
+
+570. **Chapter 33: "Frank said, "Three-eighths lag bolts," to himself."** The V11 batch: told and not shown, row 6 of show-tell-gaps-2026-11-29.csv; the added sentence is Claude's. CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Frank said, "Three-eighths lag bolts," to himself." becomes "Frank said, "Three-eighths lag bolts," to himself. Grace had not picked her fork back up."
+     - Why: new sentence, mine; it shows her getting ready before she speaks.
+
+571. **Chapter 33: "He ran down. He'd been talking for a while. The light"** The V11 batch: dataset row 259 (cut; both readers; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "He ran down. He'd been talking for a while. The light" becomes "He ran down. The light"
+     - Why: It tells how long he talked, which the fading light and Grace's "ten minutes" both give.
+
+572. **Chapter 34: "fourteen-dollar reader"** The V11 batch: dataset row 262 (swap; one reader; whose words by the record: cannot tell). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "fourteen-dollar reader" becomes "fourteen-dollar code reader"
+     - Why: "the reader" is Bidwell's aide everywhere else.
+
+573. **Chapter 34: "Priya had the sheet, and Marta and Grace had signed it under her."** The V11 batch: dataset row 265 (cut; one reader; pass one (repeats); whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Priya had the sheet, and Marta and Grace had signed it under her." is cut.
+     - Why: the signing was shown fifteen lines earlier.
+
+574. **Chapter 34: "Lou's presence was somehow larger, even though he had barely moved an ..."** The V11 batch: told and not shown, row 7 of show-tell-gaps-2026-11-29.csv; the added sentence is Claude's. CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Lou's presence was somehow larger, even though he had barely moved an inch." becomes "Lou laid both hands flat on the table. His presence was somehow larger, even though he had barely moved an inch."
+     - Why: new sentence, mine.
+
+575. **Chapter 35: "Lou nodded and let it go."** The V11 batch: dataset row 275 (tell-shown; pass two (Claude's connective words); whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "Lou nodded and let it go." becomes "Lou nodded."
+     - Why: It names what the next sentence already shows, Lou moving off Grace, the same shape as the 'Lou noticed.' CT cut on 28 Nov.
+
+576. **Chapter 38: ""What does this mean?" Rosa said."** The V11 batch: dataset row 286 (swap; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - ""What does this mean?" Rosa said." becomes ""What does this mean?" Irene said."
+     - Why: so "Sit down, Curtis" really is the first thing Rosa says.
+
+577. **Chapter 38: "You told me it doesn't change my dinner."** The V11 batch: dataset row 288 (swap; one reader; whose words by the record: CT). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "You told me it doesn't change my dinner." becomes "You told me a bajillion robots couldn't replace me."
+     - Why: it pointed at a line you cut from Chapter 17; this points at the line you put in its place.
+
+578. **Chapter 39: "It came out hard, and there was nothing hard under it. He set the ..."** The V11 batch: dataset row 291 (tell-shown; one reader; pass two (Claude's connective words); whose words by the record: Claude). CT, 30 Nov, on the one list
+     (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
+     - "It came out hard, and there was nothing hard under it. He set the glass down" becomes "He set the glass down"
+     - Why: the bear hug shows it.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

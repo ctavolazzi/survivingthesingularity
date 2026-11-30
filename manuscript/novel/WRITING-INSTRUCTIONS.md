@@ -820,6 +820,19 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   says "think carefully about the strategy of the lines and then make a decision and move on", decide, log it, and say
   in a line where it went and why.
 
+- **His awkward phrasing is the point (CT, 30 Nov).** Claude's list "corrected" six of his own phrasings: "I didn't
+  paint you for a party girl" to "peg", "Several members of the room laughed" to "people", "Heads among the group
+  turned", "something he never imagined he'd ever have done in his life", "were telling a different story than the
+  surface ones", and a long "not only ... it compared" sentence. CT: "I agree with almost all of these, except for
+  these two and a few others like them"; then, "the awkward phrasing on those is the point". So: a turn of phrase of
+  his that is off-standard, loose or long is his voice, not a slip. Do not offer a tidier wording for it. What he did
+  take on his own words: a cut of a line the page says twice, a pronoun or a place that points at the wrong person or
+  door, a day or a clock that runs wrong.
+- **One list, not three hundred questions (CT, 30 Nov).** "Are we really gonna do all of these one at a time?" "No
+  let's do all of them in a batch". For a pile of small options: decide each one, show the takes before and after in
+  book order, list what is left with a reason, and let him approve the list or strike from it. He read 78 and struck
+  six. Questions that change a fact still go to him one at a time.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

@@ -15,6 +15,8 @@ What "done" means is in `GOALS.md`; how each step is done is in `REFERENCE.md`.
 
 **V11 pressed at edit 578 (30 Nov):** "StS v11 large print CURRENT (30 Nov, edits 1 to 578, the continuity rulings and the one list).pdf" (`11yDYY4wfL_WvTAPJ2dxAf8V_l1_VJRvr`), 870 pages (V10 was 874), every build check passing, 42 over KDP's 828. Change list: `v11-before-and-after-2026-11-30.md` and the Drive Doc "StS V11: before and after (30 Nov, edits 502 to 578)". The dataset is ruled: 72 changes in, six struck by CT, the rest left (`V11-BATCH-2026-11-30.md`; `CT-RULINGS-2026-11-29-v11.md`). The gate is READY; every sheet in GitHub and Drive holds edit 578.
 
+**The complete PDF for sale (30 Nov):** "StS v11 complete PDF CURRENT, letter size with front and back cover (30 Nov, edits 1 to 578).pdf" (`15AX31lntorV95vWC8om3RH-8mFCdlYQo`) in "StS Publication Files": 356 letter pages, the front cover on page 1, title, copyright and linked contents, the whole book at 12 point with page numbers and bookmarks, the back cover last. Made by `publication/novel/build/build.py OUT/book.docx --only reader --skip-edit-gate` (every check passing) and then `publication/novel/build/complete.py`, which adds the back cover page from `back_cover` in book.json. No pictures inside, as book.json has it; no ISBN yet. Not on either site: CT reads it first (CT: "I'll read through it step by step and come back with any changes").
+
 **Open for CT after V11:**
 - [ ] Since edit 504 the first Friday dinner is 21 March 2025. The ride to Rosa's is "A few days later" and Elijah says there "I've been eating your food for a month": about a week apart now. One phrase wants his word.
 - [ ] Remake the free sample (Ch 0 to 10): 18 of the batch's changes are in it, on top of edits 474 to 491.

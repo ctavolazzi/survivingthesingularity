@@ -632,7 +632,7 @@ C=[
 (560, 'Ch 27', ['People got up grumbling.'], ["They walked off to go think about it, and also just to get back to what they'd been doing."]),
 (561, 'Ch 27', ['Both of their bodies tensed up, and their shoulders went up.'], ['Grace got tense. Both of their bodies']),
 (562, 'Ch 27', ['Irene ran her towels on Sunday. Tyler came back the first Saturday in January, and'], ["He didn't have to be asked. Irene ran her towels on Sunday. He came back"]),
-(563, 'Ch 28', ["The update had changed how it started, and he'd taken one"], ["Sunday's update had changed"]),
+(563, 'Ch 28', ["His update had changed how it started, and he'd taken one"], ["Sunday's update had changed"]),
 (564, 'Ch 29', ['forty minutes of ways to die, calmly. The room took it seriously. People could follow the math and argue with it. Priya stopped him once to ask where the fuel number came from, and he showed her.'], []),
 (565, 'Ch 29', ['quits, said Lupe Ochoa, from the back. Beside her, Hector was looking at the'], ["She didn't say who."]),
 (566, 'Ch 30', ['"Then one name," Priya said. "Then the number. Then stop."'], ['Priya thought about that. "Then one name," she said.']),

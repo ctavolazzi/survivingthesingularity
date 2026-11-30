@@ -2221,7 +2221,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (560, " They walked off to go think about it, and also just to get back to what they'd been doing.", ''),
     (561, 'Grace got tense. Both of their bodies', 'Both of their bodies'),
     (562, "He didn't have to be asked. Irene ran her towels on Sunday. He came back", 'Irene ran her towels on Sunday. Tyler came back'),
-    (563, "Sunday's update had changed", 'The update had changed'),
+    (563, "Sunday's update had changed", 'His update had changed'),
     (564, 'The room took it seriously. People could follow the math and argue with it.', 'The room took it seriously. People could follow the math and argue with it. Priya stopped him once to ask where the fuel number came from, and he showed her.'),
     (565, " She didn't say who.", ''),
     (566, 'Priya thought about that. "Then one name," she said.', '"Then one name," Priya said.'),

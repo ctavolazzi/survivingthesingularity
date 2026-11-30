@@ -7187,7 +7187,7 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
 
 563. **Chapter 28: "Sunday's update had changed"** The V11 batch: dataset row 225 (swap; both readers; whose words by the record: CT). CT, 30 Nov, on the one list
      (`V11-BATCH-2026-11-30.md`): "I agree with almost all of these, except for these two and a few others like them."
-     - "Sunday's update had changed" becomes "The update had changed"
+     - "Sunday's update had changed" becomes "His update had changed" (first logged as "The update", which made three sentences in a row open on "The"; the final check caught it, and the page already calls it "his update" a few lines up)
      - Why: a day name that only marks time.
 
 564. **Chapter 29: "The room took it seriously. People could follow the math and argue ..."** The V11 batch: told and not shown, row 5 of show-tell-gaps-2026-11-29.csv; the added sentence is Claude's. CT, 30 Nov, on the one list

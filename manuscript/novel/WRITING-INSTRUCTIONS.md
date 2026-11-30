@@ -833,6 +833,30 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   book order, list what is left with a reason, and let him approve the list or strike from it. He read 78 and struck
   six. Questions that change a fact still go to him one at a time.
 
+## 15m. Learned 30 November (CT reads V11: the farm chapters, Chapter 38)
+
+- **The farm chapters read as a list of events (CT, 30 Nov).** "Up until the farm, everything flows, makes logical
+  sense." Of Chapter 38: "there's no sense of dread. There's no tension. There's no like set up and then knock down or
+  pay off. There's nothing. It's just a series of events. This happened, then this happened ... then they said this
+  ... There's no implications. There's no subjectivity. It's just boring." And: "Lou cooked. There's no like
+  connection to prior chapters ... We could show personality, we could show camaraderie, we could show connection".
+- **Picture the room first.** "What I want you to do is just like picture the scene in your mind's eye. Where are
+  people? What are they doing? And then figure out how to write better." His own version starts with the kids running
+  and yelling, somebody telling them to sit, chairs being adjusted: the room before the event.
+- **Set up, then knock down.** He put the buzz on the two words "Heavenly Father", after the room had gone quiet and
+  taken hands. The interruption lands because something was under way.
+- **Let them not know.** His people ask ("did we all just get a text at the same time?", "What does that mean?", "Is
+  this real?") and nobody answers. The old page had Tyler announce it ("It's out. It's talking."). "Those three lines
+  are enough."
+- **His lines were short on purpose.** "they were short and punchy on purpose because it's supposed to not spoil it.
+  It's supposed to leave a lot out." Do not fill in what he left out.
+- **The absolute again (15c).** "all of them had their phones on the table ... Every single person. That's not
+  believable ... more than half of the people there". And the logic check: a rule that everyone silenced their phone
+  fails on the kids ("one of the kids would have left their phone on loud"), and that became the eerie sound in sync.
+- **When he says "my version", put in his words and leave Claude's additions out. [C]** Shown a draft that was his
+  dictation plus two invented sentences for Lou, he said "I like my version way better than yours. So put my version
+  in." His went in (edit 580); the invented sentences did not.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

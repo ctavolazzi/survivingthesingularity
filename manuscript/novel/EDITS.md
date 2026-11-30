@@ -7294,6 +7294,50 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      (his words, edit 371), right after he has applied for them; (2) the book has not named a delivery company until
      now: Chapter 15 says "the delivery app".
 
+580. **Chapter 38: the dinner up to the video, in CT's version; Elijah's phone moves here from Chapter 39.** CT, 30 Nov,
+     reading V11, on the farm chapters and Chapter 38 most of all: "when the thing buzzes, there's no sense of dread.
+     There's no tension. There's no like set up and then knock down or pay off ... It's just a series of events."
+     "they all had their phone ... Every single person. That's not believable ... instead of dealing in these absolutes,
+     you could say something more like, more than half of the people there had their phones face down on the table."
+     He then dictated the scene ("I'm writing all this new right now"): the kids running and yelling; "all right, let's
+     say Grace" from somebody who is ignored; Lou "in his big booming voice, all right, it's time for Grace. Everybody
+     hold your neighbor's hand"; "you want to take it this year?" "sure"; "Heavenly Father", and on those words every
+     phone buzzes; Curtis, "did we all just get a text at the same time?"; "That's weird, Priya says, and she grabs hers
+     first"; the emergency notification, "be warned, hackers have breached RSA security. More instructions coming
+     soon."; gasps, Priya's hand over her mouth; Rosa, "What does that mean?"; the second buzz, the black screen, "Mom,
+     why won't my phone work?"; "And then it happened. All at once."; "Is this real? Where's this coming from? Oh my
+     God, did it just wink? And then those three lines are enough."; the video in "complete, perfect sync" on the
+     kids' phones; "Mommy, what's going on? Quiet, sweetie. One sec. Her eyes were glued to her screen."; then "At
+     the same time, Elijah's phone buzzed on the bench seat of his truck", what he was just doing and where he is
+     headed, "yeesh, don't want to know what that's about", and he turns his phone off. Shown a draft, and asked
+     whether the book comes back to the dinner after the truck: "It can go back to it, for sure, but I like my
+     version way better than yours. So put my version in the V11."
+     Where: Chapter 38, from "The phones were face down beside the plates." through "\"Did it just wink?\" Tyler said.
+     Nobody answered him." is replaced. Everything before it (the stove, the tables, Rosa's tamales, "Lou had cooked.",
+     the empty place) and everything after it (Reuben's "It wants to run for office" to the end) stands.
+     Now: his scene as dictated, a scene break, the truck, a scene break, and one line back at the tables. The text is
+     the edit-580 row in `manuscript/tools/book/ops.py`.
+     His: every spoken line, the notification, and the narration around them, smoothed only where dictation broke.
+     Mine: "one of the mothers yelled back"; Frank as the one who is ignored (he left the speaker open); "A few heads
+     went down."; in the truck, "Dinner with his mother had been at two, off two trays, and now he was pulling out of
+     the lot with somewhere to be." (facts from Chapter 39) and "He peeked at the screen."; the line back at the
+     tables, "At the farm, the voice on the phones was calm, and it took its time." The book's, kept: the cattle guard
+     sentence (the chapter title), now "all those phones" for "forty phones"; "He didn't want to take a call ... about
+     to go do." (edit 454), moved here from Chapter 39; "Nobody at the tables said a word until it was done."
+     Out with the old passage: "They all went at once."; Tyler's "Holy shit. It's out. It's talking. It wrote to
+     everybody."; "for a minute the only sound in the shouse was the stove"; the video "a half second apart ... like
+     an echo in a canyon"; Denny and Reuben replaying lines; the kid pulled onto a lap; Tyler holding his phone high.
+     What it forced elsewhere: Ch 38, "Priya hadn't said anything." is "Priya hadn't said a word since she picked hers
+     up." (she now says "That's weird"; mine); Ch 38, "It was the first thing she'd said since she sat down." is out
+     (Rosa now asks "What does that mean?"). Ch 39, the two phone paragraphs ("The phone started going off on the seat
+     ... The screen went black when he held the button down.") are out, since the moment is now in Chapter 38; with
+     them goes edit 454's do not disturb pushing through, replaced by his newer "yeesh". Chapter 39 runs "At six he
+     tucked a copy in his jacket and took the truck." straight into "While they bickered and argued on the farm ...".
+     Check rows 197, 454 and 455 updated to the words that still hold.
+     Not done, flagged for CT: "Lou had cooked." is as it was (he called it "the driest ... line ever"; the two
+     sentences Claude offered for it were not his version, so they are not in); Irene's "What does this mean?" later
+     in the chapter now follows Rosa's "What does that mean?".
+
      Build change, 30 Nov (not a numbered edit; the words of the book do not change): CT, with a screenshot of the V11
      contents page: "why are the meanwhile titles still in the table of contents?" and "I want them in the book. I want
      it to say meanwhile. I just don't want it to show up in the table of contents." `toc_pairs` in

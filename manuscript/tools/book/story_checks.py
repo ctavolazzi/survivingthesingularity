@@ -81,8 +81,8 @@ WHEN = """
 42|2025-03-06|His first days: the fourth day is Saturday 8 March; the paid receipt Sunday 9 March (edit 453); Praether; the arms come Wednesday 12 March|worked
 43|2025-03-12|March 2025: the barn; his first Saturday (8 March), Marta and the grinder (edit 420); his first Sundays|worked
 44|2025-03-16|His second Sunday, 16 March 2025: the kitchen table, the walk, the truck (edit 495)|stated
-45|2025-03-28|Friday 28 March 2025, three weeks after the broom: his first dinner; then the same dinner|worked
-46|2025-04-01|A few days later, after the first Friday dinner (edit 495; 'Two days later' after the truck, and 'The following Tuesday' until edit 410)|worked
+45|2025-03-21|Friday 21 March 2025, 'the Friday after Lou asked him' (edit 504; 'three weeks after he picked up the broom', 28 March, until then): his first dinner; then the same dinner|worked
+46|2025-04-01|A few days later, after the first Friday dinner (edit 495; 'Two days later' after the truck, and 'The following Tuesday' until edit 410). Since edit 504 the dinner is 21 March, so 'a few days' and Elijah's 'for a month' pull apart by about a week: listed for CT|worked
 47|2025-04-24|Late April 2025, Thursday to Monday, seven weeks after the broom|stated
 48|2025-04-01|Earlier that April, to May: the order, the two designs|stated
 49|2025-05-03|The first build weekend|worked
@@ -233,8 +233,8 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
      lambda: (day(D(2022, 11, 10)) == day(D(2022, 11, 17)) == day(D(2027, 11, 25)) == "Thursday", "Chapter 7's night is a Thursday and so is Thanksgiving, so the game is on Thursdays (edit 459), and the demo (10 November 2022) and the toast a week later (17 November) are Thursdays too. Chapter 0 names no day.")),
     ("He has known them 'for all of four days' when he lies about the arms, and Lou says the same at the goodbye; 'for a month' at the kitchen pass", ["On the fourth day Grace asked about the arms.", "he had known these people for all of four days", "You had known us four days.", "I've been eating your food for a month"],
      lambda: ((D(2025, 3, 8) - D(2025, 3, 5)).days + 1 == 4 and (D(2025, 4, 1) - D(2025, 3, 5)).days == 27, "Wednesday 5 March to Saturday 8 March 2025 is his fourth day, the day Grace asks (edit 394); Lou's 'four days' in Chapter 37 (edit 453) is the same count; Tuesday 1 April is a day short of four weeks in (edit 418; the page says 'a month').")),
-    ("TIGHT, NOT BROKEN: the storage receipt comes 'two days later', on the day of the sale", ['"Sunday," he said. "This Sunday."', "Lou asked nothing else.", "Two days later the storage place emailed him a receipt.", "the lien sale was off"],
-     lambda: (None, f"He tells Lou on the evening of Friday 7 March 2025; two days later is {day(D(2025, 3, 9))} 9 March, the day of the sale. It holds if the card went in before the sale and the receipt came that day. The page does not say when the card went in (edit 453).")),
+    ("The storage receipt comes 'the next morning', on the day of the sale", ['"Sunday," he said. "This Sunday."', "Lou asked nothing else.", "The next morning the storage place emailed him a receipt.", "the lien sale was off"],
+     lambda: (None, f"He tells Lou on the evening of his fourth day, Saturday 8 March 2025; the next morning is {day(D(2025, 3, 9))} 9 March, the day of the sale, and the receipt says the sale is off (edit 536, CT, 30 Nov; it was 'Two days later', the day after the sale, until then).")),
     ("Marta keeps the grinder off 'seven Sundays running' before the Sunday she lets herself in", ["His first Saturday he found Marta at the plasma table.", "Marta had left him alone for three days", "she had kept her grinder off for his call seven Sundays running", "But it was ten past nine on a Sunday", "You've got a call in half an hour,"],
      lambda: (len([i for i in range(10) if D(2025, 3, 9) + dt.timedelta(7 * i) < D(2025, 4, 27)]) == 7 and (D(2025, 4, 27) - D(2025, 4, 24)).days == 3, "His first Saturday is 8 March 2025. The Sundays from 9 March to 20 April are seven, and the Sunday she lets herself in is 27 April, three days after Companion 2.0 ships on Thursday 24 April. Ten past nine and half an hour is 9:40, his call (edit 420).")),
     ("At the birthday (the middle of March 2026) he came 'a year ago' and has not had a guitar in his hands for 'more than a year'", ['"A year ago, you came to us," Lou said', "More than a year had gone by since his hands were on a guitar", "In the fourth month he took the Telecaster out from behind the seat."],
@@ -257,8 +257,8 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
      lambda: (False, "He arrives Wednesday 5 March (edit 480); the arms come the Wednesday after the Sunday lien sale, 12 March: his second week. (Already in the scene sheet audit.)")),
     ("NOT ON THE CALENDAR'S SIDE: the squash", ["But the squash has to come in this week.", "The winter squash had to come in.", "We'd have the squash in by Wednesday."],
      lambda: (False, "The tractor scene is at least nine days before the mid October meeting, and the squash 'has to come in this week'; at the meeting and in festival week it is still in the field. (Already in the scene sheet audit.)")),
-    ("The last grant 'would run out in June' (fixed at edit 299)", ["and the last one would run out in June.", "\"The route's got no money past June.\""],
-     lambda: (True, "It is October 2026 and the route is running: the narration now says the grant would run out the coming June, as Elijah's line does. It read 'ran out in June' until edit 299 (27 Nov, seventeenth chat).")),
+    ("The route's money runs to the coming June", ["The route lived on grants.", "\"The route's got no money past June.\""],
+     lambda: (True, "It is October 2026 and the route is running: Elijah says it has no money past the coming June, and Grace says the same a few lines on. The narration said 'ran out in June' until edit 299 and 'would run out in June' until edit 553 (30 Nov), which cut the clause as a repeat.")),
     ("TIGHT, NOT BROKEN: the board is 'ours' in April", ["Earlier that April the order had come", "The first design had already eaten the better part of a month", "In April Marta had run her finger along the drawing of that board", "I saw it in April."],
      lambda: (None, "The order comes in April, the first design takes 'the better part of a month', and Marta and Tyler both place the finished board in April. It holds only if the order came in the first days of April; the build weekends then run into May, when the boxes ship.")),
     ("FIXED (edit 362): route boxes are packed the night before the route", ["He told Grace on the Tuesday of festival week, in the packing shed, a little before midnight.", "They were building route boxes by hand."],
@@ -596,7 +596,7 @@ DESIRES = [
      "the table to pray together", "Walt always did the Lord's Prayer,",
      "", "", "yes", "PARCELS HELD IN TRUST: 1."),
     ("Rosa", r"(?<!Santa )\bRosa\b", "to cook again; something she can heat", "\"I said I used to cook.\"",
-     "to be told before it stops; and dinner unchanged", "You told me it doesn't change my dinner. Was that true or wasn't it?",
+     "to be told before it stops; and not to be replaced", "You told me a bajillion robots couldn't replace me. Was that true or wasn't it?",
      "she cooks Thanksgiving 2026", "Rosa made the dinner that year, her first for the farm.",
      "yes", "\"Pass the lamb,\" Rosa said."),
     ("Hector", r"\bHector\b", "real checking, not a label", "\"Nobody was checking,\" he said. \"Your leaf don't fix that.\"",
@@ -913,7 +913,7 @@ OBJECTS = [
         ("The two arms Trent owed him, still crated on the cannery dock", "crated, the cannery dock"),
         ("A guy from the crew moved them on a flatbed for fifty dollars, to a storage place off Highway 99", "storage unit, off Highway 99"),
         ("He told her they were gone.", "(his lie to Grace: gone at a lien sale)"),
-        ("Two days later the storage place emailed him a receipt.", "storage unit, paid up by a card with no name on it; the lien sale off (edit 453)"),
+        ("The next morning the storage place emailed him a receipt.", "storage unit, paid up by a card with no name on it; the lien sale off (edit 453)"),
         ("They came north with the baler and were dropped where the baler was going, a place on the other side of Ardell.", "north with a baler, dropped past Ardell, then the flatbed to Praether's (edit 397)"),
         ("Lou had the first crate up on the forks", "Praether's pole barn"),
         ("same as he had once a month since the arms went into the barn.", "Praether's pole barn"),

@@ -253,7 +253,7 @@
       {
         "person": "Elijah",
         "want": "to keep the run going past the warning",
-        "quote": "He queued another run anyway, because he was stubborn, and it shut off hard."
+        "quote": "He queued another run anyway, and it shut off hard."
       }
     ],
     "turn": "The tower hits its temperature warning and shuts off, so Elijah's test for 'just software' finds a first limit, which is heat, and he leaves the tower off for a week."
@@ -1221,7 +1221,7 @@
       {
         "person": "Elijah",
         "want": "to have something to show for three weeks at the cannery",
-        "quote": "He wasn't going to walk back through the door with nothing to show for it."
+        "quote": "If he walked back through the door with nothing to show for it, all he'd be doing there was eating her food."
       },
       {
         "person": "Elijah",
@@ -1691,7 +1691,7 @@
       {
         "person": "Elijah",
         "want": "more money for the arms than the scrap yard offered",
-        "quote": "He could have taken it. It wasn't enough money, and he'd seen what two of those could do."
+        "quote": "He could have taken the scrap money. It wasn't enough, and he'd seen what two of those could do."
       },
       {
         "person": "Elijah",
@@ -5193,7 +5193,7 @@
       {
         "person": "Tyler",
         "want": "to keep taking the readings each month",
-        "quote": "He came back the first Saturday in January, and February, and March."
+        "quote": "Tyler came back the first Saturday in January, and February, and March."
       }
     ],
     "turn": "Tyler's data-center theory gives way to Irene's towels, and Priya hands him the chalk and a monthly rule that he keeps."
@@ -7022,7 +7022,7 @@
       {
         "person": "Rosa",
         "want": "a straight answer from Curtis on whether change touched her dinner",
-        "quote": "You told me it doesn't change my dinner. Was that true or wasn't it?"
+        "quote": "You told me a bajillion robots couldn't replace me. Was that true or wasn't it?"
       },
       {
         "person": "Denny",

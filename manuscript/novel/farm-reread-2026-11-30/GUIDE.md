@@ -4,6 +4,9 @@ Written 30 Nov 2026 at CT's request: "Make a checklist and a set of guidelines f
 step by step." It replaces `FARM-READ-PROMPT.md` as the way this work is done. It is written for a model that needs
 each step spelled out. Do the steps in order. Do not skip a step because it looks obvious.
 
+Who does the reads (CT, 30 Nov): "I want the other model to do the reads." The model that wrote this guide read
+Chapter 16 only. Start at Chapter 17.
+
 ## 1. The job, in CT's words
 
 - "From the farm on (Chapters 16 to 38), what Claude generated reads as 'just a series of events.'"
@@ -49,7 +52,8 @@ Do one chapter at a time. Finish all the steps for it before you open the next o
       `python3 manuscript/novel/farm-reread-2026-11-30/read_copy.py OUT/book.txt OUT/whose.json FIRST LAST`
       It prints every line with a tag in front of each run of sentences (section 6 says what the tags mean).
 - [ ] **Read the whole chapter, start to end, before judging anything.** Read it as a reader. Do not search it. Do
-      not count anything.
+      not count anything. A long chapter (17, 26, 27) will not fit in one read: read it in parts of about 130
+      lines, in order, and judge nothing until you have read the last part.
 - [ ] **Go scene by scene.** A scene ends at `* * *` or when the place or the day changes. For each scene, before
       you judge it, write down for yourself (not for CT): who is in the room, where each one is standing or sitting,
       what each one has in their hands, and what each one wants from someone else right now. If you cannot fill that
@@ -154,6 +158,9 @@ Rules:
   was wrong.
 - **A small edit of his does not make the whole line his.** Edit 388 added "Mr." to "That's not a limitation, Mr.
   Spreadsheet. That's the load-bearing wall." His word there is "Mr."
+- **A tag is a pointer, not a verdict.** In Chapter 17, `[his e401]` sits on Marta's "He swept my floor till dark
+  and never once asked what came next." The entry for edit 401 says "Lou's line is CT's, word for word. Marta's two
+  lines are Claude's". Read the entry every time.
 - **To read an entry:** `grep -n "^NNN\. " manuscript/novel/EDITS.md`, then read from that line to the next entry.
   Entries say "His:", "CT's words", "Mine:", "Claude's:".
 - **His lines stay.** If a moment is flat and part of it is his, say which part is his and keep your finding to the

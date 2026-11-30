@@ -260,7 +260,11 @@ def toc_pairs(model, sections):
             f"  list: {a!r}  heading: {b!r}" for a, b in
             zip([t["text"] for t in model["toc"]], titles) if a != b))
     keep = {s["id"] for s in sections}
-    return [(t, s) for t, s in zip(model["toc"], model["sections"]) if s["id"] in keep]
+    # CT, 30 Nov 2026: the Meanwhile scenes keep their heading in the book and are left off the contents page
+    # ("I want it to say meanwhile. I just don't want it to show up in the table of contents."). The EPUB's own
+    # contents is made by pandoc from every heading and still lists them.
+    return [(t, s) for t, s in zip(model["toc"], model["sections"])
+            if s["id"] in keep and s["kind"] != "meanwhile"]
 
 
 def body_html(sections, with_classes=True):

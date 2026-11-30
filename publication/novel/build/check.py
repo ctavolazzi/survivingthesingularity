@@ -36,15 +36,17 @@ def sections_for(scope):
     return secs
 
 
-def expected_lines(scope):
-    """The manuscript text in output order. The copyright page is the one addition."""
+def expected_lines(scope, kind=None):
+    """The manuscript text in output order. The copyright page is the one addition. The contents page of the PDFs
+    and the Word file leaves the Meanwhile scenes off (CT, 30 Nov 2026); the EPUB's contents lists every heading."""
     secs = sections_for(scope)
     keep = {s["title"] + s["id"] for s in secs}
     lines = [plain(b["runs"]) for b in MODEL.get("opening", [])]
     lines += [plain(b["runs"]) for b in MODEL["title_block"]]
     lines += MODEL["copyright_lines"]
     lines.append("Contents")
-    lines += [t["text"] for t, s in zip(MODEL["toc"], MODEL["sections"]) if s["title"] + s["id"] in keep]
+    lines += [t["text"] for t, s in zip(MODEL["toc"], MODEL["sections"]) if s["title"] + s["id"] in keep
+              and (kind == "epub" or s["kind"] != "meanwhile")]
     for s in secs:
         lines.append(s["title"])
         lines += [plain(b["runs"]) for b in s["blocks"] if b["t"] in ("p", "h2")]
@@ -272,8 +274,9 @@ def check_file(name, spec):
     path = OUT / name
     res = {"file": name, "size": path.stat().st_size, "pass": [], "fail": [], "note": []}
     ok = lambda cond, good, bad=None: (res["pass"] if cond else res["fail"]).append(good if cond else (bad or good))
-    exp = expected_lines(spec["scope"])
+    exp = expected_lines(spec["scope"], spec["kind"])
     titles = structure_expect(spec["scope"])
+    listed = [s["title"] for s in sections_for(spec["scope"]) if s["kind"] != "meanwhile"]  # on the contents page
     chapters = [t for t in titles if t.startswith("Chapter ")]
     nums = [int(re.match(r"Chapter (\d+)", t).group(1)) for t in chapters]
     n_img = sum(1 for s in sections_for(spec["scope"]) for b in s["blocks"] if b["t"] == "img")
@@ -321,9 +324,9 @@ def check_file(name, spec):
            "TEXT DIFFERS: " + " | ".join(diffs))
         ok(d["headings"] == ["Contents"] + titles and nums == list(range(nums[0], nums[-1] + 1)),
            f"{chap_label}, as Heading 1 with a page break before each", "headings differ from manuscript")
-        ok(d["toc_links"] == len(titles) and d["toc_links_resolve"],
-           f"clickable contents: {d['toc_links']} links, all land on a heading",
-           f"contents links: {d['toc_links']} of {len(titles)}")
+        ok(d["toc_links"] == len(listed) and d["toc_links_resolve"],
+           f"clickable contents: {d['toc_links']} links, all land on a heading; no Meanwhile line",
+           f"contents links: {d['toc_links']} of {len(listed)}")
         ok(d["italic_chars"] == src_em, f"italics kept ({src_em:,} italic characters)",
            f"italics differ: {d['italic_chars']} vs {src_em}")
         ok(d["images"] == n_img, (f"{n_img} pictures in place" if n_img else "no pictures inside the book"), f"pictures: {d['images']} of {n_img}")
@@ -355,9 +358,9 @@ def check_file(name, spec):
         ok(not flat_after, f"the paragraph after each of the {breaks} scene breaks is indented",
            f"no indent after a scene break on {len(flat_after)} of {breaks}, first on pages {flat_after[:6]}")
         offset = 1 if spec["layout"] == "reader" and (WORK / "cover.jpg").exists() else 0
-        real = [pg + 1 for d_, t, pg in p["bookmarks"] if d_ == 0 and t != "Contents"]
-        ok(p["links"] >= len(titles) and p["toc_nums"] == real,
-           f"contents page: {len(titles)} linked entries, and every page number shown matches the page the section starts on",
+        real = [pg + 1 for d_, t, pg in p["bookmarks"] if d_ == 0 and t not in ("Contents", "Meanwhile")]
+        ok(p["links"] >= len(listed) and p["toc_nums"] == real and len(real) == len(listed),
+           f"contents page: {len(listed)} linked entries, no Meanwhile line, and every page number shown matches the page the section starts on",
            f"contents page numbers wrong: shown {p['toc_nums'][:6]}, real {real[:6]}")
         ok(not p["fonts_not_embedded"], f"all {p['fonts']} fonts embedded", f"not embedded: {p['fonts_not_embedded']}")
         want_img = n_img + (1 if spec["layout"] == "reader" and (WORK / "cover.jpg").exists() else 0)

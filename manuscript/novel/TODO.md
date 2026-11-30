@@ -22,6 +22,9 @@ What "done" means is in `GOALS.md`; how each step is done is in `REFERENCE.md`.
 - [ ] `_workbench` `business/pdf-sales.md` is only on that repo's `main`; its "The PDF in storage now" section still describes the V10 file.
 - [ ] The $5 preorder on survivingthesingularity.com still delivers the old nonfiction bundle (found 29 Nov, not touched).
 
+**The contents page leaves the Meanwhile scenes off (30 Nov, CT: "I want it to say meanwhile. I just don't want it to show up in the table of contents."):** a build change, not an edit (no edit number; the words of the book are the same, edit 578). `publication/novel/build/build.py` `toc_pairs` drops them from the contents page of the PDFs and the Word file; the five Meanwhile headings and their PDF bookmarks stay; "Pondwater" stays listed. `check.py` now checks for 51 linked entries and no Meanwhile line. Rebuilt here and every check passes: the complete letter PDF (356 pages, the same page numbers) and the large print (870 pages). The EPUB's own contents is made by pandoc from every heading and still lists them.
+- [ ] The rebuilt PDFs were given to CT in the chat only. The Drive copies ("StS v11 complete PDF CURRENT", "StS v11 large print CURRENT") and the buyers' file in Supabase storage are still the ones with Meanwhile in the contents, until CT says to replace them.
+
 **Open for CT after V11:**
 - [ ] Since edit 504 the first Friday dinner is 21 March 2025. The ride to Rosa's is "A few days later" and Elijah says there "I've been eating your food for a month": about a week apart now. One phrase wants his word.
 - [ ] Remake the free sample (Ch 0 to 10): 18 of the batch's changes are in it, on top of edits 474 to 491.

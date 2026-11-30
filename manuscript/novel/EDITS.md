@@ -6881,6 +6881,25 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
        the lines actually ran."
      Claude's wording, on his yes. The dinner is now Friday 21 March 2025.
 
+505. **Chapter 17: his first two weeks: a handful of names, then the rhythms of the farm.** CT, 29 Nov (the V11
+     session): "first week he's just resting, eating, and recovering. A few small exchanges that don't need to be
+     written out, just glazed over. He learned a few names and starts sinking in. Second week he's started learning the
+     rhythms of the farm. Who does what, when, with who. He doesn't yet know why but he is studying the patterns and
+     putting on his superficial musician's charm. The few families he interacts with before meeting the crew are filler
+     throwaway that don't need to matter that much, except for a few names we could drop carefully to foreshadow later
+     stuff based on the spreadsheets". Shown the passage: "Perfect".
+     - Added before "Nobody had told him he could come on Fridays, and he hadn't asked.": "In that first week a few
+       people stopped to say a word to him on their way somewhere else, and he came away with a handful of names.
+       Hector and Lupe Ochoa had the north houses and waved from their truck. A woman named Yvonne drove in at sunup
+       from the night shift in town, as everyone else was heading out. A young woman named Wren was painting the side
+       of the seed house, and she lifted her brush at him from the ladder." / "By the second week he had started
+       learning the rhythms of the farm: who did what, and when, and with who. He didn't yet know why. He studied the
+       patterns anyway, and he put on his superficial musician's charm."
+     His: the second paragraph, nearly word for word. Claude's: the first paragraph. The three names are Claude's picks
+     from the sheets, each a first sighting of someone met properly later: the Ochoas (Ch 21), Yvonne (Ch 29, Denny's
+     wife, nights at the care home in Ardell), Wren (Ch 20, the seed house). Invented: the wave from the truck, the
+     drive in at sunup, the ladder and the brush. The rest and the eating of the first week were already on the page.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

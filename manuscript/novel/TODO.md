@@ -18,7 +18,7 @@ What "done" means is in `GOALS.md`; how each step is done is in `REFERENCE.md`.
 - [x] Curtis hates billionaires in Chapter 17 and defends a CEO in Chapter 26. (CT: "It's curtis being Curtis"; edit 503 gives him the dragon line in Ch 26.)
 - [x] Lou's Friday invitation is on 16 March; the first Friday dinner is 28 March. (Edit 504: "the Friday after Lou asked him"; CT.)
 - [x] Rosa's wrist is "better" in Chapter 29 and in a brace in Chapter 30. (Edit 506; CT.)
-- [ ] The lecture watched "more times than he could count" against about thirty.
+- [x] The lecture watched "more times than he could count" against about thirty. (CT, the V11 session: leave it. A figure of speech; no edit.)
 - [ ] The eight questions in the Drive Doc "StS: the Chapter 17 Sunday chat (29 Nov)".
 - [ ] Chapter 38: "It was the first thing she'd said since she sat down." comes after Rosa asks "What does this mean?" (found by a pass-three reader).
 - [ ] Chapter 38: Rosa's "You told me it doesn't change my dinner." points back to a Chapter 17 line that edit 411 took out (found by a pass-three reader).

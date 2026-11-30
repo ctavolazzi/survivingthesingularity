@@ -249,6 +249,21 @@ and makes his final edits there. The next edit is 139. Log it the same way (numb
 to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/book/ops.py`, and check it
 against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 
+## Where things stand (edit 580, 30 Nov, late)
+
+- **The book is V11 at edit 580**, 123,250 words (measured from the built text), all 581 check rows passing; next edit
+  581. Edit 579: the job hunt in Chapter 11. Edit 580: the Chapter 38 dinner in CT's own version, Elijah's phone moved
+  from Chapter 39. A build change: the contents page leaves the Meanwhile scenes off.
+- **The PDFs CT has** (Drive, "StS Publication Files", CURRENT): "StS v11 complete PDF CURRENT, letter size with front
+  and back cover (30 Nov, edits 1 to 580, the Chapter 38 dinner).pdf" (`1V0qxk3viTOHu6WO1-640131V0n-YwwzK`, 357 pages)
+  and "StS v11 large print CURRENT (30 Nov, edits 1 to 580, the Chapter 38 dinner).pdf"
+  (`1yRJ61PGJXhpDPQEEq8iGj-nNfXL3WgRd`, 872 pages). When an edit goes in, rebuild both, upload as CURRENT and rename the
+  old ones "OLD:" in the same turn (CT: "I specifically asked you to change it in Google Drive."). Buyers still get the
+  edit-578 PDF until CT says.
+- **Not done:** `verify.py` and `EDITS-status.md` for 579 and 580; the Drive mirror of the edit list (at 578); the sheets
+  (the scene sheet's Chapter 38 and 39 rows); the free sample.
+- **Next:** read the farm chapters (16 to 38) against `HOW-CT-WRITES.md` and bring CT what is flat, a chapter at a time.
+
 ## Where things stand (edit 578, V11 pressed, 30 Nov)
 
 - **The book is V11 at edit 578**, 122,984 words (measured from the built text), all 579 check rows passing; next edit

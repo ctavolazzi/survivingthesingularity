@@ -226,7 +226,7 @@
       "title": "Surviving the Singularity: problems worked out on the page",
       "titleTemplate": "{base} (edits 1 to {edit})",
       "id": "1zFejDGjaLeWzrpsUSfVVUXtbUOXjYGcFtWPu9ACUX98",
-      "heldAt": 501,
+      "heldAt": 578,
       "mode": "in-place",
       "format": "xlsx",
       "xlsx": "problem-scenes-2026-11-29.xlsx",
@@ -252,7 +252,7 @@
         "scene-sheet"
       ],
       "sources": {
-        "problem-scenes-2026-11-29.xlsx": "177776188a4e45e6613a30d28d270cc8b65c5f247fb70a94544cd62934d06ec3"
+        "problem-scenes-2026-11-29.xlsx": "f879fa971fd281533993995063665e220ce8b943c529379082c0997261cac3de"
       }
     },
     {

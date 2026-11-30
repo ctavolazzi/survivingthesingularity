@@ -49,7 +49,7 @@ Don't push back on: his taste, his word choices, his style, or a decision he has
 9. Commit (one change, plain message) and push to `claude/singularity-publication-build-kparqk` (CT, 25 Nov:
    "Push to kparqk, like the procedure says"), whatever branch the chat itself was given.
 10. Do NOT update the Drive copy after each edit (CT, 25 Nov: it costs tokens). Refresh "StS edit list, edits 1 to N
-   (mirror of GitHub)" (id 1f1nVrBo05HiEgPW9j9WVCFNkLKxgG7rzsk5u0vh5XMo, edits 1 to 501, made 29 Nov, in "StS Publication Files"; https://docs.google.com/document/d/1f1nVrBo05HiEgPW9j9WVCFNkLKxgG7rzsk5u0vh5XMo; the 488, 466, 385, 348, 347 and 295 copies are "OLD:") once, at the end of the session. Upload EDITS.md as text/plain: a markdown upload turns the edit numbers into an auto-numbered list (27 Nov).
+   (mirror of GitHub)" (id 1cpyEGNIY9Lm8mqU-2GDed-pCD8Qhi8Mq5tfvwf9GbFY, edits 1 to 578, made 30 Nov, in "StS Publication Files"; https://docs.google.com/document/d/1cpyEGNIY9Lm8mqU-2GDed-pCD8Qhi8Mq5tfvwf9GbFY; the 501, 488, 466, 385, 348, 347 and 295 copies are "OLD:") once, at the end of the session. Upload EDITS.md as text/plain: a markdown upload turns the edit numbers into an auto-numbered list (27 Nov).
    It is remade from a text file (the connector cannot replace a Doc's text without retyping it), so the id
    changes each time: the newest one is here, and the old copy gets "OLD:" in its title and a pointer at the top.
 11. Reply in two or three lines: the number, what it says, anything of Claude's wording, one open question at most.
@@ -103,7 +103,7 @@ Don't push back on: his taste, his word choices, his style, or a decision he has
    `--no-pictures` drops the picture-only paragraphs so none prints as a scene break, and needs no picture links, which
    expire in a read).
 3. `python3 publication/novel/build/build.py OUT/book.docx --only large --skip-edit-gate` (add `--over-limit-ok` while the
-   large print is over KDP's 828 pages: 874 at edit 501). Every check in
+   large print is over KDP's 828 pages: 870 at edit 578). Every check in
    `publication/novel/output/CHECKS.md` must pass. The PDF has no pictures (`include_pictures: false` in book.json)
    and no About the Author page (`about_author_in_book: false`, so "Recognize Your Power" is the last line).
 4. Look at the first and last pages (`pdftotext -f 1 -l 5`, and the last five).
@@ -248,6 +248,39 @@ Edits 1 to 138 are all in v6: the Google Doc "StS v6 draft (Nov 25)", the CURREN
 and makes his final edits there. The next edit is 139. Log it the same way (number, where, "Book now," "Change
 to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/book/ops.py`, and check it
 against a fresh read of the v6 Doc. The v5 Doc stays as it is.
+
+## Where things stand (edit 578, V11 pressed, 30 Nov)
+
+- **The book is V11 at edit 578**, 122,984 words (measured from the built text), all 579 check rows passing; next edit
+  579. `final_check.py gate`: READY. The version is `v11` in `publication/novel/build/book.json`.
+- **The PDF CT has:** "StS v11 large print CURRENT (30 Nov, edits 1 to 578, the continuity rulings and the one
+  list).pdf" (`11yDYY4wfL_WvTAPJ2dxAf8V_l1_VJRvr`), 870 pages, every build check passing, still 42 over KDP's 828.
+  Beside it: "StS V11: before and after (30 Nov, edits 502 to 578)" (`1jK0BtY-ciDNDxv9b9iL25rbG_ncjsNTXZG9UI_09nIs`;
+  repo copy `v11-before-and-after-2026-11-30.md`). The V10 PDF is "OLD:" in Older builds.
+- **What went in this session.** Edits 502 to 506, CT's rulings on the continuity slips, one at a time: the first forty
+  acres is Calder ground on a ninety-nine-year lease from the start (Ch 17, 21, 23; no month to month; Chapter 23's
+  danger is a new owner's lawyers reading the lease); Curtis's dragon line (Ch 26); the first Friday dinner is "the
+  Friday after Lou asked him" (Ch 17); his first two weeks, with the Ochoas, Yvonne and Wren named (Ch 17); Rosa's
+  wrist (Ch 29). Then edits 507 to 578: 72 changes from one list, `V11-BATCH-2026-11-30.md`, which put all 305 dataset
+  rows, the 7 tell-not-show spots, the last two slips and the eight Sunday-chat questions in front of him with a pick
+  for each (CT: "let's do all of them in a batch"; "I agree with almost all of these"). Six he struck stay as he wrote
+  them ("the awkward phrasing on those is the point"). His words: `CT-RULINGS-2026-11-29-v11.md`. Lessons:
+  `WRITING-INSTRUCTIONS.md`, 15l.
+- **The datasets are ruled.** Every row of `revision-dataset-2026-11-29.csv` and `show-tell-gaps-2026-11-29.csv` has
+  his call in its last column (66 rows taken, 239 left; 5 beats added, 2 gaps left).
+- **Sheets.** Every sheet in GitHub and every Drive workbook holds edit 578 (`sheets_bridge.py status`: 0 of 5 behind;
+  each verified cell by cell). The map is a new Sheet (`1AbTNwBDLzqKUkYFh0pIG_Miqj39CZSZqiu0Q-T62ch8`); the old one is
+  "OLD:" in Older builds. The Drive edit list mirror is at 578 (step 10 above).
+- **Open, for CT:** (1) since edit 504 the first Friday dinner is 21 March 2025, so the ride to Rosa's "A few days
+  later" and Elijah's "I've been eating your food for a month" there pull apart by about a week (the calendar sheet
+  says so); one of the two phrases wants a word from him. (2) The free sample (Ch 0 to 10) must be remade: 18 of the
+  batch's changes are in it, on top of edits 474 to 491. (3) The large print is 870 pages, 42 over the limit; the
+  dataset is spent, so the length is in the scenes, not the lines. (4) Two tell-not-show spots were left for him
+  (Curtis's off-color jokes; "the trauma of recent events").
+- **How the batch was logged**, for the next time: `v11-batch/picks.py` (the picks), `make_list.py` (the list he
+  reads), `log_batch.py` (one edit per approved pick: ops row, check row, `EDITS.md` entry), `before_after.py` (the
+  change list with PDF pages). An older check row that quotes changed words is updated to the new words, never
+  deleted (25 were).
 
 ## Where things stand (edit 501, pass three done, 29 Nov, late)
 

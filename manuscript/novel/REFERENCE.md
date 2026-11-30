@@ -36,7 +36,7 @@ them: `STORY-REPORT-2026-11-26.md` (the evaluation) and `NEXT-BUILD.md` (the str
 CT, 29 Nov: "remove ambiguous naming, and use variables / constants to help keep track of version bumps and edit
 correctly across versions." So no tool or file is named for a version any more, and the version lives in one place.
 
-- **The version** is `"version"` in `publication/novel/build/book.json` (now `v10`). The PDF build has always read it
+- **The version** is `"version"` in `publication/novel/build/book.json` (now `v11`). The PDF build has always read it
   there. `python3 manuscript/tools/book/version.py` prints it with the edit range, the next edit, the check rows, the
   base Doc and the next PDF's title. A version bump is CT's call; it is one command, `version.py bump v11`, and the
   build and every PDF title follow it.
@@ -71,7 +71,8 @@ The old tool folders hold a signpost that exits with the new command. The state 
 |---|---|
 | Where things stand right now (29 Nov, V10 at edit 494) and the prompt for the next chat | `CHECKPOINT-2026-11-29-v10.md`; `CUT-READ-PROMPT.md` |
 | CT's rulings of 29 Nov on the open questions, in his words | `CT-RULINGS-2026-11-29.md` |
-| The PDF CT has now | "StS v10 large print CURRENT (29 Nov, edits 1 to 494).pdf" (`1OBFfavNvINgDamgXYtFXerjYsI2HL1JR`); change list "StS V10: before and after" (`1ejnFPZEbKRZe7tDVY3TSaMtBirWxCkzIFVpF5sIHg58`, repo copy `v10-before-and-after-2026-11-29.md`). The V9 row below is the one before it |
+| The PDF CT has now | "StS v11 large print CURRENT (30 Nov, edits 1 to 578, the continuity rulings and the one list).pdf" (`11yDYY4wfL_WvTAPJ2dxAf8V_l1_VJRvr`), 870 pages; change list "StS V11: before and after (30 Nov, edits 502 to 578)" (`1jK0BtY-ciDNDxv9b9iL25rbG_ncjsNTXZG9UI_09nIs`, repo copy `v11-before-and-after-2026-11-30.md`). The V10 and V9 rows below are the ones before it |
+| The PDF before that (V10) | "StS v10 large print CURRENT (29 Nov, edits 1 to 494).pdf" (`1OBFfavNvINgDamgXYtFXerjYsI2HL1JR`); change list "StS V10: before and after" (`1ejnFPZEbKRZe7tDVY3TSaMtBirWxCkzIFVpF5sIHg58`, repo copy `v10-before-and-after-2026-11-29.md`). The V9 row below is the one before it |
 | Weighing where a new scene goes, or how a stretch should feel: the evidence from the sheets, then five paths to write out before choosing | `python3 manuscript/tools/book/design_paths.py --ch NN OUT/book.txt [--promise "a phrase"]` (29 Nov; `WRITING-INSTRUCTIONS.md`, 15j) |
 | Choosing between written-out options once the evidence is gathered: gates, weighted scores with evidence, and what the result turns on | `python3 manuscript/tools/book/decide.py manuscript/novel/decisions/FOLDER` (three CSVs in the folder: options, criteria, scores; it writes `report.md` there). First run: `decisions/2026-11-29-ch17-sunday/` |
 | Any stretch of the book broken into its pieces as a spreadsheet: a scene by beats, a chapter by scenes, a part or the whole book by chapters, or every scene one person is in | `python3 manuscript/tools/book/pieces.py OUT/book.txt --ch NN` (also `--scene 17.3`, `--act 2`, `--book`, `--person Grace`, `--lines A-B`, `--by beat`). Writes `manuscript/novel/pieces/NAME.csv` and `NAME-notes.csv` (the judged columns and, for beats, the cuts; kept between runs). Worked example: `pieces/ch17-second-sunday.csv` |

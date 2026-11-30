@@ -13,6 +13,14 @@ What "done" means is in `GOALS.md`; how each step is done is in `REFERENCE.md`.
 
 **Pass three, the revision pass, is done for the whole book as a dataset (29 Nov, night):** `revision-dataset-2026-11-29.csv`, 305 options (131 swaps, 88 cuts, 47 tell-shown, 25 combines, 14 trims), about 2,777 words, about 19.7 large print pages if every one were taken (swaps save few words). 68 rows were found by both readers of a stretch; the strongest tier (both readers, marked clear, the case for keeping does not hold) is 33 rows, 172 words. Passes one and two and the 29 Nov cut list are folded in. `show-tell-gaps-2026-11-29.csv`: 7 places the narration tells and nothing shows it. 58 rows set aside because the case for keeping the page holds. Nothing changed in the book; no edit logged. Rules: `REVISION-PASS.md` (CT: "Yes"); readers' findings and keep cases: `revision-pass-2026-11-29/`. Whose words is a column, not a gate (CT: "we need to know if we can safely cut it or not"); by the record (measured from the CSV), 162 rows are his words, 13 mixed, 20 Claude's, and 110 cannot be told.
 
+**V11 pressed at edit 578 (30 Nov):** "StS v11 large print CURRENT (30 Nov, edits 1 to 578, the continuity rulings and the one list).pdf" (`11yDYY4wfL_WvTAPJ2dxAf8V_l1_VJRvr`), 870 pages (V10 was 874), every build check passing, 42 over KDP's 828. Change list: `v11-before-and-after-2026-11-30.md` and the Drive Doc "StS V11: before and after (30 Nov, edits 502 to 578)". The dataset is ruled: 72 changes in, six struck by CT, the rest left (`V11-BATCH-2026-11-30.md`; `CT-RULINGS-2026-11-29-v11.md`). The gate is READY; every sheet in GitHub and Drive holds edit 578.
+
+**Open for CT after V11:**
+- [ ] Since edit 504 the first Friday dinner is 21 March 2025. The ride to Rosa's is "A few days later" and Elijah says there "I've been eating your food for a month": about a week apart now. One phrase wants his word.
+- [ ] Remake the free sample (Ch 0 to 10): 18 of the batch's changes are in it, on top of edits 474 to 491.
+- [ ] The large print is 870 pages, 42 over the limit. The line-level dataset is spent.
+- [ ] Two tell-not-show spots left for him: Curtis's off-color jokes and apologies (Ch 17); "the trauma of recent events coursing through him" (Ch 17).
+
 **Waiting for a later pass. Listed, not fixed (CT, 29 Nov: "List, do not fix, unless I say"):**
 - [x] The first forty acres are owned in Chapter 17 but leased in Chapters 20, 21 and 23. (Edit 502: a ninety-nine-year lease from the start, no month to month; CT.)
 - [x] Curtis hates billionaires in Chapter 17 and defends a CEO in Chapter 26. (CT: "It's curtis being Curtis"; edit 503 gives him the dragon line in Ch 26.)

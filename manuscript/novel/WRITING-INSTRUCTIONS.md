@@ -461,6 +461,20 @@ the truck (it is "What the hell was that?" "Oh, it's okay. I speak wingnut."). "
   You should be able to answer that question for yourself if you read the chat." Ask only what the chat, the files and
   the pages cannot answer. When the answer is there, act on it and say in one line what you took it to mean. **[C]**
 
+### How the work went wrong on 30 Nov, and what to do instead
+
+- **Finish the whole loop.** "Put it in the V11 PDF" means the PDF in Drive, rebuilt, uploaded as CURRENT, the old one
+  renamed "OLD:". Claude rebuilt it locally and listed Drive as "not touched". CT: "I specifically asked you to change
+  it in Google Drive. So why did you not touch it?"
+- **His yes to a placement is a go.** He said "Great, love it" to where the job hunt line would go, and Claude did not
+  log it. CT: "why is the job hunt line not logged? What is going on here?"
+- **Do the thing, not a tool or a document about the thing.** Asked to see the difference between his page and
+  Claude's, Claude wrote a counting script. Asked to prepare "the next agent", Claude wrote a prompt for a new chat;
+  he meant the model in this chat. A tool finds; reading and seeing is the job. When a word could mean "you, here"
+  or "someone later", take "you, here", or ask.
+- **The first answer is usually the generic one.** It took four tries to name what his Chapter 38 does. Before
+  answering, read both pages again and ask what a reader in the room would feel at each line.
+
 ## 15. Debts in edits already logged
 
 Found by the audit. Where each stands after edit 223 (checked in the tenth chat with `find_in_book.py` and

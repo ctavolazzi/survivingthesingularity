@@ -815,6 +815,11 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   were ironclad"; "It wouldn't run out". When his sense of what people would do collides with a page, change the page
   that leans on the unlikely thing; do not invent a reason for the unlikely thing.
 
+- **A man can hate them and still hang on what they say (CT, 29 Nov, on Curtis and the CEO): "It's curtis being
+  Curtis".** A character holding two things at once is not a continuity slip; let one line carry both. And when he
+  says "think carefully about the strategy of the lines and then make a decision and move on", decide, log it, and say
+  in a line where it went and why.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

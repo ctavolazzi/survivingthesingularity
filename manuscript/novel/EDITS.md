@@ -6857,6 +6857,20 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      the co-op in breach (Chapter 23's danger now that the lease is long). Walt and Irene Calder are named six chapters
      before Chapter 23.
 
+503. **Chapter 26: Curtis's dragon.** The slip on the list: Curtis hates billionaires at the Sunday table (Ch 17) and a
+     year later seems to defend the PorusAI CEO on the shed screen. CT, 29 Nov (the V11 session): "It's curtis being
+     Curtis maybe we could slip in a little \"dragon sitting on a mountain of gold\" line \"a dragon sitting on a
+     mountain of gold, tempting anoint to try to take it so they can be devoured Idk idk idk think carefully about the
+     strategy of the lines and then make a decision and move on". ("anoint" is dictation for "anyone".)
+     - Book now: "I mean, I don't trust everything he says, but he does have privileged information and access to the
+       models they don't release to the public."
+     - Change to: "I mean, I don't trust everything he says. The man's a dragon sitting on a mountain of gold, tempting
+       anyone to try to take it so they can be devoured. But he does have privileged information and access to the
+       models they don't release to the public."
+     His: the dragon line, whole. Claude's: "The man's", and the placement. Why here: it is the line Priya's "you
+     can't be serious" is answered by, so the reader hears in one breath that he still hates them and still hangs on
+     what they say; Chapter 17's line is left alone; Priya's hoarding line after it stands as her own escalation.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

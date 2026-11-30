@@ -2161,6 +2161,7 @@ On the low burner the near pot had gone to a slow tick. Marta took the pencil an
     (502, 'The lease was month to month and had been since Walt died. Irene liked Marta and had never raised the rent, and nobody', 'The lease ran ninety-nine years, and it had been written for hay ground and a packing shed. Irene liked Marta and had never once held the co-op to the letter of it, and nobody'),
     (502, 'and Irene had gotten her first letter five weeks ago.', 'and Irene had gotten her first letter five weeks ago.\n"We\'ve got a lease, though," Curtis said. "Ninety-nine years."\n"They can read it," Reuben said. "Irene has never opened that lease. A company with lawyers will go through it a line at a time, and we\'ve been outside the hay and the shed since the kitchen trailer."'),
     (502, 'The co-op would get a lease long enough to plant trees on.', 'The co-op would get a new lease, written for what it really did on the ground.'),
+    (503, '"I mean, I don\'t trust everything he says, but he does have privileged information and access to the models they don\'t release to the public."', '"I mean, I don\'t trust everything he says. The man\'s a dragon sitting on a mountain of gold, tempting anyone to try to take it so they can be devoured. But he does have privileged information and access to the models they don\'t release to the public."'),
 ]
 
 # Lines that must be italic from end to end (verify.py cannot see italics).

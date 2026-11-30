@@ -6900,6 +6900,11 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      wife, nights at the care home in Ardell), Wren (Ch 20, the seed house). Invented: the wave from the truck, the
      drive in at sunup, the ladder and the brush. The rest and the eating of the first week were already on the page.
 
+506. **Chapter 29: Rosa's wrist is good enough to work on, not better.** The slip on the list: her note to the meeting said "Her wrist was better." while the brace is on at Thanksgiving 2026 (Ch 27) and at the hearing (Ch 30), and comes off only in Chapter 38. CT, 29 Nov (the V11 session), shown the fix: "Yes fix it".
+     - Book now: "Her wrist was better."
+     - Change to: "Her wrist was good enough to work on again."
+     Claude's wording, on his yes.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

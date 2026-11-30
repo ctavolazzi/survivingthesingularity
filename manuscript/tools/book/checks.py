@@ -575,4 +575,5 @@ C=[
 (503, 'Ch 26', ['"I mean, I don\'t trust everything he says. The man\'s a dragon sitting on a mountain of gold, tempting anyone to try to take it so they can be devoured. But he does have privileged information and access to the models they don\'t release to the public."'], ['everything he says, but he does have']),
 (504, 'Ch 17', ["It was at Elijah's first of these dinners, the Friday after Lou asked him, that he found out"], ['three weeks after he picked up the broom']),
 (505, 'Ch 17', ['he came away with a handful of names.', 'Hector and Lupe Ochoa had the north houses and waved from their truck.', 'A woman named Yvonne drove in at sunup from the night shift in town', 'A young woman named Wren was painting the side of the seed house', "By the second week he had started learning the rhythms of the farm: who did what, and when, and with who. He didn't yet know why. He studied the patterns anyway, and he put on his superficial musician's charm."], []),
+(506, 'Ch 29', ['Her wrist was good enough to work on again.'], ['Her wrist was better.']),
 ]

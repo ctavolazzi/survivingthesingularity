@@ -5,7 +5,7 @@ step by step." It replaces `FARM-READ-PROMPT.md` as the way this work is done. I
 each step spelled out. Do the steps in order. Do not skip a step because it looks obvious.
 
 Who does the reads (CT, 30 Nov): "I want the other model to do the reads." The model that wrote this guide read
-Chapter 16 only. Chapter 17 was read by the second model (Sonnet 5.5, 30 Nov). Chapters 18 to 22 were read by the second model the same day. Chapters 23 to 26 and Pondwater were read the same day. Chapters 27 to 31 were read the same day. Start at the Meanwhile that opens Act Four, then Chapter 32.
+Chapter 16 only. Chapter 17 was read by the second model (Sonnet 5.5, 30 Nov). Chapters 18 to 22 were read by the second model the same day. Chapters 23 to 26 and Pondwater were read the same day. Chapters 27 to 31 were read the same day. Chapters 32 to 38 were read the same day, so the farm section (16 to 38) has now been read once. Nothing has been shown to CT but Chapters 16 and 17 in the chat; the rest are in this folder for him to ask for a chapter at a time.
 
 ## 1. The job, in CT's words
 
@@ -242,10 +242,10 @@ From the first read (120 agents, 30 Nov) and from Chapter 16 in the re-read. Do 
 | Chapter 29: Ink and Pencil | `ch29.md` | yes | |
 | Chapter 30: Item Seven | `ch30.md` | yes | |
 | Chapter 31: Six Eggs on the Floor | `ch31.md` | yes | |
-| The Meanwhile that opens Act Four, and Chapter 32: The Rubber Band | | | |
-| Chapter 33: A Poem About Tide Pools | | | |
-| Chapter 34: A Guy With Arms | | | |
-| Chapter 35: Two Walnuts in One Fist | | | |
-| Chapter 36: This Is the Gate | | | |
-| Chapter 37: New Tape on an Old Gate, and the Meanwhile after it | | | |
-| Chapter 38: A Truck Over a Cattle Guard (after his dinner) | | | |
+| The Meanwhile that opens Act Four, and Chapter 32: The Rubber Band | `ch32.md` | yes | |
+| Chapter 33: A Poem About Tide Pools | `ch33.md` | yes | |
+| Chapter 34: A Guy With Arms | `ch34.md` | yes | |
+| Chapter 35: Two Walnuts in One Fist | `ch35.md` | yes | |
+| Chapter 36: This Is the Gate | `ch36.md` | yes | |
+| Chapter 37: New Tape on an Old Gate, and the Meanwhile after it | `ch37.md` | yes | |
+| Chapter 38: A Truck Over a Cattle Guard (after his dinner) | `ch38.md` | yes | |

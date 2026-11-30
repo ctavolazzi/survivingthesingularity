@@ -6871,6 +6871,16 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      can't be serious" is answered by, so the reader hears in one breath that he still hates them and still hangs on
      what they say; Chapter 17's line is left alone; Priya's hoarding line after it stands as her own escalation.
 
+504. **Chapter 17: the first Friday dinner is the Friday after Lou asks him.** The slip on the list: Lou's "The whole
+     co-op eats together on Fridays, in the shed. Come." is on the second Sunday (16 March 2025), and the first Friday
+     dinner was "three weeks after he picked up the broom" (28 March), so he seemed to skip one. CT, 29 Nov (the V11
+     session), shown the fix: "Yes that's fine"; "maybe he doesn't skip the first one?"
+     - Book now: "It was at Elijah's first of these dinners, three weeks after he picked up the broom, that he found out
+       where the lines actually ran."
+     - Change to: "It was at Elijah's first of these dinners, the Friday after Lou asked him, that he found out where
+       the lines actually ran."
+     Claude's wording, on his yes. The dinner is now Friday 21 March 2025.
+
      Build change, 28 Nov, reading V9 (not a numbered edit; the words of the book do not change): CT, with a screenshot of
      page 11: "I noticed a formatting error with the first paragraph where it doesn't have the indent." The first
      paragraph after a chapter or section heading was set flush left (`h1 + p, h2 + p` in

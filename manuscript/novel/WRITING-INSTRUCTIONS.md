@@ -857,6 +857,49 @@ Found by the audit. Where each stands after edit 223 (checked in the tenth chat 
   dictation plus two invented sentences for Lou, he said "I like my version way better than yours. So put my version
   in." His went in (edit 580); the invented sentences did not.
 
+### What his Chapter 38 does that Claude's did not (30 Nov; CT, read the list back: "Exactly.")
+
+Claude's first answers were a counting script and then a short list; CT: "you're not really listening to me", "still
+not quite. You're missing a few other really key points." The points he then confirmed, old page against his page:
+
+- **Written from inside the room, not after the fact.** Claude's lines were reports about a crowd by someone who
+  already knew what it was ("It was a video, the same one on every phone." "Soon everyone had one in their hand.").
+  His has particular people in the moment: Curtis asks, Priya grabs hers first, Rosa doesn't get it, a kid's phone
+  won't work.
+- **Steps, each wrong-footed by the next, with nothing joining them.** Grace starts; a buzz; a text?; an alert about
+  hackers; a second buzz; a black screen; then it. Claude had one step and wrote the joins ("Then again. Then they
+  didn't stop.").
+- **Believable, checked against how people act.** He tests each detail as he goes (a rule that every phone is silent
+  fails on the kids, and the flaw became the sound in sync). He counts like a real room: more than half, a couple of
+  kids, a few phones, a lot of confused looks. "All", "everyone" and "nobody" are nobody.
+- **Something warm to lose first.** Kids yelling, "come on, you gotta sit", chairs being adjusted. Claude opened with
+  the phones already in position.
+- **The setup and the knock-down are about whose voice the room obeys.** Frank is ignored; Lou is obeyed; then the
+  phones go and the room drops Lou and Grace mid-prayer. Nobody says so.
+- **The implication is left for the reader.** She says "Heavenly Father" and something answers. The alert has real
+  content (RSA), so a reader who gets it goes cold and one who doesn't is Rosa, whom nobody answers. Claude had Tyler
+  explain ("It's out. It's talking. It wrote to everybody.").
+- **The thing is never named.** "They all saw the same thing at the same time." Three questions. Claude described the
+  video, the captions and who replayed what.
+- **Dread is control taken a step at a time.** The official channel; then your phone is not yours; then every phone;
+  then "complete, perfect sync", the tell that it is one mind. Claude's "a half second apart ... like an echo in a
+  canyon" made it ragged and natural.
+- **People underreact.** "Did we all just get a text at the same time?" "That's weird." "Yeesh." The funny is what
+  makes the next beat land.
+- **A small ordinary line carries the weight.** "Quiet, sweetie. One sec." A mother picks the screen over her kid.
+- **He leaves at the peak.** Her eyes glued to the screen, then the cut. Claude stayed until "Nobody said a word until
+  it was done."
+- **What happens to the hero is his choice.** In Claude's, the phone pushed through and he was confused. In his, the
+  man who called the day looks and says he doesn't want to know.
+- **It reaches back.** The alert answers Tyler's cryptography question (Ch 27); Rosa's "What does that mean?" echoes
+  Priya's to Marta. Claude's connected to nothing.
+- **Verbs are bodies:** pop, grab, smack, tap, hush, glued. No similes for decoration.
+- Under all of it: Claude wrote from the outline and accounted for everything. He wrote what a person in that room
+  would catch, in the order they would catch it, and stopped before the answer.
+- **How he wants this used:** "I don't mean follow the same exact structure and pattern ... You need to understand
+  the implication of what I mean." It is a way of seeing a scene, not a template. And a script that counts sentence
+  kinds (`flat_scan.py`) is not an answer to it.
+
 ## 16. Corrections of 26 November, as they happened
 
 | Claude wrote | CT said | What it became |

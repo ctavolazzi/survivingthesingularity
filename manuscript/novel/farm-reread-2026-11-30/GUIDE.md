@@ -5,7 +5,7 @@ step by step." It replaces `FARM-READ-PROMPT.md` as the way this work is done. I
 each step spelled out. Do the steps in order. Do not skip a step because it looks obvious.
 
 Who does the reads (CT, 30 Nov): "I want the other model to do the reads." The model that wrote this guide read
-Chapter 16 only. Chapter 17 was read by the second model (Sonnet 5.5, 30 Nov). Chapters 18 to 22 were read by the second model the same day. Chapters 23 to 26 and Pondwater were read the same day. Start at Chapter 27.
+Chapter 16 only. Chapter 17 was read by the second model (Sonnet 5.5, 30 Nov). Chapters 18 to 22 were read by the second model the same day. Chapters 23 to 26 and Pondwater were read the same day. Chapters 27 to 31 were read the same day. Start at the Meanwhile that opens Act Four, then Chapter 32.
 
 ## 1. The job, in CT's words
 
@@ -237,11 +237,11 @@ From the first read (120 agents, 30 Nov) and from Chapter 16 in the re-read. Do 
 | Chapter 25: Long Enough to Laminate | `ch25.md` | yes | |
 | Chapter 26: The Indignant Worm | `ch26.md` | yes | |
 | Pondwater | `pondwater.md` | yes | |
-| Chapter 27: Blueprints of a Wall | | | |
-| Chapter 28: Hello, Ridge | | | |
-| Chapter 29: Ink and Pencil | | | |
-| Chapter 30: Item Seven | | | |
-| Chapter 31: Six Eggs on the Floor | | | |
+| Chapter 27: Blueprints of a Wall | `ch27.md` | yes | |
+| Chapter 28: Hello, Ridge | `ch28.md` | yes | |
+| Chapter 29: Ink and Pencil | `ch29.md` | yes | |
+| Chapter 30: Item Seven | `ch30.md` | yes | |
+| Chapter 31: Six Eggs on the Floor | `ch31.md` | yes | |
 | The Meanwhile that opens Act Four, and Chapter 32: The Rubber Band | | | |
 | Chapter 33: A Poem About Tide Pools | | | |
 | Chapter 34: A Guy With Arms | | | |

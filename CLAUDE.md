@@ -69,6 +69,27 @@ The history of each correction is in "Writing a beat for CT" in `manuscript/nove
 - Unpack a clever line into the plain thing it means. Written messages are italic. Flag every fact you invent.
 - When he corrects a line, add what was learned to `WRITING-INSTRUCTIONS.md` in the same turn.
 
+### Seeing a scene (CT, 30 November, on his rewrite of the Chapter 38 dinner)
+
+He said of the farm chapters Claude generated: "It's just a series of events ... There's no implications. There's no
+subjectivity." His rewrite (edit 580) shows the difference. Not a template ("I don't mean follow the same exact
+structure"), a way of seeing. The full list he confirmed ("Exactly.") is `WRITING-INSTRUCTIONS.md` 15m. In short:
+
+- Write from inside the room as it happens, in the order a person there would catch things, not as a report by someone
+  who already knows. Picture where people are and what they are doing first.
+- Something warm or ordinary comes first, so there is something to knock down.
+- Steps that wrong-foot the reader, with nothing joining them. Leave the thing unnamed and the meaning unexplained;
+  nobody announces it. Leave at the peak.
+- People act like people: real numbers ("more than half", not "all"), questions nobody answers, underreaction.
+- Particular people, not "everyone", "nobody", "somebody", "a few of them".
+- Verbs are bodies (grab, smack, glued). No similes for decoration.
+- The hero's turn is his choice. The moment reaches back to something earlier in the book.
+- "Lou cooked." is the example of a line that connects to nothing; a line can carry personality, camaraderie,
+  connection.
+
+The work is reading the page, not running a script: `flat_scan.py` counts things and is not an answer to this. The
+farm read (Chapters 16 to 38) runs from `manuscript/novel/FARM-READ-PROMPT.md`.
+
 ## Routes and data
 
 - `/sample`: open introduction and reading guide from canonical book source.

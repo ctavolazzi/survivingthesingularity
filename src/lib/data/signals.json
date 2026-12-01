@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:13:58Z",
+  "generated_at": "2026-12-01T03:42:06Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -1007,58 +1007,6 @@
       ]
     },
     {
-      "id": "2610.41754",
-      "source": "arxiv",
-      "title": "Multimodal In-Context Learning with Explicit Rule Induction",
-      "url": "https://arxiv.org/abs/2610.41754",
-      "authors": [
-        "Yuquan Li",
-        "Xinyang Jiang",
-        "Yuhao Xue",
-        "Cairong Zhao"
-      ],
-      "summary": "A central challenge in multimodal in-context learning (MICL) arises from tasks that are ill-defined without context and require uncovering the underlying rules from demonstrations. Existing methods predominantly treat MICL as direct input-output mapping, overlooking the importance of explicitly inducing and reasoning over such rules, limiting both performance and interpretability. We propose ERIM, Explicit Rule-Induction for Multimodal In-Context Learning, a unified framework that enhances MICL by explicitly inducing the latent rules governing demonstration samples. Leveraging the reasoning ab",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-10-30",
-      "score": 8.5,
-      "raw_score": 17,
-      "matched_keywords": [
-        "agi",
-        "reasoning",
-        "interpretability",
-        "interpret",
-        "in-context learning",
-        "rag"
-      ]
-    },
-    {
-      "id": "2610.41868",
-      "source": "arxiv",
-      "title": "META-Robot: Self-Cognition and Capability Scaling in Agentic Robots",
-      "url": "https://arxiv.org/abs/2610.41868",
-      "authors": [
-        "Xuanzhi Feng",
-        "Zeyu Liu",
-        "Weiheng Gao",
-        "Xinchen Li"
-      ],
-      "summary": "LLM-based robotic agent systems can generate programs for robot control, yet their generalization to new tasks often depends on elaborate scaffolding. Expanding their skill repertoires alone offers limited guidance on how to assess new capabilities or identify what remains beyond their reach. We introduce META-Robot, a framework that couples self cognition with capability scaling by expanding the criteria through which an agent evaluates and develops its skills. At its core, action-level predicates make execution outcomes explicit and available for LLM reasoning. The agent uses these assessmen",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-10-30",
-      "score": 8.5,
-      "raw_score": 17,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "reasoning",
-        "robot",
-        "llm",
-        "scaling"
-      ]
-    },
-    {
       "id": "2611.27689",
       "source": "arxiv",
       "title": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
@@ -1507,27 +1455,72 @@
       ]
     },
     {
-      "id": "2611.34529",
+      "id": "2611.38541",
       "source": "arxiv",
-      "title": "AliceAI-Foundation-80B-A3B-Base",
-      "url": "https://arxiv.org/abs/2611.34529",
+      "title": "Self-Simulation as Knowledge Restatement in LLM Agents",
+      "url": "https://arxiv.org/abs/2611.38541",
       "authors": [
-        "Nikolay Skachkov",
-        "Ekaterina Redina",
-        "Maksim Konoplev",
-        "Evgenii Uskov"
+        "Mu Chen",
+        "Zhimei Chen"
       ],
-      "summary": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under the Apache 2.0 license. The model combines Kimi Delta Attention with full attention, uses Attention Residuals, and is trained with Muon. Training comprises general pretraining on 17.5 trillion tokens, two context-extension stages, and a dedicated stage for reasoning and agentic interaction. We describe the data collection and augmentation pipelines, evaluation protocols, archit",
+      "summary": "Large language model (LLM) agents increasingly imagine the outcome of an action before acting. Top-leading solutions let the LLM simulate the next observation of each candidate action and choose among the imagined futures, crediting the gains to its knowledge of the environment. However, we find that self-simulation mostly tells an agent what it already knows, and that its value lies in restating the agent's own beliefs about each candidate at the point of choice. In ALFWorld, with planner-optimal actions as ground truth, true next observations raise the decision accuracy of three open LLMs by",
       "category": "cs.CL",
       "tag": "Research",
-      "published_at": "2026-11-25",
+      "published_at": "2026-11-28",
+      "score": 7.0,
+      "raw_score": 14,
+      "matched_keywords": [
+        "agi",
+        "agent",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2611.35547",
+      "source": "arxiv",
+      "title": "Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies",
+      "url": "https://arxiv.org/abs/2611.35547",
+      "authors": [
+        "Akash Das",
+        "Ishan Roy"
+      ],
+      "summary": "Multi-agent systems increasingly rely on societies of language-model agents differing in capability, reasoning behavior, functional role, and social position. While diversity can offer complementary information, interaction can also cause agents to overweight socially influential signals and amplify collective error. We study this through a social-epistemic framework treating collective reasoning as an evolving process shaped by agent diversity, interaction topology, social status, and the alignment between social influence and epistemic competence. Across controlled experiments spanning heter",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-11-26",
+      "score": 7.0,
+      "raw_score": 14,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "reasoning",
+        "alignment"
+      ]
+    },
+    {
+      "id": "2611.38542",
+      "source": "arxiv",
+      "title": "Yuheng: Toward Universal Progress Modeling through In-Context Learning and Semantic Alignment",
+      "url": "https://arxiv.org/abs/2611.38542",
+      "authors": [
+        "Zihao Liu",
+        "Chunfeng Wang",
+        "Xinpan Meng",
+        "Siyi Lang"
+      ],
+      "summary": "Generalizable task progress estimation is essential for embodied policy refinement, execution monitoring, and robotics data curation. However, prevailing reward and progress models rely on elapsed time over successful demonstrations and unanchored language instructions, miscalibrating intermediate milestones and hallucinating rising progress on stalled or failed rollouts despite training on massive corpora. In this technical report, we introduce Yuheng, a universal progress modeling framework built on in-context reference scale anchoring and calibrated semantic progress alignment. Given a task",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-11-28",
       "score": 6.5,
       "raw_score": 13,
       "matched_keywords": [
-        "agent",
-        "agentic",
-        "reasoning",
-        "language model"
+        "alignment",
+        "embodied",
+        "robot",
+        "robotics",
+        "in-context learning"
       ]
     }
   ]

@@ -7344,6 +7344,39 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      `publication/novel/build/build.py` leaves the Meanwhile scenes off the contents page of the PDFs and the Word file;
      the five headings and their PDF bookmarks stay; `check.py` checks for it. The EPUB's own contents still lists them.
 
+581. **Chapter 27: Grace's cyberdeck, and "I love your art."** CT, 1 Dec, by voice: "after we introduce the concept of a
+     cyberdeck, like Grace makes one and it like has some gemstones in it and it's fucking fancy and expensive. And it also
+     moves. And like maybe it has a voice box or something. And Elijah's like, what the fuck is this? This is cool as
+     shit. And Grace is like, really? You like it? And he's like, of course I like it. This is fucking awesome. And she's
+     like, I didn't know if you'd like it or not. It's just some silly little thing that I was working on. And he's like,
+     that, Grace, your art is fucking astounding. It's not some silly little thing. I don't know who convinced you that
+     it was, but they were wrong. You were written about in the fucking magazine. And she blushes and, he like, maybe he
+     takes her hand, like, or like wraps his arms around her, and he's like, I love your art. And that's the closest he's
+     gotten to saying I love you so far in the book." Placement, on Claude's pick: "Yeah, I feel like that's a good place
+     for it." On the pledge: "maybe this is a moment where she starts coming around, and like maybe he like makes fun of
+     her. You used Rod code to make this? And she's like, well, after Tyler showed me how to use it, I figured it wasn't
+     so scary anymore. And I don't necessarily like these things, but I couldn't have done this without it, and I'm
+     pretty happy with the result. And it's like singing something, like an old-timey song. Like one of those megaphone
+     things, one of the old-timey voices is singing, coming out of it. I don't want to set the world on fire. We can make
+     a reference to Fallout with that."
+     Where: Chapter 27, a new scene after Marta's "alone shower" ("...given how bouncy his spirit was.") and before the
+     Riemann dinner ("Dinner on the Friday before Thanksgiving was just dinner."), with a scene break before it. November
+     2026: they are together, and Grace has not yet said "I love you" (Ch 33) and he has not said it (Ch 36, Ch 37's note).
+     His, word for word: every spoken line of Elijah's and Grace's except the two below, "She blushed.", "He wrapped his arms
+     around her.", the song. Smoothed: "that, Grace," is "Grace,". His context, kept off the page: "that's the closest
+     he's gotten to saying I love you so far in the book."
+     Claude's wording: "A few nights later Grace came up to the shouse after dinner with something under her arm, wrapped in
+     a shop rag. She set it on the workbench and pulled the rag away."; the description of the deck; "She pressed a key. The
+     mouse began to turn its crank, and out of the horn came an old voice, thin and a little scratchy, singing"; "Isn't that
+     the song from Fallout?" and "It was a song first." (his "a reference to Fallout"); "Lines of code were scrolling up the
+     little screen. Elijah bent down to read them, and then he grinned at her."; "The song ran out, and the mouse stopped
+     with its paw up. Grace looked at it instead of at him."
+     INVENTED, flagged to CT: a brass case the size of a hardback book; garnets around the screen and a ruby at each corner
+     of the keyboard (her stones, Ch 26); a phonograph horn for his "megaphone"; the mouse in a waistcoat on the deck,
+     cranking (her mouse from Ch 26); the shop rag; "A few nights later".
+     The song is "I Don't Want to Set the World on Fire" (The Ink Spots, 1941; the title only, no lyrics quoted), which
+     Fallout 3 used. Searched first: the book had no "Fallout", "set the world on fire", "astounding" or "silly little".
+
 Corrected in place, 26 Nov (eighth chat): edit 205, Praether's lines as "an homage to pop culture for moments like
 these", with the twist delivered by Grace at the mailbox (CT). Praether puts one finger up: "Mark my words." "Beware
 the military!" stays, with "They never built one thing in their lives ... they come around with a check. Somebody

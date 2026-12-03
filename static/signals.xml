@@ -5,7 +5,7 @@
     <link>https://survivingthesingularity.com/signals</link>
     <description>Algorithmically swept arXiv research ranked by singularity relevance. Not human-curated.</description>
     <language>en-us</language>
-   <lastBuildDate>Tue, 01 Dec 2026 03:42:06 +0000</lastBuildDate>
+   <lastBuildDate>Thu, 03 Dec 2026 15:44:55 +0000</lastBuildDate>
     <atom:link href="https://survivingthesingularity.com/signals.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Do We Still Need Reinforcement Learning When We Can Read the World Model?</title>
@@ -34,13 +34,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.14115</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <description>Foundation models such as GPT and Claude have shown strong capabilities in spatial understanding and embodied intelligence. These advances make agentic robotics a promising path toward artificial general intelligence in robotics. However, we find that using foundation models to control robots poses ... [Score: 11.0 | Flagged for: artificial general intelligence, foundation model, agent, agentic, embodied] Authors: Qinfeng Zhu, Weiguang Zhao, et al.</description>
-    </item>
-    <item>
-      <title>CONFIRM: Governing Scientific Reporting for Trustworthy Agentic Neuroimaging</title>
-      <link>https://arxiv.org/abs/2611.01449</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.01449</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Large language model (LLM) agents can autonomously run neuroimaging analyses from research questions to reported findings. Existing agentic systems use tools to check that code runs and reported values match its output, but rely on LLM judgment to decide which results warrant scientific reporting. W... [Score: 10.5 | Flagged for: agi, agent, agentic, autonomous, llm] Authors: Yuxiang Wei, Lijing Zhu, et al.</description>
     </item>
     <item>
       <title>Agentic AI for Intent Management and Control in Autonomous Communication Networks</title>
@@ -113,13 +106,6 @@
       <description>As large language models become more capable agents, they can exhibit deceptive behaviors, cheating human for higher rewards while appearing helpful. We attribute this failure to evaluation-side partial observability, where models are evaluated mainly from final outcome, without checking the faithfu... [Score: 9.5 | Flagged for: agent, agentic, tool use, reasoning, deceptive] Authors: Hanxiao Li, Shutong Liu, et al.</description>
     </item>
     <item>
-      <title>Cloudra: Geometric Reasoning and Scientific Validation for Autonomous Reaction Mechanism Exploration</title>
-      <link>https://arxiv.org/abs/2611.02909</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.02909</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Autonomous reaction-mechanism exploration requires proposing reaction steps, preparing three-dimensional structures, and determining which reactant and product a computed saddle point connects. Large language model (LLM) agents can misjudge spatial relationships and confuse a computed structure with... [Score: 9.5 | Flagged for: agent, multi-agent, autonomous, reasoning, llm] Authors: Chengyi Yang, Qianxin Zhou, et al.</description>
-    </item>
-    <item>
       <title>Can Mechanistic Interpretability Help Explain LLM Agent Failures? A Case Study on Web Element Hallucination</title>
       <link>https://arxiv.org/abs/2611.18514</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2611.18514</guid>
@@ -153,13 +139,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.06881</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <description>For robots to operate reliably in commercial and industrial applications, they must persistently perform specific tasks with known variations in object shape and pose. We call this Variational Automation (VA) to differentiate these settings from fixed automation. Inspired by recent papers on Agentic... [Score: 9.0 | Flagged for: agent, agentic, interpret, robot, robotics] Authors: Shuangyu Xie, Kaiyuan Chen, et al.</description>
-    </item>
-    <item>
-      <title>From Single-Agent Self-Discovery to Multi-Agent Adaptation: Scaling Laws of Partner Feedback and Convention Rigidity in Meta Reinforcement Learning Algorithms</title>
-      <link>https://arxiv.org/abs/2611.01742</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.01742</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <description>A key milestone toward Recursive Self-Improvement (RSI) is replacing hand-crafted optimizers with meta-learned update rules (such as Disco103 and OPEN) that discover how agents learn. Yet when a self-discovered RL model trains with adapting teammates, does co-evolution sustain capability gains or tr... [Score: 9.0 | Flagged for: recursive self-improvement, agent, multi-agent, robot, robotics] Authors: Haomin Luo, Ersha Li</description>
     </item>
     <item>
       <title>Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents</title>
@@ -216,6 +195,27 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.17549</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <description>Multi-turn conversational human-robot interaction (HRI) continues to be a challenging problem in robotics, as many existing systems rely on rigid, command-driven interfaces that can be unintuitive for users. Recent advances in Large Language Models (LLMs) provide a promising direction, given their a... [Score: 8.5 | Flagged for: planning, reasoning, interpret, robot, robotics] Authors: Deepu Krishnareddy, Mohammad Haziq Khan, et al.</description>
+    </item>
+    <item>
+      <title>Selective Cooperative Perception via Blind Spot Reasoning and Agentic Dialogue with Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2611.10819</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.10819</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Real-time cooperative perception (CP) in multi-agent traffic environments is highly resource-intensive, which posing scalability challenges for large-scale deployment. Efficiency can be significantly improved by selectively performing CP only in safety-critical scenarios and for key occluding object... [Score: 8.5 | Flagged for: agent, multi-agent, agentic, reasoning, language model] Authors: Chengyuan Ma, Shixiao Liang, et al.</description>
+    </item>
+    <item>
+      <title>Alignment by Confident Debate: Preference Learning from Multi-Agent Debate</title>
+      <link>https://arxiv.org/abs/2611.09568</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.09568</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Post-training language models for reasoning typically rely on gold answers, task-specific verifiers, or learned reward models, limiting scalability when such signals are scarce. Multi-agent debate offers a self-supervised alternative, but converting debate into reliable training supervision remains ... [Score: 8.5 | Flagged for: agent, multi-agent, reasoning, alignment, language model] Authors: Nikhil Verma, Dingxian Wang, et al.</description>
+    </item>
+    <item>
+      <title>The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Chat AI</title>
+      <link>https://arxiv.org/abs/2611.08428</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.08428</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Chat remains the default surface for many large language model (LLM) tasks, even as agentic tools such as OpenCode excel at coding and automation. Yet the model sees the current dialogue but not the workspace around it. We explore meta access---giving the assistant a structured, permissioned view of... [Score: 8.5 | Flagged for: agent, agentic, llm, language model, retrieval] Authors: Julian Kunkel, Ali Doosthosseini</description>
     </item>
   </channel>
 </rss>

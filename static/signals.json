@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:42:06Z",
+  "generated_at": "2026-12-03T15:44:55Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -112,32 +112,6 @@
         "embodied",
         "robot",
         "robotics"
-      ]
-    },
-    {
-      "id": "2611.01449",
-      "source": "arxiv",
-      "title": "CONFIRM: Governing Scientific Reporting for Trustworthy Agentic Neuroimaging",
-      "url": "https://arxiv.org/abs/2611.01449",
-      "authors": [
-        "Yuxiang Wei",
-        "Lijing Zhu",
-        "Qizhen Lan",
-        "Yanteng Zhang"
-      ],
-      "summary": "Large language model (LLM) agents can autonomously run neuroimaging analyses from research questions to reported findings. Existing agentic systems use tools to check that code runs and reported values match its output, but rely on LLM judgment to decide which results warrant scientific reporting. We show that LLM judges endorse site-confounded findings even when the confound is presented as evidence. We present \\textbf{CONFIRM}, a framework that separates running an analysis from deciding which findings to report. CONFIRM encodes each hypothesis as a machine-readable, pre-specified analysis p",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-01",
-      "score": 10.5,
-      "raw_score": 21,
-      "matched_keywords": [
-        "agi",
-        "agent",
-        "agentic",
-        "autonomous",
-        "llm",
-        "language model"
       ]
     },
     {
@@ -402,31 +376,6 @@
       ]
     },
     {
-      "id": "2611.02909",
-      "source": "arxiv",
-      "title": "Cloudra: Geometric Reasoning and Scientific Validation for Autonomous Reaction Mechanism Exploration",
-      "url": "https://arxiv.org/abs/2611.02909",
-      "authors": [
-        "Chengyi Yang",
-        "Qianxin Zhou",
-        "Yang Li"
-      ],
-      "summary": "Autonomous reaction-mechanism exploration requires proposing reaction steps, preparing three-dimensional structures, and determining which reactant and product a computed saddle point connects. Large language model (LLM) agents can misjudge spatial relationships and confuse a computed structure with the species or step they intended to study.\n  We present Cloudra, a multi-agent framework that constrains mechanistic output through a Delivery DAG of chemical objects. Species nodes carry geometries and bonding topology; elementary-step edges carry transition states and reaction connections betwee",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-02",
-      "score": 9.5,
-      "raw_score": 19,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "autonomous",
-        "reasoning",
-        "llm",
-        "language model"
-      ]
-    },
-    {
       "id": "2611.18514",
       "source": "arxiv",
       "title": "Can Mechanistic Interpretability Help Explain LLM Agent Failures? A Case Study on Web Element Hallucination",
@@ -554,30 +503,6 @@
         "robotics",
         "llm",
         "automation"
-      ]
-    },
-    {
-      "id": "2611.01742",
-      "source": "arxiv",
-      "title": "From Single-Agent Self-Discovery to Multi-Agent Adaptation: Scaling Laws of Partner Feedback and Convention Rigidity in Meta Reinforcement Learning Algorithms",
-      "url": "https://arxiv.org/abs/2611.01742",
-      "authors": [
-        "Haomin Luo",
-        "Ersha Li"
-      ],
-      "summary": "A key milestone toward Recursive Self-Improvement (RSI) is replacing hand-crafted optimizers with meta-learned update rules (such as Disco103 and OPEN) that discover how agents learn. Yet when a self-discovered RL model trains with adapting teammates, does co-evolution sustain capability gains or trap agents in brittle conventions? Across 1,800+ runs in continuous collective robotics (VMAS) and discrete coordination (Overcooked), we establish five laws of multi-agent adaptation. First, four-cell counterfactual partner swaps expose an evaluation illusion: apparent team progress often masks foca",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-01",
-      "score": 9.0,
-      "raw_score": 18,
-      "matched_keywords": [
-        "recursive self-improvement",
-        "agent",
-        "multi-agent",
-        "robot",
-        "robotics",
-        "scaling"
       ]
     },
     {
@@ -981,29 +906,26 @@
       ]
     },
     {
-      "id": "2611.03584",
+      "id": "2612.03884",
       "source": "arxiv",
-      "title": "TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation",
-      "url": "https://arxiv.org/abs/2611.03584",
+      "title": "Learning over Imagined Observations for N-Agent Ad Hoc Teamwork",
+      "url": "https://arxiv.org/abs/2612.03884",
       "authors": [
-        "Utkarsh A. Mishra",
-        "Alperen Degirmenci",
-        "Yongxin Chen",
-        "Danfei Xu"
+        "Felipe Procaci Kestelman",
+        "Mateus Levi Simões Fernandes",
+        "Alberto Sardinha"
       ],
-      "summary": "Open-world robotic mobile manipulation requires acting in physical environments with only partial information. While recent Large Vision-Language Model (LVLM) agents show strong open-world reasoning capabilities, existing architectures that rely on direct tool calling struggle with geometric uncertainty and thus are limited to fully-observable tabletop environments. In contrast, Task and Motion Planning (TAMP) systems can solve long-horizon tasks under partial observability but incur high computational costs and require closed worlds. We propose \\textbf{TAMPAgent}, an agentic planning framewor",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-02",
-      "score": 8.5,
-      "raw_score": 17,
+      "summary": "N-agent ad hoc teamwork (NAHT) requires a controlled subteam of agents to cooperate with uncontrolled teammates whose behaviors are unknown in advance. Existing solutions are model-free and must experience many team compositions directly in the environment, which makes learning sample inefficient. We propose LION (Learning on Imagined Observations for N-agent Ad hoc teamwork), which brings model-based reinforcement learning to NAHT: a multi-agent world model is learned from the controlled agents' own interaction, and the controlled agents' policies are optimized on trajectories imagined with t",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-02",
+      "score": 8.0,
+      "raw_score": 16,
       "matched_keywords": [
+        "agi",
+        "world model",
         "agent",
-        "agentic",
-        "planning",
-        "reasoning",
-        "robot",
-        "language model"
+        "multi-agent"
       ]
     },
     {
@@ -1380,6 +1302,127 @@
       ]
     },
     {
+      "id": "2612.04274",
+      "source": "arxiv",
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "url": "https://arxiv.org/abs/2612.04274",
+      "authors": [
+        "Xiaobo Chen",
+        "Genliang Zhu",
+        "Ziyuan Wang",
+        "Chu Wang"
+      ],
+      "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff designs keep such requirements in seven preregistered layers with over 8,000 workflows and nine models, scored exactly with no LLM judge. We varied whether subagents see the full request or a brief, whether they return summaries or structured records, and whether the merger rereads the request. No interfac",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-02",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agi",
+        "agent",
+        "multi-agent",
+        "llm"
+      ]
+    },
+    {
+      "id": "2612.03493",
+      "source": "arxiv",
+      "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+      "url": "https://arxiv.org/abs/2612.03493",
+      "authors": [
+        "Jun He",
+        "Deying Yu"
+      ],
+      "summary": "Autonomous AI systems often scatter operational rules across reasoning harnesses, authorization gateways, coordination services, and execution targets. This normative fragmentation breaks cross-plane alignment, causing authority drift (admitting unauthorized actions) or discretion loss (blocking delegated ones). We introduce Agent Control as Code (ACaC), an implementation-independent contract over four primitives $N = (H, M, T, O)$: hard policies, mandates, defeasible tenets, and post-action obligations. ACaC unifies partial-observability correctness, compositional coverage, and scoped reasoni",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-02",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "autonomous",
+        "reasoning",
+        "alignment",
+        "rag"
+      ]
+    },
+    {
+      "id": "2611.41328",
+      "source": "arxiv",
+      "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
+      "url": "https://arxiv.org/abs/2611.41328",
+      "authors": [
+        "Alejandro H. Artiles",
+        "Amit Sinha",
+        "Martin Weiss",
+        "Anirudh Goyal"
+      ],
+      "summary": "AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating way to measure these capabilities, but existing multi-agent games either delegate tactical control to scripts, restrict a model to a single unit, or bury strategic reasoning under complex human interfaces. We introduce TextCraft, an open, text-native real-time strategy environment built around this combination of demands: a single model runs an entire sid",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-11-30",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "planning",
+        "reasoning",
+        "language model"
+      ]
+    },
+    {
+      "id": "2611.40554",
+      "source": "arxiv",
+      "title": "Multi-Level Analysis of Communication in Multi-Agent LLM Games",
+      "url": "https://arxiv.org/abs/2611.40554",
+      "authors": [
+        "Chaipat Tirapongprasert",
+        "Rajarshi Das",
+        "Parijat Dube"
+      ],
+      "summary": "A swarm of large language model (LLM) agents has demonstrated remarkable abilities in solving complex tasks by interacting and coordinating with one another at scale. In this work, we investigate how communication affects the behavior of LLMs in repeated multi-agent interactions with incomplete information, such as the Iterated Prisoner's Dilemma and Public Good Game. Our multi-level analysis of agents' signaling behavior, chain of thought, layer activations, and population dynamics reveals that communication generally allows honest agents to signal intent and repair reputations while providin",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-11-30",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "chain of thought",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2611.39755",
+      "source": "arxiv",
+      "title": "Multi-Agent System for Orchestrating Retrieval and Multimodal Reasoning in Cloud Environments",
+      "url": "https://arxiv.org/abs/2611.39755",
+      "authors": [
+        "Shuo Yang",
+        "Xinran Zheng",
+        "Jinfeng Xu",
+        "Jinze Li"
+      ],
+      "summary": "Intelligent reasoning services in cloud environments increasingly support knowledge-intensive tasks such as multimodal generation and fact-checking. While large language models have greatly improved individual reasoning capability, existing systems often rely on single-agent designs and fixed inference pipelines, which are brittle under unreliable retrieval and partial execution failures. In this paper, we propose OR$^2$-MAS, a retrieval-augmented multi-agent framework designed to improve the robustness and efficiency of intelligent reasoning services through state-aware orchestration. OR$^2$-",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-11-29",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "reasoning",
+        "language model",
+        "retrieval"
+      ]
+    },
+    {
       "id": "2611.32813",
       "source": "arxiv",
       "title": "Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning",
@@ -1455,72 +1498,28 @@
       ]
     },
     {
-      "id": "2611.38541",
+      "id": "2611.39967",
       "source": "arxiv",
-      "title": "Self-Simulation as Knowledge Restatement in LLM Agents",
-      "url": "https://arxiv.org/abs/2611.38541",
+      "title": "ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2611.39967",
       "authors": [
-        "Mu Chen",
-        "Zhimei Chen"
+        "Shreyan Ganguly",
+        "Tirtho Roy",
+        "Zhanhong Jiang",
+        "Adarsh Krishnamurthy"
       ],
-      "summary": "Large language model (LLM) agents increasingly imagine the outcome of an action before acting. Top-leading solutions let the LLM simulate the next observation of each candidate action and choose among the imagined futures, crediting the gains to its knowledge of the environment. However, we find that self-simulation mostly tells an agent what it already knows, and that its value lies in restating the agent's own beliefs about each candidate at the point of choice. In ALFWorld, with planner-optimal actions as ground truth, true next observations raise the decision accuracy of three open LLMs by",
-      "category": "cs.CL",
-      "tag": "Research",
-      "published_at": "2026-11-28",
-      "score": 7.0,
-      "raw_score": 14,
-      "matched_keywords": [
-        "agi",
-        "agent",
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "2611.35547",
-      "source": "arxiv",
-      "title": "Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies",
-      "url": "https://arxiv.org/abs/2611.35547",
-      "authors": [
-        "Akash Das",
-        "Ishan Roy"
-      ],
-      "summary": "Multi-agent systems increasingly rely on societies of language-model agents differing in capability, reasoning behavior, functional role, and social position. While diversity can offer complementary information, interaction can also cause agents to overweight socially influential signals and amplify collective error. We study this through a social-epistemic framework treating collective reasoning as an evolving process shaped by agent diversity, interaction topology, social status, and the alignment between social influence and epistemic competence. Across controlled experiments spanning heter",
+      "summary": "Recent advances in agentic retrieval-augmented generation (RAG) enable models to iteratively search and reason over external evidence, while multimodal agents further extend these capabilities through visual inspection. However, selecting relevant image-text records and fine-grained visual evidence under limited tool budgets remains challenging, and how these decisions affect the predictability of answer correctness is not well understood. We introduce ViBES, an open-weight multimodal agent for evidence-grounded reasoning over indexed image-text collections that integrates iterative retrieval,",
       "category": "cs.MA",
       "tag": "Agents",
-      "published_at": "2026-11-26",
+      "published_at": "2026-11-29",
       "score": 7.0,
       "raw_score": 14,
       "matched_keywords": [
         "agent",
-        "multi-agent",
+        "agentic",
         "reasoning",
-        "alignment"
-      ]
-    },
-    {
-      "id": "2611.38542",
-      "source": "arxiv",
-      "title": "Yuheng: Toward Universal Progress Modeling through In-Context Learning and Semantic Alignment",
-      "url": "https://arxiv.org/abs/2611.38542",
-      "authors": [
-        "Zihao Liu",
-        "Chunfeng Wang",
-        "Xinpan Meng",
-        "Siyi Lang"
-      ],
-      "summary": "Generalizable task progress estimation is essential for embodied policy refinement, execution monitoring, and robotics data curation. However, prevailing reward and progress models rely on elapsed time over successful demonstrations and unanchored language instructions, miscalibrating intermediate milestones and hallucinating rising progress on stalled or failed rollouts despite training on massive corpora. In this technical report, we introduce Yuheng, a universal progress modeling framework built on in-context reference scale anchoring and calibrated semantic progress alignment. Given a task",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-28",
-      "score": 6.5,
-      "raw_score": 13,
-      "matched_keywords": [
-        "alignment",
-        "embodied",
-        "robot",
-        "robotics",
-        "in-context learning"
+        "retrieval",
+        "rag"
       ]
     }
   ]

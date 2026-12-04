@@ -5,7 +5,7 @@
     <link>https://survivingthesingularity.com/signals</link>
     <description>Algorithmically swept arXiv research ranked by singularity relevance. Not human-curated.</description>
     <language>en-us</language>
-   <lastBuildDate>Thu, 03 Dec 2026 15:44:55 +0000</lastBuildDate>
+   <lastBuildDate>Fri, 04 Dec 2026 21:25:55 +0000</lastBuildDate>
     <atom:link href="https://survivingthesingularity.com/signals.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Do We Still Need Reinforcement Learning When We Can Read the World Model?</title>
@@ -36,6 +36,20 @@
       <description>Foundation models such as GPT and Claude have shown strong capabilities in spatial understanding and embodied intelligence. These advances make agentic robotics a promising path toward artificial general intelligence in robotics. However, we find that using foundation models to control robots poses ... [Score: 11.0 | Flagged for: artificial general intelligence, foundation model, agent, agentic, embodied] Authors: Qinfeng Zhu, Weiguang Zhao, et al.</description>
     </item>
     <item>
+      <title>StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery</title>
+      <link>https://arxiv.org/abs/2612.06134</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06134</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Autonomous vulnerability discovery agents powered by large language models (LLMs) hold promise for auditing production codebases, yet enabling them to recursively self-improve (RSI) from their own execution trajectories faces three obstacles: (i) historical benchmark contamination that leaks ground-... [Score: 10.5 | Flagged for: recursive self-improvement, agent, agentic, autonomous, llm] Authors: Jingyang Lu, Jingwei Zhang, et al.</description>
+    </item>
+    <item>
+      <title>Agentic Policies: A Tutorial</title>
+      <link>https://arxiv.org/abs/2612.06301</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06301</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than language and vision data. Agentic policies take a dif... [Score: 10.0 | Flagged for: foundation model, agent, agentic, reasoning, robot] Authors: Benjamin A. Christie, Simon Stepputtis, et al.</description>
+    </item>
+    <item>
       <title>Agentic AI for Intent Management and Control in Autonomous Communication Networks</title>
       <link>https://arxiv.org/abs/2611.31223</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2611.31223</guid>
@@ -55,6 +69,20 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.16082</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <description>Turbulence modeling relies on human choices of closure form, physical inputs, and tunable parameters. Training closures a posteriori is efficient only with gradients through long chaotic rollouts, which few solvers provide. Most a posteriori approaches therefore resort to gradient-free optimization,... [Score: 10.0 | Flagged for: agent, multi-agent, agentic, autonomous, llm] Authors: Yi Liu, Xiantao Fan, et al.</description>
+    </item>
+    <item>
+      <title>USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education</title>
+      <link>https://arxiv.org/abs/2612.06141</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06141</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs.... [Score: 9.5 | Flagged for: agi, agent, agentic, llm, retrieval] Authors: Nathan Elger, Jun Zhou, et al.</description>
+    </item>
+    <item>
+      <title>A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement</title>
+      <link>https://arxiv.org/abs/2612.05702</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05702</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interactions can obscure the causes of failures in long execution trajectories, complicating diagnosis and re... [Score: 9.5 | Flagged for: agent, multi-agent, autonomous, reasoning, llm] Authors: Junjie Wang, Yawen Wang, et al.</description>
     </item>
     <item>
       <title>SOARS: System One Assisted Reranking for Agentic Search</title>
@@ -104,6 +132,13 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.12835</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
       <description>As large language models become more capable agents, they can exhibit deceptive behaviors, cheating human for higher rewards while appearing helpful. We attribute this failure to evaluation-side partial observability, where models are evaluated mainly from final outcome, without checking the faithfu... [Score: 9.5 | Flagged for: agent, agentic, tool use, reasoning, deceptive] Authors: Hanxiao Li, Shutong Liu, et al.</description>
+    </item>
+    <item>
+      <title>ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors</title>
+      <link>https://arxiv.org/abs/2612.05833</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05833</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A humanoid working among people must adjust its motion as the scene changes and reconsider what to do only when adjustment fails. Language models reason slowly, so agentic robot policies either follow a program written in advance or consult the model at every step. Neither decides when to reason: wh... [Score: 9.0 | Flagged for: agent, agentic, reasoning, humanoid, robot] Authors: Wontaek Kim, Daesol Cho, et al.</description>
     </item>
     <item>
       <title>Can Mechanistic Interpretability Help Explain LLM Agent Failures? A Case Study on Web Element Hallucination</title>
@@ -181,41 +216,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.17110</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <description>Embodied foundation models hinge on diverse robot interaction data, which are costly to collect. Egocentric human videos offer a complementary source of experience, and latent action models (LAMs) provide a popular means of leveraging these videos for policy supervision. Compared with world-action m... [Score: 8.5 | Flagged for: agi, foundation model, embodied, robot, scaling] Authors: Jiachun Jin, Zetong Zhou, et al.</description>
-    </item>
-    <item>
-      <title>Shared Item-Level Error Limits the Aggregation of Small Language Models in Fermi Estimation</title>
-      <link>https://arxiv.org/abs/2611.16315</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.16315</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Multi-agent systems of language models are often motivated by an averaging argument: if the agents' errors are unbiased and independent, the error of an aggregate of N answers falls as 1/sqrt(N). Fermi estimation, whose continuous answers are aggregated on the logarithmic scale, permits a direct tes... [Score: 8.5 | Flagged for: agi, agent, multi-agent, language model, rag] Authors: Carolina Fortuna, Blaz Bertalanic</description>
-    </item>
-    <item>
-      <title>Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics</title>
-      <link>https://arxiv.org/abs/2611.17549</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.17549</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Multi-turn conversational human-robot interaction (HRI) continues to be a challenging problem in robotics, as many existing systems rely on rigid, command-driven interfaces that can be unintuitive for users. Recent advances in Large Language Models (LLMs) provide a promising direction, given their a... [Score: 8.5 | Flagged for: planning, reasoning, interpret, robot, robotics] Authors: Deepu Krishnareddy, Mohammad Haziq Khan, et al.</description>
-    </item>
-    <item>
-      <title>Selective Cooperative Perception via Blind Spot Reasoning and Agentic Dialogue with Vision-Language Models</title>
-      <link>https://arxiv.org/abs/2611.10819</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.10819</guid>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Real-time cooperative perception (CP) in multi-agent traffic environments is highly resource-intensive, which posing scalability challenges for large-scale deployment. Efficiency can be significantly improved by selectively performing CP only in safety-critical scenarios and for key occluding object... [Score: 8.5 | Flagged for: agent, multi-agent, agentic, reasoning, language model] Authors: Chengyuan Ma, Shixiao Liang, et al.</description>
-    </item>
-    <item>
-      <title>Alignment by Confident Debate: Preference Learning from Multi-Agent Debate</title>
-      <link>https://arxiv.org/abs/2611.09568</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.09568</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Post-training language models for reasoning typically rely on gold answers, task-specific verifiers, or learned reward models, limiting scalability when such signals are scarce. Multi-agent debate offers a self-supervised alternative, but converting debate into reliable training supervision remains ... [Score: 8.5 | Flagged for: agent, multi-agent, reasoning, alignment, language model] Authors: Nikhil Verma, Dingxian Wang, et al.</description>
-    </item>
-    <item>
-      <title>The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Chat AI</title>
-      <link>https://arxiv.org/abs/2611.08428</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08428</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Chat remains the default surface for many large language model (LLM) tasks, even as agentic tools such as OpenCode excel at coding and automation. Yet the model sees the current dialogue but not the workspace around it. We explore meta access---giving the assistant a structured, permissioned view of... [Score: 8.5 | Flagged for: agent, agentic, llm, language model, retrieval] Authors: Julian Kunkel, Ali Doosthosseini</description>
     </item>
   </channel>
 </rss>

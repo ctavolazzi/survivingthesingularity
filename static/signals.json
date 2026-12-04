@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:44:55Z",
+  "generated_at": "2026-12-04T21:25:55Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -115,6 +115,58 @@
       ]
     },
     {
+      "id": "2612.06134",
+      "source": "arxiv",
+      "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+      "url": "https://arxiv.org/abs/2612.06134",
+      "authors": [
+        "Jingyang Lu",
+        "Jingwei Zhang",
+        "Jialin Yu",
+        "Ting Liu"
+      ],
+      "summary": "Autonomous vulnerability discovery agents powered by large language models (LLMs) hold promise for auditing production codebases, yet enabling them to recursively self-improve (RSI) from their own execution trajectories faces three obstacles: (i) historical benchmark contamination that leaks ground-truth labels or inverts pre/post-fix polarity; (ii) a post-fix specificity collapse, where end-to-end agents achieve high pre-fix recall (74.84%-76.96%) but near-random post-fix specificity (39.22%-43.12%); and (iii) high-variance stochastic optimization, where a 14%-15% per-sample trajectory flip r",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-03",
+      "score": 10.5,
+      "raw_score": 21,
+      "matched_keywords": [
+        "recursive self-improvement",
+        "agent",
+        "agentic",
+        "autonomous",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.06301",
+      "source": "arxiv",
+      "title": "Agentic Policies: A Tutorial",
+      "url": "https://arxiv.org/abs/2612.06301",
+      "authors": [
+        "Benjamin A. Christie",
+        "Simon Stepputtis",
+        "Dylan P. Losey"
+      ],
+      "summary": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than language and vision data. Agentic policies take a different route: they pair an off-the-shelf language or vision-language model with a harness that the designer builds to connect the model to the robot. The model is never trained on the robot or task. Instead, it uses its common-sense reasoning in a closed loop: it decides what to sense or how to move",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-03",
+      "score": 10.0,
+      "raw_score": 20,
+      "matched_keywords": [
+        "foundation model",
+        "agent",
+        "agentic",
+        "reasoning",
+        "robot",
+        "robotics",
+        "language model"
+      ]
+    },
+    {
       "id": "2611.31223",
       "source": "arxiv",
       "title": "Agentic AI for Intent Management and Control in Autonomous Communication Networks",
@@ -188,6 +240,58 @@
         "multi-agent",
         "agentic",
         "autonomous",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.06141",
+      "source": "arxiv",
+      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+      "url": "https://arxiv.org/abs/2612.06141",
+      "authors": [
+        "Nathan Elger",
+        "Jun Zhou",
+        "Ben Torkian",
+        "Adam Frederiksen"
+      ],
+      "summary": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs. We characterize the platform through four representative workload families: academic question answering, agentic programming, retrieval-augmented generation (RAG), and multimodal image understanding, complemented by a concurrent inference benchmark.\n  On 1,500 MMLU requests across five models, Nemo",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-03",
+      "score": 9.5,
+      "raw_score": 19,
+      "matched_keywords": [
+        "agi",
+        "agent",
+        "agentic",
+        "llm",
+        "retrieval",
+        "rag"
+      ]
+    },
+    {
+      "id": "2612.05702",
+      "source": "arxiv",
+      "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+      "url": "https://arxiv.org/abs/2612.05702",
+      "authors": [
+        "Junjie Wang",
+        "Yawen Wang",
+        "Mengzhuo Chen",
+        "Xiaofei Xie"
+      ],
+      "summary": "Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interactions can obscure the causes of failures in long execution trajectories, complicating diagnosis and repair. This survey reviews trajectory analysis for failure attribution and system enhancement in LLM agents. We examine 55 papers published between early 2025 and April 2026 across software engineering, artificial intelligence, and human-computer interaction. We organize the literature around five di",
+      "category": "cs.CL",
+      "tag": "Research",
+      "published_at": "2026-12-03",
+      "score": 9.5,
+      "raw_score": 19,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "autonomous",
+        "reasoning",
         "llm",
         "language model"
       ]
@@ -372,6 +476,32 @@
         "tool use",
         "reasoning",
         "deceptive",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.05833",
+      "source": "arxiv",
+      "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+      "url": "https://arxiv.org/abs/2612.05833",
+      "authors": [
+        "Wontaek Kim",
+        "Daesol Cho",
+        "Jeongeun Park",
+        "Minjung Kim"
+      ],
+      "summary": "A humanoid working among people must adjust its motion as the scene changes and reconsider what to do only when adjustment fails. Language models reason slowly, so agentic robot policies either follow a program written in advance or consult the model at every step. Neither decides when to reason: whether a change requires a new decision or only an adjustment of the running motion. We present ADLIB, a humanoid loco-manipulation system with on-demand reasoning. A language agent (LA) decides what by choosing a motion from a library. A fast decision model (DM), a non-generative vision-language mod",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-03",
+      "score": 9.0,
+      "raw_score": 18,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "reasoning",
+        "humanoid",
+        "robot",
         "language model"
       ]
     },
@@ -855,52 +985,76 @@
       ]
     },
     {
-      "id": "2611.05058",
+      "id": "2612.05939",
       "source": "arxiv",
-      "title": "Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action",
-      "url": "https://arxiv.org/abs/2611.05058",
+      "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+      "url": "https://arxiv.org/abs/2612.05939",
       "authors": [
-        "Yihang Liu",
-        "Yiming Chen",
-        "Mingzhe Zheng"
+        "Ziwei Yan",
+        "Yunkai Dang",
+        "Tianyu Ding",
+        "Qi Fan"
       ],
-      "summary": "Recent multimodal language models can reason directly about robot scenes, but it is unclear whether they need to repeatedly reinterpret raw visual observations at every step of an interaction. We propose shifting routine spatial reasoning from images to text and symbols through a 3D geometric abstraction that is refreshed locally from observations and read directly by the language models. Specifically, our interface represents scene geometry via typed, evidence-aware symbolic references to object parts, grounds them from calibrated RGB-D, and returns compact textual checkpoints with metric res",
+      "summary": "Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reasoning ability, but processing high-resolution images remains challenging. Existing agent methods enhance the visual perception ability of MLLMs, and multi-agent systems further improve complex reasoning by splitting tasks and assigning them to specialized roles. However, as multi-agent interactions increase, the shared history grows longer without clear links between visual findings and reasoning ",
       "category": "cs.AI",
       "tag": "Research",
-      "published_at": "2026-11-03",
-      "score": 8.5,
-      "raw_score": 17,
+      "published_at": "2026-12-03",
+      "score": 8.0,
+      "raw_score": 16,
       "matched_keywords": [
         "agent",
-        "agentic",
+        "multi-agent",
         "reasoning",
-        "interpret",
-        "robot",
+        "llm",
         "language model"
       ]
     },
     {
-      "id": "2611.04972",
+      "id": "2612.05507",
       "source": "arxiv",
-      "title": "Caging Vision-Language Navigation for Legged Robots via Barrier-Certified Safety Architecture",
-      "url": "https://arxiv.org/abs/2611.04972",
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "url": "https://arxiv.org/abs/2612.05507",
       "authors": [
-        "Abhijeet M. Kulkarni",
-        "Saimouli Katragadda",
-        "Yuze Du",
-        "Zijun Sha"
+        "Manh Quy Nguyen",
+        "Ngoc Dung Nguyen",
+        "Dinh Hoan Trinh",
+        "Manh Quan Tran"
       ],
-      "summary": "By harnessing the inherent commonsense capabilities of pretrained Large Language Models (LLMs) and Vision-Language Models (VLMs), current Vision-Language Action(VLA) models for legged robots excel at interpreting language-based navigation commands but lack the physical grounding and explicit safety assurance required for real-world operation. Therefore, this paper aims to cage Legged-Vision-Language Navigation (VLN) through a safety architecture that provides physical grounding and ensures navigation safety. The key idea is not to abandon the powerful capabilities of end-to-end VLA planning, b",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-03",
-      "score": 8.5,
-      "raw_score": 17,
+      "summary": "Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and agentic abilities of frontier-scale pretrained models. We present VAI-1.3, a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model. Rather than adapting an already aligned model, VAI-1.3 rebuilds an end-to-end adaptation and post-training pipeline: continual pretraining (CPT), two-stage supervised fine-tuning (SFT-8K and SFT-128K), multi-environment reinforcement learning with verifia",
+      "category": "cs.CL",
+      "tag": "Research",
+      "published_at": "2026-12-03",
+      "score": 8.0,
+      "raw_score": 16,
       "matched_keywords": [
-        "agi",
-        "planning",
-        "interpret",
-        "robot",
+        "agent",
+        "agentic",
+        "reasoning",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.05065",
+      "source": "arxiv",
+      "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.05065",
+      "authors": [
+        "Ruiyi Yang",
+        "Du Yin",
+        "Lihuan Li",
+        "Hao Xue"
+      ],
+      "summary": "LLM agents perform web and tool tasks through dependent actions, where an early error can redirect subsequent execution. Recovering requires deciding what to revise, what to retain, and how to continue within the remaining budget. We present EDGAR (Experience- and Graph-guided Agent Recovery), a framework for adaptive recovery with a frozen language model. Successful and failed training episodes guide a verifier in diagnosing the current trajectory and provide reusable approaches for continuation. An execution dependency graph supplies revision candidates and relevant history, while a persiste",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-03",
+      "score": 8.0,
+      "raw_score": 16,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "reasoning",
         "llm",
         "language model"
       ]
@@ -1302,6 +1456,56 @@
       ]
     },
     {
+      "id": "2612.06015",
+      "source": "arxiv",
+      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+      "url": "https://arxiv.org/abs/2612.06015",
+      "authors": [
+        "Jiale Liu",
+        "Guanguan Ke",
+        "Shaokun Zhang",
+        "Xinchen Zhang"
+      ],
+      "summary": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. Each task provides an interactive sandbox with 3D rendering and an in-loop solver, wh",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-03",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "llm",
+        "language model",
+        "rag"
+      ]
+    },
+    {
+      "id": "2612.05645",
+      "source": "arxiv",
+      "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
+      "url": "https://arxiv.org/abs/2612.05645",
+      "authors": [
+        "Haoyue Zhang",
+        "Zeyu Liu",
+        "Jinghe Zhao",
+        "Hualei Zhang"
+      ],
+      "summary": "Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions. However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and isolated sentences or fixed-length chunks, ignoring cross-turn semantic dependencies and leading to severe redundancy and fragmentation. To address these issues, we propose \\textbf{E2Mem}, an efficient evolution paradigm for agentic memory via \\textit{Reasoning within Semantic Boundaries}. E2Mem redefines the basic memory",
+      "category": "cs.CL",
+      "tag": "Research",
+      "published_at": "2026-12-03",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "reasoning",
+        "llm",
+        "rag"
+      ]
+    },
+    {
       "id": "2612.04274",
       "source": "arxiv",
       "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
@@ -1313,8 +1517,8 @@
         "Chu Wang"
       ],
       "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff designs keep such requirements in seven preregistered layers with over 8,000 workflows and nine models, scored exactly with no LLM judge. We varied whether subagents see the full request or a brief, whether they return summaries or structured records, and whether the merger rereads the request. No interfac",
-      "category": "cs.AI",
-      "tag": "Research",
+      "category": "cs.MA",
+      "tag": "Agents",
       "published_at": "2026-12-02",
       "score": 7.5,
       "raw_score": 15,
@@ -1323,203 +1527,6 @@
         "agent",
         "multi-agent",
         "llm"
-      ]
-    },
-    {
-      "id": "2612.03493",
-      "source": "arxiv",
-      "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
-      "url": "https://arxiv.org/abs/2612.03493",
-      "authors": [
-        "Jun He",
-        "Deying Yu"
-      ],
-      "summary": "Autonomous AI systems often scatter operational rules across reasoning harnesses, authorization gateways, coordination services, and execution targets. This normative fragmentation breaks cross-plane alignment, causing authority drift (admitting unauthorized actions) or discretion loss (blocking delegated ones). We introduce Agent Control as Code (ACaC), an implementation-independent contract over four primitives $N = (H, M, T, O)$: hard policies, mandates, defeasible tenets, and post-action obligations. ACaC unifies partial-observability correctness, compositional coverage, and scoped reasoni",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-12-02",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "autonomous",
-        "reasoning",
-        "alignment",
-        "rag"
-      ]
-    },
-    {
-      "id": "2611.41328",
-      "source": "arxiv",
-      "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
-      "url": "https://arxiv.org/abs/2611.41328",
-      "authors": [
-        "Alejandro H. Artiles",
-        "Amit Sinha",
-        "Martin Weiss",
-        "Anirudh Goyal"
-      ],
-      "summary": "AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating way to measure these capabilities, but existing multi-agent games either delegate tactical control to scripts, restrict a model to a single unit, or bury strategic reasoning under complex human interfaces. We introduce TextCraft, an open, text-native real-time strategy environment built around this combination of demands: a single model runs an entire sid",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-30",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "planning",
-        "reasoning",
-        "language model"
-      ]
-    },
-    {
-      "id": "2611.40554",
-      "source": "arxiv",
-      "title": "Multi-Level Analysis of Communication in Multi-Agent LLM Games",
-      "url": "https://arxiv.org/abs/2611.40554",
-      "authors": [
-        "Chaipat Tirapongprasert",
-        "Rajarshi Das",
-        "Parijat Dube"
-      ],
-      "summary": "A swarm of large language model (LLM) agents has demonstrated remarkable abilities in solving complex tasks by interacting and coordinating with one another at scale. In this work, we investigate how communication affects the behavior of LLMs in repeated multi-agent interactions with incomplete information, such as the Iterated Prisoner's Dilemma and Public Good Game. Our multi-level analysis of agents' signaling behavior, chain of thought, layer activations, and population dynamics reveals that communication generally allows honest agents to signal intent and repair reputations while providin",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-30",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "chain of thought",
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "2611.39755",
-      "source": "arxiv",
-      "title": "Multi-Agent System for Orchestrating Retrieval and Multimodal Reasoning in Cloud Environments",
-      "url": "https://arxiv.org/abs/2611.39755",
-      "authors": [
-        "Shuo Yang",
-        "Xinran Zheng",
-        "Jinfeng Xu",
-        "Jinze Li"
-      ],
-      "summary": "Intelligent reasoning services in cloud environments increasingly support knowledge-intensive tasks such as multimodal generation and fact-checking. While large language models have greatly improved individual reasoning capability, existing systems often rely on single-agent designs and fixed inference pipelines, which are brittle under unreliable retrieval and partial execution failures. In this paper, we propose OR$^2$-MAS, a retrieval-augmented multi-agent framework designed to improve the robustness and efficiency of intelligent reasoning services through state-aware orchestration. OR$^2$-",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-29",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "reasoning",
-        "language model",
-        "retrieval"
-      ]
-    },
-    {
-      "id": "2611.32813",
-      "source": "arxiv",
-      "title": "Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning",
-      "url": "https://arxiv.org/abs/2611.32813",
-      "authors": [
-        "Kaidi Zhang",
-        "Pengyuan Guo",
-        "Zhengtong Xu",
-        "Caiyi Zhang"
-      ],
-      "summary": "Long-horizon manipulation requires robots to translate task intent into physical interactions as the scene changes. Vision-language models (VLMs) offer semantic and spatial reasoning, while visuomotor policies provide fine-grained control. Yet ambiguous goals and dependencies between actions make their integration challenging. We introduce Atomic Policy, a framework that composes learned manipulation skills through grounded steering and execution feedback. A VLM estimates the symbolic state and goal, and a PDDL solver constructs a skill plan. An agentic harness steers each skill through langua",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-24",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "reasoning",
-        "robot",
-        "language model"
-      ]
-    },
-    {
-      "id": "2611.31173",
-      "source": "arxiv",
-      "title": "EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation",
-      "url": "https://arxiv.org/abs/2611.31173",
-      "authors": [
-        "Fan Xu",
-        "Zhongtao Wang",
-        "Hao Wu",
-        "Yitong Zhu"
-      ],
-      "summary": "Long-horizon robotic manipulation demands reliable execution across interdependent stages, yet standalone World-Action Models (WAMs) suffer from compounding physical errors, while stateless Vision-Language Model (VLM) supervision incurs prohibitive chunkwise latency and lacks 3D spatial persistence. We present EmboEagle, a closed-loop agentic framework that unifies subtask-conditioned WAM control, latent-space adaptive supervision, and memory-guided geometric recovery. First, we adapt sequential WAMs via decoupled two-stage flow matching that preserves cross-stage visual history while calibrat",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-23",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "embodied",
-        "robot",
-        "language model"
-      ]
-    },
-    {
-      "id": "2611.31098",
-      "source": "arxiv",
-      "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
-      "url": "https://arxiv.org/abs/2611.31098",
-      "authors": [
-        "Jinzhong Gu",
-        "Jiakai Chen",
-        "Xinyi Cao",
-        "Yan Shen"
-      ],
-      "summary": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs fai",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-23",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "self-improving",
-        "agent",
-        "agentic",
-        "robot",
-        "scaling"
-      ]
-    },
-    {
-      "id": "2611.39967",
-      "source": "arxiv",
-      "title": "ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning",
-      "url": "https://arxiv.org/abs/2611.39967",
-      "authors": [
-        "Shreyan Ganguly",
-        "Tirtho Roy",
-        "Zhanhong Jiang",
-        "Adarsh Krishnamurthy"
-      ],
-      "summary": "Recent advances in agentic retrieval-augmented generation (RAG) enable models to iteratively search and reason over external evidence, while multimodal agents further extend these capabilities through visual inspection. However, selecting relevant image-text records and fine-grained visual evidence under limited tool budgets remains challenging, and how these decisions affect the predictability of answer correctness is not well understood. We introduce ViBES, an open-weight multimodal agent for evidence-grounded reasoning over indexed image-text collections that integrates iterative retrieval,",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-29",
-      "score": 7.0,
-      "raw_score": 14,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "reasoning",
-        "retrieval",
-        "rag"
       ]
     }
   ]

@@ -1,0 +1,88 @@
+# Ruby Roth-Jones: every line they say
+
+From the book at edit 606 (5 Dec 2026), in book order. Who says each line was decided by readers going
+through the whole book. "L" is the line number in the built text (`build_book.py`, book.txt). A line marked (whole
+paragraph) has quotes from more than one speaker that could not be split, so the paragraph is given.
+
+72 lines.
+
+## Chapter 8: Elijah Madrona
+
+- L670: "You answer everybody."
+- L673: "The replies. Under your video. You answered all of them the first day. I read them."
+- L675: "Nobody does that, man. / The forklift lady. The drummer. Some guy named Earl who thinks you're a demon, and you wrote Earl three paragraphs. There's way too many now. You must have given up."
+- L677: "Then you have to stop that."
+- L679: "Because there's four thousand of them and one of you. And on your next video, maybe it's eight thousand. Do you know how this game goes? You don't have time to do the important work and engage with everyone. It's okay to let some things go. / Ruby."
+- L682: "Damn, that was brave, bro. That was brave. I admire the hustle."
+- L684: "Well, I know, because allegedly you're not selling anything. / You were the only one up there who didn't sound like a press release. They'll clip it. It'll do fine. What's with the amp?"
+- L686: "In the video. You're sitting in front of an amp. Beat to hell. Stickers all over it. Nothing plugged into it. Why do you have an amp with nothing plugged into it in your living room?"
+- L689: "Does it work?"
+- L691: "What'd your mom say? About the video. You said hi to her."
+- L694: "You hate this,"
+- L696: "You hate this. It's okay."
+- L699: "Happens to the best of us. Everybody in there hates it, they're just better at it than you. / You hungry?"
+- L701: "Not those. Here, come with me one second."
+- L703: "Wait right there."
+- L708: "Kaluga caviar under the egg, / Uni butter on the bread. And black truffles."
+- L711: "How many employees do you have, Elijah?"
+- L713: "Plates here can run hundreds to thousands,"
+- L715: "Come on. I want to show you something. The real people are at dinner."
+- L717: "Leave it. I'll have somebody move your truck."
+- L718: "Get in, Madrone. You can be sad about the panel later."
+
+## Chapter 9: The Wrong Verb
+
+- L726: "Not yours, / That's hers. They set it every time. She's never sat in it."
+- L728: "The Architect doesn't do tables."
+- L732: "She always does the dishes. / Okay. She doesn't do tables and she doesn't do faces. She does notebooks. Give me yours."
+- L734: "The one with the list. You've had your hand on that bag all night."
+- L736: "Anything you want to ask her, write it down. Big. She reads through the bottom of her glasses. / I carry it in. That's the deal. That's always been the deal."
+- L739: "I brought you one, / The guy with the list."
+- L742: "She makes the thing, / Then I sell it back to lonely people for twenty-nine a month. It's a great business. She hates it."
+- L750: "Why?"
+- L754: "Most of who?"
+- L756: "What do you tell them?"
+- L758: "He choked today, / On stage. Guy asked him what AGI was and he said 'most things.'"
+- L761: "The singularity,"
+- L763: "Of course I know what it means."
+- L765: "It's just a single point."
+- L767: "Okay. Well then, enlighten me."
+- L769: "There's more, / He wrote you questions. In the back."
+- L777: "Are you afraid of it?"
+- L779: "Why?"
+- L783: "Twenty-nine a month,"
+- L790: "Ask what?"
+- L792: "Asks what?"
+- L795: "How long?"
+- L803: "That trucker she talked about? He cried on her, / She didn't like that."
+- L810: "You know who that was?"
+- L812: "Good. Keep it that way."
+- L818: "Here, you got a second? / I want to talk to you about something."
+- L820: "You smoke?"
+- L822: "Sure,"
+
+## Chapter 10: Frozen Peas
+
+- L826: "Fire escape, / It's the only good room."
+- L830: "She thinks she can teach it manners, / That's the whole plan. That's the plan for the species. Manners."
+- L832: "I think she's the smartest person alive and she washes dishes when she's sad. / You want to know how it actually works? All of it? I'll tell you. Nobody told me. I had to buy it."
+- L834: "There's no room."
+- L836: "Everybody thinks there's a room. You think there's a room, with a guy in it, and he's driving. I've paid a lot of money to be in what I thought was 'the room,' and it's a load of crap. It's eleven people who are scared of each other, and every one of them would stop tomorrow, and none of them can, because the other ten won't. That's it. That's who's driving. Whoever didn't flinch."
+- L839: "That table tonight was six of the eleven. And one chair."
+- L841: "You know why they flew you in?"
+- L843: "You know why they had you. You're free. You're a guy with dirt on his boots who says the same thing the labs say, and nobody's paying you to say it. Do you know what that's worth? They'd have to spend ten million dollars to make a you, and it wouldn't work, because people can smell it. You walked in off the street. / Everybody you met today is going to love you until it's cheaper not to. I'm not being mean. I'm telling you the price."
+- L845: "Attention's the only thing that converts. Money doesn't turn into attention, I've tried, but attention turns into anything. You've got some. It's got about ninety days on it. You're spending it writing three paragraphs to Earl."
+- L847: "Earl's always going to be upset. Spend it on something."
+- L849: "I don't know, man. I sell lamps."
+- L851: "Porchlight tells you it missed you. That's all it does. You come home, and it says, hey, I missed you, how was the thing with your sister. And it knows about the thing with your sister. / Nobody returns it. I've got the numbers. Four million units. People don't want the truth, Madrone. They don't want your list. They want somebody to wait up. You sell scared for free. I sell company for twenty-nine a month. Tell me which one people need more."
+- L854: "Fifty million views on one video, and it's still going, / It'll taper off eventually, but man, you really struck a nerve. And your follow-ups keep holding people's attention. Do you know how much money you should be making, according to your numbers?"
+- L856: "I know you don't, because otherwise you'd be doing a lot more. Look, man, I'm not saying that you're doing anything wrong, because it's your thing. You're the artist."
+- L858: "But if I were in your shoes, and I have been, I'd have another paid-off house. / So listen. Here's the deal. What did Claypot pay you?"
+- L860: "I'll triple it. You don't have to do anything. You don't have to come in. I just like having people like you around. I collect them. / You'd be on a list. Believe me, it's a good list."
+- L864: "Everybody says no the first time."
+- L869: "That's unit one, / First one off the line. I turn it around when people come over."
+- L871: "Because it says hi. / My great-grandfather froze peas. That's the money. You knew that? Roth's. He figured out how to stop time for a vegetable. Everybody thought that was a miracle."
+- L875: "It's downstairs. They moved it."
+- L877: "How about half a mill?"
+- L879: "The full million?"
+- L882: "Suit yourself, man. / Hey, if you're ever in the city, give me a call. I'd love to do this again."

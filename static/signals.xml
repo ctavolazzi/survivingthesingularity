@@ -5,7 +5,7 @@
     <link>https://survivingthesingularity.com/signals</link>
     <description>Algorithmically swept arXiv research ranked by singularity relevance. Not human-curated.</description>
     <language>en-us</language>
-   <lastBuildDate>Fri, 04 Dec 2026 21:25:55 +0000</lastBuildDate>
+   <lastBuildDate>Sat, 05 Dec 2026 21:13:21 +0000</lastBuildDate>
     <atom:link href="https://survivingthesingularity.com/signals.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Do We Still Need Reinforcement Learning When We Can Read the World Model?</title>
@@ -169,13 +169,6 @@
       <description>Large language models have made rapid progress in agentic reasoning and tool use, raising expectations for agents that can take over realistic productivity work from humans. However, current agents still struggle to finish such tasks, where success requires following long-horizon professional workfl... [Score: 9.0 | Flagged for: agent, agentic, tool use, reasoning, language model] Authors: Teng Pan, Zixuan Wang, et al.</description>
     </item>
     <item>
-      <title>VABAR: A Variational Automation Benchmark for Agentic Robotics</title>
-      <link>https://arxiv.org/abs/2611.06881</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.06881</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description>For robots to operate reliably in commercial and industrial applications, they must persistently perform specific tasks with known variations in object shape and pose. We call this Variational Automation (VA) to differentiate these settings from fixed automation. Inspired by recent papers on Agentic... [Score: 9.0 | Flagged for: agent, agentic, interpret, robot, robotics] Authors: Shuangyu Xie, Kaiyuan Chen, et al.</description>
-    </item>
-    <item>
       <title>Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents</title>
       <link>https://arxiv.org/abs/2611.34778</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2611.34778</guid>
@@ -216,6 +209,13 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.17110</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <description>Embodied foundation models hinge on diverse robot interaction data, which are costly to collect. Egocentric human videos offer a complementary source of experience, and latent action models (LAMs) provide a popular means of leveraging these videos for policy supervision. Compared with world-action m... [Score: 8.5 | Flagged for: agi, foundation model, embodied, robot, scaling] Authors: Jiachun Jin, Zetong Zhou, et al.</description>
+    </item>
+    <item>
+      <title>Shared Item-Level Error Limits the Aggregation of Small Language Models in Fermi Estimation</title>
+      <link>https://arxiv.org/abs/2611.16315</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.16315</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Multi-agent systems of language models are often motivated by an averaging argument: if the agents' errors are unbiased and independent, the error of an aggregate of N answers falls as 1/sqrt(N). Fermi estimation, whose continuous answers are aggregated on the logarithmic scale, permits a direct tes... [Score: 8.5 | Flagged for: agi, agent, multi-agent, language model, rag] Authors: Carolina Fortuna, Blaz Bertalanic</description>
     </item>
   </channel>
 </rss>

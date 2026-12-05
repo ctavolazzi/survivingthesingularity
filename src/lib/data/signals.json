@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:25:55Z",
+  "generated_at": "2026-12-05T21:13:21Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -609,33 +609,6 @@
       ]
     },
     {
-      "id": "2611.06881",
-      "source": "arxiv",
-      "title": "VABAR: A Variational Automation Benchmark for Agentic Robotics",
-      "url": "https://arxiv.org/abs/2611.06881",
-      "authors": [
-        "Shuangyu Xie",
-        "Kaiyuan Chen",
-        "Uksang Yoo",
-        "Xinyue Zhu"
-      ],
-      "summary": "For robots to operate reliably in commercial and industrial applications, they must persistently perform specific tasks with known variations in object shape and pose. We call this Variational Automation (VA) to differentiate these settings from fixed automation. Inspired by recent papers on Agentic Robotics, where pretrained LLM and VLM coding agents combine interpretable robot programming with the open-world adaptability of model free policies, we propose a general set of agentic robotics benchmark design criteria that includes accessibility, repeatability, diversity, relevance to agentic ro",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-04",
-      "score": 9.0,
-      "raw_score": 18,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "interpret",
-        "robot",
-        "robotics",
-        "llm",
-        "automation"
-      ]
-    },
-    {
       "id": "2611.34778",
       "source": "arxiv",
       "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
@@ -910,78 +883,6 @@
         "language model",
         "retrieval",
         "automation"
-      ]
-    },
-    {
-      "id": "2611.06803",
-      "source": "arxiv",
-      "title": "Task-Efficient Agent Evaluation Using Cached Traces",
-      "url": "https://arxiv.org/abs/2611.06803",
-      "authors": [
-        "Ben Johnson",
-        "Hayden Helm"
-      ],
-      "summary": "Efficient benchmarking estimates a system's full benchmark performance from a small number of task executions. Standard approaches rely solely on the binary correctness of executions from a collection of already-evaluated reference systems. An agentic system, however, produces a rich trace for each execution that can reveal substantially more about its capabilities. Leveraging this information requires useful trace representations. We propose representing a trace by extracting a structured summary of it with an LLM and embedding the summary with a standard text encoder. These representations p",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-04",
-      "score": 8.5,
-      "raw_score": 17,
-      "matched_keywords": [
-        "agi",
-        "agent",
-        "agentic",
-        "llm",
-        "rag"
-      ]
-    },
-    {
-      "id": "2611.06627",
-      "source": "arxiv",
-      "title": "Interactive World Simulation with Cosmos for Physical AI",
-      "url": "https://arxiv.org/abs/2611.06627",
-      "authors": [
-        " NVIDIA",
-        " :",
-        "Anis Ahmad",
-        "Jon Allen"
-      ],
-      "summary": "We present a shared framework that adapts Cosmos world foundation models for real-time interactive world simulation in Physical AI. By streaming visual observations in response to actions and scene controls, the framework enables users and embodied agents to interact with evolving virtual environments. It supports both predicting the visual consequences of actions and generating observations from physical state maintained by an external simulator. We demonstrate this approach across camera navigation and robot manipulation, controllable video transfer, and multi-view autonomous vehicle (AV) si",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-04",
-      "score": 8.5,
-      "raw_score": 17,
-      "matched_keywords": [
-        "foundation model",
-        "agent",
-        "autonomous",
-        "embodied",
-        "robot",
-        "physical ai"
-      ]
-    },
-    {
-      "id": "2611.06553",
-      "source": "arxiv",
-      "title": "Addition by Subtraction: Toward Mitigating Fragile Safety Alignment in Large Language Models",
-      "url": "https://arxiv.org/abs/2611.06553",
-      "authors": [
-        "Hamid Dashtbani",
-        "Alexandra Dmitrienko"
-      ],
-      "summary": "Large language models (LLMs) undergo safety alignment to prevent harmful generations, yet they remain vulnerable to jailbreak attacks. Recent work reveals a deeper structural weakness: safety alignment can be highly sparse, such that pruning a small number of safety-critical neurons or ablating a single refusal direction can substantially undermine aligned behavior. In this work, we take the first steps toward strengthening safety alignment such that it is less dependent on sparse model components. We propose Addition by Subtraction, which gradually removes identified safety-critical neurons d",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-04",
-      "score": 8.5,
-      "raw_score": 17,
-      "matched_keywords": [
-        "agi",
-        "alignment",
-        "llm",
-        "language model",
-        "rag"
       ]
     },
     {
@@ -1406,56 +1307,6 @@
       ]
     },
     {
-      "id": "2611.06858",
-      "source": "arxiv",
-      "title": "CompressionBench: How can your coding agents compress LLMs?",
-      "url": "https://arxiv.org/abs/2611.06858",
-      "authors": [
-        "Xinrui Zhong",
-        "Zhifeng Li",
-        "Zhiming Wang",
-        "Yongqi Liu"
-      ],
-      "summary": "Recursive self-improvement requires AI systems to improve the models and infrastructure used by subsequent systems. LLM compression offers a concrete efficiency objective: retain a pretrained model's behavior within a smaller model storage budget. We study whether coding agents can carry out this step autonomously. We formulate compression as a terminal task in which an agent receives a source checkpoint, storage limit, inference environment, and time budget, then constructs compressed weights and executable inference code. The agent controls its algorithm and experiments; perplexity feedback ",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-04",
-      "score": 8.0,
-      "raw_score": 16,
-      "matched_keywords": [
-        "recursive self-improvement",
-        "agent",
-        "autonomous",
-        "llm",
-        "rag"
-      ]
-    },
-    {
-      "id": "2611.06768",
-      "source": "arxiv",
-      "title": "PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World",
-      "url": "https://arxiv.org/abs/2611.06768",
-      "authors": [
-        "Qiang Wang",
-        "Jianxin Bi",
-        "Shulong Jiang",
-        "Ruiyang Si"
-      ],
-      "summary": "Coding agents powered by models such as GPT-6-Astra connect spatial reasoning with executable robot behavior, raising the question of how such agents can produce lasting improvements in robot capabilities from physical interaction. In this work, we study embodied recursive self-improvement (RSI) through real-world exploration, code refinement, and deployment using PyRUA-REAL, a framework in which coding agents retain interaction experience as persistent memory and reusable executable skills that inform subsequent exploration and improvement. Our empirical study places physical manipulation at ",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-04",
-      "score": 8.0,
-      "raw_score": 16,
-      "matched_keywords": [
-        "recursive self-improvement",
-        "agent",
-        "reasoning",
-        "embodied",
-        "robot"
-      ]
-    },
-    {
       "id": "2612.06015",
       "source": "arxiv",
       "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
@@ -1527,6 +1378,151 @@
         "agent",
         "multi-agent",
         "llm"
+      ]
+    },
+    {
+      "id": "2612.03493",
+      "source": "arxiv",
+      "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+      "url": "https://arxiv.org/abs/2612.03493",
+      "authors": [
+        "Jun He",
+        "Deying Yu"
+      ],
+      "summary": "Autonomous AI systems often scatter operational rules across reasoning harnesses, authorization gateways, coordination services, and execution targets. This normative fragmentation breaks cross-plane alignment, causing authority drift (admitting unauthorized actions) or discretion loss (blocking delegated ones). We introduce Agent Control as Code (ACaC), an implementation-independent contract over four primitives $N = (H, M, T, O)$: hard policies, mandates, defeasible tenets, and post-action obligations. ACaC unifies partial-observability correctness, compositional coverage, and scoped reasoni",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-02",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "autonomous",
+        "reasoning",
+        "alignment",
+        "rag"
+      ]
+    },
+    {
+      "id": "2611.41328",
+      "source": "arxiv",
+      "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
+      "url": "https://arxiv.org/abs/2611.41328",
+      "authors": [
+        "Alejandro H. Artiles",
+        "Amit Sinha",
+        "Martin Weiss",
+        "Anirudh Goyal"
+      ],
+      "summary": "AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating way to measure these capabilities, but existing multi-agent games either delegate tactical control to scripts, restrict a model to a single unit, or bury strategic reasoning under complex human interfaces. We introduce TextCraft, an open, text-native real-time strategy environment built around this combination of demands: a single model runs an entire sid",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-11-30",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "planning",
+        "reasoning",
+        "language model"
+      ]
+    },
+    {
+      "id": "2611.40554",
+      "source": "arxiv",
+      "title": "Multi-Level Analysis of Communication in Multi-Agent LLM Games",
+      "url": "https://arxiv.org/abs/2611.40554",
+      "authors": [
+        "Chaipat Tirapongprasert",
+        "Rajarshi Das",
+        "Parijat Dube"
+      ],
+      "summary": "A swarm of large language model (LLM) agents has demonstrated remarkable abilities in solving complex tasks by interacting and coordinating with one another at scale. In this work, we investigate how communication affects the behavior of LLMs in repeated multi-agent interactions with incomplete information, such as the Iterated Prisoner's Dilemma and Public Good Game. Our multi-level analysis of agents' signaling behavior, chain of thought, layer activations, and population dynamics reveals that communication generally allows honest agents to signal intent and repair reputations while providin",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-11-30",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "chain of thought",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.06252",
+      "source": "arxiv",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "url": "https://arxiv.org/abs/2612.06252",
+      "authors": [
+        "Xinyue Zhu",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Uksang Yoo"
+      ],
+      "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates d",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-03",
+      "score": 7.0,
+      "raw_score": 14,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "autonomous",
+        "robot",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.06035",
+      "source": "arxiv",
+      "title": "A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge",
+      "url": "https://arxiv.org/abs/2612.06035",
+      "authors": [
+        "Walter Iran Amador Valenzuela",
+        "Bo Zhou",
+        "Meng Cheng Lau"
+      ],
+      "summary": "Autonomous driving remains a challenging problem in mobile robotics due to the need for reliable perception, decision making, and control under limited computational resources. This paper presents a lightweight hybrid vision framework for autonomous driving in the FIRA Urban Challenge using the AGILEX LIMO platform. The proposed system combines classical computer vision techniques for lane and obstacle detection with a YOLOv8n-based traffic sign recognition module. A hierarchical finite state machine architecture coordinates line following, junction handling, traffic sign interpretation, and o",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-03",
+      "score": 7.0,
+      "raw_score": 14,
+      "matched_keywords": [
+        "agi",
+        "autonomous",
+        "interpret",
+        "robot",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.06285",
+      "source": "arxiv",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "url": "https://arxiv.org/abs/2612.06285",
+      "authors": [
+        "Amir Jalalirad",
+        "Tribhuvanesh Orekondy",
+        "Aleix Torres-Camps",
+        "Alex Batlle Casellas"
+      ],
+      "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available agents for that interface are large vision-language models (LVMs). Attempts at increasing system effic",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-03",
+      "score": 6.5,
+      "raw_score": 13,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "autonomous",
+        "language model"
       ]
     }
   ]

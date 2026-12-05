@@ -7406,6 +7406,31 @@ the ones that only mark time. Keep a day where it matters (a deadline, a service
      604. Ch 38. Ch 38 moment 1: the old page's last line, which turned his particular people back into a crowd. Was: "it took its time. Nobody at the tables said a word until it was done." Now: "it took its time."
      605. Ch 38. Ch 38 moment 2: Lou's recap of the seed box; the knife and the empty place hold it. Was: "He looked around at them. "He told me it was coming. His first spring, on my tailgate, with a seed box between us, and I told him to get the other end of the roll. He got the other end of the roll. I'd rather he'd been wrong."" Now: "He looked around at them. "I'd rather he'd been wrong.""
 
+606. **Chapter 27: Marta and Elijah in the kitchen trailer, "Men are evil."** CT, 5 Dec, by voice, a scene that came to him
+     listening to music, then: "Hit it". Placement left to Claude ("There's got to be a part in the book where this
+     belongs ... I don't care").
+     Where: Chapter 27, a new scene after Marta's "alone shower" ("...given how bouncy his spirit was.") and before
+     Grace's cyberdeck (edit 581), with a scene break before it. Why there: Elijah has just told Grace "I kind of have a
+     rule about not messing things up. Where I work.", and twice tried "Marta, I..." and been cut off; her "Come back
+     after you've had a shower" is paid off; it comes before Chapter 31, where Marta tells him about Emeka, so "the first
+     he'd ever seen of this side" holds.
+     His, word for word, with his own corrections kept and the first tries dropped: every line from "Marta pressed on."
+     to "you'll find nothing but a mirror." Smoothed: Martha is Marta; "her cup tight"; "seeming to snap out of her
+     trance with the water"; his directions as narration ("Elijah stayed silent. He licked his lips, about to say
+     something, and decided against it. He waited for Marta to keep talking, and let her finish whatever it was she was
+     trying to say."; "Elijah blurted out. He couldn't help himself."; "a cheers in the air" for his "like an air
+     cheers"). Kept as he said it: "burn hell and high water". Left out on his word: the check-engine line ("I don't
+     care about that right now") and her saying his name in "Not all men are evil."
+     Claude's wording (the lead-in, which CT left open): "That evening, showered, he found her in the kitchen trailer.
+     She was leaning on the counter by the window with a mug of tea, and she pointed him to the table with her chin." /
+     "So," she said. "Grace." / "I know. I know." He sat. "I've got a rule about not messing things up where I work.
+     This place has been good to me. I'm not going to bite the hand that feeds me." (The rule and the hand that feeds
+     him are CT's: Ch 27 and this dictation.)
+     New fact, flagged: Marta was married twice, to a man and then to a woman. Nothing in the book contradicts it
+     (searched: married, divorce, husband, wife).
+     Check 581 now reads the new scene's last line before "A few nights later". Build: all 607 check rows pass,
+     123,774 words; next edit 607. Not in the PDFs or the Doc.
+
 Corrected in place, 26 Nov (eighth chat): edit 205, Praether's lines as "an homage to pop culture for moments like
 these", with the twist delivered by Grace at the mailbox (CT). Praether puts one finger up: "Mark my words." "Beware
 the military!" stays, with "They never built one thing in their lives ... they come around with a check. Somebody

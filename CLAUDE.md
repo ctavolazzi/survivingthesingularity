@@ -87,3 +87,5 @@ Never commit secrets or customer records. Keep production migrations, storage
 upload verification and test-mode purchase evidence separate from mocked tests.
 Merging the release to main deploys production; do not treat a local build as
 proof that hosting secrets, database changes or private storage are configured.
+
+- **Model research (CT, 2026-12-05).** Which Claude model to use for what (Opus, Sonnet, Haiku: use, capacity, capabilities) is in `ctavolazzi/_workbench`, `research/claude-models.md`. Read it when the task involves choosing a model or subagents; if its "Last checked" date is more than a week old, re-check its sources and update the file and the date before relying on it.

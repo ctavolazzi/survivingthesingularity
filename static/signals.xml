@@ -5,7 +5,7 @@
     <link>https://survivingthesingularity.com/signals</link>
     <description>Algorithmically swept arXiv research ranked by singularity relevance. Not human-curated.</description>
     <language>en-us</language>
-   <lastBuildDate>Sat, 05 Dec 2026 21:13:21 +0000</lastBuildDate>
+   <lastBuildDate>Sun, 06 Dec 2026 21:10:00 +0000</lastBuildDate>
     <atom:link href="https://survivingthesingularity.com/signals.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Do We Still Need Reinforcement Learning When We Can Read the World Model?</title>
@@ -162,13 +162,6 @@
       <description>Formal verification using proof assistants provides strong correctness guarantees for software, but constructing proofs remains labor-intensive and requires significant expertise. Recent approaches based on large language models (LLMs) have shown promise in automating proof synthesis. However, these... [Score: 9.0 | Flagged for: agent, agentic, reasoning, llm, language model] Authors: Martim Afonso, Inês Lynce, et al.</description>
     </item>
     <item>
-      <title>Agent-R$^2$: Scaling Agents for Realistic Productivity Work via Real-Source Data Synthesis</title>
-      <link>https://arxiv.org/abs/2611.08219</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08219</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Large language models have made rapid progress in agentic reasoning and tool use, raising expectations for agents that can take over realistic productivity work from humans. However, current agents still struggle to finish such tasks, where success requires following long-horizon professional workfl... [Score: 9.0 | Flagged for: agent, agentic, tool use, reasoning, language model] Authors: Teng Pan, Zixuan Wang, et al.</description>
-    </item>
-    <item>
       <title>Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents</title>
       <link>https://arxiv.org/abs/2611.34778</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2611.34778</guid>
@@ -216,6 +209,13 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.16315</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <description>Multi-agent systems of language models are often motivated by an averaging argument: if the agents' errors are unbiased and independent, the error of an aggregate of N answers falls as 1/sqrt(N). Fermi estimation, whose continuous answers are aggregated on the logarithmic scale, permits a direct tes... [Score: 8.5 | Flagged for: agi, agent, multi-agent, language model, rag] Authors: Carolina Fortuna, Blaz Bertalanic</description>
+    </item>
+    <item>
+      <title>Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics</title>
+      <link>https://arxiv.org/abs/2611.17549</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17549</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Multi-turn conversational human-robot interaction (HRI) continues to be a challenging problem in robotics, as many existing systems rely on rigid, command-driven interfaces that can be unintuitive for users. Recent advances in Large Language Models (LLMs) provide a promising direction, given their a... [Score: 8.5 | Flagged for: planning, reasoning, interpret, robot, robotics] Authors: Deepu Krishnareddy, Mohammad Haziq Khan, et al.</description>
     </item>
   </channel>
 </rss>

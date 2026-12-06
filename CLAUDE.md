@@ -80,6 +80,8 @@ routing; it does not deploy. Markdown sanitization must work without a DOM.
 
 ## Working conventions
 
+**Research before building (CT, 2026-12-06).** Before building anything new (a film, a feature, a tool, an algorithm), follow the SOP in `ctavolazzi/_workbench`, `.claude/skills/research-first/SKILL.md`: his repos on every branch, then open-source code and how the field does it, every claim checked at its source, licenses recorded, `RESEARCH.md` written before the build. CT: "Use all available repos and existing code first." "Do this as an SOP."
+
 Dark theme, Inter UI, JetBrains Mono labels, amber actions. Reuse existing styles
 and accessible modal behavior. Keep third-party videos click-to-load.
 Stage explicit paths and review the diff; other sessions may own dirty files.

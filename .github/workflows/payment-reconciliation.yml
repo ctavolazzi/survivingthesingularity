@@ -1,7 +1,12 @@
 name: Payment reconciliation
 on:
-  schedule:
-    - cron: '17 * * * *'
+  # Hourly schedule paused 2026-12-06 (CT). It failed every run: the
+  # ADMIN_RECONCILE_TOKEN secret is not set, and production has not deployed
+  # since 12 Oct (the hosted deployment gate stops every Cloudflare build), so
+  # /api/admin/reconcile is not live. Restore the schedule once the launch
+  # setup is done and a manual run passes.
+  # schedule:
+  #   - cron: '17 * * * *'
   workflow_dispatch:
 permissions:
   contents: read

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:10:00Z",
+  "generated_at": "2026-12-08T02:52:41Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -32,31 +32,30 @@
       ]
     },
     {
-      "id": "2611.09124",
+      "id": "2612.06948",
       "source": "arxiv",
-      "title": "Toward the Era of Agentic Embodied Intelligence",
-      "url": "https://arxiv.org/abs/2611.09124",
+      "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+      "url": "https://arxiv.org/abs/2612.06948",
       "authors": [
-        "Chao Liang",
-        "Ke Chen",
-        "Fengxiaoxiao Li",
-        "Shibo Huang"
+        "Antony Samuel",
+        "Vignesh Kumar Kembu",
+        "Antonino Nocera",
+        "Vinod P"
       ],
-      "summary": "Foundation models increasingly guide robot actions, yet sustained autonomy requires efficient control and failure recovery. We introduce A2-MEAS, an embodied multi-agent framework built around code as a scaling interface. Learned correction codes combine corrective language, spatial evidence, execution history, and action proposals. MetaBrain provides training supervision and runtime guidance. A correction encoder and adapter absorb this knowledge into policy weights during training, while fresh codes adapt behavior with frozen weights at deployment. The action model, A2-WLA, adds motion-aware",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-06",
-      "score": 12.0,
-      "raw_score": 24,
+      "summary": "Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated versus live testbeds, and unstandardized scoring. In this Systematization of Knowledge (SoK), we review AI agent security benchmarks published between 2022 and 2026 across three pillars: offensive security, defensive security, and agentic AI securit",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-04",
+      "score": 11.0,
+      "raw_score": 22,
       "matched_keywords": [
-        "foundation model",
         "agent",
         "multi-agent",
         "agentic",
-        "autonomy",
-        "embodied",
-        "robot",
-        "scaling"
+        "autonomous",
+        "llm",
+        "language model",
+        "rag"
       ]
     },
     {
@@ -480,6 +479,30 @@
       ]
     },
     {
+      "id": "2612.08570",
+      "source": "arxiv",
+      "title": "Learning to imagine the engagement: a world model for planning asset defense under partial observability",
+      "url": "https://arxiv.org/abs/2612.08570",
+      "authors": [
+        "Reza T. Batley",
+        "Darshan Sarojini",
+        "Sourav Saha"
+      ],
+      "summary": "Defending ground assets against a raid hinges on when to commit limited resources and which threats to engage under imperfect information. Not only do sensor measurements carry noise, but whether all threats have been detected is not known. A competent planner must account for the possibility that future threats may appear. This work introduces Athena, a generative world model architecture. Athena is adapted here to learn the evolution of multi-agent engagements from logged data. It comprises two principal networks: the observer, which maintains a predictive belief from noisy measurements, and",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-05",
+      "score": 9.0,
+      "raw_score": 18,
+      "matched_keywords": [
+        "agi",
+        "world model",
+        "agent",
+        "multi-agent",
+        "planning"
+      ]
+    },
+    {
       "id": "2612.05833",
       "source": "arxiv",
       "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
@@ -782,56 +805,6 @@
         "robot",
         "robotics",
         "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "2611.10819",
-      "source": "arxiv",
-      "title": "Selective Cooperative Perception via Blind Spot Reasoning and Agentic Dialogue with Vision-Language Models",
-      "url": "https://arxiv.org/abs/2611.10819",
-      "authors": [
-        "Chengyuan Ma",
-        "Shixiao Liang",
-        "Hangyu Li",
-        "Zheng Li"
-      ],
-      "summary": "Real-time cooperative perception (CP) in multi-agent traffic environments is highly resource-intensive, which posing scalability challenges for large-scale deployment. Efficiency can be significantly improved by selectively performing CP only in safety-critical scenarios and for key occluding objects. Vision-Language Models (VLMs) are well-suited for complex reasoning in dynamic and uncertain environments, making them a promising tool for this selective CP task. This study proposes a VLM-driven agentic framework for blind spot reasoning and dialogue-based CP. A mixed-model architecture is desi",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-07",
-      "score": 8.5,
-      "raw_score": 17,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "agentic",
-        "reasoning",
-        "language model"
-      ]
-    },
-    {
-      "id": "2611.09568",
-      "source": "arxiv",
-      "title": "Alignment by Confident Debate: Preference Learning from Multi-Agent Debate",
-      "url": "https://arxiv.org/abs/2611.09568",
-      "authors": [
-        "Nikhil Verma",
-        "Dingxian Wang",
-        "Mohammad Reza Rezaei",
-        "Andrew Rabinovich"
-      ],
-      "summary": "Post-training language models for reasoning typically rely on gold answers, task-specific verifiers, or learned reward models, limiting scalability when such signals are scarce. Multi-agent debate offers a self-supervised alternative, but converting debate into reliable training supervision remains challenging: majority voting weights agreeing responses equally, lacks a principled tie-breaking rule, and is ill-defined for open-ended tasks without a canonical answer; likelihood-based scoring can conflate fluency with correctness; and homogeneous committees may reinforce correlated errors. We in",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-06",
-      "score": 8.5,
-      "raw_score": 17,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "reasoning",
-        "alignment",
         "language model"
       ]
     },
@@ -1182,54 +1155,75 @@
       ]
     },
     {
-      "id": "2611.09891",
+      "id": "2612.08550",
       "source": "arxiv",
-      "title": "CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reuse",
-      "url": "https://arxiv.org/abs/2611.09891",
+      "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+      "url": "https://arxiv.org/abs/2612.08550",
       "authors": [
-        "Peter Belcak",
-        "Greg Heinrich",
-        "Saurav Muralidharan",
-        "Shizhe Diao"
+        "Tianshi Cai",
+        "Zimu Wang",
+        "Xueqing Peng",
+        "Sophia Ananiadou"
       ],
-      "summary": "Large language models reinvent the wheel all the time. They conflate task-solving with the execution of the solutions, which forces them to solve every problem from scratch. We show that once a task has been reasoned through, the application of its solution to a new problem instance can be done very efficiently and with little involvement from language models. We introduce agentic reasoning caching, a method for constructing robust CPU-executable agentic reasoning caches (ARCs) from LLM reasoning traces. ARCs show on-par performance with frontier LLMs across a range of difficult mathematical a",
-      "category": "cs.AI",
+      "summary": "LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive text scoring, with structured trails for evidence retrieved or computed during verification. Given an investment report, it employs a reasoning loop over three tool interfaces: semantic search over earnings-call transcripts, a sandboxed code interpreter for historical-price analysis, and web search f",
+      "category": "cs.CL",
       "tag": "Research",
-      "published_at": "2026-11-06",
-      "score": 8.0,
-      "raw_score": 16,
+      "published_at": "2026-12-05",
+      "score": 7.5,
+      "raw_score": 15,
       "matched_keywords": [
         "agent",
         "agentic",
         "reasoning",
-        "llm",
-        "language model"
+        "interpret",
+        "llm"
       ]
     },
     {
-      "id": "2611.08914",
+      "id": "2612.07863",
       "source": "arxiv",
-      "title": "HomeLoop: A Simulation Framework and Benchmark for Robot-IoT Coordination in Everyday Domestic Assistance and Safety",
-      "url": "https://arxiv.org/abs/2611.08914",
+      "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+      "url": "https://arxiv.org/abs/2612.07863",
       "authors": [
-        "Ramy ElMallah",
-        "Marc Bishara",
-        "Hyegang Kim",
-        "Yuxi Zhang"
+        "Jamshed Kaikaus",
+        "Robert J. Brunner"
       ],
-      "summary": "Recent progress in embodied robotics is bringing robots closer to deployment in homes, as vision-language models (VLMs) are demonstrating significant advances in reasoning, making VLM-driven robots promising home assistant agents. These agents will often be introduced into homes that already have cameras, Internet of Things (IoT) devices, and residents with wearables. To fulfill their potential, they need to integrate with existing smart infrastructure and reason through ambiguous scenarios: a smoke alarm may come from a pan about to ignite, a pan already on fire, a resident cooking or a fault",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-06",
-      "score": 8.0,
-      "raw_score": 16,
+      "summary": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance w",
+      "category": "cs.CL",
+      "tag": "Research",
+      "published_at": "2026-12-04",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agi",
+        "interpret",
+        "llm",
+        "language model",
+        "rag"
+      ]
+    },
+    {
+      "id": "2612.06883",
+      "source": "arxiv",
+      "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+      "url": "https://arxiv.org/abs/2612.06883",
+      "authors": [
+        "Rohit Kumar",
+        "Eeshan Dhawan",
+        "Prateek Kulkarni"
+      ],
+      "summary": "A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed. We study this trade-off in a deployed assistant for programmatic advertising, whose specialist agents retrieve campaign data, answer from documentation, and propose changes to live campaigns. Over identical agents, we compare continuous reasoning, upfront planning, and Reasoning on Demand (RoD), which executes an upfront ",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-04",
+      "score": 7.5,
+      "raw_score": 15,
       "matched_keywords": [
         "agent",
+        "multi-agent",
+        "planning",
         "reasoning",
-        "embodied",
-        "robot",
-        "robotics",
-        "language model"
+        "llm"
       ]
     },
     {
@@ -1428,94 +1422,99 @@
       ]
     },
     {
-      "id": "2612.06285",
+      "id": "2612.08462",
       "source": "arxiv",
-      "title": "FireAnt: Efficient on-device agentic phone control",
-      "url": "https://arxiv.org/abs/2612.06285",
+      "title": "Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following",
+      "url": "https://arxiv.org/abs/2612.08462",
       "authors": [
-        "Amir Jalalirad",
-        "Tribhuvanesh Orekondy",
-        "Aleix Torres-Camps",
-        "Alex Batlle Casellas"
+        "Wen Jiang",
+        "Meimei Zhang",
+        "Meijia Chen",
+        "Saisai Hu"
       ],
-      "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available agents for that interface are large vision-language models (LVMs). Attempts at increasing system effic",
-      "category": "cs.AI",
+      "summary": "Embodied instruction following requires agents to act on language that often refers to past spatial experience, yet current agents remain fragile when objects are occluded, relocated, or described by where they used to be. We study how historical spatial evidence can support executable instruction grounding. We propose Language-Indexed Spatial Memory (LISM), a memory framework that links object identities, spatial relations, temporal traces, and linguistic mentions into an instruction-addressable representation. Historical language serves different functional roles: it may identify the object ",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-05",
+      "score": 6.5,
+      "raw_score": 13,
+      "matched_keywords": [
+        "agi",
+        "agent",
+        "embodied",
+        "rag"
+      ]
+    },
+    {
+      "id": "2612.07641",
+      "source": "arxiv",
+      "title": "VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs",
+      "url": "https://arxiv.org/abs/2612.07641",
+      "authors": [
+        "Runpeng Wang",
+        "Ruibin Wang",
+        "Xinhai Zhao",
+        "Wenming Yang"
+      ],
+      "summary": "Driven by recent advances in VLMs, dense video captions have evolved to be significantly more detailed, extending beyond salient visual entities to describe complex spatio-temporal interactions and associations. However, most existing caption metrics rely heavily on text similarity or matching of decomposed semantic units, which fall short of capturing these intricate relational dynamics and leave the spatio-temporal relationships insufficiently evaluated. To explicitly benchmark the relational reasoning of VLMs, we propose leveraging Video Directed Scene Graphs (VDSGs) for caption evaluation.",
+      "category": "cs.CL",
       "tag": "Research",
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-04",
       "score": 6.5,
       "raw_score": 13,
       "matched_keywords": [
-        "agent",
-        "agentic",
-        "autonomous",
-        "language model"
+        "agi",
+        "reasoning",
+        "language model",
+        "rag"
       ]
     },
     {
-      "id": "2612.04820",
+      "id": "2612.06788",
       "source": "arxiv",
-      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
-      "url": "https://arxiv.org/abs/2612.04820",
+      "title": "RESPOND: Realistic Environment Simulation of Population and Natural Disasters with LLM-Driven Agents",
+      "url": "https://arxiv.org/abs/2612.06788",
       "authors": [
-        "Xiaotong Yu",
-        "Joshua Y. Kim",
-        "HaeJin Lee",
-        "Xumou Zhang"
+        "Roman Sultimov",
+        "Mikhail Mozikov",
+        "Dmitrii Abramov",
+        "Maria Kovalchuk"
       ],
-      "summary": "Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. Most existing approaches rely on aggregated metrics (e.g. daily step counts) that fail to identify opportunity windows within a user's daily routine. Furthermore, current approaches rarely integrate dietary intake, user context and practical constraints into the analysis. We present MARPA, a multi-agent Large Language Model (LLM) framework that combines temporal PA analysis, dietary intake and user context to generate",
+      "summary": "Climate change is driving more frequent and severe disasters, putting people and infrastructure at risk. Protecting communities requires models that capture both natural disasters dynamics and how people behave under extreme conditions. This demo presents RESPOND, a multi-agent LLM-enhanced platform that jointly simulates natural hazards and human response. RESPOND couples high-fidelity flood AI forecasting an agent-based model of human behavior. LLM modules improve each agent decision-making, enabling context-aware reasoning over alerts, road closures, social signals, and changing water level",
       "category": "cs.MA",
       "tag": "Agents",
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-04",
       "score": 6.5,
       "raw_score": 13,
       "matched_keywords": [
         "agent",
         "multi-agent",
-        "llm",
-        "language model"
+        "reasoning",
+        "llm"
       ]
     },
     {
-      "id": "2612.04639",
+      "id": "2612.08233",
       "source": "arxiv",
-      "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
-      "url": "https://arxiv.org/abs/2612.04639",
+      "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+      "url": "https://arxiv.org/abs/2612.08233",
       "authors": [
-        "H. Sinan Bank",
-        "Daniel R. Herber"
+        "Sunggun Lee",
+        "Zachary Ravichandran",
+        "Hamed Hassani",
+        "George J. Pappas"
       ],
-      "summary": "Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the GenAI Workbench (GAIW), in which planner, generator, critic, and runner roles carry out three separately scored tasks on rocket designs, namely unaided apogee prediction, design generation, and repair of a seeded stability failure, with all simulation delegated to the RocketPy flight simulator. Six open-weight model configurations were evaluated on 66 tasks under independently varied LLM-token and simul",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-12-02",
+      "summary": "Foundation models (FMs) are increasingly used for robotic control. The code-as-policies (CaP) paradigm, in which a vision-language model (VLM) writes executable code to solve a robotic task, is an especially popular approach due to its expressiveness and generalizability. Yet bringing FMs into robotics introduces a new class of safety risks: robotic jailbreaking attacks have shown that robotic FMs can be prompted into performing physically harmful tasks, motivating a growing body of guardrails. Both the attacks and guardrails, however, are single-shot: they assume the harmful task is specified",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-04",
       "score": 6.5,
       "raw_score": 13,
       "matched_keywords": [
+        "foundation model",
         "agent",
-        "agentic",
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "2611.40996",
-      "source": "arxiv",
-      "title": "Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline",
-      "url": "https://arxiv.org/abs/2611.40996",
-      "authors": [
-        "Anas H. Alzahrani",
-        "Omar F. Alaskar"
-      ],
-      "summary": "Clinical research groups are starting to build pipelines in which several large language model (LLM) agents work together, for example one defining a phenotype, another checking dosing rules and a third reviewing the result. Clinical governance requires that such a system keep each agent within its sanctioned role and keep a trustworthy record of which agent did what. A common engineering answer is containment: each agent runs in its own container on its own network, and all communication passes through a relay that checks a routing policy and writes an audit ledger. We translated four governa",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-30",
-      "score": 6.5,
-      "raw_score": 13,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "llm",
+        "robot",
+        "robotics",
         "language model"
       ]
     }

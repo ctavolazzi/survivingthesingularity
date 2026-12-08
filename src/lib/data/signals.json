@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:52:41Z",
+  "generated_at": "2026-12-08T23:58:47Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -111,6 +111,60 @@
         "embodied",
         "robot",
         "robotics"
+      ]
+    },
+    {
+      "id": "2612.10794",
+      "source": "arxiv",
+      "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+      "url": "https://arxiv.org/abs/2612.10794",
+      "authors": [
+        "Sujoy Nath",
+        "Aswini Kumar",
+        "Archana Yadav",
+        "Akshay Nambi"
+      ],
+      "summary": "Large Language Model (LLM) based agentic systems are increasingly deployed for complex, long-horizon tasks involving reasoning, planning, and tool use. Current evaluation benchmarks rely almost exclusively on final task success, treating the agent's decision-making process as a black box. The outcome-centric approach fails to capture execution quality, masking how failures arise during intermediate steps, and obscuring why agents with similar success rates can exhibit substantially different failure dynamics. Our investigation shows that agent reliability must be evaluated at the execution tra",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-07",
+      "score": 10.5,
+      "raw_score": 21,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "tool use",
+        "planning",
+        "reasoning",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.10434",
+      "source": "arxiv",
+      "title": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
+      "url": "https://arxiv.org/abs/2612.10434",
+      "authors": [
+        "Rajat Bhattacharjya",
+        "Mike Heddes",
+        "Sing-Yao Wu",
+        "Pratyoy Das"
+      ],
+      "summary": "The emergence of large language models (LLMs), vision-language models (VLMs), vision-language-action models (VLAs), and agentic AI is reshaping the design of intelligent systems across the end-edge-cloud continuum. While conventional split computing primarily distributes neural network computation across heterogeneous resources, foundation model-based systems expand this design space to encompass perception, reasoning, memory, planning, verification, and action execution. This expansion introduces new interdependencies among model architectures, computational resources, communication condition",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-07",
+      "score": 10.5,
+      "raw_score": 21,
+      "matched_keywords": [
+        "foundation model",
+        "agent",
+        "agentic",
+        "planning",
+        "reasoning",
+        "llm",
+        "language model"
       ]
     },
     {
@@ -1155,6 +1209,54 @@
       ]
     },
     {
+      "id": "2612.10880",
+      "source": "arxiv",
+      "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
+      "url": "https://arxiv.org/abs/2612.10880",
+      "authors": [
+        "Yushan Wei",
+        "Yimeng Chen",
+        "Jen-tse Huang",
+        "Jürgen Schmidhuber"
+      ],
+      "summary": "As large language models (LLMs) become embedded across news production and distribution, including writing, editing, agentic journalism, and recommendation systems, they increasingly shape the emotional framing through which news influences public perception and interpretation. We introduce PATHOS, which evaluates emotional narrative in long-form LLM-generated news by combining a controlled, event-matched news corpus and generation protocol, a two-track affective evaluation framework, and segment- and article-level narrative measures. We evaluate six frontier LLMs across nine news topics and t",
+      "category": "cs.CL",
+      "tag": "Research",
+      "published_at": "2026-12-07",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "interpret",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.09314",
+      "source": "arxiv",
+      "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+      "url": "https://arxiv.org/abs/2612.09314",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Lei Nico Zheng"
+      ],
+      "summary": "AI agents built on large language models delegate work to other AI agents, forming multi-agent teams, while human oversight stays with the person who delegated. Recursive Collective Intelligence (RCI) supplies a yardstick for such teams: a group earns credit only when it beats the same agents working apart at equal budget, and a recursively intelligent group lifts its next generation through its own output without a teacher, the collective counterpart of single-agent recursive self-improvement. Evaluation practice credits a team for beating a single attempt. Delegation theory suggests that a t",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-06",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "recursive self-improvement",
+        "agent",
+        "multi-agent",
+        "language model"
+      ]
+    },
+    {
       "id": "2612.08550",
       "source": "arxiv",
       "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
@@ -1419,103 +1521,6 @@
         "interpret",
         "robot",
         "robotics"
-      ]
-    },
-    {
-      "id": "2612.08462",
-      "source": "arxiv",
-      "title": "Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following",
-      "url": "https://arxiv.org/abs/2612.08462",
-      "authors": [
-        "Wen Jiang",
-        "Meimei Zhang",
-        "Meijia Chen",
-        "Saisai Hu"
-      ],
-      "summary": "Embodied instruction following requires agents to act on language that often refers to past spatial experience, yet current agents remain fragile when objects are occluded, relocated, or described by where they used to be. We study how historical spatial evidence can support executable instruction grounding. We propose Language-Indexed Spatial Memory (LISM), a memory framework that links object identities, spatial relations, temporal traces, and linguistic mentions into an instruction-addressable representation. Historical language serves different functional roles: it may identify the object ",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-12-05",
-      "score": 6.5,
-      "raw_score": 13,
-      "matched_keywords": [
-        "agi",
-        "agent",
-        "embodied",
-        "rag"
-      ]
-    },
-    {
-      "id": "2612.07641",
-      "source": "arxiv",
-      "title": "VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs",
-      "url": "https://arxiv.org/abs/2612.07641",
-      "authors": [
-        "Runpeng Wang",
-        "Ruibin Wang",
-        "Xinhai Zhao",
-        "Wenming Yang"
-      ],
-      "summary": "Driven by recent advances in VLMs, dense video captions have evolved to be significantly more detailed, extending beyond salient visual entities to describe complex spatio-temporal interactions and associations. However, most existing caption metrics rely heavily on text similarity or matching of decomposed semantic units, which fall short of capturing these intricate relational dynamics and leave the spatio-temporal relationships insufficiently evaluated. To explicitly benchmark the relational reasoning of VLMs, we propose leveraging Video Directed Scene Graphs (VDSGs) for caption evaluation.",
-      "category": "cs.CL",
-      "tag": "Research",
-      "published_at": "2026-12-04",
-      "score": 6.5,
-      "raw_score": 13,
-      "matched_keywords": [
-        "agi",
-        "reasoning",
-        "language model",
-        "rag"
-      ]
-    },
-    {
-      "id": "2612.06788",
-      "source": "arxiv",
-      "title": "RESPOND: Realistic Environment Simulation of Population and Natural Disasters with LLM-Driven Agents",
-      "url": "https://arxiv.org/abs/2612.06788",
-      "authors": [
-        "Roman Sultimov",
-        "Mikhail Mozikov",
-        "Dmitrii Abramov",
-        "Maria Kovalchuk"
-      ],
-      "summary": "Climate change is driving more frequent and severe disasters, putting people and infrastructure at risk. Protecting communities requires models that capture both natural disasters dynamics and how people behave under extreme conditions. This demo presents RESPOND, a multi-agent LLM-enhanced platform that jointly simulates natural hazards and human response. RESPOND couples high-fidelity flood AI forecasting an agent-based model of human behavior. LLM modules improve each agent decision-making, enabling context-aware reasoning over alerts, road closures, social signals, and changing water level",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-12-04",
-      "score": 6.5,
-      "raw_score": 13,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "reasoning",
-        "llm"
-      ]
-    },
-    {
-      "id": "2612.08233",
-      "source": "arxiv",
-      "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
-      "url": "https://arxiv.org/abs/2612.08233",
-      "authors": [
-        "Sunggun Lee",
-        "Zachary Ravichandran",
-        "Hamed Hassani",
-        "George J. Pappas"
-      ],
-      "summary": "Foundation models (FMs) are increasingly used for robotic control. The code-as-policies (CaP) paradigm, in which a vision-language model (VLM) writes executable code to solve a robotic task, is an especially popular approach due to its expressiveness and generalizability. Yet bringing FMs into robotics introduces a new class of safety risks: robotic jailbreaking attacks have shown that robotic FMs can be prompted into performing physically harmful tasks, motivating a growing body of guardrails. Both the attacks and guardrails, however, are single-shot: they assume the harmful task is specified",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-12-04",
-      "score": 6.5,
-      "raw_score": 13,
-      "matched_keywords": [
-        "foundation model",
-        "agent",
-        "robot",
-        "robotics",
-        "language model"
       ]
     }
   ]

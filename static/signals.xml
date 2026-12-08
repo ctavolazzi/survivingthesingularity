@@ -5,7 +5,7 @@
     <link>https://survivingthesingularity.com/signals</link>
     <description>Algorithmically swept arXiv research ranked by singularity relevance. Not human-curated.</description>
     <language>en-us</language>
-   <lastBuildDate>Tue, 08 Dec 2026 02:52:41 +0000</lastBuildDate>
+   <lastBuildDate>Tue, 08 Dec 2026 23:58:47 +0000</lastBuildDate>
     <atom:link href="https://survivingthesingularity.com/signals.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Do We Still Need Reinforcement Learning When We Can Read the World Model?</title>
@@ -34,6 +34,20 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.14115</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <description>Foundation models such as GPT and Claude have shown strong capabilities in spatial understanding and embodied intelligence. These advances make agentic robotics a promising path toward artificial general intelligence in robotics. However, we find that using foundation models to control robots poses ... [Score: 11.0 | Flagged for: artificial general intelligence, foundation model, agent, agentic, embodied] Authors: Qinfeng Zhu, Weiguang Zhao, et al.</description>
+    </item>
+    <item>
+      <title>When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems</title>
+      <link>https://arxiv.org/abs/2612.10794</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10794</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Large Language Model (LLM) based agentic systems are increasingly deployed for complex, long-horizon tasks involving reasoning, planning, and tool use. Current evaluation benchmarks rely almost exclusively on final task success, treating the agent's decision-making process as a black box. The outcom... [Score: 10.5 | Flagged for: agent, agentic, tool use, planning, reasoning] Authors: Sujoy Nath, Aswini Kumar, et al.</description>
+    </item>
+    <item>
+      <title>End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions</title>
+      <link>https://arxiv.org/abs/2612.10434</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10434</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The emergence of large language models (LLMs), vision-language models (VLMs), vision-language-action models (VLAs), and agentic AI is reshaping the design of intelligent systems across the end-edge-cloud continuum. While conventional split computing primarily distributes neural network computation a... [Score: 10.5 | Flagged for: foundation model, agent, agentic, planning, reasoning] Authors: Rajat Bhattacharjya, Mike Heddes, et al.</description>
     </item>
     <item>
       <title>StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery</title>
@@ -202,20 +216,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.21259</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <description>Agentic AI systems extend large language models with tools, memory, and multi-agent collaboration, introducing security risks at orchestration boundaries. These risks depend on how identities are represented, operations are authorized, and instructions or information propagate between components. We... [Score: 8.5 | Flagged for: agent, multi-agent, agentic, llm, language model] Authors: Sahaya Jestus Lazer, Kshitiz Aryal, et al.</description>
-    </item>
-    <item>
-      <title>SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models</title>
-      <link>https://arxiv.org/abs/2611.17110</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.17110</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Embodied foundation models hinge on diverse robot interaction data, which are costly to collect. Egocentric human videos offer a complementary source of experience, and latent action models (LAMs) provide a popular means of leveraging these videos for policy supervision. Compared with world-action m... [Score: 8.5 | Flagged for: agi, foundation model, embodied, robot, scaling] Authors: Jiachun Jin, Zetong Zhou, et al.</description>
-    </item>
-    <item>
-      <title>Shared Item-Level Error Limits the Aggregation of Small Language Models in Fermi Estimation</title>
-      <link>https://arxiv.org/abs/2611.16315</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.16315</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Multi-agent systems of language models are often motivated by an averaging argument: if the agents' errors are unbiased and independent, the error of an aggregate of N answers falls as 1/sqrt(N). Fermi estimation, whose continuous answers are aggregated on the logarithmic scale, permits a direct tes... [Score: 8.5 | Flagged for: agi, agent, multi-agent, language model, rag] Authors: Carolina Fortuna, Blaz Bertalanic</description>
     </item>
   </channel>
 </rss>

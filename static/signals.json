@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:58:47Z",
+  "generated_at": "2026-12-10T04:00:19Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -29,6 +29,33 @@
         "reasoning",
         "llm",
         "rag"
+      ]
+    },
+    {
+      "id": "2612.12514",
+      "source": "arxiv",
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+      "url": "https://arxiv.org/abs/2612.12514",
+      "authors": [
+        "Hongan Li",
+        "Guoqing Xia",
+        "Lipeng Ma",
+        "Bin Liang"
+      ],
+      "summary": "In multi-agent systems using large language models (LLMs), errors can propagate between agents, making the responsible agent and decisive error step harder to identify. Existing approaches include direct LLM analysis and agentic investigation. Direct analysis may overlook execution context, while agentic investigation needs failure-specific knowledge to select and interpret evidence. To meet this need, experiential learning can derive guidance from past investigations. However, applying it to failure attribution poses two challenges---assessing whether attribution reasoning is sound and identi",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-08",
+      "score": 11.0,
+      "raw_score": 22,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "agentic",
+        "reasoning",
+        "interpret",
+        "llm",
+        "language model"
       ]
     },
     {
@@ -507,28 +534,28 @@
       ]
     },
     {
-      "id": "2611.12835",
+      "id": "2612.14725",
       "source": "arxiv",
-      "title": "Mitigating Agentic Deception via Evaluation-Side Partially Observable Games",
-      "url": "https://arxiv.org/abs/2611.12835",
+      "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.14725",
       "authors": [
-        "Hanxiao Li",
-        "Shutong Liu",
-        "Yongjia Ma",
-        "Jiaming Ji"
+        "Ying Yuan",
+        "Wenze Zhang",
+        "Chunmian Lin",
+        "Lei Yang"
       ],
-      "summary": "As large language models become more capable agents, they can exhibit deceptive behaviors, cheating human for higher rewards while appearing helpful. We attribute this failure to evaluation-side partial observability, where models are evaluated mainly from final outcome, without checking the faithfulness of underlying reasoning, tool use, and environmental effects. Prior mitigations address this partial observability by predefined evaluator latent belief space or one-shot monitoring, which do not extend to free-form language space and vulnerable to stronger deceptions that evade simple monitor",
-      "category": "cs.LG",
+      "summary": "Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding and trajectory generation. To this end, we introduce CoVL-Bench, the first vision-language reasoning and planning benchmark for cooperative driving. Specifically, a human-in-the-loop pipeline is developed for heterogeneous-view alignment, enrichment, annotation and verification, ",
+      "category": "cs.AI",
       "tag": "Research",
-      "published_at": "2026-11-09",
-      "score": 9.5,
-      "raw_score": 19,
+      "published_at": "2026-12-09",
+      "score": 9.0,
+      "raw_score": 18,
       "matched_keywords": [
-        "agent",
-        "agentic",
-        "tool use",
+        "autonomous",
+        "planning",
         "reasoning",
-        "deceptive",
+        "alignment",
+        "llm",
         "language model"
       ]
     },
@@ -1184,27 +1211,52 @@
       ]
     },
     {
-      "id": "2611.13196",
+      "id": "2612.14731",
       "source": "arxiv",
-      "title": "From Process Models to Composable Agentic Workflows: Combining BPMN, Agents and Enterprise Knowledge",
-      "url": "https://arxiv.org/abs/2611.13196",
+      "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
+      "url": "https://arxiv.org/abs/2612.14731",
       "authors": [
-        "Christian Fillies",
-        "Jan Fillies",
-        "Frauke Weichhardt",
-        "Gay Anne Wood-Albrecht"
+        "Aniya Aggarwal",
+        "Shivangi Bithel",
+        "Ankush Gupta",
+        "Arvind Agarwal"
       ],
-      "summary": "LLM-based agents can reason, use tools and collaborate. However, coordinating increasingly complex agentic applications becomes difficult to understand, monitor and improve. Decisions distributed across prompts, tool calls and application logic make workflows implicit. We introduce **Recursive Capability Composition**, enabling agents to execute business processes and expose them as reusable Agentic Tools.\n  This paper presents a BPMN-based approach to Agentic Workflows, combining explicit orchestration with autonomous reasoning. SemTalk BPMN models are transformed into executable workflows us",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-09",
-      "score": 8.0,
-      "raw_score": 16,
+      "summary": "Verifying the factual accuracy of LLM-generated answers, particularly for complex questions involving multistep reasoning over structured data with implicit assumptions, remains challenging. Existing methods often rely on ground truth answers or do not scale to large tables. We propose an unsupervised, scalable, and automated evaluation framework that assesses factual correctness by using LLM's own reasoning steps, e.g., Chain of Thought, which consists of intermediate steps the model follows to reach its final answer. These steps guide the evaluation of whether the answer is logically derived",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-09",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agi",
+        "reasoning",
+        "chain of thought",
+        "llm",
+        "rag"
+      ]
+    },
+    {
+      "id": "2612.14701",
+      "source": "arxiv",
+      "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+      "url": "https://arxiv.org/abs/2612.14701",
+      "authors": [
+        "Yuanchun Zhou",
+        "Hengshu Zhu",
+        "Hao Wang",
+        "Qingqing Long"
+      ],
+      "summary": "Next-generation artificial intelligence (AI) is evolving from LLM-based applications toward agentic AI systems with autonomous perception, planning, decision-making, and execution capabilities. Meanwhile, the service of scientific data sharing is shifting from \"whether scientists can find and access data\" to \"whether they can use those data effectively to make new scientific discoveries\". Based on this background, the concept of AI-ready scientific data has emerged, aiming to address the key question of how AI models can use scientific data. In the agentic AI era, AI for Science (AI4S) applica",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-09",
+      "score": 7.5,
+      "raw_score": 15,
       "matched_keywords": [
         "agent",
         "agentic",
         "autonomous",
-        "reasoning",
+        "planning",
         "llm"
       ]
     },
@@ -1472,55 +1524,6 @@
         "chain of thought",
         "llm",
         "language model"
-      ]
-    },
-    {
-      "id": "2612.06252",
-      "source": "arxiv",
-      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-      "url": "https://arxiv.org/abs/2612.06252",
-      "authors": [
-        "Xinyue Zhu",
-        "Shuangyu Xie",
-        "Kaiyuan Chen",
-        "Uksang Yoo"
-      ],
-      "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates d",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-12-03",
-      "score": 7.0,
-      "raw_score": 14,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "autonomous",
-        "robot",
-        "robotics"
-      ]
-    },
-    {
-      "id": "2612.06035",
-      "source": "arxiv",
-      "title": "A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge",
-      "url": "https://arxiv.org/abs/2612.06035",
-      "authors": [
-        "Walter Iran Amador Valenzuela",
-        "Bo Zhou",
-        "Meng Cheng Lau"
-      ],
-      "summary": "Autonomous driving remains a challenging problem in mobile robotics due to the need for reliable perception, decision making, and control under limited computational resources. This paper presents a lightweight hybrid vision framework for autonomous driving in the FIRA Urban Challenge using the AGILEX LIMO platform. The proposed system combines classical computer vision techniques for lane and obstacle detection with a YOLOv8n-based traffic sign recognition module. A hierarchical finite state machine architecture coordinates line following, junction handling, traffic sign interpretation, and o",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-12-03",
-      "score": 7.0,
-      "raw_score": 14,
-      "matched_keywords": [
-        "agi",
-        "autonomous",
-        "interpret",
-        "robot",
-        "robotics"
       ]
     }
   ]

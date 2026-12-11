@@ -13,7 +13,7 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Surviving the Singularity</title>
-<meta name="claude:search" content="A dark one-screen page: a huge live count of days to AGI, Thanksgiving 2027, and one Enter button. Enter shows three overheard lines about a bet, a note signed E.M. that answers them, and one SURVIVE button. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
+<meta name="claude:search" content="A dark one-screen page: a huge live count of days to AGI, Thanksgiving 2027, and one Enter button. Enter shows three overheard lines about a bet and one SURVIVE button. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

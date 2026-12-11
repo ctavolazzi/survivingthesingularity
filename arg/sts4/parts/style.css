@@ -25,16 +25,13 @@ number-flow{font-variant-numeric:tabular-nums}
 main{flex:1;width:100%;max-width:640px;margin:0 auto;padding:max(48px,10svh) max(20px,6vw) 40px;display:flex;flex-direction:column;justify-content:center}
 .q{margin:0 0 14px;font:700 clamp(22px,6vw,32px)/1.25 var(--dp);letter-spacing:-.01em}
 .aside{margin:28px 0 10px;color:var(--dim);font:400 clamp(15px,4vw,17px)/1.45 var(--dp)}
-.note{margin:26px 0 40px;font:700 clamp(18px,5vw,24px)/1.4 var(--mo);color:var(--amb)}
-.go2{align-self:flex-start;display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--amb);color:var(--bk);font:700 17px var(--mo);letter-spacing:.12em;text-decoration:none}
+.go2{align-self:flex-start;margin-top:30px;display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--amb);color:var(--bk);font:700 17px var(--mo);letter-spacing:.12em;text-decoration:none}
 .go2:hover,.go2:focus-visible{background:var(--ink)}
-footer{padding:20px max(20px,6vw) max(24px,env(safe-area-inset-bottom));text-align:center}
-footer p{margin:0;font:500 12px/1.5 var(--mo);color:var(--dim)}
 
 @media(prefers-reduced-motion:no-preference){
   .cap,.cd,#go{animation:rise var(--x2) var(--exp) both}
   .cd{animation-delay:.1s}#go{animation-delay:.3s}
   #site:not([hidden]) main>*{animation:rise var(--x1) var(--exp) both}
-  main>:nth-child(2){animation-delay:.25s}main>:nth-child(3){animation-delay:.5s}main>:nth-child(4){animation-delay:1s}main>:nth-child(5){animation-delay:1.2s}
+  main>:nth-child(2){animation-delay:.25s}main>:nth-child(3){animation-delay:.5s}main>:nth-child(4){animation-delay:1s}
   @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 }

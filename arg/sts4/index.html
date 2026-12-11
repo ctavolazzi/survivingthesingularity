@@ -2507,7 +2507,7 @@ body{overflow-x:clip!important}
 #clock.moved .down{opacity:0}
 #clock .stop{position:relative;min-height:72svh;display:flex;flex-direction:column;justify-content:center;gap:14px}
 #clock .stop.on::before{background:var(--o-amber);border-color:var(--o-amber);box-shadow:0 0 0 7px rgba(245,158,11,.16)}
-#clock .when{font:700 13px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--o-amber)}
+#clock .when{font:700 clamp(14px,3.8vw,17px) "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--o-amber)}
 #clock .what{font:800 clamp(27px,7.4vw,44px)/1.1 Outfit,system-ui,sans-serif;letter-spacing:-.02em;margin:0;max-width:15em}
 #clock .stop.now{min-height:84svh;margin-bottom:22svh}
 #clock .enter{display:flex;align-items:center;gap:14px;margin-top:18px}
@@ -2648,56 +2648,101 @@ button.footer-link{all:unset;cursor:pointer}
   #clock .stop.on .vis{opacity:1;transform:none;filter:none}
 }
 
-/* drawn pictures for the stops: one idea each, big type */
+/* drawn pictures for the stops: one idea each, big type, every one does something when touched */
+#clock .what{font-size:clamp(23px,6.4vw,40px);max-width:17em}
 #clock .vis{position:relative}
-#clock .vis img.dark{filter:grayscale(1) brightness(.28) contrast(1.1)}
+#clock .vis button,#clock .vis input{font:inherit;color:inherit}
 #clock .vis .cr{position:absolute;right:8px;bottom:6px;font:500 10px "JetBrains Mono",monospace;color:rgba(241,245,249,.75);text-shadow:0 1px 2px #000}
-#clock .g{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(18px,6vw,36px)}
-#clock .three{gap:clamp(8px,1.6svh,14px);background:#0b1222}
-#clock .three s{position:relative;display:inline-block;align-self:flex-start;text-decoration:none;font:800 clamp(20px,5.6vw,30px)/1.1 Outfit,system-ui,sans-serif;color:#f1f5f9}
-#clock .three s::after{content:"";position:absolute;left:-4px;right:-4px;top:54%;height:3px;background:#f59e0b;transform-origin:left}
-#clock .cal{align-items:center;background:#fff;color:#0f172a;padding:0}
+#clock .tap{position:absolute;left:10px;top:10px;z-index:2;padding:5px 10px;border-radius:999px;background:#f59e0b;color:#111827;font:700 11px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;pointer-events:none;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+#clock .used .tap{display:none}
+#clock .g{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(16px,5vw,36px)}
+#clock .pp{display:block;width:100%;height:100%}
+#clock .hz{width:100%;height:100%;margin:0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:0 16px}
+#clock .hzt{margin:0;font:800 clamp(20px,5.6vw,26px) Outfit,system-ui,sans-serif;color:#0f172a}
+#clock .hzb{width:min(100%,400px);height:48px;border:1.5px solid #0f172a;border-radius:10px;display:flex;align-items:center;padding:0 4px 0 12px;background:#fff}
+#clock .hzb input{flex:1;min-width:0;border:0;outline:0;background:none;color:#0f172a;font:500 16px Inter,system-ui,sans-serif}
+#clock .hzb button{all:unset;cursor:pointer;width:38px;height:38px;border-radius:8px;background:#0f172a;color:#fff;display:flex;align-items:center;justify-content:center;font:700 18px Inter,system-ui,sans-serif}
+#clock .hza{margin:0;min-height:2.8em;width:min(100%,400px);font:500 clamp(14px,3.8vw,16px)/1.4 Inter,system-ui,sans-serif;color:#334155}
+#clock .three{position:relative;gap:clamp(6px,1.4svh,12px);background:#0b1222;padding:0 clamp(12px,4vw,36px)}
+#clock .three button{all:unset;cursor:pointer;position:relative;align-self:flex-start;white-space:nowrap;font:800 clamp(17px,5vw,28px)/1.2 Outfit,system-ui,sans-serif;color:#f1f5f9;padding:2px 0}
+#clock .three button::after{content:"";position:absolute;left:-4px;right:-4px;top:54%;height:3px;background:#f59e0b;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.6,0,.3,1)}
+#clock .three button.cut{color:#64748b}
+#clock .three button.cut::after{transform:scaleX(1)}
+#clock .three .note{margin:4px 0 0;min-height:1.3em;font:700 clamp(12px,3.4vw,14px) "JetBrains Mono",monospace;color:#f59e0b}
+#clock .cal{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;background:#fff;color:#0f172a}
 #clock .cal b{align-self:stretch;text-align:center;background:#dc2626;color:#fff;font:800 clamp(13px,3.4vw,16px) "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;padding:10px 0}
-#clock .cal span{font:900 clamp(78px,24vw,140px)/1 Outfit,system-ui,sans-serif;letter-spacing:-.04em;margin:auto 0 0}
+#clock .cal .num{font:900 clamp(70px,22vw,130px)/1 Outfit,system-ui,sans-serif;letter-spacing:-.04em;margin:auto 0 0}
 #clock .cal i{font:700 clamp(14px,3.8vw,18px) "JetBrains Mono",monospace;font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:#64748b;margin:4px 0 auto}
+#clock .cal.flip .num{color:#dc2626}
 #clock .tos{background:#f1f5f9;align-items:center}
-#clock .tos p{margin:0;width:min(100%,320px)}
+#clock .tos p,#clock .tos label{margin:0;width:min(100%,330px)}
 #clock .tos .t1{font:800 clamp(18px,5vw,24px) Outfit,system-ui,sans-serif;color:#0f172a}
-#clock .tos .t2{font:400 clamp(14px,3.8vw,16px)/1.4 Inter,system-ui,sans-serif;color:#334155;margin:6px 0 14px}
-#clock .tos .t3{display:flex;align-items:center;gap:10px;font:600 clamp(15px,4vw,17px) Inter,system-ui,sans-serif;color:#0f172a}
-#clock .tos .tick{width:22px;height:22px;border-radius:5px;background:#2563eb;position:relative;flex:none}
-#clock .tos .tick::after{content:"";position:absolute;left:7px;top:3px;width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
-#clock .tos .t4{margin-top:14px;text-align:center;background:#0f172a;color:#fff;border-radius:8px;padding:10px 0;font:600 15px Inter,system-ui,sans-serif}
-#clock .porch{background:radial-gradient(ellipse at 30% 20%,#1e293b,#020617 70%);align-items:center}
-#clock .porch .n{width:min(100%,360px);background:rgba(241,245,249,.92);border-radius:18px;padding:12px 14px;color:#0f172a;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#clock .tos .t2{font:400 clamp(13px,3.6vw,15px)/1.4 Inter,system-ui,sans-serif;color:#334155;margin:6px 0 12px}
+#clock .tos .t3{display:flex;align-items:center;gap:10px;cursor:pointer;font:600 clamp(15px,4vw,17px) Inter,system-ui,sans-serif;color:#0f172a}
+#clock .tos .t3 input{position:absolute;opacity:0;width:1px;height:1px}
+#clock .tos .tick{width:24px;height:24px;border-radius:5px;border:2px solid #2563eb;position:relative;flex:none;box-sizing:border-box}
+#clock .tos input:checked+.tick{background:#2563eb}
+#clock .tos input:checked+.tick::after{content:"";position:absolute;left:6px;top:1px;width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+#clock .tos input:focus-visible+.tick{outline:2px solid #f59e0b;outline-offset:2px}
+#clock .tos .t4{all:unset;cursor:pointer;box-sizing:border-box;margin-top:12px;width:min(100%,330px);text-align:center;background:#0f172a;color:#fff;border-radius:8px;padding:11px 0;font:600 15px Inter,system-ui,sans-serif}
+#clock .tos .t4:disabled{opacity:.35;cursor:default}
+#clock .tos .t5{margin-top:8px!important;min-height:1.3em;font:600 13px "JetBrains Mono",monospace;color:#b45309}
+#clock .porch{background:radial-gradient(ellipse at 30% 20%,#1e293b,#020617 70%);align-items:center;gap:10px}
+#clock .porch .n{width:min(100%,360px);background:rgba(241,245,249,.94);border-radius:18px;padding:12px 14px;color:#0f172a;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 #clock .porch .a{margin:0 0 4px;display:flex;align-items:center;gap:8px;font:600 12px Inter,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#475569}
 #clock .porch .a em{margin-left:auto;font-style:normal;text-transform:none;letter-spacing:0}
 #clock .porch .ic{width:20px;height:20px;border-radius:5px;background:#f59e0b;box-shadow:inset 0 -6px 0 #b45309}
 #clock .porch .m{margin:0;font:500 clamp(16px,4.3vw,18px)/1.35 Inter,system-ui,sans-serif}
+#clock .porch .re{display:flex;gap:8px;width:min(100%,360px);justify-content:flex-end}
+#clock .porch .re button{all:unset;cursor:pointer;padding:9px 14px;border-radius:999px;background:#2563eb;color:#fff;font:600 14px Inter,system-ui,sans-serif}
+#clock .porch .lamp{margin:0;min-height:1.4em;width:min(100%,360px);font:600 clamp(15px,4vw,17px) Inter,system-ui,sans-serif;color:#fbbf24}
+#clock .proj{background:#0b1222;gap:8px}
+#clock .proj .pt{margin:0;font:700 12px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#94a3b8}
+#clock .proj .pn{margin:0;font:800 clamp(19px,5.4vw,26px) Outfit,system-ui,sans-serif;color:#f1f5f9}
+#clock .proj .pb{height:10px;border-radius:5px;background:#1e293b;overflow:hidden;margin-top:6px}
+#clock .proj .pb i{display:block;height:100%;width:0;background:#f59e0b}
+#clock .proj .ps{margin:0;font:600 13px "JetBrains Mono",monospace;color:#cbd5e1}
+#clock .proj .go2{all:unset;cursor:pointer;align-self:flex-start;margin-top:6px;padding:10px 22px;border-radius:999px;background:#f59e0b;color:#111827;font:700 14px "JetBrains Mono",monospace;letter-spacing:.08em}
+#clock .proj .go2:disabled{opacity:.4;cursor:default}
+#clock .pw{all:unset;cursor:pointer;position:relative;display:block;width:100%;height:100%}
+#clock .pw img{display:block;width:100%;height:100%;object-fit:cover;transition:filter .6s}
+#clock .pw[aria-pressed="true"] img{filter:grayscale(1) brightness(.18) contrast(1.1)}
+#clock .pw .sw{position:absolute;right:10px;top:10px;display:flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border-radius:999px;background:rgba(2,6,23,.85);font:700 12px "JetBrains Mono",monospace;color:#22c55e}
+#clock .pw .sw i{width:34px;height:20px;border-radius:10px;background:#22c55e;position:relative;transition:background .3s}
+#clock .pw .sw i::after{content:"";position:absolute;top:2px;left:16px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .3s}
+#clock .pw[aria-pressed="true"] .sw{color:#ef4444}
+#clock .pw[aria-pressed="true"] .sw i{background:#475569}
+#clock .pw[aria-pressed="true"] .sw i::after{left:2px}
+#clock .st{background:#fff;color:#0f172a;gap:8px}
+#clock .st .sh{margin:0;font:800 clamp(16px,4.4vw,20px) Outfit,system-ui,sans-serif}
+#clock .st .sb{display:flex;gap:3px;height:clamp(44px,9svh,64px)}
+#clock .st .sb button{all:unset;cursor:pointer;flex:1;border-radius:3px;background:#22c55e}
+#clock .st .sb button.x{background:#ef4444}
+#clock .st .sb button.sel{outline:2px solid #0f172a;outline-offset:1px}
+#clock .st .sl{margin:0;display:flex;justify-content:space-between;font:600 11px "JetBrains Mono",monospace;color:#64748b}
+#clock .st .sc{margin:4px 0 0;min-height:1.3em;font:700 clamp(14px,3.8vw,16px) "JetBrains Mono",monospace;color:#0f172a}
 @media(prefers-reduced-motion:no-preference){
-  #clock .three s::after{transform:scaleX(0);transition:transform .45s cubic-bezier(.6,0,.3,1)}
-  #clock .stop.on .three s::after{transform:scaleX(1)}
-  #clock .stop.on .three s:nth-child(1)::after{transition-delay:.55s}
-  #clock .stop.on .three s:nth-child(2)::after{transition-delay:.85s}
-  #clock .stop.on .three s:nth-child(3)::after{transition-delay:1.15s}
-  #clock .tos .tick{transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1) .8s}
-  #clock .stop.on .tos .tick{transform:none}
   #clock .porch .n{transform:translateY(-30px);opacity:0;transition:transform .6s cubic-bezier(.2,.8,.2,1) .5s,opacity .4s .5s}
   #clock .stop.on .porch .n{transform:none;opacity:1}
-  #clock .vis img.dark{transition:filter 1.4s .4s}
-  #clock .stop:not(.on) .vis img.dark{filter:none}
+  #clock .tap{animation:tp 1.6s ease-in-out infinite}
+  @keyframes tp{50%{transform:scale(1.08)}}
 }
-#clock .hzb i{width:3px;height:24px}
 @media(max-height:620px){#clock .over a{padding:3px 0}#clock .over .nm{font-size:15px}#clock .down{margin-top:8px}#clock .over{padding-bottom:64px}}
-#clock .three{padding:0 clamp(12px,4vw,36px)}
-#clock .three s{white-space:nowrap;font-size:clamp(14px,4.4vw,28px)}
+
+/* the countdown, larger, with its name */
+#clock .cap{margin:0 0 clamp(10px,2.2vw,16px);font:800 clamp(22px,6.4vw,34px)/1 Outfit,system-ui,sans-serif;letter-spacing:-.01em;text-transform:none;color:#f1f5f9;gap:12px}
+#clock .cap b{color:#f59e0b;font-weight:900}
+#clock .cap::before{width:10px;height:10px}
+#clock .cd{max-width:680px}
+#clock .blk{max-width:118px}
+#clock .val{font-size:clamp(20px,6.4vw,54px)}
 
 </style>
 </head>
 <body>
 <div id="clock">
   <div class="bar" id="bar">
-    <p class="cap">Countdown to AGI</p>
+    <p class="cap">Countdown to <b>AGI</b></p>
     <div class="cd" role="timer" aria-label="Countdown to AGI: time until November 25, 2027">
       <div class="blk acc" style="--i:0"><span class="val" id="y">-</span><span class="lab">Years</span></div><span class="sep" aria-hidden="true">:</span>
       <div class="blk" style="--i:1"><span class="val" id="d">---</span><span class="lab">Days</span></div><span class="sep" aria-hidden="true">:</span>
@@ -2757,17 +2802,17 @@ const put=(id,v)=>{const e=$(id);if(e&&e.textContent!==String(v))e.textContent=v
 /* ---------- the road: every stop, in order. The clock follows the scroll. ---------- */
 /* date (null where the manuscript gives none), label, short name, line. Lines are cut down from the manuscript. Draft, waiting on the author. */
 const STOPS=[
- ['2017-06-12','June 2017','Attention Is All You Need','A paper comes out of Google. “Attention Is All You Need.”','paper'],
- ['2022-11-15','A Tuesday, 2022','Chat Horizon','PorusAI turns on Chat Horizon for the public. A white page with a text box.','horizon'],
- ['2022-11-22','One week later','Three people','A real estate office lets three people go.','three'],
- ['2022-11-24','Five years out','The bet','“Thanksgiving, 2027. A machine that can do any job in this building.” “Loser cooks.”','calendar'],
- [null,'Claypot','Claypot','A machine trained on twenty years of its customers’ work. They agreed to terms.','terms'],
- [null,'PorchRoot','PorchRoot','Four million units. Nobody returns it.','porch'],
- ['2026-06-12','June 12, 2026','The big models go dark','The big models go dark. Worldwide. On a Friday.','img/ch16_servers_800.webp|Rows of server racks in a data center.|Victor Grigas, CC BY-SA 3.0|dark'],
- ['2026-06-30','June 30, 2026','They come back','They turn them back on.','img/ch19_iss_sunrise_800.webp|The Earth from orbit at sunrise.|NASA, public domain'],
- [null,'North of Cloverdale','North of Cloverdale','Eleven companies buy fifty-three parcels. None of them have his name on them.','map']
+ ['2017-06-12','June 2017','The paper','Google researchers publish the paper today’s AI is built on.','paper'],
+ ['2022-11-15','Late 2022','Chat Horizon opens','PorusAI opens Chat Horizon to everyone. You type. A machine answers.','horizon'],
+ ['2022-11-22','Late 2022','Three jobs gone','A week after trying it, a real estate office lets three people go.','three'],
+ ['2022-11-24','Late 2022','The deadline','A bet: by Thanksgiving 2027, a machine can do any job. This clock counts down to it.','calendar'],
+ ['2023-06-01','2023','Claypot takes the work','Claypot, the software designers use, trains its AI on their work. It’s in the terms.','terms'],
+ ['2024-02-01','Early 2024','PorchRoot','PorchRoot, a lamp that talks to you, sells four million.','porch'],
+ ['2024-12-15','Winter 2024','Whole projects','Claypot’s AI now finishes whole design projects on its own.','project'],
+ ['2026-06-12','June 12, 2026','AI switched off','The US puts a license on the top AI models. The labs switch them off worldwide.','power'],
+ ['2026-06-30','June 30, 2026','AI back on','Eighteen days later, the models come back on.','status']
 ];
-const OVER_DATE=['Jun 2017','2022','2022','2022','','','Jun 12, 2026','Jun 30, 2026',''];
+const OVER_DATE=['Jun 2017','Late 2022','Late 2022','Late 2022','2023','Early 2024','Winter 2024','Jun 12, 2026','Jun 30, 2026'];
 const QUESTION='Can you survive what’s coming?';   // the author's example line
 const words=t=>t.split(' ').map((w,i)=>`<span class="w" style="--i:${i}">${esc(w)}</span>`).join(' ');
 $('over').innerHTML=STOPS.map((s,i)=>`<li style="--i:${i}"><a href="#s${i}" data-i="${i}"><span class="dt">${OVER_DATE[i]}</span><span class="nm">${esc(s[2])}</span></a></li>`).join('')
@@ -3088,18 +3133,32 @@ $('q').addEventListener('blur',()=>{setTimeout(()=>{if(document.activeElement!==
 
 /* ---------- filled in at load ---------- */
 const PAPER="<svg viewBox=\"0 0 320 200\" preserveAspectRatio=\"xMidYMid slice\" class=\"s-y_bCXRrkrYfP\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#0f172a\" class=\"s-y_bCXRrkrYfP\"><\/rect><rect x=\"70\" y=\"18\" width=\"180\" height=\"230\" rx=\"3\" fill=\"#f1f5f9\" transform=\"rotate(-2 160 100)\" class=\"s-y_bCXRrkrYfP\"><\/rect><text x=\"160\" y=\"52\" text-anchor=\"middle\" class=\"tp-title s-y_bCXRrkrYfP\">Attention Is All<\/text><text x=\"160\" y=\"70\" text-anchor=\"middle\" class=\"tp-title s-y_bCXRrkrYfP\">You Need<\/text><text x=\"160\" y=\"90\" text-anchor=\"middle\" class=\"tp-byline s-y_bCXRrkrYfP\">Vaswani, Shazeer, Parmar, et al.<\/text><text x=\"160\" y=\"104\" text-anchor=\"middle\" class=\"tp-byline s-y_bCXRrkrYfP\">arXiv · June 2017<\/text><g class=\"tp-lines s-y_bCXRrkrYfP\"><rect x=\"95\" y=\"120\" width=\"130\" height=\"3\" rx=\"1.5\" fill=\"#cbd5e1\" class=\"s-y_bCXRrkrYfP\"><\/rect><rect x=\"95\" y=\"129\" width=\"122\" height=\"3\" rx=\"1.5\" fill=\"#cbd5e1\" class=\"s-y_bCXRrkrYfP\"><\/rect><rect x=\"95\" y=\"138\" width=\"127\" height=\"3\" rx=\"1.5\" fill=\"#cbd5e1\" class=\"s-y_bCXRrkrYfP\"><\/rect><rect x=\"95\" y=\"147\" width=\"110\" height=\"3\" rx=\"1.5\" fill=\"#cbd5e1\" class=\"s-y_bCXRrkrYfP\"><\/rect><\/g><g fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.6\" opacity=\"0.9\" class=\"s-y_bCXRrkrYfP\"><path d=\"M100,180 C120,158 160,158 180,180\" class=\"s-y_bCXRrkrYfP\"><\/path><path d=\"M120,180 C145,152 195,152 220,180\" class=\"s-y_bCXRrkrYfP\"><\/path><path d=\"M100,180 C135,146 190,146 220,180\" opacity=\"0.5\" class=\"s-y_bCXRrkrYfP\"><\/path><\/g><g fill=\"#f59e0b\" class=\"s-y_bCXRrkrYfP\"><circle cx=\"100\" cy=\"181\" r=\"3.5\" class=\"s-y_bCXRrkrYfP\"><\/circle><circle cx=\"120\" cy=\"181\" r=\"3.5\" class=\"s-y_bCXRrkrYfP\"><\/circle><circle cx=\"180\" cy=\"181\" r=\"3.5\" class=\"s-y_bCXRrkrYfP\"><\/circle><circle cx=\"220\" cy=\"181\" r=\"3.5\" class=\"s-y_bCXRrkrYfP\"><\/circle><\/g><\/svg>";
-document.querySelectorAll('#stops .vis').forEach(v=>{
-  const k=v.dataset.vis;
-  if(k==='paper')v.innerHTML=PAPER;
-  else if(k==='horizon')v.innerHTML='<div class="hz" role="img" aria-label="A plain white page with a text box and a blinking cursor"><div class="hzb"><i class="blink"></i></div></div>';
-  else if(k==='map')v.innerHTML=mapSvg();
-  else if(k==='three')v.innerHTML='<div class="g three" role="img" aria-label="Three jobs crossed out: transaction coordinator, marketing, listing videos"><s>Transaction coordinator</s><s>Marketing</s><s>Listing videos</s></div>';
-  else if(k==='calendar')v.innerHTML='<div class="g cal" role="img" aria-label="A calendar page: Thursday, November 25, 2027"><b>November 2027</b><span>25</span><i>Thursday</i></div>';
-  else if(k==='terms')v.innerHTML='<div class="g tos" role="img" aria-label="A Claypot terms of service box, ticked: I agree"><p class="t1">Claypot</p><p class="t2">We’ve updated our Terms of Service.</p><p class="t3"><span class="tick"></span>I agree</p><p class="t4">Continue</p></div>';
-  else if(k==='porch')v.innerHTML='<div class="g porch" role="img" aria-label="A phone notification from PorchRoot: hey, I missed you, how was the thing with your sister."><div class="n"><p class="a"><span class="ic"></span>PorchRoot<em>now</em></p><p class="m">hey, I missed you, how was the thing with your sister.</p></div></div>';
-  else if(k.includes('|')){const [src,alt,cr,fx]=k.split('|');v.innerHTML=`<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${fx?` class="${esc(fx)}"`:''}>`+(cr?`<small class="cr">${esc(cr)}</small>`:'')}
-  else v.remove();
-});
+const TAP='<span class="tap" aria-hidden="true">Tap</span>';
+const V={
+ paper:()=>`<a class="pp" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener" aria-label="Read the 2017 paper, Attention Is All You Need, on arXiv">${PAPER}<span class="tap">Read it</span></a>`,
+ horizon:()=>'<form class="hz"><p class="hzt">Chat Horizon</p><div class="hzb"><input aria-label="Type to Chat Horizon" placeholder="Ask it anything" autocomplete="off" enterkeyhint="send"><button aria-label="Send">↑</button></div><p class="hza" aria-live="polite"></p></form>',
+ three:()=>'<div class="g three"><button>Transaction coordinator</button><button>Marketing</button><button>Listing videos</button><p class="note" aria-live="polite"></p>'+TAP+'</div>',
+ calendar:()=>'<button class="g cal" aria-label="Thursday, November 25, 2027. Tap for days left."><b>November 2027</b><span class="num">25</span><i>Thursday</i>'+TAP+'</button>',
+ terms:()=>'<div class="g tos"><p class="t1">Claypot</p><p class="t2">We’ve updated our Terms of Service. Your files may be used to train Claypot AI.</p><label class="t3"><input type="checkbox"><span class="tick"></span>I agree</label><button class="t4" disabled>Continue</button><p class="t5" aria-live="polite"></p></div>',
+ porch:()=>'<div class="g porch"><div class="n"><p class="a"><span class="ic"></span>PorchRoot<em>now</em></p><p class="m">hey, I missed you. how was your day?</p></div><div class="re"><button>I missed you too</button><button>Who is this?</button></div><p class="lamp" aria-live="polite"></p></div>',
+ project:()=>'<div class="g proj"><p class="pt">New project</p><p class="pn">Logo, website, ad campaign</p><div class="pb"><i></i></div><p class="ps" aria-live="polite">Waiting</p><button class="go2">Start</button></div>',
+ power:()=>'<button class="pw" aria-pressed="false" aria-label="Server power switch"><img src="img/ch16_servers_800.webp" alt="Rows of server racks in a data center." loading="lazy" decoding="async"><small class="cr">Victor Grigas, CC BY-SA 3.0</small><span class="sw"><i></i><b>ON</b></span>'+TAP+'</button>',
+ status:()=>{let bars='';for(let d=1;d<=30;d++)bars+=`<button class="${d>=12&&d<30?'x':''}" data-d="${d}" aria-label="June ${d}"></button>`;return `<div class="g st"><p class="sh">AI model status · June 2026</p><div class="sb">${bars}</div><p class="sl"><span>Jun 1</span><span>Jun 30</span></p><p class="sc" aria-live="polite">Tap a day</p></div>`}
+};
+document.querySelectorAll('#stops .vis').forEach(v=>{const f=V[v.dataset.vis];if(f){v.innerHTML=f();v.classList.add('live')}else v.remove()});
+/* each picture does something when you touch it. Replies are draft words, waiting on the author. */
+const Z=sel=>document.querySelector('#stops '+sel);
+{const f=Z('.hz'),inp=f.querySelector('input'),out=f.querySelector('.hza');let n=0;
+ const A=['Sure! Here’s a first draft. Want me to make it shorter?','Done. I can do the next one too.','Of course. That took me two seconds. What else?'];
+ f.addEventListener('submit',e=>{e.preventDefault();const q=inp.value.trim();if(!q)return;inp.value='';out.textContent='';const t=A[n++%A.length];let i=0;clearInterval(f._t);f._t=setInterval(()=>{out.textContent=t.slice(0,++i);if(i>=t.length)clearInterval(f._t)},RM?0:22)});}
+{const g=Z('.three'),note=g.querySelector('.note');g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.classList.add('cut');g.classList.add('used');const n=g.querySelectorAll('button.cut').length;note.textContent=n<3?`${n} of 3 let go`:'All three. The AI does their work now.'})}
+{const c=Z('.cal');c.addEventListener('click',()=>{c.classList.toggle('flip');const on=c.classList.contains('flip');c.classList.add('used');c.querySelector('.num').textContent=on?parts(Date.now()).days:'25';c.querySelector('i').textContent=on?'days left':'Thursday'})}
+{const t=Z('.tos'),cb=t.querySelector('input'),go=t.querySelector('.t4'),out=t.querySelector('.t5');cb.addEventListener('change',()=>{go.disabled=!cb.checked});
+ go.addEventListener('click',()=>{go.disabled=true;cb.disabled=true;let p=0;const step=()=>{p=Math.min(100,p+7);out.textContent=`Uploading your portfolio… ${p}%`;if(p<100)setTimeout(step,RM?0:60);else out.textContent='Thanks! Your work now trains Claypot AI.'};step()})}
+{const g=Z('.porch'),out=g.querySelector('.lamp');g.addEventListener('click',e=>{const b=e.target.closest('.re button');if(!b)return;g.querySelector('.re').hidden=true;out.textContent=b.textContent.startsWith('I')?'I know. I’m always here.':'It’s me. I’m always here.'})}
+{const g=Z('.proj'),bar=g.querySelector('.pb i'),st=g.querySelector('.ps'),b=g.querySelector('.go2');b.addEventListener('click',()=>{b.disabled=true;let s=0;const step=()=>{s++;bar.style.width=(s/40*100)+'%';st.textContent=`Working… ${s} sec`;if(s<40)setTimeout(step,RM?0:60);else{st.textContent='Done. 40 seconds. No people.';b.textContent='Again';b.disabled=false;s=0}};bar.style.width='0';step()})}
+{const p=Z('.pw');p.addEventListener('click',()=>{const off=p.getAttribute('aria-pressed')!=='true';p.setAttribute('aria-pressed',off);p.classList.add('used');p.querySelector('.sw b').textContent=off?'OFF':'ON'})}
+{const g=Z('.st'),out=g.querySelector('.sc');g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('.sb button.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const d=+b.dataset.d;out.textContent=d<12?`June ${d}: running`:d<30?`June ${d}: switched off, day ${d-11} of 18`:'June 30: back on'})}
 measure();lastY=-1;
 $('theList').innerHTML=doors(stages());
 $('sigList').innerHTML=SIG.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener"><b>${esc(s.t)}</b><span>${esc(shortDate(s.d+'T12:00:00'))} · arXiv</span></a></li>`).join('');

@@ -17,17 +17,17 @@ const put=(id,v)=>{const e=$(id);if(e&&e.textContent!==String(v))e.textContent=v
 /* ---------- the road: every stop, in order. The clock follows the scroll. ---------- */
 /* date (null where the manuscript gives none), label, short name, line. Lines are cut down from the manuscript. Draft, waiting on the author. */
 const STOPS=[
- ['2017-06-12','June 2017','Attention Is All You Need','A paper comes out of Google. “Attention Is All You Need.”','paper'],
- ['2022-11-15','A Tuesday, 2022','Chat Horizon','PorusAI turns on Chat Horizon for the public. A white page with a text box.','horizon'],
- ['2022-11-22','One week later','Three people','A real estate office lets three people go.','three'],
- ['2022-11-24','Five years out','The bet','“Thanksgiving, 2027. A machine that can do any job in this building.” “Loser cooks.”','calendar'],
- [null,'Claypot','Claypot','A machine trained on twenty years of its customers’ work. They agreed to terms.','terms'],
- [null,'PorchRoot','PorchRoot','Four million units. Nobody returns it.','porch'],
- ['2026-06-12','June 12, 2026','The big models go dark','The big models go dark. Worldwide. On a Friday.','img/ch16_servers_800.webp|Rows of server racks in a data center.|Victor Grigas, CC BY-SA 3.0|dark'],
- ['2026-06-30','June 30, 2026','They come back','They turn them back on.','img/ch19_iss_sunrise_800.webp|The Earth from orbit at sunrise.|NASA, public domain'],
- [null,'North of Cloverdale','North of Cloverdale','Eleven companies buy fifty-three parcels. None of them have his name on them.','map']
+ ['2017-06-12','June 2017','The paper','Google researchers publish the paper today’s AI is built on.','paper'],
+ ['2022-11-15','Late 2022','Chat Horizon opens','PorusAI opens Chat Horizon to everyone. You type. A machine answers.','horizon'],
+ ['2022-11-22','Late 2022','Three jobs gone','A week after trying it, a real estate office lets three people go.','three'],
+ ['2022-11-24','Late 2022','The deadline','A bet: by Thanksgiving 2027, a machine can do any job. This clock counts down to it.','calendar'],
+ ['2023-06-01','2023','Claypot takes the work','Claypot, the software designers use, trains its AI on their work. It’s in the terms.','terms'],
+ ['2024-02-01','Early 2024','PorchRoot','PorchRoot, a lamp that talks to you, sells four million.','porch'],
+ ['2024-12-15','Winter 2024','Whole projects','Claypot’s AI now finishes whole design projects on its own.','project'],
+ ['2026-06-12','June 12, 2026','AI switched off','The US puts a license on the top AI models. The labs switch them off worldwide.','power'],
+ ['2026-06-30','June 30, 2026','AI back on','Eighteen days later, the models come back on.','status']
 ];
-const OVER_DATE=['Jun 2017','2022','2022','2022','','','Jun 12, 2026','Jun 30, 2026',''];
+const OVER_DATE=['Jun 2017','Late 2022','Late 2022','Late 2022','2023','Early 2024','Winter 2024','Jun 12, 2026','Jun 30, 2026'];
 const QUESTION='Can you survive what’s coming?';   // the author's example line
 const words=t=>t.split(' ').map((w,i)=>`<span class="w" style="--i:${i}">${esc(w)}</span>`).join(' ');
 $('over').innerHTML=STOPS.map((s,i)=>`<li style="--i:${i}"><a href="#s${i}" data-i="${i}"><span class="dt">${OVER_DATE[i]}</span><span class="nm">${esc(s[2])}</span></a></li>`).join('')
@@ -311,18 +311,32 @@ $('q').addEventListener('blur',()=>{setTimeout(()=>{if(document.activeElement!==
 
 /* ---------- filled in at load ---------- */
 const PAPER=/*PAPER*/"";
-document.querySelectorAll('#stops .vis').forEach(v=>{
-  const k=v.dataset.vis;
-  if(k==='paper')v.innerHTML=PAPER;
-  else if(k==='horizon')v.innerHTML='<div class="hz" role="img" aria-label="A plain white page with a text box and a blinking cursor"><div class="hzb"><i class="blink"></i></div></div>';
-  else if(k==='map')v.innerHTML=mapSvg();
-  else if(k==='three')v.innerHTML='<div class="g three" role="img" aria-label="Three jobs crossed out: transaction coordinator, marketing, listing videos"><s>Transaction coordinator</s><s>Marketing</s><s>Listing videos</s></div>';
-  else if(k==='calendar')v.innerHTML='<div class="g cal" role="img" aria-label="A calendar page: Thursday, November 25, 2027"><b>November 2027</b><span>25</span><i>Thursday</i></div>';
-  else if(k==='terms')v.innerHTML='<div class="g tos" role="img" aria-label="A Claypot terms of service box, ticked: I agree"><p class="t1">Claypot</p><p class="t2">We’ve updated our Terms of Service.</p><p class="t3"><span class="tick"></span>I agree</p><p class="t4">Continue</p></div>';
-  else if(k==='porch')v.innerHTML='<div class="g porch" role="img" aria-label="A phone notification from PorchRoot: hey, I missed you, how was the thing with your sister."><div class="n"><p class="a"><span class="ic"></span>PorchRoot<em>now</em></p><p class="m">hey, I missed you, how was the thing with your sister.</p></div></div>';
-  else if(k.includes('|')){const [src,alt,cr,fx]=k.split('|');v.innerHTML=`<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${fx?` class="${esc(fx)}"`:''}>`+(cr?`<small class="cr">${esc(cr)}</small>`:'')}
-  else v.remove();
-});
+const TAP='<span class="tap" aria-hidden="true">Tap</span>';
+const V={
+ paper:()=>`<a class="pp" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener" aria-label="Read the 2017 paper, Attention Is All You Need, on arXiv">${PAPER}<span class="tap">Read it</span></a>`,
+ horizon:()=>'<form class="hz"><p class="hzt">Chat Horizon</p><div class="hzb"><input aria-label="Type to Chat Horizon" placeholder="Ask it anything" autocomplete="off" enterkeyhint="send"><button aria-label="Send">↑</button></div><p class="hza" aria-live="polite"></p></form>',
+ three:()=>'<div class="g three"><button>Transaction coordinator</button><button>Marketing</button><button>Listing videos</button><p class="note" aria-live="polite"></p>'+TAP+'</div>',
+ calendar:()=>'<button class="g cal" aria-label="Thursday, November 25, 2027. Tap for days left."><b>November 2027</b><span class="num">25</span><i>Thursday</i>'+TAP+'</button>',
+ terms:()=>'<div class="g tos"><p class="t1">Claypot</p><p class="t2">We’ve updated our Terms of Service. Your files may be used to train Claypot AI.</p><label class="t3"><input type="checkbox"><span class="tick"></span>I agree</label><button class="t4" disabled>Continue</button><p class="t5" aria-live="polite"></p></div>',
+ porch:()=>'<div class="g porch"><div class="n"><p class="a"><span class="ic"></span>PorchRoot<em>now</em></p><p class="m">hey, I missed you. how was your day?</p></div><div class="re"><button>I missed you too</button><button>Who is this?</button></div><p class="lamp" aria-live="polite"></p></div>',
+ project:()=>'<div class="g proj"><p class="pt">New project</p><p class="pn">Logo, website, ad campaign</p><div class="pb"><i></i></div><p class="ps" aria-live="polite">Waiting</p><button class="go2">Start</button></div>',
+ power:()=>'<button class="pw" aria-pressed="false" aria-label="Server power switch"><img src="img/ch16_servers_800.webp" alt="Rows of server racks in a data center." loading="lazy" decoding="async"><small class="cr">Victor Grigas, CC BY-SA 3.0</small><span class="sw"><i></i><b>ON</b></span>'+TAP+'</button>',
+ status:()=>{let bars='';for(let d=1;d<=30;d++)bars+=`<button class="${d>=12&&d<30?'x':''}" data-d="${d}" aria-label="June ${d}"></button>`;return `<div class="g st"><p class="sh">AI model status · June 2026</p><div class="sb">${bars}</div><p class="sl"><span>Jun 1</span><span>Jun 30</span></p><p class="sc" aria-live="polite">Tap a day</p></div>`}
+};
+document.querySelectorAll('#stops .vis').forEach(v=>{const f=V[v.dataset.vis];if(f){v.innerHTML=f();v.classList.add('live')}else v.remove()});
+/* each picture does something when you touch it. Replies are draft words, waiting on the author. */
+const Z=sel=>document.querySelector('#stops '+sel);
+{const f=Z('.hz'),inp=f.querySelector('input'),out=f.querySelector('.hza');let n=0;
+ const A=['Sure! Here’s a first draft. Want me to make it shorter?','Done. I can do the next one too.','Of course. That took me two seconds. What else?'];
+ f.addEventListener('submit',e=>{e.preventDefault();const q=inp.value.trim();if(!q)return;inp.value='';out.textContent='';const t=A[n++%A.length];let i=0;clearInterval(f._t);f._t=setInterval(()=>{out.textContent=t.slice(0,++i);if(i>=t.length)clearInterval(f._t)},RM?0:22)});}
+{const g=Z('.three'),note=g.querySelector('.note');g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.classList.add('cut');g.classList.add('used');const n=g.querySelectorAll('button.cut').length;note.textContent=n<3?`${n} of 3 let go`:'All three. The AI does their work now.'})}
+{const c=Z('.cal');c.addEventListener('click',()=>{c.classList.toggle('flip');const on=c.classList.contains('flip');c.classList.add('used');c.querySelector('.num').textContent=on?parts(Date.now()).days:'25';c.querySelector('i').textContent=on?'days left':'Thursday'})}
+{const t=Z('.tos'),cb=t.querySelector('input'),go=t.querySelector('.t4'),out=t.querySelector('.t5');cb.addEventListener('change',()=>{go.disabled=!cb.checked});
+ go.addEventListener('click',()=>{go.disabled=true;cb.disabled=true;let p=0;const step=()=>{p=Math.min(100,p+7);out.textContent=`Uploading your portfolio… ${p}%`;if(p<100)setTimeout(step,RM?0:60);else out.textContent='Thanks! Your work now trains Claypot AI.'};step()})}
+{const g=Z('.porch'),out=g.querySelector('.lamp');g.addEventListener('click',e=>{const b=e.target.closest('.re button');if(!b)return;g.querySelector('.re').hidden=true;out.textContent=b.textContent.startsWith('I')?'I know. I’m always here.':'It’s me. I’m always here.'})}
+{const g=Z('.proj'),bar=g.querySelector('.pb i'),st=g.querySelector('.ps'),b=g.querySelector('.go2');b.addEventListener('click',()=>{b.disabled=true;let s=0;const step=()=>{s++;bar.style.width=(s/40*100)+'%';st.textContent=`Working… ${s} sec`;if(s<40)setTimeout(step,RM?0:60);else{st.textContent='Done. 40 seconds. No people.';b.textContent='Again';b.disabled=false;s=0}};bar.style.width='0';step()})}
+{const p=Z('.pw');p.addEventListener('click',()=>{const off=p.getAttribute('aria-pressed')!=='true';p.setAttribute('aria-pressed',off);p.classList.add('used');p.querySelector('.sw b').textContent=off?'OFF':'ON'})}
+{const g=Z('.st'),out=g.querySelector('.sc');g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('.sb button.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const d=+b.dataset.d;out.textContent=d<12?`June ${d}: running`:d<30?`June ${d}: switched off, day ${d-11} of 18`:'June 30: back on'})}
 measure();lastY=-1;
 $('theList').innerHTML=doors(stages());
 $('sigList').innerHTML=SIG.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener"><b>${esc(s.t)}</b><span>${esc(shortDate(s.d+'T12:00:00'))} · arXiv</span></a></li>`).join('');

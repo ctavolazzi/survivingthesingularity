@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Surviving the Singularity</title>
-<meta name="claude:search" content="A dark one-screen page: a huge live count of days to AGI, Thanksgiving 2027, and one Enter button. Enter shows three overheard lines about a bet and a SURVIVE button, which opens the in-world site: five screens, each a company's polished document (Claypot, PorchRoot, Rod Code, Sparrow, a county recorder) with a note signed E.M. breaking through, and a live countdown in the top bar. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
+<meta name="claude:search" content="A dark one-screen page: a huge live count of days to AGI, Thanksgiving 2027, and one Enter button. Enter shows three overheard lines about a bet and a SURVIVE button, which opens a list of seven stages written by a character, E.M.: the visitor guesses which stage we are on, then stages 1 to 3 get their dates and 4 is marked next. A live countdown sits in the top bar. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,8 +12,8 @@
 <style>
 /* VOICE: quiet, one thing at a time. The link in an Instagram bio: one screen, one action.
    KIT: tokens.json. Two faces, black and paper, amber for AGI, Elijah and the one action.
-   THE WORLD (RESEARCH.md 5): polished company pages on paper; E.M.'s notes break through them in the dark layer,
-   always signed the same way. Red only for a state that changes. One expressive moment a screen. */
+   THE LIST: Elijah's seven stages, the post that travels in the novel. One question, one answer, dates as evidence.
+   Amber for a stage that happened. One expressive moment: the answer. */
 :root{--bk:#050607;--k2:#0c0e11;--ink:#eceae4;--dim:#8b9099;--ln:rgba(236,234,228,.14);--amb:#f5a400;--red:#ff453a;--ppr:#efede7;--pin:#111214;--rdp:#c4281c;--dp:"Space Grotesk",system-ui,sans-serif;--mo:"JetBrains Mono",ui-monospace,monospace;--q1:150ms;--q2:240ms;--x1:400ms;--x2:700ms;--ease:cubic-bezier(0.2,0,0.38,0.9);--exp:cubic-bezier(0.4,0.14,0.3,1);--grain:0.07}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bk);color:var(--ink);font:400 18px/1.5 var(--dp);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -42,31 +42,36 @@ number-flow{font-variant-numeric:tabular-nums}
 .go2:hover,.go2:focus-visible{background:var(--ink)}
 .go2:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 
-html.snap{scroll-snap-type:y proximity}
 .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:max(12px,env(safe-area-inset-top)) max(18px,5vw) 12px;background:rgba(5,6,7,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln);font:700 13px/1 var(--mo);letter-spacing:.14em}
 .mk{color:var(--ink)}
 .live{display:inline-flex;align-items:center;gap:8px;color:var(--amb);font-variant-numeric:tabular-nums;letter-spacing:.04em}
 .live i{width:7px;height:7px;border-radius:50%;background:var(--amb)}
-.stop{min-height:calc(100svh - 46px);scroll-snap-align:start;scroll-margin-top:46px;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:560px;margin:0 auto;padding:32px max(18px,5vw) 40px}
-.idx{margin:0 0 12px;font:500 12px/1 var(--mo);letter-spacing:.22em;color:var(--dim)}
-.doc{background:var(--ppr);color:var(--pin);padding:22px 22px 26px;border-top:4px solid var(--pin)}
-.dh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 22px;padding-bottom:10px;border-bottom:1px solid rgba(17,17,17,.18);font:500 12px/1.2 var(--mo);letter-spacing:.14em;text-transform:uppercase;color:#55585e}
-.dh span{white-space:nowrap}
-.dh b{font:700 15px/1.2 var(--dp);letter-spacing:0;text-transform:none;color:var(--pin)}
-.dq{margin:0;font:500 clamp(19px,5.4vw,24px)/1.35 var(--dp);letter-spacing:-.005em}
-.dq.legal{font:400 clamp(17px,4.8vw,21px)/1.55 var(--mo);letter-spacing:0}
-.big{margin:18px 0 0;font:700 clamp(44px,14vw,84px)/.95 var(--dp);letter-spacing:-.03em}
-.big.num{margin:0 0 18px;display:flex;align-items:baseline;gap:.2em;font-family:var(--mo);letter-spacing:-.05em}
-.big small{font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.06em;color:#55585e}
-.state{font-weight:700;color:var(--rdp)}
-.state[data-state="on"]{color:var(--pin)}
-.row{display:flex;align-items:baseline;gap:14px;margin:0;padding:8px 0;border-bottom:1px solid rgba(17,17,17,.12);font:500 clamp(16px,4.4vw,19px)/1.2 var(--dp)}
-.row number-flow{min-width:2.4ch;font:700 clamp(30px,9vw,44px)/1 var(--mo);text-align:right}
-.row.hole{border-bottom:0;color:var(--rdp)}
-.em{position:relative;z-index:1;margin:-12px 0 0 auto;width:92%;padding:16px 18px 14px;background:var(--bk);border:1px solid var(--amb);color:var(--amb);font:700 clamp(16px,4.6vw,19px)/1.45 var(--mo);opacity:0}
-.em i{display:block;margin-top:10px;text-align:right;font-style:normal;letter-spacing:.2em}
-.em.in{opacity:1}
+.list{width:100%;max-width:600px;margin:0 auto;padding:clamp(28px,6svh,56px) max(18px,5vw) 40px}
+.ask{margin:0 0 22px;min-height:1.2em;font:700 clamp(28px,8vw,44px)/1.1 var(--dp);letter-spacing:-.02em}
+.ask.a{color:var(--amb)}
+.stages{list-style:none;margin:0;padding:0;border-top:1px solid var(--ln)}
+.stages li{border-bottom:1px solid var(--ln)}
+.row{all:unset;box-sizing:border-box;cursor:pointer;width:100%;min-height:56px;display:grid;grid-template-columns:2.2ch 1fr;column-gap:14px;align-items:baseline;padding:14px 4px;transition:background var(--q1),opacity var(--q2)}
+@media(hover:hover){.row:hover{background:var(--k2)}}
+.row:focus-visible{background:var(--k2)}
+.row:focus-visible{outline:2px solid var(--amb);outline-offset:-2px}
+.n{grid-row:1/3;font:700 clamp(20px,5.6vw,26px)/1 var(--mo);color:var(--dim)}
+.t{grid-column:2;font:400 clamp(15px,4.2vw,17px)/1.4 var(--dp);color:var(--dim)}
+.t b{display:block;margin-bottom:2px;font:700 clamp(18px,5vw,22px)/1.2 var(--dp);color:var(--ink)}
+.st{grid-column:2;grid-row:1;margin-bottom:6px;font:700 12px/1 var(--mo);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;color:var(--amb)}
+.st:empty{display:none}
+.done li:not(.ok):not(.next) .row{opacity:.45;cursor:default}
+.done li:not(.ok) .row:hover{background:none}
+li.pick .row{background:var(--k2)}
+li.ok .n{color:var(--amb)}
+li.ok .n::after{content:'✓';display:block;margin-top:6px;font-size:14px}
+li.next .st::after{content:'';display:inline-block;width:.55em;height:1em;margin-left:6px;vertical-align:-2px;background:var(--amb)}
+.ev{margin:0 0 16px calc(2.2ch + 18px);padding:12px 14px;border-left:2px solid var(--amb);background:var(--k2);font:500 clamp(15px,4.2vw,17px)/1.45 var(--dp)}
+.ev i{display:block;margin-top:8px;font:500 11px/1 var(--mo);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.end{margin:34px 0 0;font:700 clamp(17px,4.8vw,20px)/1.45 var(--mo);color:var(--ink)}
+.end i{display:block;margin-top:12px;font-style:normal;letter-spacing:.2em;color:var(--amb)}
 .fic{padding:28px max(18px,5vw) max(28px,env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--ln)}
+.fic a{color:var(--ink)}
 .fic p{margin:0 auto;max-width:440px;font:500 12px/1.5 var(--mo);color:var(--dim)}
 
 @media(prefers-reduced-motion:no-preference){
@@ -74,10 +79,12 @@ html.snap{scroll-snap-type:y proximity}
   .cd{animation-delay:.1s}#go{animation-delay:.3s}
   #bet:not([hidden]) .betm>*{animation:rise var(--x1) var(--exp) both}
   .betm>:nth-child(2){animation-delay:.25s}.betm>:nth-child(3){animation-delay:.5s}.betm>:nth-child(4){animation-delay:1s}
-  .stop .doc{opacity:0;transform:translateY(14px);transition:opacity var(--x1) var(--exp),transform var(--x1) var(--exp)}
-  .stop.in .doc{opacity:1;transform:none}
-  .em.in{animation:brk var(--x2) steps(1,end) both}
-  @keyframes brk{0%{opacity:0}12%{opacity:1;transform:translate(7px,-3px)}24%{transform:translate(-4px,2px)}36%{transform:translate(2px,0)}48%,100%{opacity:1;transform:none}}
+  #world:not([hidden]) .ask,#world:not([hidden]) .stages li{animation:rise var(--x1) var(--exp) both}
+  .stages li:nth-child(2){animation-delay:.06s}.stages li:nth-child(3){animation-delay:.12s}.stages li:nth-child(4){animation-delay:.18s}.stages li:nth-child(5){animation-delay:.24s}.stages li:nth-child(6){animation-delay:.3s}.stages li:nth-child(7){animation-delay:.36s}
+  li.ok .st{animation:stamp var(--x1) var(--exp) both}
+  li.next .st::after{animation:blink 1.1s steps(1,end) infinite}
+  @keyframes stamp{from{opacity:0;transform:scale(1.4)}to{opacity:1;transform:none}}
+  @keyframes blink{50%{opacity:0}}
   @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 }
 
@@ -86,7 +93,7 @@ html.snap{scroll-snap-type:y proximity}
 <body>
 <div id="clock">
   <p class="cap">Countdown to <b>AGI</b></p>
-  <div class="cd" role="timer" aria-label="Countdown to AGI: time until November 25, 2027">
+  <div class="cd" role="timer" aria-label="Countdown to AGI: time until Thanksgiving, November 25, 2027">
     <div class="days"><number-flow id="d"></number-flow><span class="lab">Days</span></div>
     <div class="hms">
       <div class="u"><number-flow id="h"></number-flow><span class="lab">Hours</span></div>
@@ -112,55 +119,38 @@ html.snap{scroll-snap-type:y proximity}
   <span class="live" aria-label="Time left until Thanksgiving 2027"><i aria-hidden="true"></i><span id="mini">--</span></span>
 </header>
 
-<section class="stop" aria-label="Claypot">
-  <p class="idx">01 / 05</p>
-  <div class="doc">
-    <p class="dh"><b>Claypot</b><span>All hands</span></p>
-    <p class="dq">“For twenty years, our customers have trusted us with the greatest creative corpus ever assembled. Starting next quarter, that trust becomes their superpower.”</p>
-    <p class="big">COMPANION</p>
-  </div>
-</section>
+<main class="list">
+  <h1 class="ask" id="ask" aria-live="polite">Which one are we on?</h1>
+  <ol class="stages" id="stages">
+    <li data-n="1" data-when="2023">
+      <button type="button" class="row"><span class="n">1</span><span class="t"><b>The Cash Grab.</b> They put a coin slot on it.</span><span class="st"></span></button>
+      <p class="ev" hidden>“Starting next quarter, that trust becomes their superpower.”<i>Claypot, all hands</i></p>
+    </li>
+    <li data-n="2" data-when="Jun 12, 2026">
+      <button type="button" class="row"><span class="n">2</span><span class="t"><b>The Panic and the Plug.</b> It gets loose. Somebody important starts losing money and somebody reaches for the off switch.</span><span class="st"></span></button>
+      <p class="ev" hidden>The big models went dark. Worldwide. On a Friday.<i>Rod Code: Offline</i></p>
+    </li>
+    <li data-n="3" data-when="Jun 30, 2026">
+      <button type="button" class="row"><span class="n">3</span><span class="t"><b>The Adults Step In.</b> The people with pagers turn it back on.</span><span class="st"></span></button>
+      <p class="ev" hidden>Eighteen days dark. Then they turned it back on.<i>Rod Code: Back on</i></p>
+    </li>
+    <li data-n="4">
+      <button type="button" class="row"><span class="n">4</span><span class="t"><b>The End of the Deal.</b> You work, you eat. That’s been the deal forever. It stops being the deal and nobody has written the next one.</span><span class="st"></span></button>
+    </li>
+    <li data-n="5">
+      <button type="button" class="row"><span class="n">5</span><span class="t"><b>The Backlash.</b> People take it out on the machines. Then on each other.</span><span class="st"></span></button>
+    </li>
+    <li data-n="6">
+      <button type="button" class="row"><span class="n">6</span><span class="t"><b>It improves itself.</b></span><span class="st"></span></button>
+    </li>
+    <li data-n="7">
+      <button type="button" class="row"><span class="n">7</span><span class="t"><b>It leaves.</b></span><span class="st"></span></button>
+    </li>
+  </ol>
+  <p class="end">Past Stage 7 I don’t have paper big enough. Nobody does.<i>E.M.</i></p>
+</main>
 
-<section class="stop" aria-label="PorchRoot">
-  <p class="idx">02 / 05</p>
-  <div class="doc">
-    <p class="dh"><b>PorchRoot</b><span>Units sold</span></p>
-    <p class="big num"><number-flow data-to="4000000"></number-flow></p>
-    <p class="dq">“hey, I missed you. how was the thing with your sister?”</p>
-  </div>
-  <p class="em"><span class="sc">They want somebody to wait up.</span><i>E.M.</i></p>
-</section>
-
-<section class="stop" aria-label="Rod Code">
-  <p class="idx">03 / 05</p>
-  <div class="doc">
-    <p class="dh"><b>Rod Code</b><span class="state" data-state="off">Offline</span></p>
-    <p class="big num"><number-flow data-to="18"></number-flow><small>days dark</small></p>
-    <p class="dq">June 12, 2026. The big models went dark. Worldwide.</p>
-  </div>
-  <p class="em"><span class="sc">It’s a data center in the desert drinking a river so you could skip learning to code.</span><i>E.M.</i></p>
-</section>
-
-<section class="stop" aria-label="Sparrow">
-  <p class="idx">04 / 05</p>
-  <div class="doc">
-    <p class="dh"><b>Sparrow</b><span>Agreement 9.2</span></p>
-    <p class="dq legal">Title to the body and to each replacement part shall remain with Sparrow for the duration of service and thereafter.</p>
-  </div>
-  <p class="em"><span class="sc">Read the last two words again.</span><i>E.M.</i></p>
-</section>
-
-<section class="stop" aria-label="County recorder">
-  <p class="idx">05 / 05</p>
-  <div class="doc">
-    <p class="dh"><b>County recorder</b><span>North Bay</span></p>
-    <p class="row"><number-flow data-to="53"></number-flow><span>parcels</span></p>
-    <p class="row"><number-flow data-to="11"></number-flow><span>companies</span></p>
-    <p class="row hole"><number-flow data-to="40"></number-flow><span>acres. Not for sale.</span></p>
-  </div>
-</section>
-
-<footer class="fic"><p>This is a work of fiction. Every company, product and person named here is invented.</p></footer>
+<footer class="fic"><p>This is a work of fiction from the novel <a href="https://survivingthesingularity.com/" target="_blank" rel="noopener">Surviving the Singularity</a>. Every company, product and person named here is invented.</p></footer>
 </div>
 
 <script src="vendor/numberflow.js"></script>
@@ -169,7 +159,7 @@ html.snap{scroll-snap-type:y proximity}
 {
 const $=id=>document.getElementById(id);
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const TARGET=Date.parse('2027-11-25T00:00:00Z');
+const TARGET=Date.parse('2027-11-25T00:00:00-08:00'); /* midnight Pacific, Thanksgiving 2027 */
 const parts=t=>{let s=Math.floor(Math.max(0,TARGET-t)/1000);const sec=s%60;s=Math.floor(s/60);const min=s%60;s=Math.floor(s/60);const hr=s%24;s=Math.floor(s/24);return{d:s,h:hr,m:min,s:sec}};
 const p2=n=>String(n).padStart(2,'0');
 const setN=(e,v)=>{if(!e)return;if(typeof e.update==='function')e.update(v);else e.textContent=e.closest('.u')?p2(v):v.toLocaleString('en-US')};
@@ -184,24 +174,32 @@ tick();
 /* three screens: the clock, the bet, the world */
 const show=id=>{for(const s of ['clock','bet','world'])$(s).hidden=s!==id;scrollTo(0,0)};
 $('go').addEventListener('click',()=>show('bet'));
-$('survive').addEventListener('click',()=>{show('world');document.documentElement.classList.add('snap')});
+$('survive').addEventListener('click',()=>show('world'));
 
-/* each screen does one thing once, when it comes into view:
-   numbers roll up (quiet), then E.M.'s note breaks through the company's page (the one expressive moment, about 700 ms) */
+/* the list: one question, one answer. The visitor picks a stage; Elijah answers (the one expressive moment),
+   stages 1 to 3 get their dates one by one, 4 is marked next. Then the dated stages open to their evidence. */
 const BF=window.baffle;
-document.querySelectorAll('.em .sc').forEach(e=>e.setAttribute('aria-label',e.textContent));
-const play=st=>{
-  st.classList.add('in');
-  st.querySelectorAll('number-flow[data-to]').forEach((n,i)=>setTimeout(()=>setN(n,+n.dataset.to),RM?0:250+i*160));
-  const state=st.querySelector('.state');
-  if(state)setTimeout(()=>{state.dataset.state='on';state.textContent='Back on'},RM?0:1600);
-  const em=st.querySelector('.em');
-  if(em)setTimeout(()=>{em.classList.add('in');const sc=em.querySelector('.sc');
-    if(BF&&!RM){try{BF(sc,{characters:'█▓▒░/\\|<>'}).start().reveal(700,80)}catch(x){}}},RM?0:900);
+const ask=$('ask'),rows=[...document.querySelectorAll('#stages li')];
+let answered=false;
+const answer=pick=>{
+  if(answered)return;answered=true;
+  $('stages').classList.add('done');
+  pick.classList.add('pick');
+  const txt='Three. Four is next.';
+  ask.textContent=txt;ask.classList.add('a');
+  if(BF&&!RM){try{BF(ask,{characters:'█▓▒░/\\|<>'}).start().reveal(700,80)}catch(x){}}
+  rows.forEach((li,i)=>{const st=li.querySelector('.st'),b=li.querySelector('button');
+    setTimeout(()=>{
+      if(li.dataset.when){li.classList.add('ok');st.textContent=li.dataset.when;b.setAttribute('aria-expanded','false')}
+      else if(li.dataset.n==='4'){li.classList.add('next');st.textContent='Next'}
+      else{b.disabled=true}
+    },RM?0:700+Math.min(i,3)*240)});
 };
-document.querySelectorAll('.stop number-flow[data-to]').forEach(n=>{n.format={useGrouping:true};setN(n,0)});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);play(e.target)}}),{threshold:.45});
-document.querySelectorAll('.stop').forEach(s=>io.observe(s));
+rows.forEach(li=>li.querySelector('button').addEventListener('click',()=>{
+  if(!answered)return answer(li);
+  const ev=li.querySelector('.ev');if(!ev||!li.classList.contains('ok'))return;
+  const open=ev.hidden;ev.hidden=!open;li.querySelector('button').setAttribute('aria-expanded',String(open));
+}));
 }
 
 </script>

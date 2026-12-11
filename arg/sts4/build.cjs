@@ -12,7 +12,7 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Surviving the Singularity</title>
-<meta name="claude:search" content="A dark one-screen page: a huge live count of days to AGI, Thanksgiving 2027, and one Enter button. Enter shows three overheard lines about a bet and a SURVIVE button, which opens the in-world site: five screens, each a company's polished document (Claypot, PorchRoot, Rod Code, Sparrow, a county recorder) with a note signed E.M. breaking through, and a live countdown in the top bar. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
+<meta name="claude:search" content="A dark one-screen page: a huge live count of days to AGI, Thanksgiving 2027, and one Enter button. Enter shows three overheard lines about a bet and a SURVIVE button, which opens a list of seven stages written by a character, E.M.: the visitor guesses which stage we are on, then stages 1 to 3 get their dates and 4 is marked next. A live countdown sits in the top bar. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

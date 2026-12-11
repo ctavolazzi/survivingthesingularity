@@ -1,7 +1,7 @@
 {
 const $=id=>document.getElementById(id);
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const TARGET=Date.parse('2027-11-25T00:00:00Z');
+const TARGET=Date.parse('2027-11-25T00:00:00-08:00'); /* midnight Pacific, Thanksgiving 2027 */
 const parts=t=>{let s=Math.floor(Math.max(0,TARGET-t)/1000);const sec=s%60;s=Math.floor(s/60);const min=s%60;s=Math.floor(s/60);const hr=s%24;s=Math.floor(s/24);return{d:s,h:hr,m:min,s:sec}};
 const p2=n=>String(n).padStart(2,'0');
 const setN=(e,v)=>{if(!e)return;if(typeof e.update==='function')e.update(v);else e.textContent=e.closest('.u')?p2(v):v.toLocaleString('en-US')};
@@ -16,22 +16,30 @@ tick();
 /* three screens: the clock, the bet, the world */
 const show=id=>{for(const s of ['clock','bet','world'])$(s).hidden=s!==id;scrollTo(0,0)};
 $('go').addEventListener('click',()=>show('bet'));
-$('survive').addEventListener('click',()=>{show('world');document.documentElement.classList.add('snap')});
+$('survive').addEventListener('click',()=>show('world'));
 
-/* each screen does one thing once, when it comes into view:
-   numbers roll up (quiet), then E.M.'s note breaks through the company's page (the one expressive moment, about 700 ms) */
+/* the list: one question, one answer. The visitor picks a stage; Elijah answers (the one expressive moment),
+   stages 1 to 3 get their dates one by one, 4 is marked next. Then the dated stages open to their evidence. */
 const BF=window.baffle;
-document.querySelectorAll('.em .sc').forEach(e=>e.setAttribute('aria-label',e.textContent));
-const play=st=>{
-  st.classList.add('in');
-  st.querySelectorAll('number-flow[data-to]').forEach((n,i)=>setTimeout(()=>setN(n,+n.dataset.to),RM?0:250+i*160));
-  const state=st.querySelector('.state');
-  if(state)setTimeout(()=>{state.dataset.state='on';state.textContent='Back on'},RM?0:1600);
-  const em=st.querySelector('.em');
-  if(em)setTimeout(()=>{em.classList.add('in');const sc=em.querySelector('.sc');
-    if(BF&&!RM){try{BF(sc,{characters:'█▓▒░/\\|<>'}).start().reveal(700,80)}catch(x){}}},RM?0:900);
+const ask=$('ask'),rows=[...document.querySelectorAll('#stages li')];
+let answered=false;
+const answer=pick=>{
+  if(answered)return;answered=true;
+  $('stages').classList.add('done');
+  pick.classList.add('pick');
+  const txt='Three. Four is next.';
+  ask.textContent=txt;ask.classList.add('a');
+  if(BF&&!RM){try{BF(ask,{characters:'█▓▒░/\\|<>'}).start().reveal(700,80)}catch(x){}}
+  rows.forEach((li,i)=>{const st=li.querySelector('.st'),b=li.querySelector('button');
+    setTimeout(()=>{
+      if(li.dataset.when){li.classList.add('ok');st.textContent=li.dataset.when;b.setAttribute('aria-expanded','false')}
+      else if(li.dataset.n==='4'){li.classList.add('next');st.textContent='Next'}
+      else{b.disabled=true}
+    },RM?0:700+Math.min(i,3)*240)});
 };
-document.querySelectorAll('.stop number-flow[data-to]').forEach(n=>{n.format={useGrouping:true};setN(n,0)});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);play(e.target)}}),{threshold:.45});
-document.querySelectorAll('.stop').forEach(s=>io.observe(s));
+rows.forEach(li=>li.querySelector('button').addEventListener('click',()=>{
+  if(!answered)return answer(li);
+  const ev=li.querySelector('.ev');if(!ev||!li.classList.contains('ok'))return;
+  const open=ev.hidden;ev.hidden=!open;li.querySelector('button').setAttribute('aria-expanded',String(open));
+}));
 }

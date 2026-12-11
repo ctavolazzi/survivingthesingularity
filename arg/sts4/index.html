@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Surviving the Singularity</title>
-<meta name="claude:search" content="A dark page that opens on a large live countdown to AGI, Thanksgiving 2027, with one Enter button. Behind it, a broadcast-style page: a running order of five invented companies with their status, then found pieces from each company with a note from someone called E.M. breaking through, a list with blacked-out stages, and a SURVIVE button. Tapping anything opens a short document. An in-world site for a story, like an alternate reality game.">
+<meta name="claude:search" content="A dark page that opens on a large live countdown to AGI, Thanksgiving 2027, with one Enter button. A field of digits with light moving through it sits behind the clock. Behind Enter, a broadcast-style page: a live running order of five invented companies with time since each event, then found pieces from each company that do something when tapped (decode, turn on, pull the plug), each with a note from someone called E.M. breaking through, a list with blacked-out stages, and a SURVIVE button. Tapping anything opens a short document. An in-world site for a story, like an alternate reality game.">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,31 +14,34 @@
    KIT (RESEARCH.md section 5): two faces (Space Grotesk, JetBrains Mono), three colours (black, paper, amber),
    red only for a state that changed. Hard edges, 1px rules, one grain over everything.
    MOTION: quiet 150 to 240 ms for taps; one bigger moment per card (Elijah's note breaking in), never over 3 flashes a second. */
-:root{--bk:#050607;--k2:#0c0e11;--ink:#eceae4;--dim:#8b9099;--ln:rgba(236,234,228,.14);--amb:#f5a400;--red:#ff453a;
-  --dp:"Space Grotesk",system-ui,sans-serif;--mo:"JetBrains Mono",ui-monospace,monospace;--q1:150ms;--q2:240ms;--x1:400ms;--x2:700ms;--ease:cubic-bezier(.2,0,.38,.9);--exp:cubic-bezier(.4,.14,.3,1)}
+:root{--bk:#050607;--k2:#0c0e11;--ink:#eceae4;--dim:#8b9099;--ln:rgba(236,234,228,.14);--amb:#f5a400;--red:#ff453a;--dp:"Space Grotesk",system-ui,sans-serif;--mo:"JetBrains Mono",ui-monospace,monospace;--q1:150ms;--q2:240ms;--x1:400ms;--x2:700ms;--ease:cubic-bezier(0.2,0,0.38,0.9);--exp:cubic-bezier(0.4,0.14,0.3,1);--grain:0.07}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
 body{margin:0;background:var(--bk);color:var(--ink);font:400 17px/1.5 var(--dp);overflow-x:clip;-webkit-font-smoothing:antialiased}
 [hidden]{display:none!important}
 button{font:inherit;color:inherit}
 /* the grain: one treatment over every surface (RESEARCH.md 2.2) */
-body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.07;mix-blend-mode:screen;
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:var(--grain);mix-blend-mode:screen;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .lb{font:700 12px/1.3 var(--mo);letter-spacing:.16em;text-transform:uppercase;color:var(--amb);margin:0}
 
 /* ---------- the opening: the countdown and one button ---------- */
-#clock{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(30px,7svh,60px);padding:max(24px,env(safe-area-inset-top)) max(14px,4vw) max(24px,env(safe-area-inset-bottom));
-  background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:48px 48px;background-position:center}
+#clock{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(30px,7svh,60px);padding:max(24px,env(safe-area-inset-top)) max(14px,4vw) max(24px,env(safe-area-inset-bottom));
+  background:var(--bk)}
+#clock .cap{text-shadow:0 0 18px var(--bk),0 0 6px var(--bk)}
+#field{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+#clock .bar,#go{position:relative;z-index:1}
 #clock .bar{display:flex;flex-direction:column;align-items:center;width:100%}
 #clock .cap{margin:0 0 clamp(16px,4vw,28px);font:700 clamp(30px,9vw,60px)/1.02 var(--dp);letter-spacing:-.02em;text-align:center}
 #clock .cap b{color:var(--amb)}
 #clock .cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(3px,1.2vw,12px);width:100%;max-width:660px}
 #clock .blk{flex:1 1 0;max-width:116px;display:flex;flex-direction:column;align-items:center;gap:8px}
+number-flow{--number-flow-char-height:1em;font-variant-numeric:tabular-nums}
 #clock .val{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;background:var(--bk);border:1px solid var(--ln);font:700 clamp(20px,6.4vw,56px)/1 var(--mo);font-variant-numeric:tabular-nums}
 #clock .blk.acc .val{color:var(--amb);border-color:var(--amb)}
 #clock .lab{font:700 clamp(10px,2.9vw,12px) var(--mo);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
 #clock .sep{flex:none;font:700 clamp(13px,3.4vw,30px)/1 var(--mo);color:var(--dim);padding-top:clamp(12px,4.6vw,40px)}
-#go{all:unset;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding:0 36px;border:1px solid var(--amb);color:var(--amb);font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.2em;text-transform:uppercase;transition:background var(--q1),color var(--q1)}
+#go{all:unset;background:var(--bk);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding:0 36px;border:1px solid var(--amb);color:var(--amb);font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.2em;text-transform:uppercase;transition:background var(--q1),color var(--q1)}
 #go i{display:block;width:10px;height:20px;background:currentColor}
 #go:hover,#go:focus-visible{background:var(--amb);color:var(--bk)}
 #go:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
@@ -93,7 +96,7 @@ main{max-width:720px;margin:0 auto;padding:0 max(16px,5vw)}
 .fl.dim{color:var(--dim)}
 .car{display:inline-block;width:.55em;height:1.05em;background:var(--ink);vertical-align:-.15em;margin-left:2px}
 .f-terms{background:#fbfaf6;color:#222;border-color:#fbfaf6}
-.ft{margin:0;font:400 clamp(17px,4.6vw,20px)/1.55 Georgia,"Times New Roman",serif}
+.ft{margin:0;font:400 clamp(17px,4.6vw,20px)/1.55 var(--dp)}
 .ft mark{background:none;color:inherit;box-shadow:inset 0 -.45em 0 rgba(245,164,0,.45)}
 .f-rec{background:var(--k2)}
 .frow{display:flex;align-items:baseline;gap:12px;margin:0;padding:10px 0;border-top:1px solid var(--ln);font:500 15px var(--mo);color:var(--dim)}
@@ -167,26 +170,86 @@ dialog#fd button{all:unset;cursor:pointer;min-height:44px;display:inline-flex;al
   #go{animation:rise var(--x2) var(--exp) .7s both}
   @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
   #site.arriving{animation:rise var(--x2) var(--exp) both}
-  /* Elijah's note breaks in once when the card comes into view: two short jumps, then still */
-  .ev .hack{opacity:0}
-  .ev.in .hack{animation:brk 520ms steps(1) both}
-  @keyframes brk{0%{opacity:1;transform:translate(6px,-3px)}20%{opacity:0}40%{opacity:1;transform:translate(-4px,2px)}60%{transform:none;opacity:1}100%{opacity:1;transform:none}}
   #sheet.in{animation:rise var(--q2) var(--ease) both}
   #room.swap>*{opacity:0;animation:rise var(--x1) var(--ease) forwards;animation-delay:calc(var(--k,0)*60ms)}
 }
+
+/* live running order */
+.th{display:flex;justify-content:space-between;align-items:baseline}
+.dimlb{color:var(--dim)}
+.tower button{grid-template-columns:2.2em minmax(0,1fr) auto}
+.since{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.sn{font:700 clamp(12px,3.3vw,14px) var(--mo);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* actions on the found pieces */
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.act,.open{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;font:700 14px var(--mo);letter-spacing:.06em;transition:background var(--q1),color var(--q1),border-color var(--q1)}
+.act{background:var(--amb);color:var(--bk)}
+.act.red{background:var(--red);color:#fff}
+.act:disabled{opacity:.55;cursor:default}
+.open{border:1px solid currentColor;opacity:.85}
+.act:focus-visible,.open:focus-visible{outline:2px solid var(--amb);outline-offset:3px}
+.f-claypot .open,.f-terms .open{color:#1b1c1f}
+.ev{cursor:auto}
+.hack{opacity:0}
+.hack.in{opacity:1}
+.lampw{position:relative}
+.glow{position:absolute;left:-10%;top:-40%;width:120%;height:180%;background:radial-gradient(closest-side,rgba(242,180,80,.35),transparent);opacity:0;transition:opacity var(--x1);pointer-events:none}
+#evPorch.on .glow{opacity:1}
+#evPorch .fbub{position:relative;min-height:3.2em;display:flex;align-items:center}
+.fnum number-flow{display:block;font:700 clamp(34px,10.5vw,60px)/1.05 var(--mo);color:var(--ink)}
+.dark{transition:color var(--q2)}
+#evRod.off .stt{color:var(--red)}
+#evRod.off .front{border-color:var(--red)}
+#evRod.off .car{animation:none;opacity:1}
+#evRod.off .dark{color:var(--red)}
+#evRod.back .stt{color:var(--amb)}
+.f-log .stt{font:500 12px var(--mo);color:var(--dim);opacity:1}
+.frow number-flow{min-width:2.4ch;font:700 clamp(26px,7vw,36px)/1 var(--mo);color:var(--ink)}
+.frow.hole number-flow{color:var(--amb)}
+.sc2{transition:filter var(--x1),opacity var(--x1)}
+#evSparrow.again .sc2{filter:blur(3px);opacity:.35}
+@media(prefers-reduced-motion:reduce){.hack{opacity:1}}
+
+/* one style for every company front: the same paper. Elijah is the one dark layer that breaks through it. */
+.front.front{background:#efede7;color:#16171a;border:0}
+.front .fh span{opacity:.6}
+.f-porch .fbub{background:#fff;border:1px solid rgba(22,23,26,.18);color:#16171a}
+.fnum number-flow,.frow number-flow{color:#16171a}
+.fnum,.frow,.fl.dim{color:#5b5f66}
+.frow{border-top-color:rgba(22,23,26,.14)}
+.f-log .stt{color:#5b5f66}
+.car{background:#16171a}
+.frow.hole number-flow{color:#16171a;box-shadow:inset 0 -.3em 0 rgba(245,164,0,.6)}
+.ft mark{box-shadow:inset 0 -.45em 0 rgba(245,164,0,.55)}
+.open{color:#16171a}
+#evRod.off .front{box-shadow:inset 0 0 0 2px #d70015}
+#evRod.off .stt,#evRod.off .dark{color:#d70015}
+#evRod.back .stt{color:#16171a}
+.act.red{background:#d70015;color:#fff}
+.act:disabled{opacity:1;background:transparent;color:#5b5f66;box-shadow:inset 0 0 0 1px rgba(22,23,26,.3)}
+.hack{margin:10px 0 0 clamp(10px,4vw,28px)}
+.live i{background:var(--amb)}
+/* 44px hit areas for words and bars that open things */
+.inl{position:relative}
+.inl::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+ol.st button.barb{position:relative}
+ol.st button.barb::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}
+.mk{display:inline-flex;align-items:center;min-height:44px}
+.fict{flex-basis:100%;text-align:center;margin:0;font:500 13px/1.5 var(--mo);color:var(--dim)}
 
 </style>
 </head>
 <body>
 <div id="clock">
+  <canvas id="field" aria-hidden="true"></canvas>
   <div class="bar" id="bar">
     <p class="cap">Countdown to <b>AGI</b></p>
     <div class="cd" role="timer" aria-label="Countdown to AGI: time until November 25, 2027">
-      <div class="blk acc" style="--i:0"><span class="val" id="y">-</span><span class="lab">Years</span></div><span class="sep" aria-hidden="true">:</span>
-      <div class="blk" style="--i:1"><span class="val" id="d">---</span><span class="lab">Days</span></div><span class="sep" aria-hidden="true">:</span>
-      <div class="blk" style="--i:2"><span class="val" id="h">--</span><span class="lab">Hrs</span></div><span class="sep" aria-hidden="true">:</span>
-      <div class="blk" style="--i:3"><span class="val" id="m">--</span><span class="lab">Min</span></div><span class="sep" aria-hidden="true">:</span>
-      <div class="blk" style="--i:4"><span class="val" id="s">--</span><span class="lab">Sec</span></div>
+      <div class="blk acc" style="--i:0"><span class="val"><number-flow id="y"></number-flow></span><span class="lab">Years</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk" style="--i:1"><span class="val"><number-flow id="d"></number-flow></span><span class="lab">Days</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk" style="--i:2"><span class="val"><number-flow id="h"></number-flow></span><span class="lab">Hrs</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk" style="--i:3"><span class="val"><number-flow id="m"></number-flow></span><span class="lab">Min</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk" style="--i:4"><span class="val"><number-flow id="s"></number-flow></span><span class="lab">Sec</span></div>
     </div>
   </div>
   <button type="button" id="go"><i aria-hidden="true"></i>Enter</button>
@@ -202,73 +265,71 @@ dialog#fd button{all:unset;cursor:pointer;min-height:44px;display:inline-flex;al
 <main>
   <section class="lead" id="lead">
     <p class="lb">Thanksgiving 2027</p>
-    <h1>“A machine that can do any job in this building.”</h1>
+    <h1 id="leadQ">“A machine that can do any job in this building.”</h1>
     <p class="sub">Five companies. One deadline. Tap anything.</p>
   </section>
 
   <section class="tower" aria-labelledby="th">
-    <h2 id="th" class="lb">Running order</h2>
-    <ol>
-      <li><button type="button" data-room="silvana"><span class="ps">1</span><span class="co"><b>PorusAI</b><em>Silvana. Chat Horizon.</em></span><span class="stat on">Live</span></button></li>
-      <li><button type="button" data-room="claypot"><span class="ps">2</span><span class="co"><b>Claypot</b><em>Companion 2.0</em></span><span class="stat on">Live</span></button></li>
-      <li><button type="button" data-room="porchroot"><span class="ps">3</span><span class="co"><b>PorchRoot</b><em>4,000,000 sold</em></span><span class="stat on">Live</span></button></li>
-      <li><button type="button" data-room="rodcode"><span class="ps">4</span><span class="co"><b>Rod Code</b><em>Stopped mid-sentence. June 12.</em></span><span class="stat cut">18 days dark</span></button></li>
-      <li><button type="button" data-room="sparrow"><span class="ps">5</span><span class="co"><b>Sparrow</b><em>Node 44</em></span><span class="stat seal">Sealed</span></button></li>
-    </ol>
+    <div class="th"><h2 id="th" class="lb">Running order</h2><span class="lb dimlb">Time since</span></div>
+    <ol id="tower"></ol>
   </section>
 
   <section class="evs" aria-label="Found">
-    <article class="ev" data-room="claypot" tabindex="0" role="button" aria-label="Claypot all-hands. Open it.">
+    <article class="ev" id="evClaypot">
       <div class="front f-claypot">
         <p class="fh">Claypot <span>All hands</span></p>
-        <p class="fq">“For twenty years, our customers have trusted us with the greatest creative corpus ever assembled.”</p>
-        <p class="fq">“Starting next quarter, that trust becomes their superpower.”</p>
-        <p class="fbig">COMPANION</p>
+        <p class="fq sc">“For twenty years, our customers have trusted us with the greatest creative corpus ever assembled.”</p>
+        <p class="fq sc">“Starting next quarter, that trust becomes their superpower.”</p>
+        <p class="fbig sc">COMPANION</p>
+        <div class="acts"><button type="button" class="act" data-act="decode">Decode</button><button type="button" class="open" data-room="claypot">Open the file <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack"><span>Under the sign about descaling:</span> E.M. Thanksgiving 2027. Loser cooks. <i>E.M.</i></p>
+      <p class="hack"><span>Under the sign about descaling:</span><b class="hk">E.M. Thanksgiving 2027. Loser cooks.</b> <i>E.M.</i></p>
     </article>
 
-    <article class="ev" data-room="porchroot" tabindex="0" role="button" aria-label="PorchRoot. Open it.">
+    <article class="ev" id="evPorch">
       <div class="front f-porch">
         <p class="fh">PorchRoot</p>
-        <p class="fbub">hey, I missed you, how was the thing with your sister.</p>
-        <p class="fnum"><b>4,000,000</b> units. Nobody returns it.</p>
+        <div class="lampw"><span class="glow" aria-hidden="true"></span><p class="fbub" aria-live="polite">…</p></div>
+        <p class="fnum"><number-flow id="units"></number-flow><span>units. Nobody returns it.</span></p>
+        <div class="acts"><button type="button" class="act" data-act="lamp">Turn it on</button><button type="button" class="open" data-room="porchroot">Open the file <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack">They don’t want your list. They want somebody to wait up. <i>E.M.</i></p>
+      <p class="hack"><b class="hk">They don’t want your list. They want somebody to wait up.</b> <i>E.M.</i></p>
     </article>
 
-    <article class="ev" data-room="rodcode" tabindex="0" role="button" aria-label="Rod Code, June 12. Open it.">
+    <article class="ev" id="evRod">
       <div class="front f-log">
-        <p class="fh">Rod Code <span class="red">offline worldwide</span></p>
-        <p class="fl"><span>16:02:11</span> Sure! The bug is on line 214. Change the delay to<i class="car" aria-hidden="true"></i></p>
-        <p class="fl dim"><span>June 12, 2026</span> The big models went dark. Worldwide.</p>
-        <p class="fl dim"><span>June 30, 2026</span> Back on.</p>
+        <p class="fh">Rod Code <span class="stt">online worldwide</span></p>
+        <p class="fl"><span>16:02:11</span><b class="typ"></b><i class="car" aria-hidden="true"></i></p>
+        <p class="fl dim dark"><span>June 12, 2026</span>The big models went dark. Worldwide. Day <number-flow id="dark"></number-flow> of 18.</p>
+        <div class="acts"><button type="button" class="act" data-act="plug">Pull the plug</button><button type="button" class="open" data-room="plug">Open the file <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack">It’s a data center in the desert drinking a river so you could skip learning to code. <i>E.M.</i></p>
+      <p class="hack"><b class="hk">It’s a data center in the desert drinking a river so you could skip learning to code.</b> <i>E.M.</i></p>
     </article>
 
-    <article class="ev" data-room="lease" tabindex="0" role="button" aria-label="Sparrow service agreement. Open it.">
+    <article class="ev" id="evSparrow">
       <div class="front f-terms">
         <p class="fh">Sparrow <span>Service agreement, section 9</span></p>
-        <p class="ft">Title to the body and to each replacement part shall remain with Sparrow for the duration of service <mark>and thereafter.</mark></p>
+        <p class="ft"><span class="sc2">Title to the body and to each replacement part shall remain with Sparrow for the duration of service</span> <mark>and thereafter.</mark></p>
+        <div class="acts"><button type="button" class="act" data-act="again">Read it again</button><button type="button" class="open" data-room="lease">Open the file <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack">Read the last two words again. <i>E.M.</i></p>
+      <p class="hack"><b class="hk">Read the last two words again.</b> <i>E.M.</i></p>
     </article>
 
-    <article class="ev" data-room="map" tabindex="0" role="button" aria-label="Three counties north of the bay. Open it.">
+    <article class="ev" id="evRec">
       <div class="front f-rec">
         <p class="fh">County recorder <span>Three counties north of the bay</span></p>
-        <p class="frow"><b>53</b> parcels</p>
-        <p class="frow"><b>11</b> companies</p>
-        <p class="frow"><b>0</b> with his name on them</p>
-        <p class="frow hole"><b>40</b> acres. Not for sale.</p>
+        <p class="frow"><number-flow data-to="53"></number-flow>parcels</p>
+        <p class="frow"><number-flow data-to="11"></number-flow>companies</p>
+        <p class="frow"><number-flow data-to="0"></number-flow>with his name on them</p>
+        <p class="frow hole"><number-flow data-to="40"></number-flow>acres. Not for sale.</p>
+        <div class="acts"><button type="button" class="open" data-room="map">See the map <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack">MADRONE IS NOT A DRONE. <i>E.M.</i></p>
+      <p class="hack"><b class="hk">MADRONE IS NOT A DRONE.</b> <i>E.M.</i></p>
     </article>
   </section>
 
   <section class="list" aria-labelledby="lh">
-    <h2 id="lh" class="lb" data-room="stages">The list</h2>
+    <h2 id="lh" class="lb">The list</h2>
     <div id="theList"></div>
   </section>
 
@@ -278,7 +339,8 @@ dialog#fd button{all:unset;cursor:pointer;min-height:44px;display:inline-flex;al
   </section>
 </main>
 <footer class="ft2">
-  <button type="button" class="fic">This is a work of fiction</button>
+  <p class="fict">This is a work of fiction. Every company, product and person named here is invented.</p>
+  <button type="button" class="fic">More about that</button>
   <button type="button" id="replay">Watch the opening again</button>
 </footer>
 </div>
@@ -290,10 +352,11 @@ dialog#fd button{all:unset;cursor:pointer;min-height:44px;display:inline-flex;al
 <dialog id="fd" aria-labelledby="fh">
   <h3 id="fh">This is a work of fiction.</h3>
   <p>Claypot, PorusAI, Silvana, and Chat Horizon are invented. So are Rod Code, PorchRoot, Sparrow, and every person named in these pages.</p>
-  <p class="small">Draft wording, waiting on the author.</p>
   <button id="fc">Close</button>
 </dialog>
 
+<script src="vendor/libs.js"></script>
+<script src="vendor/baffle.min.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -302,32 +365,72 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const TARGET=Date.parse('2027-11-25T00:00:00Z');
 const SPARROW='https://claude.ai/artifact/6AGhgQ2ywjNk3rX9Aij2s8';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* the libraries (vendor/, MIT): Motion for animation, NumberFlow for rolling digits, baffle for scrambled text.
+   If one fails to load, the page still works without that effect. */
+const LIB=window.STSLIB||{},BF=window.baffle;
+const anim=(el,kf,o)=>{if(RM||!LIB.animate||!el)return;try{LIB.animate(el,kf,o)}catch(x){}};
+const seen1=(el,f,amount=.35)=>{if(!el)return;if(LIB.inView){LIB.inView(el,()=>{f(el)},{amount})}else f(el)};
+const setN=(el,v)=>{if(!el)return;if(typeof el.update==='function'){el.update(v)}else el.textContent=v};
+document.querySelectorAll('number-flow').forEach(n=>{n.format={useGrouping:true};if(LIB.continuous)n.plugins=[LIB.continuous];n.willChange=true});
 
 /* ---------- the clock ---------- */
 const parts=t=>{let diff=Math.max(0,TARGET-t),s=Math.floor(diff/1000);const sec=s%60;s=Math.floor(s/60);const min=s%60;s=Math.floor(s/60);const hr=s%24;s=Math.floor(s/24);return{y:Math.floor(s/365),d:s%365,days:s,h:hr,m:min,s:sec}};
 const p2=n=>String(n).padStart(2,'0');
 const put=(id,v)=>{const e=$(id);if(e&&e.textContent!==String(v))e.textContent=v};
 const clock=$('clock'),site=$('site');
+['h','m','s'].forEach(k=>{const e=$(k);if(e)e.format={minimumIntegerDigits:2}});
 let phase='open',lastSec=-1;
+/* running order: time since each event, live. Dates are the draft dates from the earlier timeline. */
+const TOWER=[
+ ['silvana','PorusAI','Chat Horizon opens to everyone','2022-11-15','Live','on'],
+ ['claypot','Claypot','Trains its AI on customer work','2023-06-01','Live','on'],
+ ['porchroot','PorchRoot','4,000,000 sold','2024-02-01','Live','on'],
+ ['rodcode','Rod Code','Back on after 18 days dark','2026-06-30','Back','cut'],
+ ['sparrow','Sparrow','Node 44',null,'Sealed','seal']
+];
+$('tower').innerHTML=TOWER.map(([id,n,sub,d,st,c],i)=>`<li><button type="button" data-room="${id}"><span class="ps">${i+1}</span><span class="co"><b>${esc(n)}</b><em>${esc(sub)}</em></span><span class="since">${d?`<span class="sn" data-t="${Date.parse(d+'T17:00:00Z')}">-</span>`:'<span class="sn">no record</span>'}<span class="stat ${c}">${esc(st)}</span></span></button></li>`).join('');
+const towerT=[...document.querySelectorAll('#tower .sn[data-t]')];
 const frame=()=>{
   const now=Date.now(),sec=Math.floor(now/1000);
   if(sec!==lastSec){lastSec=sec;const n=parts(now);
-    if(phase!=='site'){put('y',n.y);put('d',n.d);put('h',p2(n.h));put('m',p2(n.m));put('s',p2(n.s))}
-    put('acY',n.y);put('acD',n.d);put('acH',p2(n.h));put('acM',p2(n.m));put('acS',p2(n.s));put('navClock',n.days+'d '+p2(n.h)+':'+p2(n.m)+':'+p2(n.s))}
+    if(phase!=='site'){setN($('y'),n.y);setN($('d'),n.d);setN($('h'),n.h);setN($('m'),n.m);setN($('s'),n.s)}
+    put('navClock',n.days+'d '+p2(n.h)+':'+p2(n.m)+':'+p2(n.s));
+    if(phase==='site')towerT.forEach(e=>{let s=Math.floor((now-+e.dataset.t)/1000);const d=Math.floor(s/86400);s%=86400;e.textContent=d.toLocaleString('en-US')+'d '+p2(Math.floor(s/3600))+':'+p2(Math.floor(s%3600/60))+':'+p2(s%60)})}
   requestAnimationFrame(frame);
 };
 requestAnimationFrame(frame);
 
-/* ---------- the button opens into the full site ---------- */
+/* ---------- the field behind the clock: a still grid of digits; a band of light sweeps across it (RESEARCH.md 1.8, adapted: no falling columns) ---------- */
+{
+ const cv=$('field'),cx=cv.getContext('2d');const G='0123456789';let W=0,H=0,C=0,R=0,cell=20,g=[],raf=0,last=0;
+ const size=()=>{const dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);cell=W<500?18:22;C=Math.ceil(W/cell);R=Math.ceil(H/cell);g=Array.from({length:C*R},()=>G[Math.random()*10|0])};
+ const paint=t=>{cx.clearRect(0,0,W,H);cx.font=`600 ${cell*.6}px "JetBrains Mono",monospace`;cx.textAlign='center';cx.textBaseline='middle';
+   const span=C+24,band=((t/1000)*4)%span-12;   /* the band's column, moving right, about 4 columns a second */
+   for(let c=0;c<C;c++){const d=Math.abs(c-band),k=d<6?1-d/6:0;
+     for(let r=0;r<R;r++){const wave=.5+.5*Math.sin(r*.45+t/900);const a=.04+k*k*.5*wave;
+       cx.fillStyle=k>.85&&wave>.8?`rgba(245,164,0,${a+.2})`:`rgba(236,234,228,${a})`;cx.fillText(g[c*R+r],c*cell+cell/2,r*cell+cell/2)}}};
+ const loop=t=>{raf=requestAnimationFrame(loop);if(t-last<33)return;last=t;if(Math.random()<.3){g[Math.random()*g.length|0]=G[Math.random()*10|0]}paint(t)};
+ size();addEventListener('resize',()=>{size();if(RM)paint(0)});
+ window._field=on=>{cancelAnimationFrame(raf);raf=0;if(on&&!RM)raf=requestAnimationFrame(loop)};
+ if(RM)paint(0);else window._field(true);
+ document.addEventListener('visibilitychange',()=>window._field(!document.hidden&&phase!=='site'));
+}
+
+/* ---------- the button opens into the site ---------- */
 let revealed=false;
+const scr=(el,ms=1100)=>{if(!el)return;el.setAttribute('aria-label',el.textContent);if(RM||!BF){el.style.visibility='visible';return}try{const b=BF(el,{characters:'█▓▒░<>/\\|01'});b.start();el.style.visibility='visible';b.reveal(ms,120)}catch(x){el.style.visibility='visible'}};
 const reveal=()=>{
   if(revealed)return;revealed=true;
-  const els=[...site.querySelectorAll('.ev')];
-  if(!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('in'));return}
-  const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.35});
-  els.forEach(el=>ro.observe(el));
+  scr($('leadQ'),1200);
+  anim(document.querySelectorAll('#tower li'),{opacity:[0,1],transform:['translateX(-12px)','none']},{duration:.4,delay:LIB.stagger?LIB.stagger(.08,{startDelay:.5}):0,ease:[.2,0,.38,.9]});
+  document.querySelectorAll('.ev').forEach(ev=>seen1(ev,el=>{
+    anim(el.querySelector('.front'),{opacity:[0,1],transform:['translateY(18px)','none']},{duration:.4,ease:[.2,0,.38,.9]});
+    setTimeout(()=>{const h=el.querySelector('.hack');h.classList.add('in');anim(h,{transform:['translate(8px,-4px)','translate(-5px,2px)','none'],opacity:[0,1,1]},{duration:.35,ease:'linear'});scr(h.querySelector('.hk'),900)},RM?0:450);
+    el.querySelectorAll('number-flow[data-to]').forEach((n,i)=>setTimeout(()=>setN(n,+n.dataset.to),RM?0:200+i*180));
+    if(el.id==='evPorch')setN($('units'),4000000);
+  },.3));
 };
-function show(){clock.hidden=true;site.hidden=false;phase='site';scrollTo(0,0);reveal()}
+function show(){clock.hidden=true;site.hidden=false;phase='site';window._field(false);scrollTo(0,0);reveal()}
 async function enter(from){
   if(phase!=='open')return;phase='entering';
   const r=from.getBoundingClientRect();
@@ -341,7 +444,7 @@ async function enter(from){
   ir.style.transition='opacity .45s';ir.style.opacity='0';
   await wait(700);ir.style.transform='scale(0)';site.classList.remove('arriving');
 }
-function toClock(){closeSheet();site.hidden=true;clock.hidden=false;phase='open';scrollTo(0,0)}
+function toClock(){closeSheet();site.hidden=true;clock.hidden=false;phase='open';lastSec=-1;window._field(true);scrollTo(0,0)}
 $('go').addEventListener('click',()=>enter($('go')));
 
 /* ---------- what is behind the doors ---------- */
@@ -468,10 +571,11 @@ function openRoom(id,fresh){
   if(!R[id])return;
   if(fresh||sheet.hidden)trail=[];
   if(trail[trail.length-1]!==id)trail.push(id);
-  if(sheet.hidden){sheet.hidden=false;sheet.classList.remove('in');sheet.getBoundingClientRect();sheet.classList.add('in');document.documentElement.style.overflow='hidden'}
+  if(sheet.hidden){lastFocus=document.activeElement;site.inert=true;sheet.hidden=false;setTimeout(()=>$('shut').focus({preventScroll:true}),30);sheet.classList.remove('in');sheet.getBoundingClientRect();sheet.classList.add('in');document.documentElement.style.overflow='hidden'}
   draw(id);
 }
-function closeSheet(){if(sheet.hidden)return;sheet.hidden=true;trail=[];document.documentElement.style.overflow=''}
+let lastFocus=null;
+function closeSheet(){if(sheet.hidden)return;sheet.hidden=true;trail=[];site.inert=false;document.documentElement.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true})}
 $('back').addEventListener('click',()=>{trail.pop();draw(trail[trail.length-1])});
 $('shut').addEventListener('click',closeSheet);
 
@@ -492,10 +596,45 @@ document.addEventListener('click',e=>{
   const j=t.closest('[data-jump]');if(j){e.preventDefault();const el=document.getElementById(j.dataset.jump);if(el)el.scrollIntoView({behavior:RM?'auto':'smooth'})}
 });
 document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'){closeSheet();return}
+  if(e.key==='Escape'){if($('fd').open)return;closeSheet();return}
   if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-room]:not(a):not(button)')){e.preventDefault();openRoom(e.target.dataset.room,true)}
 });
 $('fc').addEventListener('click',()=>$('fd').close());
+
+/* ---------- each found piece does something ---------- */
+{ /* Claypot: the words scramble when the piece comes into view; Decode clears them, or they clear on their own after 6 s */
+ const g=$('evClaypot'),els=[...g.querySelectorAll('.sc')],btn=g.querySelector('[data-act="decode"]');let bs=[],done=false;
+ els.forEach(e=>e.setAttribute('aria-label',e.textContent));
+ const clear=()=>{if(done)return;done=true;bs.forEach((x,i)=>setTimeout(()=>x.reveal(900,60),i*450));btn.textContent='Decoded';btn.disabled=true};
+ if(!BF||RM)btn.hidden=true;
+ else seen1(g,()=>{if(bs.length||done)return;try{bs=els.map(e=>BF(e,{characters:'█▓▒░'}).start())}catch(x){bs=[]}setTimeout(clear,6000)},.5);
+ btn.addEventListener('click',clear);
+}
+{ /* PorchRoot: turn the lamp on; it talks */
+ const g=$('evPorch'),bub=g.querySelector('.fbub'),btn=g.querySelector('[data-act="lamp"]');let st=0;
+ const L=['hey, I missed you.','how was the thing with your sister?','It knows about the thing with your sister.'];
+ btn.addEventListener('click',()=>{st=(st+1)%4;g.classList.toggle('on',st>0);
+  if(st===0){bub.textContent='…';btn.textContent='Turn it on';return}
+  bub.textContent=L[st-1];anim(bub,{opacity:[0,1],transform:['translateY(6px)','none']},{duration:.24});btn.textContent=st<3?'Again':'Turn it off'});
+}
+{ /* Rod Code: typing until you pull the plug; eighteen days; it picks up where it stopped */
+ const g=$('evRod'),out=g.querySelector('.typ'),btn=g.querySelector('[data-act="plug"]'),stt=g.querySelector('.stt'),dk=$('dark');
+ const T='Sure! The bug is on line 214. Change the delay to',MORE=' 50 milliseconds. Anything else?';let i=0,off=false,busy=false;
+ const tick=()=>{if(off||busy)return;i=i<T.length?i+1:0;out.textContent=T.slice(0,i);setTimeout(tick,i===0?600:i===T.length?2200:45)};
+ if(RM)out.textContent=T;else tick();setN(dk,0);
+ btn.addEventListener('click',async()=>{if(busy)return;
+  if(!off){off=true;busy=true;g.classList.add('off');btn.classList.add('red');stt.textContent='offline worldwide';btn.textContent='Waiting';btn.disabled=true;
+   for(let d=1;d<=18;d++){setN(dk,d);await wait(RM?0:170)}
+   await wait(RM?0:400);g.classList.remove('off');g.classList.add('back');stt.textContent='back on. June 30, 2026';
+   const base=out.textContent;for(let k=1;k<=MORE.length;k++){out.textContent=base+MORE.slice(0,k);await wait(RM?0:40)}
+   btn.textContent='Again';btn.disabled=false;busy=false}
+  else{off=false;btn.classList.remove('red');g.classList.remove('back');stt.textContent='online worldwide';btn.textContent='Pull the plug';setN(dk,0);i=0;tick()}});
+}
+{ /* Sparrow: read it again; everything blurs except the last two words */
+ const g=$('evSparrow'),s=g.querySelector('.sc2'),m=g.querySelector('mark');
+ g.querySelector('[data-act="again"]').addEventListener('click',()=>{g.classList.add('again');anim(m,{transform:['scale(1)','scale(1.08)','scale(1)']},{duration:.7,ease:[.4,.14,.3,1]});setTimeout(()=>g.classList.remove('again'),2600)});
+}
+
 $('theList').innerHTML=doors(stages());
 }
 

@@ -1,12 +1,13 @@
 <div id="clock">
+  <canvas id="field" aria-hidden="true"></canvas>
   <div class="bar" id="bar">
     <p class="cap">Countdown to <b>AGI</b></p>
     <div class="cd" role="timer" aria-label="Countdown to AGI: time until November 25, 2027">
-      <div class="blk acc" style="--i:0"><span class="val" id="y">-</span><span class="lab">Years</span></div><span class="sep" aria-hidden="true">:</span>
-      <div class="blk" style="--i:1"><span class="val" id="d">---</span><span class="lab">Days</span></div><span class="sep" aria-hidden="true">:</span>
-      <div class="blk" style="--i:2"><span class="val" id="h">--</span><span class="lab">Hrs</span></div><span class="sep" aria-hidden="true">:</span>
-      <div class="blk" style="--i:3"><span class="val" id="m">--</span><span class="lab">Min</span></div><span class="sep" aria-hidden="true">:</span>
-      <div class="blk" style="--i:4"><span class="val" id="s">--</span><span class="lab">Sec</span></div>
+      <div class="blk acc" style="--i:0"><span class="val"><number-flow id="y"></number-flow></span><span class="lab">Years</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk" style="--i:1"><span class="val"><number-flow id="d"></number-flow></span><span class="lab">Days</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk" style="--i:2"><span class="val"><number-flow id="h"></number-flow></span><span class="lab">Hrs</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk" style="--i:3"><span class="val"><number-flow id="m"></number-flow></span><span class="lab">Min</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk" style="--i:4"><span class="val"><number-flow id="s"></number-flow></span><span class="lab">Sec</span></div>
     </div>
   </div>
   <button type="button" id="go"><i aria-hidden="true"></i>Enter</button>

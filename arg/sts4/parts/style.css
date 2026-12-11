@@ -2,31 +2,34 @@
    KIT (RESEARCH.md section 5): two faces (Space Grotesk, JetBrains Mono), three colours (black, paper, amber),
    red only for a state that changed. Hard edges, 1px rules, one grain over everything.
    MOTION: quiet 150 to 240 ms for taps; one bigger moment per card (Elijah's note breaking in), never over 3 flashes a second. */
-:root{--bk:#050607;--k2:#0c0e11;--ink:#eceae4;--dim:#8b9099;--ln:rgba(236,234,228,.14);--amb:#f5a400;--red:#ff453a;
-  --dp:"Space Grotesk",system-ui,sans-serif;--mo:"JetBrains Mono",ui-monospace,monospace;--q1:150ms;--q2:240ms;--x1:400ms;--x2:700ms;--ease:cubic-bezier(.2,0,.38,.9);--exp:cubic-bezier(.4,.14,.3,1)}
+/*TOKENS*/
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
 body{margin:0;background:var(--bk);color:var(--ink);font:400 17px/1.5 var(--dp);overflow-x:clip;-webkit-font-smoothing:antialiased}
 [hidden]{display:none!important}
 button{font:inherit;color:inherit}
 /* the grain: one treatment over every surface (RESEARCH.md 2.2) */
-body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.07;mix-blend-mode:screen;
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:var(--grain);mix-blend-mode:screen;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .lb{font:700 12px/1.3 var(--mo);letter-spacing:.16em;text-transform:uppercase;color:var(--amb);margin:0}
 
 /* ---------- the opening: the countdown and one button ---------- */
-#clock{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(30px,7svh,60px);padding:max(24px,env(safe-area-inset-top)) max(14px,4vw) max(24px,env(safe-area-inset-bottom));
-  background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:48px 48px;background-position:center}
+#clock{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(30px,7svh,60px);padding:max(24px,env(safe-area-inset-top)) max(14px,4vw) max(24px,env(safe-area-inset-bottom));
+  background:var(--bk)}
+#clock .cap{text-shadow:0 0 18px var(--bk),0 0 6px var(--bk)}
+#field{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+#clock .bar,#go{position:relative;z-index:1}
 #clock .bar{display:flex;flex-direction:column;align-items:center;width:100%}
 #clock .cap{margin:0 0 clamp(16px,4vw,28px);font:700 clamp(30px,9vw,60px)/1.02 var(--dp);letter-spacing:-.02em;text-align:center}
 #clock .cap b{color:var(--amb)}
 #clock .cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(3px,1.2vw,12px);width:100%;max-width:660px}
 #clock .blk{flex:1 1 0;max-width:116px;display:flex;flex-direction:column;align-items:center;gap:8px}
+number-flow{--number-flow-char-height:1em;font-variant-numeric:tabular-nums}
 #clock .val{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;background:var(--bk);border:1px solid var(--ln);font:700 clamp(20px,6.4vw,56px)/1 var(--mo);font-variant-numeric:tabular-nums}
 #clock .blk.acc .val{color:var(--amb);border-color:var(--amb)}
 #clock .lab{font:700 clamp(10px,2.9vw,12px) var(--mo);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
 #clock .sep{flex:none;font:700 clamp(13px,3.4vw,30px)/1 var(--mo);color:var(--dim);padding-top:clamp(12px,4.6vw,40px)}
-#go{all:unset;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding:0 36px;border:1px solid var(--amb);color:var(--amb);font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.2em;text-transform:uppercase;transition:background var(--q1),color var(--q1)}
+#go{all:unset;background:var(--bk);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding:0 36px;border:1px solid var(--amb);color:var(--amb);font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.2em;text-transform:uppercase;transition:background var(--q1),color var(--q1)}
 #go i{display:block;width:10px;height:20px;background:currentColor}
 #go:hover,#go:focus-visible{background:var(--amb);color:var(--bk)}
 #go:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
@@ -81,7 +84,7 @@ main{max-width:720px;margin:0 auto;padding:0 max(16px,5vw)}
 .fl.dim{color:var(--dim)}
 .car{display:inline-block;width:.55em;height:1.05em;background:var(--ink);vertical-align:-.15em;margin-left:2px}
 .f-terms{background:#fbfaf6;color:#222;border-color:#fbfaf6}
-.ft{margin:0;font:400 clamp(17px,4.6vw,20px)/1.55 Georgia,"Times New Roman",serif}
+.ft{margin:0;font:400 clamp(17px,4.6vw,20px)/1.55 var(--dp)}
 .ft mark{background:none;color:inherit;box-shadow:inset 0 -.45em 0 rgba(245,164,0,.45)}
 .f-rec{background:var(--k2)}
 .frow{display:flex;align-items:baseline;gap:12px;margin:0;padding:10px 0;border-top:1px solid var(--ln);font:500 15px var(--mo);color:var(--dim)}
@@ -155,10 +158,69 @@ dialog#fd button{all:unset;cursor:pointer;min-height:44px;display:inline-flex;al
   #go{animation:rise var(--x2) var(--exp) .7s both}
   @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
   #site.arriving{animation:rise var(--x2) var(--exp) both}
-  /* Elijah's note breaks in once when the card comes into view: two short jumps, then still */
-  .ev .hack{opacity:0}
-  .ev.in .hack{animation:brk 520ms steps(1) both}
-  @keyframes brk{0%{opacity:1;transform:translate(6px,-3px)}20%{opacity:0}40%{opacity:1;transform:translate(-4px,2px)}60%{transform:none;opacity:1}100%{opacity:1;transform:none}}
   #sheet.in{animation:rise var(--q2) var(--ease) both}
   #room.swap>*{opacity:0;animation:rise var(--x1) var(--ease) forwards;animation-delay:calc(var(--k,0)*60ms)}
 }
+
+/* live running order */
+.th{display:flex;justify-content:space-between;align-items:baseline}
+.dimlb{color:var(--dim)}
+.tower button{grid-template-columns:2.2em minmax(0,1fr) auto}
+.since{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.sn{font:700 clamp(12px,3.3vw,14px) var(--mo);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* actions on the found pieces */
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.act,.open{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;font:700 14px var(--mo);letter-spacing:.06em;transition:background var(--q1),color var(--q1),border-color var(--q1)}
+.act{background:var(--amb);color:var(--bk)}
+.act.red{background:var(--red);color:#fff}
+.act:disabled{opacity:.55;cursor:default}
+.open{border:1px solid currentColor;opacity:.85}
+.act:focus-visible,.open:focus-visible{outline:2px solid var(--amb);outline-offset:3px}
+.f-claypot .open,.f-terms .open{color:#1b1c1f}
+.ev{cursor:auto}
+.hack{opacity:0}
+.hack.in{opacity:1}
+.lampw{position:relative}
+.glow{position:absolute;left:-10%;top:-40%;width:120%;height:180%;background:radial-gradient(closest-side,rgba(242,180,80,.35),transparent);opacity:0;transition:opacity var(--x1);pointer-events:none}
+#evPorch.on .glow{opacity:1}
+#evPorch .fbub{position:relative;min-height:3.2em;display:flex;align-items:center}
+.fnum number-flow{display:block;font:700 clamp(34px,10.5vw,60px)/1.05 var(--mo);color:var(--ink)}
+.dark{transition:color var(--q2)}
+#evRod.off .stt{color:var(--red)}
+#evRod.off .front{border-color:var(--red)}
+#evRod.off .car{animation:none;opacity:1}
+#evRod.off .dark{color:var(--red)}
+#evRod.back .stt{color:var(--amb)}
+.f-log .stt{font:500 12px var(--mo);color:var(--dim);opacity:1}
+.frow number-flow{min-width:2.4ch;font:700 clamp(26px,7vw,36px)/1 var(--mo);color:var(--ink)}
+.frow.hole number-flow{color:var(--amb)}
+.sc2{transition:filter var(--x1),opacity var(--x1)}
+#evSparrow.again .sc2{filter:blur(3px);opacity:.35}
+@media(prefers-reduced-motion:reduce){.hack{opacity:1}}
+
+/* one style for every company front: the same paper. Elijah is the one dark layer that breaks through it. */
+.front.front{background:#efede7;color:#16171a;border:0}
+.front .fh span{opacity:.6}
+.f-porch .fbub{background:#fff;border:1px solid rgba(22,23,26,.18);color:#16171a}
+.fnum number-flow,.frow number-flow{color:#16171a}
+.fnum,.frow,.fl.dim{color:#5b5f66}
+.frow{border-top-color:rgba(22,23,26,.14)}
+.f-log .stt{color:#5b5f66}
+.car{background:#16171a}
+.frow.hole number-flow{color:#16171a;box-shadow:inset 0 -.3em 0 rgba(245,164,0,.6)}
+.ft mark{box-shadow:inset 0 -.45em 0 rgba(245,164,0,.55)}
+.open{color:#16171a}
+#evRod.off .front{box-shadow:inset 0 0 0 2px #d70015}
+#evRod.off .stt,#evRod.off .dark{color:#d70015}
+#evRod.back .stt{color:#16171a}
+.act.red{background:#d70015;color:#fff}
+.act:disabled{opacity:1;background:transparent;color:#5b5f66;box-shadow:inset 0 0 0 1px rgba(22,23,26,.3)}
+.hack{margin:10px 0 0 clamp(10px,4vw,28px)}
+.live i{background:var(--amb)}
+/* 44px hit areas for words and bars that open things */
+.inl{position:relative}
+.inl::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+ol.st button.barb{position:relative}
+ol.st button.barb::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}
+.mk{display:inline-flex;align-items:center;min-height:44px}
+.fict{flex-basis:100%;text-align:center;margin:0;font:500 13px/1.5 var(--mo);color:var(--dim)}

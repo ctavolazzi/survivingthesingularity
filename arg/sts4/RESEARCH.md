@@ -215,3 +215,20 @@ GSAP custom. Read by me from each package's LICENSE file or package.json in the 
 - The F1 and Matrix findings are mostly about restraint and kits, not visuals to copy; the look itself still has to
   be designed and shown to CT.
 - Fonts were checked for license and tabular figures, not tried on the page yet.
+
+## 10. Used in the build (2026-12-11, second build)
+
+- Libraries, bundled as the page's own files (vendor/, notices in vendor/LICENSES.txt): Motion 14.14.0 (MIT) for
+  entrances and stagger; NumberFlow 0.6.2 (MIT) for every rolling number (clock, units, days dark, parcels); baffle 0.3.6
+  (MIT) for the scramble on the lead line, Claypot and Elijah's notes. About 34 KB gzip together. Versions at least two
+  weeks old. No GPL code.
+- tokens.json: one file of colours, faces, durations, easings and grain; build.cjs turns it into the page's CSS.
+- The field behind the clock: a still grid of digits with a band of light sweeping across (1.8, adapted). The critic
+  found the first version, falling columns, too close to code rain; changed.
+- Broadcast: a running order with live "time since" for each company; red only for a changed state (2.3).
+- Evidence: every company front on the same paper; Elijah is the one dark layer breaking through (1.1 to 1.3, 1.6).
+- Critic (Sonnet, separate) raised 10 points. Fixed: one style for all fronts, no Georgia, the rain, scramble only in
+  view and clearing itself, focus and inert for documents, visible fiction line in the footer, 44 px hit areas, red only
+  after the plug is pulled. Not changed: room texts are long in places (manuscript lines; CT to decide); amber stays as
+  the one accent, not only for state.
+- Checked on an emulated iPhone 13, a 320 px phone and desktop in Chromium. Not on a real phone or in Safari.

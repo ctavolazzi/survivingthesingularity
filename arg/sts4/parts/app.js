@@ -5,32 +5,72 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const TARGET=Date.parse('2027-11-25T00:00:00Z');
 const SPARROW='https://claude.ai/artifact/6AGhgQ2ywjNk3rX9Aij2s8';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* the libraries (vendor/, MIT): Motion for animation, NumberFlow for rolling digits, baffle for scrambled text.
+   If one fails to load, the page still works without that effect. */
+const LIB=window.STSLIB||{},BF=window.baffle;
+const anim=(el,kf,o)=>{if(RM||!LIB.animate||!el)return;try{LIB.animate(el,kf,o)}catch(x){}};
+const seen1=(el,f,amount=.35)=>{if(!el)return;if(LIB.inView){LIB.inView(el,()=>{f(el)},{amount})}else f(el)};
+const setN=(el,v)=>{if(!el)return;if(typeof el.update==='function'){el.update(v)}else el.textContent=v};
+document.querySelectorAll('number-flow').forEach(n=>{n.format={useGrouping:true};if(LIB.continuous)n.plugins=[LIB.continuous];n.willChange=true});
 
 /* ---------- the clock ---------- */
 const parts=t=>{let diff=Math.max(0,TARGET-t),s=Math.floor(diff/1000);const sec=s%60;s=Math.floor(s/60);const min=s%60;s=Math.floor(s/60);const hr=s%24;s=Math.floor(s/24);return{y:Math.floor(s/365),d:s%365,days:s,h:hr,m:min,s:sec}};
 const p2=n=>String(n).padStart(2,'0');
 const put=(id,v)=>{const e=$(id);if(e&&e.textContent!==String(v))e.textContent=v};
 const clock=$('clock'),site=$('site');
+['h','m','s'].forEach(k=>{const e=$(k);if(e)e.format={minimumIntegerDigits:2}});
 let phase='open',lastSec=-1;
+/* running order: time since each event, live. Dates are the draft dates from the earlier timeline. */
+const TOWER=[
+ ['silvana','PorusAI','Chat Horizon opens to everyone','2022-11-15','Live','on'],
+ ['claypot','Claypot','Trains its AI on customer work','2023-06-01','Live','on'],
+ ['porchroot','PorchRoot','4,000,000 sold','2024-02-01','Live','on'],
+ ['rodcode','Rod Code','Back on after 18 days dark','2026-06-30','Back','cut'],
+ ['sparrow','Sparrow','Node 44',null,'Sealed','seal']
+];
+$('tower').innerHTML=TOWER.map(([id,n,sub,d,st,c],i)=>`<li><button type="button" data-room="${id}"><span class="ps">${i+1}</span><span class="co"><b>${esc(n)}</b><em>${esc(sub)}</em></span><span class="since">${d?`<span class="sn" data-t="${Date.parse(d+'T17:00:00Z')}">-</span>`:'<span class="sn">no record</span>'}<span class="stat ${c}">${esc(st)}</span></span></button></li>`).join('');
+const towerT=[...document.querySelectorAll('#tower .sn[data-t]')];
 const frame=()=>{
   const now=Date.now(),sec=Math.floor(now/1000);
   if(sec!==lastSec){lastSec=sec;const n=parts(now);
-    if(phase!=='site'){put('y',n.y);put('d',n.d);put('h',p2(n.h));put('m',p2(n.m));put('s',p2(n.s))}
-    put('acY',n.y);put('acD',n.d);put('acH',p2(n.h));put('acM',p2(n.m));put('acS',p2(n.s));put('navClock',n.days+'d '+p2(n.h)+':'+p2(n.m)+':'+p2(n.s))}
+    if(phase!=='site'){setN($('y'),n.y);setN($('d'),n.d);setN($('h'),n.h);setN($('m'),n.m);setN($('s'),n.s)}
+    put('navClock',n.days+'d '+p2(n.h)+':'+p2(n.m)+':'+p2(n.s));
+    if(phase==='site')towerT.forEach(e=>{let s=Math.floor((now-+e.dataset.t)/1000);const d=Math.floor(s/86400);s%=86400;e.textContent=d.toLocaleString('en-US')+'d '+p2(Math.floor(s/3600))+':'+p2(Math.floor(s%3600/60))+':'+p2(s%60)})}
   requestAnimationFrame(frame);
 };
 requestAnimationFrame(frame);
 
-/* ---------- the button opens into the full site ---------- */
+/* ---------- the field behind the clock: a still grid of digits; a band of light sweeps across it (RESEARCH.md 1.8, adapted: no falling columns) ---------- */
+{
+ const cv=$('field'),cx=cv.getContext('2d');const G='0123456789';let W=0,H=0,C=0,R=0,cell=20,g=[],raf=0,last=0;
+ const size=()=>{const dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);cell=W<500?18:22;C=Math.ceil(W/cell);R=Math.ceil(H/cell);g=Array.from({length:C*R},()=>G[Math.random()*10|0])};
+ const paint=t=>{cx.clearRect(0,0,W,H);cx.font=`600 ${cell*.6}px "JetBrains Mono",monospace`;cx.textAlign='center';cx.textBaseline='middle';
+   const span=C+24,band=((t/1000)*4)%span-12;   /* the band's column, moving right, about 4 columns a second */
+   for(let c=0;c<C;c++){const d=Math.abs(c-band),k=d<6?1-d/6:0;
+     for(let r=0;r<R;r++){const wave=.5+.5*Math.sin(r*.45+t/900);const a=.04+k*k*.5*wave;
+       cx.fillStyle=k>.85&&wave>.8?`rgba(245,164,0,${a+.2})`:`rgba(236,234,228,${a})`;cx.fillText(g[c*R+r],c*cell+cell/2,r*cell+cell/2)}}};
+ const loop=t=>{raf=requestAnimationFrame(loop);if(t-last<33)return;last=t;if(Math.random()<.3){g[Math.random()*g.length|0]=G[Math.random()*10|0]}paint(t)};
+ size();addEventListener('resize',()=>{size();if(RM)paint(0)});
+ window._field=on=>{cancelAnimationFrame(raf);raf=0;if(on&&!RM)raf=requestAnimationFrame(loop)};
+ if(RM)paint(0);else window._field(true);
+ document.addEventListener('visibilitychange',()=>window._field(!document.hidden&&phase!=='site'));
+}
+
+/* ---------- the button opens into the site ---------- */
 let revealed=false;
+const scr=(el,ms=1100)=>{if(!el)return;el.setAttribute('aria-label',el.textContent);if(RM||!BF){el.style.visibility='visible';return}try{const b=BF(el,{characters:'█▓▒░<>/\\|01'});b.start();el.style.visibility='visible';b.reveal(ms,120)}catch(x){el.style.visibility='visible'}};
 const reveal=()=>{
   if(revealed)return;revealed=true;
-  const els=[...site.querySelectorAll('.ev')];
-  if(!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('in'));return}
-  const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.35});
-  els.forEach(el=>ro.observe(el));
+  scr($('leadQ'),1200);
+  anim(document.querySelectorAll('#tower li'),{opacity:[0,1],transform:['translateX(-12px)','none']},{duration:.4,delay:LIB.stagger?LIB.stagger(.08,{startDelay:.5}):0,ease:[.2,0,.38,.9]});
+  document.querySelectorAll('.ev').forEach(ev=>seen1(ev,el=>{
+    anim(el.querySelector('.front'),{opacity:[0,1],transform:['translateY(18px)','none']},{duration:.4,ease:[.2,0,.38,.9]});
+    setTimeout(()=>{const h=el.querySelector('.hack');h.classList.add('in');anim(h,{transform:['translate(8px,-4px)','translate(-5px,2px)','none'],opacity:[0,1,1]},{duration:.35,ease:'linear'});scr(h.querySelector('.hk'),900)},RM?0:450);
+    el.querySelectorAll('number-flow[data-to]').forEach((n,i)=>setTimeout(()=>setN(n,+n.dataset.to),RM?0:200+i*180));
+    if(el.id==='evPorch')setN($('units'),4000000);
+  },.3));
 };
-function show(){clock.hidden=true;site.hidden=false;phase='site';scrollTo(0,0);reveal()}
+function show(){clock.hidden=true;site.hidden=false;phase='site';window._field(false);scrollTo(0,0);reveal()}
 async function enter(from){
   if(phase!=='open')return;phase='entering';
   const r=from.getBoundingClientRect();
@@ -44,7 +84,7 @@ async function enter(from){
   ir.style.transition='opacity .45s';ir.style.opacity='0';
   await wait(700);ir.style.transform='scale(0)';site.classList.remove('arriving');
 }
-function toClock(){closeSheet();site.hidden=true;clock.hidden=false;phase='open';scrollTo(0,0)}
+function toClock(){closeSheet();site.hidden=true;clock.hidden=false;phase='open';lastSec=-1;window._field(true);scrollTo(0,0)}
 $('go').addEventListener('click',()=>enter($('go')));
 
 /* ---------- what is behind the doors ---------- */
@@ -171,10 +211,11 @@ function openRoom(id,fresh){
   if(!R[id])return;
   if(fresh||sheet.hidden)trail=[];
   if(trail[trail.length-1]!==id)trail.push(id);
-  if(sheet.hidden){sheet.hidden=false;sheet.classList.remove('in');sheet.getBoundingClientRect();sheet.classList.add('in');document.documentElement.style.overflow='hidden'}
+  if(sheet.hidden){lastFocus=document.activeElement;site.inert=true;sheet.hidden=false;setTimeout(()=>$('shut').focus({preventScroll:true}),30);sheet.classList.remove('in');sheet.getBoundingClientRect();sheet.classList.add('in');document.documentElement.style.overflow='hidden'}
   draw(id);
 }
-function closeSheet(){if(sheet.hidden)return;sheet.hidden=true;trail=[];document.documentElement.style.overflow=''}
+let lastFocus=null;
+function closeSheet(){if(sheet.hidden)return;sheet.hidden=true;trail=[];site.inert=false;document.documentElement.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true})}
 $('back').addEventListener('click',()=>{trail.pop();draw(trail[trail.length-1])});
 $('shut').addEventListener('click',closeSheet);
 
@@ -195,9 +236,44 @@ document.addEventListener('click',e=>{
   const j=t.closest('[data-jump]');if(j){e.preventDefault();const el=document.getElementById(j.dataset.jump);if(el)el.scrollIntoView({behavior:RM?'auto':'smooth'})}
 });
 document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'){closeSheet();return}
+  if(e.key==='Escape'){if($('fd').open)return;closeSheet();return}
   if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-room]:not(a):not(button)')){e.preventDefault();openRoom(e.target.dataset.room,true)}
 });
 $('fc').addEventListener('click',()=>$('fd').close());
+
+/* ---------- each found piece does something ---------- */
+{ /* Claypot: the words scramble when the piece comes into view; Decode clears them, or they clear on their own after 6 s */
+ const g=$('evClaypot'),els=[...g.querySelectorAll('.sc')],btn=g.querySelector('[data-act="decode"]');let bs=[],done=false;
+ els.forEach(e=>e.setAttribute('aria-label',e.textContent));
+ const clear=()=>{if(done)return;done=true;bs.forEach((x,i)=>setTimeout(()=>x.reveal(900,60),i*450));btn.textContent='Decoded';btn.disabled=true};
+ if(!BF||RM)btn.hidden=true;
+ else seen1(g,()=>{if(bs.length||done)return;try{bs=els.map(e=>BF(e,{characters:'█▓▒░'}).start())}catch(x){bs=[]}setTimeout(clear,6000)},.5);
+ btn.addEventListener('click',clear);
+}
+{ /* PorchRoot: turn the lamp on; it talks */
+ const g=$('evPorch'),bub=g.querySelector('.fbub'),btn=g.querySelector('[data-act="lamp"]');let st=0;
+ const L=['hey, I missed you.','how was the thing with your sister?','It knows about the thing with your sister.'];
+ btn.addEventListener('click',()=>{st=(st+1)%4;g.classList.toggle('on',st>0);
+  if(st===0){bub.textContent='…';btn.textContent='Turn it on';return}
+  bub.textContent=L[st-1];anim(bub,{opacity:[0,1],transform:['translateY(6px)','none']},{duration:.24});btn.textContent=st<3?'Again':'Turn it off'});
+}
+{ /* Rod Code: typing until you pull the plug; eighteen days; it picks up where it stopped */
+ const g=$('evRod'),out=g.querySelector('.typ'),btn=g.querySelector('[data-act="plug"]'),stt=g.querySelector('.stt'),dk=$('dark');
+ const T='Sure! The bug is on line 214. Change the delay to',MORE=' 50 milliseconds. Anything else?';let i=0,off=false,busy=false;
+ const tick=()=>{if(off||busy)return;i=i<T.length?i+1:0;out.textContent=T.slice(0,i);setTimeout(tick,i===0?600:i===T.length?2200:45)};
+ if(RM)out.textContent=T;else tick();setN(dk,0);
+ btn.addEventListener('click',async()=>{if(busy)return;
+  if(!off){off=true;busy=true;g.classList.add('off');btn.classList.add('red');stt.textContent='offline worldwide';btn.textContent='Waiting';btn.disabled=true;
+   for(let d=1;d<=18;d++){setN(dk,d);await wait(RM?0:170)}
+   await wait(RM?0:400);g.classList.remove('off');g.classList.add('back');stt.textContent='back on. June 30, 2026';
+   const base=out.textContent;for(let k=1;k<=MORE.length;k++){out.textContent=base+MORE.slice(0,k);await wait(RM?0:40)}
+   btn.textContent='Again';btn.disabled=false;busy=false}
+  else{off=false;btn.classList.remove('red');g.classList.remove('back');stt.textContent='online worldwide';btn.textContent='Pull the plug';setN(dk,0);i=0;tick()}});
+}
+{ /* Sparrow: read it again; everything blurs except the last two words */
+ const g=$('evSparrow'),s=g.querySelector('.sc2'),m=g.querySelector('mark');
+ g.querySelector('[data-act="again"]').addEventListener('click',()=>{g.classList.add('again');anim(m,{transform:['scale(1)','scale(1.08)','scale(1)']},{duration:.7,ease:[.4,.14,.3,1]});setTimeout(()=>g.classList.remove('again'),2600)});
+}
+
 $('theList').innerHTML=doors(stages());
 }

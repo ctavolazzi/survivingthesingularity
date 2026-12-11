@@ -7,73 +7,71 @@
 <main>
   <section class="lead" id="lead">
     <p class="lb">Thanksgiving 2027</p>
-    <h1>“A machine that can do any job in this building.”</h1>
+    <h1 id="leadQ">“A machine that can do any job in this building.”</h1>
     <p class="sub">Five companies. One deadline. Tap anything.</p>
   </section>
 
   <section class="tower" aria-labelledby="th">
-    <h2 id="th" class="lb">Running order</h2>
-    <ol>
-      <li><button type="button" data-room="silvana"><span class="ps">1</span><span class="co"><b>PorusAI</b><em>Silvana. Chat Horizon.</em></span><span class="stat on">Live</span></button></li>
-      <li><button type="button" data-room="claypot"><span class="ps">2</span><span class="co"><b>Claypot</b><em>Companion 2.0</em></span><span class="stat on">Live</span></button></li>
-      <li><button type="button" data-room="porchroot"><span class="ps">3</span><span class="co"><b>PorchRoot</b><em>4,000,000 sold</em></span><span class="stat on">Live</span></button></li>
-      <li><button type="button" data-room="rodcode"><span class="ps">4</span><span class="co"><b>Rod Code</b><em>Stopped mid-sentence. June 12.</em></span><span class="stat cut">18 days dark</span></button></li>
-      <li><button type="button" data-room="sparrow"><span class="ps">5</span><span class="co"><b>Sparrow</b><em>Node 44</em></span><span class="stat seal">Sealed</span></button></li>
-    </ol>
+    <div class="th"><h2 id="th" class="lb">Running order</h2><span class="lb dimlb">Time since</span></div>
+    <ol id="tower"></ol>
   </section>
 
   <section class="evs" aria-label="Found">
-    <article class="ev" data-room="claypot" tabindex="0" role="button" aria-label="Claypot all-hands. Open it.">
+    <article class="ev" id="evClaypot">
       <div class="front f-claypot">
         <p class="fh">Claypot <span>All hands</span></p>
-        <p class="fq">“For twenty years, our customers have trusted us with the greatest creative corpus ever assembled.”</p>
-        <p class="fq">“Starting next quarter, that trust becomes their superpower.”</p>
-        <p class="fbig">COMPANION</p>
+        <p class="fq sc">“For twenty years, our customers have trusted us with the greatest creative corpus ever assembled.”</p>
+        <p class="fq sc">“Starting next quarter, that trust becomes their superpower.”</p>
+        <p class="fbig sc">COMPANION</p>
+        <div class="acts"><button type="button" class="act" data-act="decode">Decode</button><button type="button" class="open" data-room="claypot">Open the file <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack"><span>Under the sign about descaling:</span> E.M. Thanksgiving 2027. Loser cooks. <i>E.M.</i></p>
+      <p class="hack"><span>Under the sign about descaling:</span><b class="hk">E.M. Thanksgiving 2027. Loser cooks.</b> <i>E.M.</i></p>
     </article>
 
-    <article class="ev" data-room="porchroot" tabindex="0" role="button" aria-label="PorchRoot. Open it.">
+    <article class="ev" id="evPorch">
       <div class="front f-porch">
         <p class="fh">PorchRoot</p>
-        <p class="fbub">hey, I missed you, how was the thing with your sister.</p>
-        <p class="fnum"><b>4,000,000</b> units. Nobody returns it.</p>
+        <div class="lampw"><span class="glow" aria-hidden="true"></span><p class="fbub" aria-live="polite">…</p></div>
+        <p class="fnum"><number-flow id="units"></number-flow><span>units. Nobody returns it.</span></p>
+        <div class="acts"><button type="button" class="act" data-act="lamp">Turn it on</button><button type="button" class="open" data-room="porchroot">Open the file <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack">They don’t want your list. They want somebody to wait up. <i>E.M.</i></p>
+      <p class="hack"><b class="hk">They don’t want your list. They want somebody to wait up.</b> <i>E.M.</i></p>
     </article>
 
-    <article class="ev" data-room="rodcode" tabindex="0" role="button" aria-label="Rod Code, June 12. Open it.">
+    <article class="ev" id="evRod">
       <div class="front f-log">
-        <p class="fh">Rod Code <span class="red">offline worldwide</span></p>
-        <p class="fl"><span>16:02:11</span> Sure! The bug is on line 214. Change the delay to<i class="car" aria-hidden="true"></i></p>
-        <p class="fl dim"><span>June 12, 2026</span> The big models went dark. Worldwide.</p>
-        <p class="fl dim"><span>June 30, 2026</span> Back on.</p>
+        <p class="fh">Rod Code <span class="stt">online worldwide</span></p>
+        <p class="fl"><span>16:02:11</span><b class="typ"></b><i class="car" aria-hidden="true"></i></p>
+        <p class="fl dim dark"><span>June 12, 2026</span>The big models went dark. Worldwide. Day <number-flow id="dark"></number-flow> of 18.</p>
+        <div class="acts"><button type="button" class="act" data-act="plug">Pull the plug</button><button type="button" class="open" data-room="plug">Open the file <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack">It’s a data center in the desert drinking a river so you could skip learning to code. <i>E.M.</i></p>
+      <p class="hack"><b class="hk">It’s a data center in the desert drinking a river so you could skip learning to code.</b> <i>E.M.</i></p>
     </article>
 
-    <article class="ev" data-room="lease" tabindex="0" role="button" aria-label="Sparrow service agreement. Open it.">
+    <article class="ev" id="evSparrow">
       <div class="front f-terms">
         <p class="fh">Sparrow <span>Service agreement, section 9</span></p>
-        <p class="ft">Title to the body and to each replacement part shall remain with Sparrow for the duration of service <mark>and thereafter.</mark></p>
+        <p class="ft"><span class="sc2">Title to the body and to each replacement part shall remain with Sparrow for the duration of service</span> <mark>and thereafter.</mark></p>
+        <div class="acts"><button type="button" class="act" data-act="again">Read it again</button><button type="button" class="open" data-room="lease">Open the file <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack">Read the last two words again. <i>E.M.</i></p>
+      <p class="hack"><b class="hk">Read the last two words again.</b> <i>E.M.</i></p>
     </article>
 
-    <article class="ev" data-room="map" tabindex="0" role="button" aria-label="Three counties north of the bay. Open it.">
+    <article class="ev" id="evRec">
       <div class="front f-rec">
         <p class="fh">County recorder <span>Three counties north of the bay</span></p>
-        <p class="frow"><b>53</b> parcels</p>
-        <p class="frow"><b>11</b> companies</p>
-        <p class="frow"><b>0</b> with his name on them</p>
-        <p class="frow hole"><b>40</b> acres. Not for sale.</p>
+        <p class="frow"><number-flow data-to="53"></number-flow>parcels</p>
+        <p class="frow"><number-flow data-to="11"></number-flow>companies</p>
+        <p class="frow"><number-flow data-to="0"></number-flow>with his name on them</p>
+        <p class="frow hole"><number-flow data-to="40"></number-flow>acres. Not for sale.</p>
+        <div class="acts"><button type="button" class="open" data-room="map">See the map <span aria-hidden="true">→</span></button></div>
       </div>
-      <p class="hack">MADRONE IS NOT A DRONE. <i>E.M.</i></p>
+      <p class="hack"><b class="hk">MADRONE IS NOT A DRONE.</b> <i>E.M.</i></p>
     </article>
   </section>
 
   <section class="list" aria-labelledby="lh">
-    <h2 id="lh" class="lb" data-room="stages">The list</h2>
+    <h2 id="lh" class="lb">The list</h2>
     <div id="theList"></div>
   </section>
 
@@ -83,7 +81,8 @@
   </section>
 </main>
 <footer class="ft2">
-  <button type="button" class="fic">This is a work of fiction</button>
+  <p class="fict">This is a work of fiction. Every company, product and person named here is invented.</p>
+  <button type="button" class="fic">More about that</button>
   <button type="button" id="replay">Watch the opening again</button>
 </footer>
 </div>

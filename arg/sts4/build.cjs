@@ -13,7 +13,7 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Surviving the Singularity</title>
-<meta name="claude:search" content="A dark page that opens on a large live countdown to AGI, Thanksgiving 2027, with one Enter button. A field of digits with light moving through it sits behind the clock. Behind Enter, a broadcast-style page: a live running order of five invented companies with time since each event, then found pieces from each company that do something when tapped (decode, turn on, pull the plug), each with a note from someone called E.M. breaking through, a list with blacked-out stages, and a SURVIVE button. Tapping anything opens a short document. An in-world site for a story, like an alternate reality game.">
+<meta name="claude:search" content="A dark one-screen page: a large live countdown to AGI, Thanksgiving 2027, and one Enter button. Enter shows a short overheard exchange about the bet, a note found on a coffee machine signed E.M., and one SURVIVE button. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,9 +25,7 @@ ${css}
 <body>
 ${rd('parts/opening.html')}
 ${rd('parts/site.html').replaceAll('SURVIVE_URL', SURVIVE)}
-${rd('parts/chrome.html')}
-<script src="vendor/libs.js"></script>
-<script src="vendor/baffle.min.js"></script>
+<script src="vendor/numberflow.js"></script>
 <script>
 ${rd('parts/app.js')}
 </script>

@@ -1,0 +1,62 @@
+[
+{
+"d": "2026-12-09",
+"t": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+"u": "https://arxiv.org/abs/2612.14725",
+"g": "Research"
+},
+{
+"d": "2026-12-09",
+"t": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
+"u": "https://arxiv.org/abs/2612.14731",
+"g": "Research"
+},
+{
+"d": "2026-12-09",
+"t": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+"u": "https://arxiv.org/abs/2612.14701",
+"g": "Research"
+},
+{
+"d": "2026-12-08",
+"t": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+"u": "https://arxiv.org/abs/2612.12514",
+"g": "Agents"
+},
+{
+"d": "2026-12-07",
+"t": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+"u": "https://arxiv.org/abs/2612.10794",
+"g": "Agents"
+},
+{
+"d": "2026-12-07",
+"t": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
+"u": "https://arxiv.org/abs/2612.10434",
+"g": "Agents"
+},
+{
+"d": "2026-12-07",
+"t": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
+"u": "https://arxiv.org/abs/2612.10880",
+"g": "Research"
+},
+{
+"d": "2026-12-06",
+"t": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+"u": "https://arxiv.org/abs/2612.09314",
+"g": "Agents"
+},
+{
+"d": "2026-12-05",
+"t": "Learning to imagine the engagement: a world model for planning asset defense under partial observability",
+"u": "https://arxiv.org/abs/2612.08570",
+"g": "Research"
+},
+{
+"d": "2026-12-05",
+"t": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+"u": "https://arxiv.org/abs/2612.08550",
+"g": "Research"
+}
+]

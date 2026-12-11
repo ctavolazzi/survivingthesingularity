@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surviving the Singularity</title>
+<meta name="claude:search" content="A handwritten notebook kept as a website: today's date, a list of real AI research papers copied in with their dates, a hand-drawn map of three counties with parcels marked in red, and a box asking what you noticed. Lined paper, blue ballpoint, a bracketed SURVIVE button. An in-world site for a story.">
+<!--
+  You found the sheet. Good.
+  Keep everything. Write the date on it.
+  E.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+/* VOICE: one man's notebook, kept honestly; quiet, dated, nothing sold.
+   IDEA: the site is the notebook itself, a ruled page you turn by scrolling.
+   PICTURE: his handwriting at full size, then the map he keeps of the valley.
+   COLOUR and TYPE: ruled paper, blue ballpoint (the same hand as the note in the Sparrow sheet), red parcels, typed clippings in mono.
+   LAYOUT: one column like a page, margin line on the left, clippings taped in, everything dated. */
+:root{color-scheme:light;--paper:#fbf9f2;--rule:#c9d5e2;--margin:#e2a29a;--ink:#2b3f8f;--pencil:#4a4a46;--red:#b3352a;--clip:#f3eee2;--text:#262622}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#e9e4d8;color:var(--text);font:16px/1.55 "IBM Plex Mono",ui-monospace,monospace;overflow-x:clip}
+.page{max-width:760px;margin:0 auto;min-height:100vh;background:var(--paper);position:relative;box-shadow:0 0 0 1px #d8d1c2,0 30px 80px rgba(60,50,30,.12);
+  background-image:linear-gradient(90deg,transparent 58px,var(--margin) 58px 60px,transparent 60px),repeating-linear-gradient(var(--paper) 0 35px,var(--rule) 35px 36px);
+  background-position:0 0,0 18px;padding:28px 28px 40px 84px}
+@media(max-width:600px){.page{padding:22px 16px 32px 50px;background-image:linear-gradient(90deg,transparent 34px,var(--margin) 34px 35px,transparent 35px),repeating-linear-gradient(var(--paper) 0 35px,var(--rule) 35px 36px)}}
+.hand{font-family:"Nanum Pen Script","Bradley Hand",cursive;color:var(--ink);font-weight:400}
+section{padding:36px 0 54px}
+.date{font-size:30px;line-height:36px;display:block;text-align:right}
+h1{font-size:clamp(58px,13vw,96px);line-height:.86;margin:42px 0 30px;letter-spacing:-.01em}
+.line{font-size:clamp(32px,6vw,40px);line-height:36px;margin:0 0 36px}
+.survive{text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;min-height:52px;padding:0 6px;font:500 20px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;color:var(--text);border-bottom:2px solid var(--text)}
+.survive:hover,.survive:focus-visible{background:var(--text);color:var(--paper);outline:none}
+.label{font-size:12px;color:var(--pencil);letter-spacing:.04em;display:block;margin-bottom:6px}
+h2{font-size:42px;line-height:36px;margin:0 0 30px}
+.sig{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.sig li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;align-items:start}
+.sig .hand{font-size:26px;line-height:30px}
+.clip{display:block;background:var(--clip);padding:12px 14px;font-size:14px;line-height:1.45;color:var(--text);text-decoration:none;position:relative;transform:rotate(var(--r,0deg));box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.clip::before{content:"";position:absolute;top:-8px;left:22px;width:46px;height:16px;background:rgba(236,226,190,.8);transform:rotate(-3deg)}
+.clip small{display:block;color:var(--pencil);font-size:11px;margin-top:6px}
+.clip:hover,.clip:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media(max-width:600px){.sig li{grid-template-columns:1fr;gap:2px}}
+.note{font-size:26px;line-height:36px;margin:18px 0 0}
+.map{position:relative;background:#fffdf7;border:1px solid #d9d2c2;padding:8px;transform:rotate(-.6deg);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.map svg{display:block;width:100%;height:auto}
+.map .hand{font-size:30px}
+form{display:grid;gap:14px}
+textarea{width:100%;min-height:144px;border:0;background:transparent;resize:vertical;font:28px/36px "Nanum Pen Script",cursive;color:var(--ink);padding:0;outline:1px dashed transparent}
+textarea:focus{outline-color:var(--rule)}
+.row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.btn{all:unset;cursor:pointer;min-height:44px;padding:0 16px;display:inline-flex;align-items:center;border:1px solid var(--text);font:500 14px "IBM Plex Mono",monospace}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#kept{font-size:28px}
+.foot{border-top:1px solid #cfc7b6;margin-top:30px;padding-top:16px;font-size:12px;color:var(--pencil);display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot a,.foot button{all:unset;cursor:pointer;text-decoration:underline;min-height:28px}
+.foot :focus-visible{outline:2px solid var(--ink)}
+.preview{font-size:11px;color:var(--pencil);margin-top:10px}
+dialog{border:0;padding:0;max-width:min(560px,92vw);background:transparent}
+dialog::backdrop{background:rgba(30,28,24,.6)}
+.fic{background:#fff;color:#1d1d1b;padding:30px 28px;font:16px/1.6 "Helvetica Neue",Arial,sans-serif}
+.fic h3{margin:0 0 12px;font-size:22px}
+.fic p{margin:0 0 12px}
+@media(prefers-reduced-motion:no-preference){.ink{animation:ink 1.2s ease-out both}@keyframes ink{from{clip-path:inset(0 100% 0 0)}}}
+</style>
+</head>
+<body>
+<main class="page">
+
+<section aria-label="Today">
+  <span class="hand date" id="today"></span>
+  <h1 class="hand ink">Surviving the<br>Singularity</h1>
+  <p class="hand line">I just want people to see what’s coming.</p>
+  <a class="survive" href="https://thecoffeejesus.com/book-sample/">[ SURVIVE ]</a>
+</section>
+
+<section aria-labelledby="w">
+  <span class="label">copied in, with the date</span>
+  <h2 class="hand" id="w">Watching</h2>
+  <ul class="sig" id="sig"></ul>
+</section>
+
+<section aria-labelledby="m">
+  <span class="label">three counties north of the bay</span>
+  <h2 class="hand" id="m">The map</h2>
+  <div class="map">
+    <svg viewBox="0 0 640 460" role="img" aria-label="Hand-drawn map: a river, county lines, fifty-three red parcels growing toward each other, one empty forty-acre hole marked Calder, and a dairy to the south marked with a question mark">
+      <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e7e1d2" stroke-width="1"/></pattern></defs>
+      <rect width="640" height="460" fill="url(#g)"/>
+      <path d="M40 120 C140 90 230 170 300 150 S470 60 600 110" fill="none" stroke="#9a9488" stroke-width="1.5" stroke-dasharray="6 6"/>
+      <path d="M60 330 C170 300 260 360 360 330 S520 270 610 300" fill="none" stroke="#9a9488" stroke-width="1.5" stroke-dasharray="6 6"/>
+      <path d="M110 20 C130 120 90 210 150 280 S230 380 210 450" fill="none" stroke="#7d93b8" stroke-width="3" opacity=".7"/>
+      <g id="parcels" fill="#b3352a" fill-opacity=".72"></g>
+      <rect x="352" y="196" width="44" height="34" fill="#fffdf7" stroke="#2b3f8f" stroke-width="2" transform="rotate(-4 374 213)"/>
+      <text x="406" y="200" class="hand" fill="#2b3f8f">Calder 40</text>
+      <text x="406" y="230" class="hand" fill="#2b3f8f">not for sale</text>
+      <ellipse cx="300" cy="400" rx="34" ry="20" fill="none" stroke="#2b3f8f" stroke-width="2"/>
+      <text x="344" y="408" class="hand" fill="#2b3f8f">the dairy ?</text>
+      <text x="28" y="44" class="hand" fill="#4a4a46">Cloverdale</text>
+    </svg>
+  </div>
+  <p class="hand note">53. None of them have his name on them.</p>
+</section>
+
+<section aria-labelledby="n">
+  <span class="label">write it down, with the date</span>
+  <h2 class="hand" id="n">What did you notice?</h2>
+  <form id="f">
+    <label for="t" class="label">Something small. Something a little bit off.</label>
+    <textarea id="t" name="t" required></textarea>
+    <div class="row"><button class="btn" type="submit">Write it down</button><span class="hand" id="kept" role="status"></span></div>
+  </form>
+  <p class="preview">Preview: what you write stays on this device.</p>
+</section>
+
+<footer class="foot">
+  <button id="fiction">This is a work of fiction</button>
+  <a href="https://survivingthesingularity.com/terms">Terms</a>
+  <a href="https://survivingthesingularity.com/policies">Privacy</a>
+</footer>
+</main>
+
+<dialog id="fd" aria-labelledby="fh">
+  <div class="fic">
+    <h3 id="fh">This is a work of fiction.</h3>
+    <p>Claypot, PorusAI, Silvana, and Chat Horizon are invented. So are Rod Code, Porchlight, Sparrow, and every person in these pages.</p>
+    <p class="preview">Draft wording, waiting on the author.</p>
+    <button class="btn" id="fc">Close</button>
+  </div>
+</dialog>
+
+<script>
+{
+const SIG={{signals}};
+const fmt=s=>{const [y,m,d]=s.split('-').map(Number);return `${m}/${d}`};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('sig').innerHTML=SIG.map((s,i)=>`<li><span class="hand">${fmt(s.d)}</span><a class="clip" style="--r:${(i%3-1)*.5}deg" href="${esc(s.u)}">${esc(s.t)}<small>arXiv · ${esc(s.g)}</small></a></li>`).join('');
+const now=new Date();
+document.getElementById('today').textContent=`${now.getMonth()+1}/${now.getDate()}/${String(now.getFullYear()).slice(2)}`;
+// 53 parcels growing toward each other around the hole
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const P=[];let tries=0;
+while(P.length<53&&tries<4000){tries++;
+  const a=rnd()*Math.PI*2,r=40+rnd()*170,x=374+Math.cos(a)*r*1.35,y=213+Math.sin(a)*r*.8,w=14+rnd()*26,h=10+rnd()*20;
+  if(x<150||x>600||y<40||y>360)continue;
+  if(Math.abs(x-374)<52&&Math.abs(y-213)<44)continue;
+  if(x>392&&x<600&&y>165&&y<245)continue;
+  if(x<200&&y<70)continue;
+  if(P.some(p=>Math.abs(p.x-x)<(p.w+w)/2+3&&Math.abs(p.y-y)<(p.h+h)/2+3))continue;
+  P.push({x,y,w,h,t:(rnd()-.5)*10});}
+document.getElementById('parcels').innerHTML=P.map(p=>`<rect x="${(p.x-p.w/2).toFixed(1)}" y="${(p.y-p.h/2).toFixed(1)}" width="${p.w.toFixed(1)}" height="${p.h.toFixed(1)}" transform="rotate(${p.t.toFixed(1)} ${p.x.toFixed(1)} ${p.y.toFixed(1)})"/>`).join('');
+// what did you notice
+const KEY='sts-noticed';const f=document.getElementById('f'),t=document.getElementById('t'),k=document.getElementById('kept');
+let saved=[];try{saved=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+f.addEventListener('submit',e=>{e.preventDefault();const v=t.value.trim();if(!v)return;
+  saved.push({d:new Date().toLocaleDateString(),v});try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}
+  t.value='';k.textContent='Written down. '+saved.length+'.';});
+if(saved.length)k.textContent=saved.length+' written down.';
+// fiction notice
+const fd=document.getElementById('fd');
+const op=()=>{try{fd.showModal()}catch(e){fd.setAttribute('open','')}};
+document.getElementById('fiction').addEventListener('click',op);
+document.getElementById('fc').addEventListener('click',()=>fd.close());
+}
+</script>
+</body>
+</html>

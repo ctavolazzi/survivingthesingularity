@@ -4,18 +4,15 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bk);color:var(--ink);font:400 18px/1.5 var(--dp);overflow-x:clip;-webkit-font-smoothing:antialiased}
 [hidden]{display:none!important}
-body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:var(--grain);mix-blend-mode:screen;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 number-flow{font-variant-numeric:tabular-nums}
 
 #clock{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,4svh,28px);padding:max(24px,env(safe-area-inset-top)) max(14px,4vw) max(24px,env(safe-area-inset-bottom))}
 .cap{margin:0;font:700 clamp(30px,9vw,60px)/1.02 var(--dp);letter-spacing:-.02em;text-align:center}
 .cap b{color:var(--amb)}
-.cd{display:flex;justify-content:center;gap:clamp(5px,1.6vw,14px);width:100%;max-width:640px}
-.blk{flex:1 1 0;max-width:116px;display:flex;flex-direction:column;align-items:center;gap:8px}
-.val{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;border:1px solid var(--ln);font:700 clamp(20px,6.4vw,54px)/1 var(--mo)}
-.acc .val{color:var(--amb);border-color:var(--amb)}
-.lab{font:700 clamp(10px,2.9vw,12px) var(--mo);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.cd{display:flex;flex-direction:column;align-items:center;gap:6px}
+.days{margin:0;display:flex;align-items:baseline;gap:.08em;font:700 clamp(88px,30vw,200px)/.9 var(--mo);letter-spacing:-.04em;color:var(--amb)}
+.days span{font:700 clamp(18px,5vw,28px) var(--mo);letter-spacing:.02em;color:var(--ink)}
+.hms{margin:0;font:700 clamp(22px,6.4vw,40px)/1 var(--mo);color:var(--dim)}
 #go{all:unset;cursor:pointer;margin-top:clamp(16px,5svh,40px);min-height:56px;padding:0 40px;display:inline-flex;align-items:center;border:1px solid var(--amb);color:var(--amb);font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.2em;text-transform:uppercase;transition:background var(--q1),color var(--q1)}
 #go:hover,#go:focus-visible{background:var(--amb);color:var(--bk)}
 #go:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
@@ -24,18 +21,16 @@ number-flow{font-variant-numeric:tabular-nums}
 main{flex:1;width:100%;max-width:640px;margin:0 auto;padding:max(48px,10svh) max(20px,6vw) 40px;display:flex;flex-direction:column;justify-content:center}
 .q{margin:0 0 14px;font:700 clamp(22px,6vw,32px)/1.25 var(--dp);letter-spacing:-.01em}
 .aside{margin:28px 0 10px;color:var(--dim);font:400 clamp(15px,4vw,17px)/1.45 var(--dp)}
-.note{margin:0 0 40px;font:700 clamp(18px,5vw,24px)/1.4 var(--mo);color:var(--amb)}
+.note{margin:26px 0 40px;font:700 clamp(18px,5vw,24px)/1.4 var(--mo);color:var(--amb)}
 .go2{align-self:flex-start;display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--amb);color:var(--bk);font:700 17px var(--mo);letter-spacing:.12em;text-decoration:none}
 .go2:hover,.go2:focus-visible{background:var(--ink)}
 footer{padding:20px max(20px,6vw) max(24px,env(safe-area-inset-bottom));text-align:center}
 footer p{margin:0;font:500 12px/1.5 var(--mo);color:var(--dim)}
 
 @media(prefers-reduced-motion:no-preference){
-  .cap,.blk,#go{animation:rise var(--x2) var(--exp) both}
-  .blk:nth-child(2){animation-delay:.08s}.blk:nth-child(3){animation-delay:.16s}.blk:nth-child(4){animation-delay:.24s}.blk:nth-child(5){animation-delay:.32s}
-  #go{animation-delay:.6s}
-  #site:not([hidden]) main>*{animation:rise var(--x2) var(--exp) both}
-  main>:nth-child(2){animation-delay:.5s}main>:nth-child(3){animation-delay:1s}main>:nth-child(4){animation-delay:1.5s}
-  main>:nth-child(5){animation-delay:2.3s}main>:nth-child(6){animation-delay:2.8s}main>:nth-child(7){animation-delay:3.6s}
+  .cap,.cd,#go{animation:rise var(--x2) var(--exp) both}
+  .cd{animation-delay:.1s}#go{animation-delay:.3s}
+  #site:not([hidden]) main>*{animation:rise var(--x1) var(--exp) both}
+  main>:nth-child(2){animation-delay:.25s}main>:nth-child(3){animation-delay:.5s}main>:nth-child(4){animation-delay:1s}main>:nth-child(5){animation-delay:1.2s}
   @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 }

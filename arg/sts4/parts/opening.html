@@ -1,11 +1,8 @@
 <div id="clock">
   <p class="cap">Countdown to <b>AGI</b></p>
   <div class="cd" role="timer" aria-label="Countdown to AGI: time until November 25, 2027">
-    <div class="blk acc"><span class="val"><number-flow id="y"></number-flow></span><span class="lab">Years</span></div>
-    <div class="blk"><span class="val"><number-flow id="d"></number-flow></span><span class="lab">Days</span></div>
-    <div class="blk"><span class="val"><number-flow id="h"></number-flow></span><span class="lab">Hrs</span></div>
-    <div class="blk"><span class="val"><number-flow id="m"></number-flow></span><span class="lab">Min</span></div>
-    <div class="blk"><span class="val"><number-flow id="s"></number-flow></span><span class="lab">Sec</span></div>
+    <p class="days"><number-flow id="d"></number-flow><span>days</span></p>
+    <p class="hms"><number-flow id="h"></number-flow>:<number-flow id="m"></number-flow>:<number-flow id="s"></number-flow></p>
   </div>
   <button type="button" id="go">Enter</button>
 </div>

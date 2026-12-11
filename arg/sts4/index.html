@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Surviving the Singularity</title>
-<meta name="claude:search" content="A dark one-screen page: a large live countdown to AGI, Thanksgiving 2027, and one Enter button. Enter shows a short overheard exchange about the bet, a note found on a coffee machine signed E.M., and one SURVIVE button. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
+<meta name="claude:search" content="A dark one-screen page: a huge live count of days to AGI, Thanksgiving 2027, and one Enter button. Enter shows three overheard lines about a bet, a note signed E.M. that answers them, and one SURVIVE button. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,18 +16,15 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bk);color:var(--ink);font:400 18px/1.5 var(--dp);overflow-x:clip;-webkit-font-smoothing:antialiased}
 [hidden]{display:none!important}
-body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:var(--grain);mix-blend-mode:screen;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 number-flow{font-variant-numeric:tabular-nums}
 
 #clock{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,4svh,28px);padding:max(24px,env(safe-area-inset-top)) max(14px,4vw) max(24px,env(safe-area-inset-bottom))}
 .cap{margin:0;font:700 clamp(30px,9vw,60px)/1.02 var(--dp);letter-spacing:-.02em;text-align:center}
 .cap b{color:var(--amb)}
-.cd{display:flex;justify-content:center;gap:clamp(5px,1.6vw,14px);width:100%;max-width:640px}
-.blk{flex:1 1 0;max-width:116px;display:flex;flex-direction:column;align-items:center;gap:8px}
-.val{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;border:1px solid var(--ln);font:700 clamp(20px,6.4vw,54px)/1 var(--mo)}
-.acc .val{color:var(--amb);border-color:var(--amb)}
-.lab{font:700 clamp(10px,2.9vw,12px) var(--mo);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.cd{display:flex;flex-direction:column;align-items:center;gap:6px}
+.days{margin:0;display:flex;align-items:baseline;gap:.08em;font:700 clamp(88px,30vw,200px)/.9 var(--mo);letter-spacing:-.04em;color:var(--amb)}
+.days span{font:700 clamp(18px,5vw,28px) var(--mo);letter-spacing:.02em;color:var(--ink)}
+.hms{margin:0;font:700 clamp(22px,6.4vw,40px)/1 var(--mo);color:var(--dim)}
 #go{all:unset;cursor:pointer;margin-top:clamp(16px,5svh,40px);min-height:56px;padding:0 40px;display:inline-flex;align-items:center;border:1px solid var(--amb);color:var(--amb);font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.2em;text-transform:uppercase;transition:background var(--q1),color var(--q1)}
 #go:hover,#go:focus-visible{background:var(--amb);color:var(--bk)}
 #go:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
@@ -36,19 +33,17 @@ number-flow{font-variant-numeric:tabular-nums}
 main{flex:1;width:100%;max-width:640px;margin:0 auto;padding:max(48px,10svh) max(20px,6vw) 40px;display:flex;flex-direction:column;justify-content:center}
 .q{margin:0 0 14px;font:700 clamp(22px,6vw,32px)/1.25 var(--dp);letter-spacing:-.01em}
 .aside{margin:28px 0 10px;color:var(--dim);font:400 clamp(15px,4vw,17px)/1.45 var(--dp)}
-.note{margin:0 0 40px;font:700 clamp(18px,5vw,24px)/1.4 var(--mo);color:var(--amb)}
+.note{margin:26px 0 40px;font:700 clamp(18px,5vw,24px)/1.4 var(--mo);color:var(--amb)}
 .go2{align-self:flex-start;display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--amb);color:var(--bk);font:700 17px var(--mo);letter-spacing:.12em;text-decoration:none}
 .go2:hover,.go2:focus-visible{background:var(--ink)}
 footer{padding:20px max(20px,6vw) max(24px,env(safe-area-inset-bottom));text-align:center}
 footer p{margin:0;font:500 12px/1.5 var(--mo);color:var(--dim)}
 
 @media(prefers-reduced-motion:no-preference){
-  .cap,.blk,#go{animation:rise var(--x2) var(--exp) both}
-  .blk:nth-child(2){animation-delay:.08s}.blk:nth-child(3){animation-delay:.16s}.blk:nth-child(4){animation-delay:.24s}.blk:nth-child(5){animation-delay:.32s}
-  #go{animation-delay:.6s}
-  #site:not([hidden]) main>*{animation:rise var(--x2) var(--exp) both}
-  main>:nth-child(2){animation-delay:.5s}main>:nth-child(3){animation-delay:1s}main>:nth-child(4){animation-delay:1.5s}
-  main>:nth-child(5){animation-delay:2.3s}main>:nth-child(6){animation-delay:2.8s}main>:nth-child(7){animation-delay:3.6s}
+  .cap,.cd,#go{animation:rise var(--x2) var(--exp) both}
+  .cd{animation-delay:.1s}#go{animation-delay:.3s}
+  #site:not([hidden]) main>*{animation:rise var(--x1) var(--exp) both}
+  main>:nth-child(2){animation-delay:.25s}main>:nth-child(3){animation-delay:.5s}main>:nth-child(4){animation-delay:1s}main>:nth-child(5){animation-delay:1.2s}
   @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 }
 
@@ -58,11 +53,8 @@ footer p{margin:0;font:500 12px/1.5 var(--mo);color:var(--dim)}
 <div id="clock">
   <p class="cap">Countdown to <b>AGI</b></p>
   <div class="cd" role="timer" aria-label="Countdown to AGI: time until November 25, 2027">
-    <div class="blk acc"><span class="val"><number-flow id="y"></number-flow></span><span class="lab">Years</span></div>
-    <div class="blk"><span class="val"><number-flow id="d"></number-flow></span><span class="lab">Days</span></div>
-    <div class="blk"><span class="val"><number-flow id="h"></number-flow></span><span class="lab">Hrs</span></div>
-    <div class="blk"><span class="val"><number-flow id="m"></number-flow></span><span class="lab">Min</span></div>
-    <div class="blk"><span class="val"><number-flow id="s"></number-flow></span><span class="lab">Sec</span></div>
+    <p class="days"><number-flow id="d"></number-flow><span>days</span></p>
+    <p class="hms"><number-flow id="h"></number-flow>:<number-flow id="m"></number-flow>:<number-flow id="s"></number-flow></p>
   </div>
   <button type="button" id="go">Enter</button>
 </div>
@@ -72,8 +64,6 @@ footer p{margin:0;font:500 12px/1.5 var(--mo);color:var(--dim)}
   <p class="q">“Give me a date.”</p>
   <p class="q">“Five years. Thanksgiving, 2027. A machine that can do any job in this building.”</p>
   <p class="q">“And if it’s just a Thursday?”</p>
-  <p class="q">“Loser cooks.”</p>
-  <p class="aside">On the side of a coffee machine, under the sign about descaling:</p>
   <p class="note">E.M. Thanksgiving 2027. Loser cooks.</p>
   <a class="go2" href="https://thecoffeejesus.com/book-sample/" target="_blank" rel="noopener">[ SURVIVE ]</a>
 </main>
@@ -85,11 +75,11 @@ footer p{margin:0;font:500 12px/1.5 var(--mo);color:var(--dim)}
 {
 const $=id=>document.getElementById(id);
 const TARGET=Date.parse('2027-11-25T00:00:00Z');
-const parts=t=>{let s=Math.floor(Math.max(0,TARGET-t)/1000);const sec=s%60;s=Math.floor(s/60);const min=s%60;s=Math.floor(s/60);const hr=s%24;s=Math.floor(s/24);return{y:Math.floor(s/365),d:s%365,h:hr,m:min,s:sec}};
-const set=(id,v)=>{const e=$(id);if(typeof e.update==='function')e.update(v);else e.textContent=id==='y'||id==='d'?v:String(v).padStart(2,'0')};
+const parts=t=>{let s=Math.floor(Math.max(0,TARGET-t)/1000);const sec=s%60;s=Math.floor(s/60);const min=s%60;s=Math.floor(s/60);const hr=s%24;s=Math.floor(s/24);return{d:s,h:hr,m:min,s:sec}};
+const set=(id,v)=>{const e=$(id);if(typeof e.update==='function')e.update(v);else e.textContent=id==='d'?v:String(v).padStart(2,'0')};
 ['h','m','s'].forEach(k=>{$(k).format={minimumIntegerDigits:2}});
 let last=-1;
-const tick=()=>{const now=Date.now(),sec=Math.floor(now/1000);if(sec!==last){last=sec;const p=parts(now);for(const k of 'ydhms')set(k,p[k])}requestAnimationFrame(tick)};
+const tick=()=>{const now=Date.now(),sec=Math.floor(now/1000);if(sec!==last){last=sec;const p=parts(now);for(const k of 'dhms')set(k,p[k])}requestAnimationFrame(tick)};
 tick();
 $('go').addEventListener('click',()=>{$('clock').hidden=true;$('site').hidden=false;scrollTo(0,0)});
 }

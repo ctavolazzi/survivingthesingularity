@@ -28,7 +28,7 @@ const edit = () => {
   const a = $('.agi-countdown'); door(a, 'terms', 'Time until November 25, 2027. Open the bet.'); a.setAttribute('href', '#');
   $('.ac-context').textContent = '“Five years. Thanksgiving, 2027. A machine that can do any job in this building.”';
   $('.ac-display').classList.remove('ac-ready'); $('.ac-display').setAttribute('aria-label', 'Time until November 25, 2027');
-  ['y2', 'd2', 'h2', 'm2', 's2'].forEach((id, i) => { $$('.ac-value')[i].id = id; });
+  ['acY', 'acD', 'acH', 'acM', 'acS'].forEach((id, i) => { $$('.ac-value')[i].id = id; });
 
   // stats: two real ones stay, with their sources. The world's own numbers join them.
   const grid = must($('.ss-grid'), 'stats'), items = $$('.ss-item', grid);
@@ -47,10 +47,9 @@ const edit = () => {
   // evidence: the real photographs stay. Two from the world join them, and those two open.
   const sub = $('.evidence-header .section-sub'); sub.textContent = sub.textContent.replace(' The book asks what they can teach us about useful local work.', '');
   const cells = $$('.ev-cell'), wide = $('.ev-cell-wide');
-  const cell = (src, alt, title, subt, id) => { const c = cells[1].cloneNode(true); const im = $('img', c); im.setAttribute('src', src); im.setAttribute('alt', alt); $('.ev-cap-title', c).textContent = title; $('.ev-cap-sub', c).textContent = subt; door(c, id, title); mark(c); return c; };
+  const cell = (src, alt, title, subt, id) => { const c = cells[1].cloneNode(true); const im = $('img', c); im.setAttribute('src', src); im.setAttribute('alt', alt); $('.ev-cap-title', c).textContent = title; $('.ev-cap-sub', c).textContent = subt; door(c, id, title); mark(c); c.style.gridColumn = '1 / -1'; return c; };
   wide.before(
-    cell('img/node44.jpg', 'Node 44, a motion computer in a finned aluminum housing with an orange spine', 'Node 44', 'Motion computer. Sparrow.', 'sparrow'),
-    cell('img/bear-flag.webp', 'A bar at night. Three men in blazers raise their glasses and laugh. A fourth man sits apart at a laptop.', 'The Bear Flag', 'One week later.', 'three'));
+    cell('img/node44.jpg', 'Node 44, a motion computer in a finned aluminum housing with an orange spine', 'Node 44', 'Motion computer. Sparrow.', 'sparrow'));
 
   $$('.video-section').forEach(e => e.remove());
   const ri = must($('.reality-intro'), 'reality intro'); ri.textContent = ri.textContent.replace(' This book is an optimist\'s field manual for using them to make ordinary life more secure, starting with food.', '');
@@ -93,7 +92,8 @@ const edit = () => {
   const consent = $('.footer-consent', foot); consent.innerHTML = '<button type="button" class="' + $('.footer-disclaimer-link', foot).className + ' fic" style="all:unset;cursor:pointer;text-decoration:underline">This is a work of fiction.</button>';
   $('.footer-copyright', foot).remove();
   $('.evidence-section').id = 'evidence';
-  return { nav: nav.outerHTML, home: home.outerHTML, foot: foot.outerHTML, notes };
+  const paper = must($('.timeline-paper svg', tl), 'paper drawing');
+  return { nav: nav.outerHTML, home: home.outerHTML, foot: foot.outerHTML, paper: paper ? paper.outerHTML : '', notes };
 };
 
 (async () => {
@@ -102,7 +102,7 @@ const edit = () => {
   await p.setContent('<!DOCTYPE html><html><body>' + rd('snapshot/nav.html') + rd('snapshot/home.html') + rd('snapshot/footer.html') + '</body></html>');
   const r = await p.evaluate(edit); await b.close();
   if (r.notes.length) { console.error(r.notes.join('\n')); process.exit(1); }
-  const app = rd('parts/app.js').replace('/*SIGNALS*/[]', rd('parts/signals-sample.json').trim());
+  const app = rd('parts/app.js').replace('/*SIGNALS*/[]', rd('parts/signals-sample.json').trim()).replace('/*PAPER*/""', JSON.stringify(r.paper).replace(/<\//g, '<\\/'));
   const html = `<!DOCTYPE html>
 <html lang="en" class="dark">
 <head>

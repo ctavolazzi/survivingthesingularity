@@ -17,15 +17,15 @@ const put=(id,v)=>{const e=$(id);if(e&&e.textContent!==String(v))e.textContent=v
 /* ---------- the road: every stop, in order. The clock follows the scroll. ---------- */
 /* date (null where the manuscript gives none), label, short name, line. Lines are cut down from the manuscript. Draft, waiting on the author. */
 const STOPS=[
- ['2017-06-12','June 2017','Attention Is All You Need','A paper comes out of Google. “Attention Is All You Need.”'],
- ['2022-11-15','A Tuesday, 2022','Chat Horizon','PorusAI turns on Chat Horizon for the public. A white page with a text box.'],
- ['2022-11-22','One week later','Three people','A real estate office lets three people go.'],
- ['2022-11-24','Five years out','The bet','“Thanksgiving, 2027. A machine that can do any job in this building.” “Loser cooks.”'],
- [null,'Claypot','Claypot','A machine trained on twenty years of its customers’ work. They agreed to terms.'],
- [null,'PorchRoot','PorchRoot','Four million units. Nobody returns it.'],
- ['2026-06-12','June 12, 2026','The big models go dark','The big models go dark. Worldwide. On a Friday.'],
- ['2026-06-30','June 30, 2026','They come back','They turn them back on.'],
- [null,'North of Cloverdale','North of Cloverdale','Eleven companies buy fifty-three parcels. None of them have his name on them.']
+ ['2017-06-12','June 2017','Attention Is All You Need','A paper comes out of Google. “Attention Is All You Need.”','paper'],
+ ['2022-11-15','A Tuesday, 2022','Chat Horizon','PorusAI turns on Chat Horizon for the public. A white page with a text box.','horizon'],
+ ['2022-11-22','One week later','Three people','A real estate office lets three people go.','three'],
+ ['2022-11-24','Five years out','The bet','“Thanksgiving, 2027. A machine that can do any job in this building.” “Loser cooks.”','calendar'],
+ [null,'Claypot','Claypot','A machine trained on twenty years of its customers’ work. They agreed to terms.','terms'],
+ [null,'PorchRoot','PorchRoot','Four million units. Nobody returns it.','porch'],
+ ['2026-06-12','June 12, 2026','The big models go dark','The big models go dark. Worldwide. On a Friday.','img/ch16_servers_800.webp|Rows of server racks in a data center.|Victor Grigas, CC BY-SA 3.0|dark'],
+ ['2026-06-30','June 30, 2026','They come back','They turn them back on.','img/ch19_iss_sunrise_800.webp|The Earth from orbit at sunrise.|NASA, public domain'],
+ [null,'North of Cloverdale','North of Cloverdale','Eleven companies buy fifty-three parcels. None of them have his name on them.','map']
 ];
 const OVER_DATE=['Jun 2017','2022','2022','2022','','','Jun 12, 2026','Jun 30, 2026',''];
 const QUESTION='Can you survive what’s coming?';   // the author's example line
@@ -33,7 +33,7 @@ const words=t=>t.split(' ').map((w,i)=>`<span class="w" style="--i:${i}">${esc(w
 $('over').innerHTML=STOPS.map((s,i)=>`<li style="--i:${i}"><a href="#s${i}" data-i="${i}"><span class="dt">${OVER_DATE[i]}</span><span class="nm">${esc(s[2])}</span></a></li>`).join('')
  +`<li style="--i:${STOPS.length}"><a href="#now" data-i="now"><span class="dt">${esc(shortDate(Date.now()))}</span><span class="nm">Today</span></a></li>`
  +`<li class="end" style="--i:${STOPS.length+1}"><a href="#now" data-i="now"><span class="dt">Nov 25, 2027</span><span class="nm">Thanksgiving</span></a></li>`;
-$('stops').innerHTML=STOPS.map((s,i)=>`<section class="stop" id="s${i}"><span class="when">${esc(s[1])}</span><p class="what">${words(s[3])}</p></section>`).join('')
+$('stops').innerHTML=STOPS.map((s,i)=>`<section class="stop" id="s${i}"><div class="vis" data-vis="${esc(s[4]||'')}"></div><span class="when">${esc(s[1])}</span><p class="what">${words(s[3])}</p></section>`).join('')
  +`<section class="stop now" id="now"><span class="when">Today. ${esc(longDate(Date.now()))}</span><p class="what">${words(QUESTION)}</p><div class="enter"><button id="go" aria-label="Enter"></button><span aria-hidden="true">Enter</span></div></section>`;
 /* times for the clock: known dates, and an even spread between them where there is none */
 const times=STOPS.map(s=>s[0]?Date.parse(s[0]+'T17:00:00Z'):null);
@@ -73,7 +73,7 @@ const frame=()=>{
     const p=parts(disp);put('y',p.y);put('d',p.d);put('h',p2(p.h));put('m',p2(p.m));put('s',p2(p.s));
   }
   const sec=Math.floor(now/1000);
-  if(sec!==lastSec){lastSec=sec;const n=parts(now);put('y2',n.y);put('d2',n.d);put('h2',p2(n.h));put('m2',p2(n.m));put('s2',p2(n.s));put('navClock',n.days+'d '+p2(n.h)+':'+p2(n.m)+':'+p2(n.s))}
+  if(sec!==lastSec){lastSec=sec;const n=parts(now);put('acY',n.y);put('acD',n.d);put('acH',p2(n.h));put('acM',p2(n.m));put('acS',p2(n.s));put('navClock',n.days+'d '+p2(n.h)+':'+p2(n.m)+':'+p2(n.s))}
   requestAnimationFrame(frame);
 };
 measure();addEventListener('resize',()=>{measure();lastY=-1});addEventListener('load',()=>{measure();lastY=-1});
@@ -183,7 +183,7 @@ const R={
  silvana:{t:'Silvana',l:'PorusAI',x:['horizon'],
   h:`<p class="q">They called the model Silvana. From the Latin, of the forest.</p><p class="q">“And how many companies make {{Rod Code|Rod Code}}?”</p><p>Nobody answered. It was one.</p>`},
  three:{t:'Three glasses up',l:'The Bear Flag. One week later.',x:['elijah','terms'],
-  h:`<img src="img/bear-flag.webp" alt="A bar at night. Three men in blazers raise their glasses and laugh. A fourth man sits apart at a laptop with his head in his hand." width="960" height="768"><p class="q">“Yeah, we let three folks go this week. Our transaction coordinator, our marketing gal, and the kid who did our listing videos. Good people, don’t get me wrong.”</p><p class="q">“To Elijah!”</p>`},
+  h:`<p class="q">“Yeah, we let three folks go this week. Our transaction coordinator, our marketing gal, and the kid who did our listing videos. Good people, don’t get me wrong.”</p><p class="q">“To Elijah!”</p>`},
  porchroot:{t:'PorchRoot',l:'PorchRoot',x:['lease'],
   h:`<p class="q">“hey, I missed you, how was the thing with your sister.”</p><p>Four million units. Nobody returns it.</p><p class="q">“They don’t want your {{the list|list}}. They want somebody to wait up.”</p>`},
  lease:{t:'What you own',l:'Sparrow. Service agreement.',
@@ -310,6 +310,20 @@ $('cmd').addEventListener('submit',e=>{e.preventDefault();const v=$('q').value;$
 $('q').addEventListener('blur',()=>{setTimeout(()=>{if(document.activeElement!==$('q')&&!$('q').value){$('cmd').hidden=true;if(phase==='site')$('cur').hidden=false}},200)});
 
 /* ---------- filled in at load ---------- */
+const PAPER=/*PAPER*/"";
+document.querySelectorAll('#stops .vis').forEach(v=>{
+  const k=v.dataset.vis;
+  if(k==='paper')v.innerHTML=PAPER;
+  else if(k==='horizon')v.innerHTML='<div class="hz" role="img" aria-label="A plain white page with a text box and a blinking cursor"><div class="hzb"><i class="blink"></i></div></div>';
+  else if(k==='map')v.innerHTML=mapSvg();
+  else if(k==='three')v.innerHTML='<div class="g three" role="img" aria-label="Three jobs crossed out: transaction coordinator, marketing, listing videos"><s>Transaction coordinator</s><s>Marketing</s><s>Listing videos</s></div>';
+  else if(k==='calendar')v.innerHTML='<div class="g cal" role="img" aria-label="A calendar page: Thursday, November 25, 2027"><b>November 2027</b><span>25</span><i>Thursday</i></div>';
+  else if(k==='terms')v.innerHTML='<div class="g tos" role="img" aria-label="A Claypot terms of service box, ticked: I agree"><p class="t1">Claypot</p><p class="t2">We’ve updated our Terms of Service.</p><p class="t3"><span class="tick"></span>I agree</p><p class="t4">Continue</p></div>';
+  else if(k==='porch')v.innerHTML='<div class="g porch" role="img" aria-label="A phone notification from PorchRoot: hey, I missed you, how was the thing with your sister."><div class="n"><p class="a"><span class="ic"></span>PorchRoot<em>now</em></p><p class="m">hey, I missed you, how was the thing with your sister.</p></div></div>';
+  else if(k.includes('|')){const [src,alt,cr,fx]=k.split('|');v.innerHTML=`<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${fx?` class="${esc(fx)}"`:''}>`+(cr?`<small class="cr">${esc(cr)}</small>`:'')}
+  else v.remove();
+});
+measure();lastY=-1;
 $('theList').innerHTML=doors(stages());
 $('sigList').innerHTML=SIG.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener"><b>${esc(s.t)}</b><span>${esc(shortDate(s.d+'T12:00:00'))} · arXiv</span></a></li>`).join('');
 }

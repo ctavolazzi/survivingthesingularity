@@ -14,7 +14,10 @@ const tick=()=>{const now=Date.now(),sec=Math.floor(now/1000);if(sec!==last){las
 tick();
 
 /* three screens: the clock, the bet, the world */
-const show=id=>{for(const s of ['clock','bet','world'])$(s).hidden=s!==id;scrollTo(0,0)};
+const F=window.FIELD,LV={clock:1,bet:.8,world:.22};
+const swap=id=>{for(const s of ['clock','bet','world'])$(s).hidden=s!==id;scrollTo(0,0)};
+const show=id=>{if(F){F.level(LV[id]);F.pulse()}
+  if(document.startViewTransition&&!RM)document.startViewTransition(()=>swap(id));else swap(id)};
 $('go').addEventListener('click',()=>show('bet'));
 $('survive').addEventListener('click',()=>show('world'));
 
@@ -28,7 +31,7 @@ const answer=pick=>{
   $('stages').classList.add('done');
   pick.classList.add('pick');
   const txt='Three. Four is next.';
-  ask.textContent=txt;ask.classList.add('a');
+  ask.textContent=txt;ask.classList.add('a');if(F)F.pulse();
   if(BF&&!RM){try{BF(ask,{characters:'█▓▒░/\\|<>'}).start().reveal(700,80)}catch(x){}}
   rows.forEach((li,i)=>{const st=li.querySelector('.st'),b=li.querySelector('button');
     setTimeout(()=>{

@@ -4,8 +4,11 @@
    Amber for a stage that happened. One expressive moment: the answer. */
 /*TOKENS*/
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bk);color:var(--ink);font:400 18px/1.5 var(--dp);overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{background:var(--bk)}
+body{margin:0;background:transparent;color:var(--ink);font:400 18px/1.5 var(--dp);overflow-x:clip;-webkit-font-smoothing:antialiased}
 [hidden]{display:none!important}
+#field{position:fixed;inset:0;width:100%;height:100%;z-index:-1;image-rendering:pixelated;opacity:.55;pointer-events:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:var(--x1)}
 number-flow{font-variant-numeric:tabular-nums}
 
 #clock{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,4svh,28px);padding:max(24px,env(safe-area-inset-top)) max(14px,4vw) max(24px,env(safe-area-inset-bottom))}
@@ -19,7 +22,7 @@ number-flow{font-variant-numeric:tabular-nums}
 .hms{display:grid;grid-template-columns:repeat(3,1fr);padding-top:18px}
 .u{display:flex;flex-direction:column;align-items:center;font:700 clamp(30px,9vw,48px)/1 var(--mo);color:var(--ink)}
 .u+.u{border-left:1px solid var(--ln)}
-#go{all:unset;cursor:pointer;margin-top:clamp(16px,5svh,40px);min-height:56px;padding:0 40px;display:inline-flex;align-items:center;border:1px solid var(--amb);color:var(--amb);font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.2em;text-transform:uppercase;transition:background var(--q1),color var(--q1)}
+#go{all:unset;cursor:pointer;background:var(--bk);margin-top:clamp(16px,5svh,40px);min-height:56px;padding:0 40px;display:inline-flex;align-items:center;border:1px solid var(--amb);color:var(--amb);font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.2em;text-transform:uppercase;transition:background var(--q1),color var(--q1)}
 #go:hover,#go:focus-visible{background:var(--amb);color:var(--bk)}
 #go:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 

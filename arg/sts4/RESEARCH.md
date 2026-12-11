@@ -232,3 +232,42 @@ GSAP custom. Read by me from each package's LICENSE file or package.json in the 
   after the plug is pulled. Not changed: room texts are long in places (manuscript lines; CT to decide); amber stays as
   the one accent, not only for state.
 - Checked on an emulated iPhone 13, a 320 px phone and desktop in Chromium. Not on a real phone or in Safari.
+
+## 11. Second round: comparable sites and artistic libraries (2026-12-11, after CT asked for "artistic, interesting, intriguing, not overwhelming")
+
+Two researchers at once. Same rules: OPENED = read; SEARCH = snippet only. Licenses and sizes VERIFIED from npm tarballs.
+
+Comparable sites
+- Black Mirror × TCKR Systems (2025, Shorty Gold): a real-looking company site, launched quietly, clues in the terms and
+  conditions; "IS THIS REAL?" comments. OPENED shortyawards.com.
+- Fallout Vault 33 (Clio Gold 2025): rooms added as the premiere neared. OPENED clios.com.
+- Igloo Inc (Awwwards Site of the Year 2024): three sections only "to keep the experience focused"; scramble text and
+  glitch only on select elements. OPENED awwwards.com case study.
+- ai-2027.com: date-stamped headings, collapsible detail, a "Choose your ending" fork. OPENED.
+- Doomsday Clock: one sentence is the whole first screen; it calls the clock "a metaphor". OPENED thebulletin.org.
+- Curiosity peaks when part of the answer is shown (Loewenstein 1994, SEARCH); progressive disclosure, at most two
+  levels (NN/g 2006, OPENED).
+- The competition (PauseAI, The Compendium, Keep the Future Human, The Coming Wave; all OPENED): alarmed headline,
+  repeated buy or donate buttons, blurbs, logos, card grids. None puts the visitor inside the fiction or asks them
+  anything.
+
+Libraries (all VERIFIED unless marked)
+- @paper-design/shaders 0.0.84, Apache-2.0 (keep its NOTICE), 7 to 8 KB for dithering or mesh gradient; pre-1.0.
+- OGL 1.0.11, Unlicense, 12.7 KB; twgl 7.0.5, MIT, 10.9 KB. three.js is 132 KB for one shader quad: too heavy.
+- anime.js 5.0.1, MIT: scrambleText 3.5 KB (a maintained replacement for baffle, last published 2016).
+- Splitting.js 1.1.0, MIT, 1.8 KB. Motion 15.0.2, MIT, motion/mini 3.3 KB.
+- GSAP 3.15.1 is free but under Webflow's custom license, which Webflow may amend or terminate; not open source.
+- View Transitions (same page) on iOS 18; CSS scroll-driven animation only from iOS 26; feTurbulence grain everywhere.
+- Avoid: p5.js (LGPL, 308 KB), Rive and dotLottie (WASM), tsParticles, shader-park (conflicting licenses).
+- Sound: Howler 2.2.4 MIT 8 KB, only behind a visible tap; iOS silent switch mutes Web Audio unless audioSession is set.
+
+What was built from it
+- The field: our own ordered-dither (Bayer 8x8) shader, no library, at 3 CSS px a dot, a horizon of amber that moves
+  slowly, brightens under a finger and sends one ring up at each key moment (Enter, SURVIVE, the answer). Strongest on
+  the countdown, faint behind the list. 30 fps, paused when hidden, a still frame under reduced motion. Answers "one
+  treatment applied everywhere" (section 5) and Igloo's restraint: one effect, not many.
+- View transitions between the three screens (iOS 18 and up; a plain swap elsewhere).
+- Kept: one question before the reveal (the competition never asks), date stamps in mono (ai-2027), one sentence a
+  screen (Doomsday Clock).
+- Next candidates, not built: a stage that unlocks on a date so the page changes between visits (Vault 33); a clue
+  in the fine print (TCKR); anime.js in place of baffle.

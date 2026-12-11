@@ -22,12 +22,14 @@ ${css}
 </style>
 </head>
 <body>
+<canvas id="field" aria-hidden="true"></canvas>
 ${rd('parts/opening.html')}
 ${rd('parts/site.html')}
 ${rd('parts/world.html')}
 <script src="vendor/numberflow.js"></script>
 <script src="vendor/baffle.min.js"></script>
 <script>
+${rd('parts/field.js')}
 ${rd('parts/app.js')}
 </script>
 </body>

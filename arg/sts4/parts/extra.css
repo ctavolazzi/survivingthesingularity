@@ -4,59 +4,31 @@ html,body{height:auto!important;overflow-x:visible!important}
 body{overflow-x:clip!important}
 [hidden]{display:none!important}
 
-/* ---------- the opening: the countdown, then the road ---------- */
-#clock{--o-bg:#020617;--o-amber:#f59e0b;--o-t1:#f1f5f9;--o-t3:#94a3b8;--o-t4:#64748b;min-height:100vh;min-height:100svh;position:relative;background:var(--o-bg);color:var(--o-t1);
-  background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(59,130,246,.10),transparent 60%),linear-gradient(rgba(148,163,184,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.035) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px}
+/* ---------- the opening: the countdown and one button ---------- */
+#clock{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(28px,7svh,56px);padding:max(24px,env(safe-area-inset-top)) max(14px,4vw) max(24px,env(safe-area-inset-bottom));background:#020617;color:#f1f5f9;
+  background-image:linear-gradient(rgba(148,163,184,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.035) 1px,transparent 1px);background-size:48px 48px}
 #clock *{box-sizing:border-box;min-width:0}
-#clock .bar{position:sticky;top:0;z-index:6;display:flex;justify-content:center;padding:clamp(16px,4.5vw,30px) max(14px,4vw) 22px;background:linear-gradient(#020617 80%,rgba(2,6,23,0))}
-#clock .cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(3px,1.2vw,12px);width:100%;max-width:600px}
-#clock .blk{flex:1 1 0;max-width:100px;display:flex;flex-direction:column;align-items:center;gap:8px}
-#clock .val{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;background:rgba(30,41,59,.5);border:1px solid rgba(148,163,184,.12);font:800 clamp(17px,5.4vw,46px)/1 "JetBrains Mono",monospace;font-variant-numeric:tabular-nums;transition:color .35s,border-color .35s}
-#clock .blk.acc .val{color:var(--o-amber);border-color:rgba(245,158,11,.3);background:rgba(245,158,11,.06);box-shadow:2px 2px 0 rgba(245,158,11,.15)}
-#clock.past .val{color:var(--o-amber);border-color:rgba(245,158,11,.22)}
-#clock .lab{font:700 clamp(10px,2.9vw,12px) "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--o-t4)}
-#clock .sep{flex:none;font:700 clamp(13px,3.4vw,30px)/1 "JetBrains Mono",monospace;color:rgba(245,158,11,.3);padding-top:clamp(12px,4.6vw,34px)}
-#clock .road{position:relative;max-width:620px;margin:0 auto;padding:0 max(18px,5vw) 0 calc(max(18px,5vw) + 28px)}
-#clock .rail{position:absolute;left:max(18px,5vw);top:0;bottom:0;width:2px;background:rgba(148,163,184,.16);transform-origin:top}
-#clock .rail i{position:absolute;left:0;top:0;width:2px;height:0;background:var(--o-amber);box-shadow:0 0 12px rgba(245,158,11,.7)}
-#clock .over{min-height:calc(100svh - var(--bar,170px));display:flex;flex-direction:column;justify-content:center;padding:4px 0 84px}
-#clock .over ol{list-style:none;margin:0;padding:0}
-#clock .over a{position:relative;display:grid;grid-template-columns:clamp(5.7em,29vw,6.8em) minmax(0,1fr);gap:8px;align-items:baseline;padding:clamp(6px,1.25svh,11px) 0;color:inherit;text-decoration:none}
-#clock .over a::before,#clock .stop::before{content:"";position:absolute;left:-33px;top:50%;width:8px;height:8px;border-radius:50%;background:var(--o-bg);border:2px solid var(--o-t4);transform:translateY(-50%);transition:background .4s,border-color .4s,box-shadow .4s}
-#clock .over .dt{font:700 12px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--o-amber);white-space:nowrap}
-#clock .over .nm{font:700 clamp(15px,4.1vw,18px)/1.25 Outfit,system-ui,sans-serif;color:var(--o-t1)}
-#clock .over a:hover .nm,#clock .over a:focus-visible .nm{color:var(--o-amber)}
-#clock .over li.end .dt,#clock .over li.end .nm{color:var(--o-t4)}
-#clock .down{display:block;margin:clamp(14px,3svh,30px) 0 0;font:500 12px "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--o-t4);pointer-events:none;transition:opacity .4s}
-#clock .down::after{content:"";display:block;width:9px;height:9px;margin:8px 0 0 22px;border-right:2px solid var(--o-t4);border-bottom:2px solid var(--o-t4);transform:rotate(45deg)}
-#clock.moved .down{opacity:0}
-#clock .when{font:700 clamp(14px,3.8vw,17px) "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--o-amber)}
-#clock .what{font:800 clamp(27px,7.4vw,44px)/1.1 Outfit,system-ui,sans-serif;letter-spacing:-.02em;margin:0;max-width:15em}
-#clock .enter{display:flex;align-items:center;gap:14px;margin-top:18px}
-#go{all:unset;position:relative;display:block;width:14px;height:26px;background:#f59e0b;box-shadow:0 0 18px rgba(245,158,11,.6);cursor:pointer}
-#go::after{content:"";position:absolute;inset:-14px -120px -14px -14px}
-#go:focus-visible{outline:2px solid #fff;outline-offset:6px}
-#clock .enter span{font:500 13px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--o-t3)}
-#skip{all:unset;position:fixed;right:max(14px,4vw);bottom:max(14px,env(safe-area-inset-bottom));z-index:7;cursor:pointer;font:700 12px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#94a3b8;padding:12px 16px;border:1px solid rgba(148,163,184,.28);background:rgba(2,6,23,.92)}
-#skip:hover,#skip:focus-visible{color:#f1f5f9;border-color:#f59e0b}
+#clock .bar{display:flex;flex-direction:column;align-items:center;width:100%}
+#clock .cap{margin:0 0 clamp(16px,4vw,28px);font:800 clamp(30px,9vw,60px)/1.05 Outfit,system-ui,sans-serif;letter-spacing:-.01em;text-align:center}
+#clock .cap b{color:#f59e0b}
+#clock .cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(3px,1.2vw,12px);width:100%;max-width:640px}
+#clock .blk{flex:1 1 0;max-width:110px;display:flex;flex-direction:column;align-items:center;gap:8px}
+#clock .val{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;background:rgba(30,41,59,.5);border:1px solid rgba(148,163,184,.14);font:800 clamp(20px,6.4vw,54px)/1 "JetBrains Mono",monospace;font-variant-numeric:tabular-nums}
+#clock .blk.acc .val{color:#f59e0b;border-color:rgba(245,158,11,.35);background:rgba(245,158,11,.06)}
+#clock .lab{font:700 clamp(10px,2.9vw,12px) "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#64748b}
+#clock .sep{flex:none;font:700 clamp(13px,3.4vw,30px)/1 "JetBrains Mono",monospace;color:rgba(245,158,11,.3);padding-top:clamp(12px,4.6vw,38px)}
+#go{all:unset;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding:0 34px;border:1px solid #f59e0b;color:#f59e0b;font:700 clamp(15px,4.2vw,18px) "JetBrains Mono",monospace;letter-spacing:.2em;text-transform:uppercase;transition:background .15s,color .15s}
+#go i{display:block;width:10px;height:20px;background:currentColor}
+#go:hover,#go:focus-visible{background:#f59e0b;color:#020617}
+#go:focus-visible{outline:2px solid #fff;outline-offset:4px}
 #iris{position:fixed;left:0;top:0;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:#020617;box-shadow:0 0 0 2px #f59e0b,0 0 40px 6px rgba(245,158,11,.5);z-index:60;pointer-events:none;transform:scale(0);opacity:0;will-change:transform,opacity}
 @media(prefers-reduced-motion:no-preference){
-  #go,.blink{animation:o-blink 1.06s steps(1) infinite}
+  #go i{animation:o-blink 1.06s steps(1) infinite}
   @keyframes o-blink{50%{opacity:0}}
-  #clock .down::after{animation:o-bob 1.6s ease-in-out infinite}
-  @keyframes o-bob{50%{transform:translateY(5px) rotate(45deg)}}
-  #clock .blk{opacity:0;animation:o-rise .7s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*90ms)}
-  #clock .rail{animation:o-draw 1.5s cubic-bezier(.3,.6,.2,1) .5s both}
-  @keyframes o-draw{from{transform:scaleY(0)}}
-  #clock .over li{opacity:0;animation:o-rise .6s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*85ms + 600ms)}
+  #clock .cap{animation:o-rise .7s cubic-bezier(.2,.7,.2,1) both}
+  #clock .blk{opacity:0;animation:o-rise .7s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*90ms + 150ms)}
+  #go{animation:o-rise .7s cubic-bezier(.2,.7,.2,1) .7s both}
   @keyframes o-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-  #clock .stop .when{opacity:0;letter-spacing:.5em;transition:opacity .5s,letter-spacing .7s cubic-bezier(.2,.7,.2,1)}
-  #clock .stop.on .when{opacity:1;letter-spacing:.14em}
-  #clock .stop .w{display:inline-block;opacity:0;transform:translateY(.6em);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*45ms)}
-  #clock .stop.on .w{opacity:1;transform:none}
-  #clock .stop .enter{opacity:0;transition:opacity .6s .6s}
-  #clock .stop.on .enter{opacity:1}
-  #clock.leaving{transition:opacity .3s;opacity:0}
   #site.arriving{animation:o-rise .7s cubic-bezier(.2,.7,.2,1) both}
 }
 
@@ -132,18 +104,6 @@ ul.sig span{font:500 12px "JetBrains Mono",monospace;color:#64748b;letter-spacin
   #room.swap>*{opacity:0;animation:o-rise .5s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--k,0)*70ms)}
 }
 
-/* ---------- the cursor: type a word ---------- */
-#cur{all:unset;position:fixed;right:max(14px,4vw);bottom:max(14px,env(safe-area-inset-bottom));z-index:55;width:52px;height:52px;border-radius:50%;background:rgba(15,23,42,.96);border:1px solid rgba(245,158,11,.45);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.5)}
-#cur i{display:block;width:11px;height:21px;background:#f59e0b;box-shadow:0 0 14px rgba(245,158,11,.7)}
-#cur:focus-visible{outline:2px solid #fff;outline-offset:3px}
-#cmd{position:fixed;left:0;right:0;bottom:0;z-index:56;padding:10px max(12px,3vw) max(12px,env(safe-area-inset-bottom));background:linear-gradient(rgba(2,6,23,0),#020617 30%)}
-#cmd .box{max-width:680px;margin:0 auto;display:flex;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px rgba(245,158,11,.5),0 10px 40px rgba(0,0,0,.6)}
-#cmd input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:500 17px/1.3 Outfit,system-ui,sans-serif;color:#0f172a;padding:15px 14px;caret-color:#b45309}
-#cmd button{all:unset;cursor:pointer;padding:0 18px;font:700 18px "JetBrains Mono",monospace;color:#0f172a;display:flex;align-items:center}
-#cmd button:hover,#cmd button:focus-visible{background:#0f172a;color:#fff}
-#say{position:fixed;left:50%;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 66px);z-index:57;transform:translateX(-50%);width:min(680px,calc(100vw - 24px));padding:14px 16px;background:#0f172a;border:1px solid rgba(148,163,184,.25);border-left:3px solid #f59e0b;border-radius:10px;color:#f1f5f9;font:500 17px/1.4 Outfit,system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.6)}
-#say .caret{display:inline-block;width:.5em;height:1.05em;background:#f59e0b;vertical-align:-.15em;margin-left:2px}
-#say a{color:#f59e0b;font-family:"JetBrains Mono",monospace;font-weight:700}
 
 dialog#fd{border:1px solid rgba(148,163,184,.3);border-radius:16px;background:#0f172a;color:#f1f5f9;padding:26px;max-width:min(540px,92vw);font-family:Outfit,system-ui,sans-serif}
 dialog#fd::backdrop{background:rgba(2,6,23,.8)}
@@ -152,230 +112,3 @@ dialog#fd p{margin:0 0 12px;color:#cbd5e1}
 dialog#fd .small{font-size:12px;color:#64748b}
 dialog#fd button{all:unset;cursor:pointer;border:1px solid #f59e0b;color:#f59e0b;border-radius:999px;padding:10px 18px;font:700 13px "JetBrains Mono",monospace;letter-spacing:.08em}
 button.footer-link{all:unset;cursor:pointer}
-
-/* the label over the opening clock, and the pictures on each stop */
-#clock .bar{flex-direction:column;align-items:center}
-#clock .cap{margin:0 0 clamp(10px,2.4vw,16px);font:700 clamp(11px,3vw,13px) "JetBrains Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:#f59e0b;display:flex;align-items:center;gap:10px}
-#clock .cap::before{content:"";width:7px;height:7px;border-radius:50%;background:#f59e0b;box-shadow:0 0 10px rgba(245,158,11,.8)}
-#clock .vis{width:100%;max-width:520px;height:clamp(150px,30svh,300px);border-radius:14px;overflow:hidden;border:1px solid rgba(148,163,184,.16);background:#0f172a;margin-bottom:6px}
-#clock .vis img{display:block;width:100%;height:100%;object-fit:cover}
-#clock .vis svg{display:block;width:100%;height:100%}
-#clock .vis .map{margin:0;border:0;border-radius:0;height:100%;background:#f8fafc}
-#clock .vis .map svg{height:100%}
-#clock .hz{width:100%;height:100%;background:#fff;display:flex;align-items:center;justify-content:center}
-#clock .hzb{width:72%;height:44px;border:1.5px solid #0f172a;border-radius:6px;display:flex;align-items:center;padding:0 12px}
-#clock .hzb i{display:block;width:2px;height:22px;background:#0f172a}
-@media(prefers-reduced-motion:no-preference){
-  #clock .stop .vis{opacity:0;transform:scale(.96);filter:brightness(.4);transition:opacity .7s,transform 1.1s cubic-bezier(.2,.7,.2,1),filter 1.1s}
-  #clock .stop.on .vis{opacity:1;transform:none;filter:none}
-}
-
-/* drawn pictures for the stops: one idea each, big type, every one does something when touched */
-#clock .what{font-size:clamp(23px,6.4vw,40px);max-width:17em}
-#clock .vis{position:relative}
-#clock .vis button,#clock .vis input{font:inherit;color:inherit}
-#clock .vis .cr{position:absolute;right:8px;bottom:6px;font:500 10px "JetBrains Mono",monospace;color:rgba(241,245,249,.75);text-shadow:0 1px 2px #000}
-#clock .tap{position:absolute;left:10px;top:10px;z-index:2;padding:5px 10px;border-radius:999px;background:#f59e0b;color:#111827;font:700 11px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;pointer-events:none;box-shadow:0 2px 10px rgba(0,0,0,.4)}
-#clock .used .tap{display:none}
-#clock .g{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(16px,5vw,36px)}
-#clock .pp{all:unset;cursor:pointer;position:relative;display:block;width:100%;height:100%}
-#clock .vis.open{height:clamp(300px,52svh,480px);background:#f8fafc}
-#clock .pv{position:relative;height:100%;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:18px clamp(16px,5vw,28px) 28px;background:#f8fafc;color:#0f172a;outline:0;box-sizing:border-box}
-#clock .pv h4{margin:6px 40px 8px 0;font:800 clamp(22px,6vw,28px)/1.15 Outfit,system-ui,sans-serif}
-#clock .pv p{margin:0 0 12px;font:400 clamp(15px,4.1vw,17px)/1.55 Inter,system-ui,sans-serif;color:#1e293b}
-#clock .pv .pk{font:600 11px "JetBrains Mono",monospace;letter-spacing:.06em;color:#64748b;margin:0}
-#clock .pv .pa{font:500 13px/1.45 Inter,system-ui,sans-serif;color:#475569}
-#clock .pv .ph{font:700 12px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#b45309;margin:16px 0 8px}
-#clock .pv .pe{margin-top:18px;padding-top:12px;border-top:1px solid #e2e8f0;font-weight:700;color:#0f172a}
-#clock .pv .px{all:unset;cursor:pointer;position:sticky;top:0;float:right;margin:-6px -6px 0 0;width:40px;height:40px;border-radius:50%;background:#0f172a;color:#fff;display:flex;align-items:center;justify-content:center;font:400 24px/1 Inter,system-ui,sans-serif;z-index:2}
-#clock .hz{width:100%;height:100%;margin:0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:0 16px}
-#clock .hzt{margin:0;font:800 clamp(20px,5.6vw,26px) Outfit,system-ui,sans-serif;color:#0f172a}
-#clock .hzb{width:min(100%,400px);height:48px;border:1.5px solid #0f172a;border-radius:10px;display:flex;align-items:center;padding:0 4px 0 12px;background:#fff}
-#clock .hzb input{flex:1;min-width:0;border:0;outline:0;background:none;color:#0f172a;font:500 16px Inter,system-ui,sans-serif}
-#clock .hzb button{all:unset;cursor:pointer;width:38px;height:38px;border-radius:8px;background:#0f172a;color:#fff;display:flex;align-items:center;justify-content:center;font:700 18px Inter,system-ui,sans-serif}
-#clock .hza{margin:0;min-height:2.8em;width:min(100%,400px);font:500 clamp(14px,3.8vw,16px)/1.4 Inter,system-ui,sans-serif;color:#334155}
-#clock .three{position:relative;gap:clamp(6px,1.4svh,12px);background:#0b1222;padding:0 clamp(12px,4vw,36px)}
-#clock .three button{all:unset;cursor:pointer;display:flex;align-items:center;gap:clamp(8px,2.4vw,12px);align-self:flex-start;white-space:nowrap;font:800 clamp(16px,4.8vw,28px)/1.2 Outfit,system-ui,sans-serif;color:#f1f5f9;padding:2px 0}
-#clock .three .jt{position:relative}
-#clock .three .jt::after{content:"";position:absolute;left:-4px;right:-4px;top:54%;height:3px;background:#f59e0b;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.6,0,.3,1)}
-#clock .three button.cut{color:#64748b}
-#clock .three button.cut .jt::after{transform:scaleX(1)}
-#clock .vis svg.face{display:block;flex:none;width:2.1em;height:2.1em;overflow:visible}
-#clock .three .tap{left:auto;top:auto;right:10px;bottom:10px}
-@media(max-height:640px){#clock .three{gap:2px}#clock .three button{font-size:15px}#clock .three .note{font-size:11px;margin-top:2px}}
-#clock .face .hd{fill:#fcd34d;transition:fill .6s}
-#clock .face .hr{fill:#92400e}
-#clock .face .ey{fill:#0f172a}
-#clock .face .sm,#clock .face .fr,#clock .face .bw{fill:none;stroke:#0f172a;stroke-width:2.2;stroke-linecap:round;transition:opacity .4s}
-#clock .face .fr,#clock .face .bw,#clock .face .tr{opacity:0}
-#clock .face .tr{fill:#60a5fa;transition:opacity .4s .5s,transform .9s .5s}
-#clock .cut .face .hd{fill:#94a3b8}
-#clock .cut .face .sm{opacity:0}
-#clock .cut .face .fr,#clock .cut .face .bw{opacity:1}
-#clock .cut .face .tr{opacity:1;transform:translateY(3px)}
-#clock .cut .face{transform:rotate(-6deg) translateY(2px);transition:transform .5s}
-#clock .three .note{margin:4px 0 0;min-height:1.3em;font:700 clamp(12px,3.4vw,14px) "JetBrains Mono",monospace;color:#f59e0b}
-#clock .cal{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;background:#fff;color:#0f172a}
-#clock .cal b{align-self:stretch;text-align:center;background:#dc2626;color:#fff;font:800 clamp(13px,3.4vw,16px) "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;padding:10px 0}
-#clock .cal .num{font:900 clamp(70px,22vw,130px)/1 Outfit,system-ui,sans-serif;letter-spacing:-.04em;margin:auto 0 0}
-#clock .cal i{font:700 clamp(14px,3.8vw,18px) "JetBrains Mono",monospace;font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:#64748b;margin:4px 0 auto}
-#clock .cal .num{color:#0f172a}
-#clock .cal .tk{display:none;width:auto;height:62%;margin:auto 0 0;overflow:visible}
-#clock .cal.flip .num{display:none}
-#clock .cal.flip .tk{display:block}
-#clock .tk .fe{transform-box:view-box;transform-origin:60px 62px;transform:rotate(var(--a))}
-#clock .tk .led{fill:#fde68a}
-@media(prefers-reduced-motion:no-preference){
-  #clock .cal.flip .fe{animation:fan .6s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--k)*50ms)}
-  @keyframes fan{from{transform:rotate(0)}}
-  #clock .cal.flip .tail{transform-box:view-box;transform-origin:60px 62px;animation:sway 2.4s ease-in-out .8s infinite}
-  @keyframes sway{50%{transform:rotate(5deg)}}
-  #clock .cal.flip .head{animation:bob .9s ease-in-out infinite}
-  @keyframes bob{50%{transform:translate(1px,3px)}}
-  #clock .cal.flip .eye{animation:scan 1.6s ease-in-out infinite}
-  @keyframes scan{50%{transform:translateX(10px)}}
-  #clock .cal.flip .ant,#clock .cal.flip .led{animation:blink 1.2s steps(2) infinite}
-  @keyframes blink{50%{opacity:.25}}
-  #clock .cal.flip .wat{transform-box:fill-box;transform-origin:top;animation:wob .45s ease-in-out infinite}
-  @keyframes wob{50%{transform:rotate(14deg)}}
-}
-@media(prefers-reduced-motion:no-preference){
-  #clock .tap{animation:tp 1.6s ease-in-out infinite}
-  @keyframes tp{50%{transform:scale(1.08)}}
-}
-@media(max-height:620px){#clock .over a{padding:3px 0}#clock .over .nm{font-size:15px}#clock .down{margin-top:8px}#clock .over{padding-bottom:64px}}
-
-/* the countdown, larger, with its name */
-#clock .cap{margin:0 0 clamp(10px,2.2vw,16px);font:800 clamp(22px,6.4vw,34px)/1 Outfit,system-ui,sans-serif;letter-spacing:-.01em;text-transform:none;color:#f1f5f9;gap:12px}
-#clock .cap b{color:#f59e0b;font-weight:900}
-#clock .cap::before{width:10px;height:10px}
-#clock .cd{max-width:680px}
-#clock .blk{max-width:118px}
-#clock .val{font-size:clamp(20px,6.4vw,54px)}
-
-/* Claypot: the designers' work goes into the machine */
-#clock .cp{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:clamp(12px,4vw,28px);padding:0 clamp(12px,4vw,28px);background:#f1f5f9}
-#clock .cpw{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(5px,1.6vw,9px);width:min(52%,230px)}
-#clock .tile{position:relative;aspect-ratio:1;border-radius:6px;background:#fff;box-shadow:0 1px 3px rgba(15,23,42,.18);overflow:hidden;display:flex;align-items:center;justify-content:center}
-#clock .t-logo::after{content:"";width:46%;height:46%;border-radius:50%;background:#f59e0b;box-shadow:inset -6px -6px 0 #b45309}
-#clock .t-poster{background:linear-gradient(#dc2626 0 42%,#fff 42%)}
-#clock .t-poster::after{content:"";position:absolute;left:18%;right:18%;top:56%;height:22%;background:repeating-linear-gradient(#94a3b8 0 3px,transparent 3px 7px)}
-#clock .t-photo{background:linear-gradient(#7dd3fc 0 55%,#22c55e 55%)}
-#clock .t-photo::after{content:"";position:absolute;right:20%;top:16%;width:18%;height:18%;border-radius:50%;background:#fde047}
-#clock .t-type{font:800 clamp(18px,5vw,26px) Georgia,serif;color:#0f172a}
-#clock .t-face{background:#fde68a}
-#clock .t-face::after{content:"";width:40%;height:52%;border-radius:50% 50% 45% 45%;background:#92400e;box-shadow:0 0 0 3px #fde68a,0 6px 0 -1px #b45309}
-#clock .t-sketch svg{width:80%;height:80%}
-#clock .cpb{flex:none;width:clamp(96px,30vw,150px);aspect-ratio:1;border-radius:14px;background:#0f172a;color:#f1f5f9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:8px;box-sizing:border-box;box-shadow:0 0 0 3px #0f172a,0 0 0 5px #f59e0b}
-#clock .cpl{font:800 clamp(14px,4vw,19px) Outfit,system-ui,sans-serif}
-#clock .cpn{font:600 clamp(10px,2.8vw,12px)/1.3 "JetBrains Mono",monospace;color:#fbbf24}
-#clock .cp.done .cpb{background:#f59e0b;color:#111827;box-shadow:0 0 0 3px #f59e0b,0 0 30px rgba(245,158,11,.7)}
-#clock .cp.done .cpn{color:#111827}
-#clock .cp.done .tile{box-shadow:0 0 0 2px #f59e0b}
-#clock .cp.done .tile::before{content:"AI";position:absolute;right:2px;bottom:2px;z-index:1;padding:1px 3px;border-radius:3px;background:#f59e0b;color:#111827;font:800 8px "JetBrains Mono",monospace}
-#clock .cpb.gulp{animation:gulp .25s ease-out}
-@keyframes gulp{50%{transform:scale(1.08)}}
-
-/* PorchRoot: a lamp that talks to you */
-#clock .lamp{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;align-items:flex-end;justify-content:flex-start;padding:0 clamp(14px,5vw,30px) 10%;background:#070b16;overflow:hidden}
-#clock .lamp .lp{position:relative;z-index:1;width:auto;height:62%;flex:none;overflow:visible}
-#clock .lamp .shade{fill:#475569;transition:fill .5s}
-#clock .lamp .led{fill:#1e293b;transition:fill .5s}
-#clock .lamp.on .shade{fill:#fbbf24}
-#clock .lamp.on .led{fill:#f59e0b}
-#clock .lamp .glow{position:absolute;left:clamp(14px,5vw,30px);bottom:30%;width:clamp(160px,50vw,260px);height:clamp(160px,50vw,260px);transform:translate(-30%,30%);border-radius:50%;background:radial-gradient(circle,rgba(251,191,36,.55),rgba(251,191,36,.12) 45%,transparent 70%);opacity:0;transition:opacity .7s}
-#clock .lamp.on .glow{opacity:1}
-#clock .lamp .bub{position:absolute;z-index:2;left:calc(clamp(14px,5vw,30px) + clamp(60px,17vw,90px));top:40%;max-width:56%;padding:10px 14px;border-radius:16px 16px 16px 4px;background:#fef3c7;color:#0f172a;font:600 clamp(15px,4.2vw,18px)/1.3 Inter,system-ui,sans-serif;opacity:0;transform:translateY(6px) scale(.96);transition:opacity .35s,transform .35s}
-#clock .lamp .bub.in{opacity:1;transform:none}
-#clock .lamp .bub:empty{display:none}
-#clock .lamp .sold{position:absolute;right:12px;top:10px;font:600 11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#94a3b8}
-#clock .lamp .sold b{display:block;text-align:right;font:800 clamp(16px,4.6vw,22px) "JetBrains Mono",monospace;letter-spacing:0;color:#fbbf24}
-#clock .lamp .cap2{position:absolute;left:calc(clamp(14px,5vw,30px) + clamp(60px,17vw,90px));right:12px;top:40%;z-index:2;font:700 clamp(15px,4.2vw,18px)/1.35 Inter,system-ui,sans-serif;color:#fbbf24}
-#clock .lamp.used .bub{}
-@media(prefers-reduced-motion:no-preference){#clock .lamp.on .lp{animation:hum 2.4s ease-in-out infinite}@keyframes hum{50%{transform:translateY(-1px)}}}
-
-/* Companion 2.0: the demo video. A logo, a site and an ad build themselves in 40 seconds. */
-#clock .demo{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;flex-direction:column;background:#0b1222;padding:0}
-#clock .dbar{display:flex;align-items:center;gap:6px;padding:8px 12px;font:500 12px "JetBrains Mono",monospace;color:#94a3b8;border-bottom:1px solid #1e293b}
-#clock .dbar b{color:#f1f5f9;font-weight:700}
-#clock .demo.done .dbar b{color:#fbbf24}
-#clock .dbar .dl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#clock .dbar .dt{margin-left:auto;font-style:normal;font-weight:800;font-size:15px;color:#fbbf24}
-#clock .col{position:relative;background:#fff;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;gap:5%;padding:7%}
-#clock .pc{display:block;font-style:normal;opacity:0;transform:scale(.6);transition:opacity .25s,transform .35s cubic-bezier(.3,1.5,.5,1)}
-#clock .pc.on{opacity:1;transform:none}
-#clock .lg{align-items:center;justify-content:center;--o:0}
-#clock .c1{--o:0;width:62%;aspect-ratio:1;border-radius:50%;background:#f59e0b;position:absolute;top:22%}
-#clock .c2{--o:1;position:absolute;top:22%;width:62%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;font:900 clamp(18px,6vw,34px) Outfit,system-ui,sans-serif;color:#fff}
-#clock .c3{--o:2;position:absolute;bottom:14%;font:800 clamp(9px,2.8vw,14px) Outfit,system-ui,sans-serif;letter-spacing:.14em;color:#0f172a}
-#clock .s1{--o:3;height:9%;background:#0f172a;border-radius:3px}
-#clock .s2{--o:4;flex:1;background:linear-gradient(135deg,#fbbf24,#dc2626);border-radius:4px}
-#clock .s3{--o:5;height:6%;width:80%;background:#0f172a;border-radius:2px}
-#clock .s4{--o:6;height:4%;width:60%;background:#94a3b8;border-radius:2px}
-#clock .s5{--o:7;height:9%;width:34%;background:#f59e0b;border-radius:99px}
-#clock .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;height:20%}
-#clock .s6{--o:8;background:#e2e8f0;border-radius:3px}#clock .s7{--o:9;background:#e2e8f0;border-radius:3px}#clock .s8{--o:10;background:#e2e8f0;border-radius:3px}
-#clock .a1{--o:11;flex:1;background:linear-gradient(#7dd3fc 60%,#22c55e 60%);border-radius:4px}
-#clock .a2{--o:12;height:7%;background:#0f172a;border-radius:2px}
-#clock .a3{--o:13;height:5%;width:70%;background:#94a3b8;border-radius:2px}
-#clock .a4{--o:14;align-self:flex-start;padding:4% 10%;border-radius:99px;background:#f59e0b;color:#111827;font:800 clamp(8px,2.4vw,11px) Inter,system-ui,sans-serif}
-#clock .play{position:absolute;inset:34px 0 0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,.55);transition:opacity .3s}
-#clock .pb2{width:clamp(52px,15vw,68px);aspect-ratio:1;border-radius:50%;background:#f59e0b;box-shadow:0 6px 24px rgba(0,0,0,.5);position:relative}
-#clock .pb2::after{content:"";position:absolute;left:38%;top:28%;border-style:solid;border-width:clamp(11px,3.2vw,14px) 0 clamp(11px,3.2vw,14px) clamp(17px,5vw,22px);border-color:transparent transparent transparent #111827}
-#clock .demo.going .play,#clock .demo.done .play{opacity:0}
-#clock .dmsg{position:absolute;left:10px;right:10px;bottom:10px;padding:8px 10px;border-radius:8px;background:rgba(2,6,23,.9);color:#fbbf24;font:700 clamp(13px,3.6vw,15px)/1.3 Inter,system-ui,sans-serif;opacity:0;transition:opacity .4s}
-#clock .demo.done .dmsg{opacity:1}
-
-/* June 12, 2026: pull the plug. The AI stops mid-sentence and every service goes dark. */
-#clock .plug{background:#0b1222;gap:clamp(6px,1.6svh,10px);padding:clamp(10px,2.4svh,16px) clamp(12px,4vw,20px);justify-content:center;transition:background .6s}
-#clock .ps1{display:flex;align-items:center;gap:8px;font:600 clamp(11px,3vw,13px) "JetBrains Mono",monospace;color:#94a3b8}
-#clock .ps1 i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e;transition:background .3s,box-shadow .3s}
-#clock .ps1 b{color:#f1f5f9}
-#clock .ps1 em{font-style:normal;margin-left:auto;color:#22c55e;transition:color .3s}
-#clock .rc{position:relative;display:block;flex:none;background:#f8fafc;color:#0f172a;border-radius:10px;padding:8px 10px;min-height:3.6em;font:500 clamp(13px,3.7vw,15px)/1.35 Inter,system-ui,sans-serif;transition:background .6s,color .6s}
-#clock .rcn{display:block;font:700 11px "JetBrains Mono",monospace;color:#2563eb;margin-bottom:2px;transition:color .6s}
-#clock .plug.off .rcn{color:#fbbf24!important;font-size:12px}
-#clock .car{display:inline-block;width:2px;height:1em;background:#0f172a;vertical-align:-.15em;margin-left:1px}
-#clock .svc{display:flex;flex-wrap:wrap;gap:5px}
-#clock .svc span{padding:3px 7px;border-radius:99px;background:rgba(34,197,94,.14);color:#4ade80;font:600 clamp(10px,2.8vw,12px) "JetBrains Mono",monospace;transition:background .3s,color .3s;transition-delay:calc(.4s + var(--i)*.3s)}
-#clock .vis .pl{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;align-self:flex-start;padding:7px 16px 7px 10px;border-radius:99px;background:#dc2626;color:#fff;font:800 clamp(13px,3.6vw,15px) "JetBrains Mono",monospace;letter-spacing:.04em;box-shadow:0 4px 18px rgba(220,38,38,.45)}
-#clock .pl svg{width:40px;height:24px}
-#clock .pl .cord{stroke:#fff;stroke-width:3;fill:none}
-#clock .pl .plg{fill:#fff;transition:transform .35s cubic-bezier(.5,-.4,.5,1.4)}
-#clock .pl .pin{stroke:#fff;stroke-width:2.5;transition:transform .35s cubic-bezier(.5,-.4,.5,1.4)}
-#clock .pl .sock{fill:none;stroke:#fff;stroke-width:2}
-#clock .pmsg{position:absolute;left:clamp(12px,4vw,20px);right:clamp(12px,4vw,20px);bottom:clamp(10px,2.4svh,16px);font:700 clamp(14px,4vw,17px)/1.3 Inter,system-ui,sans-serif;color:#fbbf24;opacity:0;transition:opacity .5s}
-#clock .plug.off{background:#020409}
-#clock .plug.off .ps1 i{background:#ef4444;box-shadow:0 0 8px #ef4444}
-#clock .plug.off .ps1 em{color:#ef4444}
-#clock .plug.off .rc{background:#1e293b;color:#64748b}
-#clock .plug.off .rcn{color:#64748b}
-#clock .plug.off .car{display:none}
-#clock .plug.off .svc span{background:rgba(239,68,68,.12);color:#f87171;text-decoration:line-through}
-#clock .vis .plug.off .pl{background:#334155;box-shadow:none}
-#clock .plug.off .plg,#clock .plug.off .pin{transform:translateX(-8px)}
-#clock .plug.off .pmsg{opacity:1}
-
-@media(prefers-reduced-motion:no-preference){#clock .car{animation:blink 1s steps(2) infinite}}
-#clock .vis:has(.plug){height:clamp(250px,38svh,300px)}
-
-/* June 30, 2026: eighteen days, then it picks up mid-sentence */
-#clock .back{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;gap:clamp(6px,1.4svh,10px);padding:clamp(10px,2.4svh,16px) clamp(12px,4vw,20px);background:#020409;transition:background .8s}
-#clock .back .ps1 i{background:#ef4444;box-shadow:0 0 8px #ef4444}
-#clock .back .ps1 em{color:#ef4444}
-#clock .bd{display:flex;align-items:baseline;gap:10px}
-#clock .bdn{font:900 clamp(30px,9vw,46px)/1 Outfit,system-ui,sans-serif;color:#f1f5f9;font-variant-numeric:tabular-nums}
-#clock .bds{font:600 clamp(12px,3.4vw,14px) "JetBrains Mono",monospace;color:#64748b}
-#clock .bnote{min-height:1.3em;font:700 clamp(13px,3.6vw,15px)/1.3 Inter,system-ui,sans-serif;color:#fbbf24}
-#clock .back .rc{background:#1e293b;color:#64748b}
-#clock .back .rcn{color:#64748b}
-#clock .back .car{display:none}
-#clock .back.up{background:#0b1222}
-#clock .back.up .ps1 i{background:#22c55e;box-shadow:0 0 8px #22c55e}
-#clock .back.up .ps1 em{color:#22c55e}
-#clock .back.up .bdn{color:#22c55e}
-#clock .back.up .rc{background:#f8fafc;color:#0f172a}
-#clock .back.up .rcn{color:#2563eb}
-#clock .back.up .car{display:inline-block}
-#clock .back .tap{left:auto;top:auto;right:10px;bottom:10px}
-#clock .vis:has(.back){height:clamp(250px,38svh,300px)}

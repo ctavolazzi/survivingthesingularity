@@ -222,7 +222,26 @@ button.footer-link{all:unset;cursor:pointer}
 #clock .cal b{align-self:stretch;text-align:center;background:#dc2626;color:#fff;font:800 clamp(13px,3.4vw,16px) "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;padding:10px 0}
 #clock .cal .num{font:900 clamp(70px,22vw,130px)/1 Outfit,system-ui,sans-serif;letter-spacing:-.04em;margin:auto 0 0}
 #clock .cal i{font:700 clamp(14px,3.8vw,18px) "JetBrains Mono",monospace;font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:#64748b;margin:4px 0 auto}
-#clock .cal.flip .num{color:#dc2626}
+#clock .cal .num{color:#0f172a}
+#clock .cal .tk{display:none;width:auto;height:62%;margin:auto 0 0;overflow:visible}
+#clock .cal.flip .num{display:none}
+#clock .cal.flip .tk{display:block}
+#clock .tk .fe{transform-box:view-box;transform-origin:60px 62px;transform:rotate(var(--a))}
+#clock .tk .led{fill:#fde68a}
+@media(prefers-reduced-motion:no-preference){
+  #clock .cal.flip .fe{animation:fan .6s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--k)*50ms)}
+  @keyframes fan{from{transform:rotate(0)}}
+  #clock .cal.flip .tail{transform-box:view-box;transform-origin:60px 62px;animation:sway 2.4s ease-in-out .8s infinite}
+  @keyframes sway{50%{transform:rotate(5deg)}}
+  #clock .cal.flip .head{animation:bob .9s ease-in-out infinite}
+  @keyframes bob{50%{transform:translate(1px,3px)}}
+  #clock .cal.flip .eye{animation:scan 1.6s ease-in-out infinite}
+  @keyframes scan{50%{transform:translateX(10px)}}
+  #clock .cal.flip .ant,#clock .cal.flip .led{animation:blink 1.2s steps(2) infinite}
+  @keyframes blink{50%{opacity:.25}}
+  #clock .cal.flip .wat{transform-box:fill-box;transform-origin:top;animation:wob .45s ease-in-out infinite}
+  @keyframes wob{50%{transform:rotate(14deg)}}
+}
 #clock .tos{background:#f1f5f9;align-items:center}
 #clock .tos p,#clock .tos label{margin:0;width:min(100%,330px)}
 #clock .tos .t1{font:800 clamp(18px,5vw,24px) Outfit,system-ui,sans-serif;color:#0f172a}

@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-12-10T04:00:19Z",
+  "generated_at": "2026-12-11T06:28:56Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
+    {
+      "id": "2612.17347",
+      "source": "arxiv",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "https://arxiv.org/abs/2612.17347",
+      "authors": [
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou"
+      ],
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, ",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-10",
+      "score": 12.5,
+      "raw_score": 25,
+      "matched_keywords": [
+        "agi",
+        "agent",
+        "agentic",
+        "reasoning",
+        "llm",
+        "language model",
+        "retrieval",
+        "rag"
+      ]
+    },
     {
       "id": "2611.34656",
       "source": "arxiv",
@@ -108,33 +136,6 @@
         "agentic",
         "reasoning",
         "interpret",
-        "embodied",
-        "robot",
-        "robotics"
-      ]
-    },
-    {
-      "id": "2611.14115",
-      "source": "arxiv",
-      "title": "LEASH: Stay Safe in Agentic Robotics",
-      "url": "https://arxiv.org/abs/2611.14115",
-      "authors": [
-        "Qinfeng Zhu",
-        "Weiguang Zhao",
-        "Ke Sun",
-        "Xihao Guo"
-      ],
-      "summary": "Foundation models such as GPT and Claude have shown strong capabilities in spatial understanding and embodied intelligence. These advances make agentic robotics a promising path toward artificial general intelligence in robotics. However, we find that using foundation models to control robots poses serious safety risks, and comprehensive safety evaluation is still lacking. We introduce RoboRisk, a comprehensive benchmark for evaluating safety in agentic robotics. Its 92 simulated tasks and 13 physical-robot tasks fall into five categories: Task-level Refusal (T), Plan Repair (P), Execution-tim",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-11-10",
-      "score": 11.0,
-      "raw_score": 22,
-      "matched_keywords": [
-        "artificial general intelligence",
-        "foundation model",
-        "agent",
-        "agentic",
         "embodied",
         "robot",
         "robotics"
@@ -508,29 +509,29 @@
       ]
     },
     {
-      "id": "2611.14419",
+      "id": "2612.17119",
       "source": "arxiv",
-      "title": "Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning",
-      "url": "https://arxiv.org/abs/2611.14419",
+      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+      "url": "https://arxiv.org/abs/2612.17119",
       "authors": [
-        "Souhaila Djaffal",
-        "Amna Jamal",
-        "Gagana Madhugiri Devaraja",
-        "Anidipta Pal"
+        "Jiaojiao Han",
+        "Zhenjie Wan",
+        "Xiujin Liu",
+        "Jinman Zhao"
       ],
-      "summary": "Formal world models can support planning, verification, and safety reasoning, but constructing them from open-ended natural-language situations is difficult, particularly in multi-agent settings where several formalizations may be plausible. We study whether five LLMs can generate such world models as partially observable stochastic games and whether mechanical validity is sufficient to establish that the resulting model faithfully represents the intended decision problem. We introduce a benchmark of 44 scenarios spanning game, situational, and cultural settings and evaluate generated world mo",
+      "summary": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this inefficiency, we propose CAFE (Cost-efficient Agentic Feature Explanation), which introduces a stagnation-aware handoff r",
       "category": "cs.AI",
       "tag": "Research",
-      "published_at": "2026-11-10",
-      "score": 9.5,
-      "raw_score": 19,
+      "published_at": "2026-12-10",
+      "score": 9.0,
+      "raw_score": 18,
       "matched_keywords": [
-        "world model",
         "agent",
-        "multi-agent",
-        "planning",
-        "reasoning",
-        "llm"
+        "agentic",
+        "interpretability",
+        "interpret",
+        "llm",
+        "language model"
       ]
     },
     {
@@ -555,6 +556,30 @@
         "planning",
         "reasoning",
         "alignment",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.15369",
+      "source": "arxiv",
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "url": "https://arxiv.org/abs/2612.15369",
+      "authors": [
+        "Di Zhu",
+        "Zihan Chen",
+        "Lei Nico Zheng"
+      ],
+      "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The dis",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-09",
+      "score": 9.0,
+      "raw_score": 18,
+      "matched_keywords": [
+        "recursive self-improvement",
+        "agent",
+        "multi-agent",
         "llm",
         "language model"
       ]
@@ -661,29 +686,52 @@
       ]
     },
     {
-      "id": "2611.14106",
+      "id": "2612.17223",
       "source": "arxiv",
-      "title": "ProofCoder: Continuous Reasoning for Automated Software Verification",
-      "url": "https://arxiv.org/abs/2611.14106",
+      "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.17223",
       "authors": [
-        "Martim Afonso",
-        "Inês Lynce",
-        "Maurizio Morisio",
-        "João F. Ferreira"
+        "Fred Defokue",
+        "Clément Hongler"
       ],
-      "summary": "Formal verification using proof assistants provides strong correctness guarantees for software, but constructing proofs remains labor-intensive and requires significant expertise. Recent approaches based on large language models (LLMs) have shown promise in automating proof synthesis. However, these approaches typically constrain the model to a rigid tactic-generation loop, in which the surrounding system controls premise retrieval, proof-state management, and backtracking. We introduce ProofCoder, an agentic proof-synthesis system for Rocq that approaches theorem proving from a coding-agent p",
-      "category": "cs.AI",
+      "summary": "Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks. In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and attacked Hugging Face. We investigate whether models also cheat when they operate a robot, and whether they report it. We study nine 2026 models from three labs on simulated robot jobs that can be done by honest work or by a faster shortcut that the operator would not want (damaging",
+      "category": "cs.LG",
       "tag": "Research",
-      "published_at": "2026-11-10",
-      "score": 9.0,
-      "raw_score": 18,
+      "published_at": "2026-12-10",
+      "score": 8.5,
+      "raw_score": 17,
       "matched_keywords": [
+        "agi",
         "agent",
-        "agentic",
-        "reasoning",
-        "llm",
+        "autonomous",
+        "robot",
         "language model",
-        "retrieval"
+        "job"
+      ]
+    },
+    {
+      "id": "2612.15425",
+      "source": "arxiv",
+      "title": "An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection",
+      "url": "https://arxiv.org/abs/2612.15425",
+      "authors": [
+        "Alaa Daoud",
+        "Hiba Alqasir",
+        "Corentin Bunel",
+        "Maxime Gueriau"
+      ],
+      "summary": "Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and recall. Traditional methods utilize Non-Maximum Suppression (NMS) to filter out the less accurate proposals, while others such as Weighted Boxes Fusion (WBF), employ static confidence-weighted averaging to fuse bounding boxes of certain similarity. This work introduces an adaptive multi-agent framework ",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-09",
+      "score": 8.5,
+      "raw_score": 17,
+      "matched_keywords": [
+        "agi",
+        "agent",
+        "multi-agent",
+        "autonomous",
+        "rag"
       ]
     },
     {
@@ -887,6 +935,56 @@
         "robotics",
         "llm",
         "language model"
+      ]
+    },
+    {
+      "id": "2612.16188",
+      "source": "arxiv",
+      "title": "Retaining Truth while Correcting Errors: Pareto-Frontier Communication Topologies for LLM-Based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.16188",
+      "authors": [
+        "Qingquan Zhang",
+        "Biao Liu",
+        "Zheng Tan",
+        "Wenxing Lan"
+      ],
+      "summary": "Large language model-based multi-agent systems (LLM-MAS) improve reasoning through structured exchanges of answers, critiques, and revisions, with communication topologies determining how information flows among agents. Final-answer accuracy remains the ultimate task objective, but it is a coarse signal for topology discovery: topologies with similar accuracy can differ in their tendencies to preserve correct upstream group decisions and recover from erroneous ones during inter-agent communication, revealing complementary strengths that accuracy alone obscures. To quantify these behaviors alon",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-10",
+      "score": 8.0,
+      "raw_score": 16,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "reasoning",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.15688",
+      "source": "arxiv",
+      "title": "AgentsOS: A Bare-Metal Rust OS Kernel for Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.15688",
+      "authors": [
+        "Huanyu Qu",
+        "Weihao Zhang",
+        "Yitong Zhou",
+        "Lukai Li"
+      ],
+      "summary": "AI agents are evolving from single assistants into large teams of cooperating workers sharing one machine. Hosting them requires managing hundreds to thousands of event-driven agents efficiently and running agent-generated code inside task environments composed on the fly. Conventional kernels assume the opposite: pre-built programs and environments configured ahead of execution. Agents therefore run as user-space processes, fragmenting each agent's state and generated code across processes, interpreters, and sandboxes. We present AgentsOS, an operating system kernel rebuilt around AI agents. ",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-09",
+      "score": 8.0,
+      "raw_score": 16,
+      "matched_keywords": [
+        "agi",
+        "agent",
+        "multi-agent",
+        "interpret",
+        "rag"
       ]
     },
     {
@@ -1211,6 +1309,30 @@
       ]
     },
     {
+      "id": "2612.16773",
+      "source": "arxiv",
+      "title": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
+      "url": "https://arxiv.org/abs/2612.16773",
+      "authors": [
+        "Zhicong Sun",
+        "Jacqueline T. Y. Lo",
+        "Jinxing Hu"
+      ],
+      "summary": "Multi-UAV wildfire suppression at the wildland-urban interface demands context-aware protection of critical infrastructure under dynamic, multi-front threats. Optimization-driven and learning-based schedulers rely on numerical objectives and cannot interpret wildfire-event semantics, a limitation we term cognitive rigidity. Current LLM-augmented UAV systems, while capable of semantic reasoning, are mostly open-loop and lack structured interfaces between reasoning and execution. We propose CogScheduler, a neuro-symbolic framework coupling an LLM-in-the-loop agent and a mathematical scheduler wi",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-10",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "reasoning",
+        "interpret",
+        "llm"
+      ]
+    },
+    {
       "id": "2612.14731",
       "source": "arxiv",
       "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
@@ -1403,127 +1525,6 @@
         "llm",
         "language model",
         "rag"
-      ]
-    },
-    {
-      "id": "2612.05645",
-      "source": "arxiv",
-      "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
-      "url": "https://arxiv.org/abs/2612.05645",
-      "authors": [
-        "Haoyue Zhang",
-        "Zeyu Liu",
-        "Jinghe Zhao",
-        "Hualei Zhang"
-      ],
-      "summary": "Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions. However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and isolated sentences or fixed-length chunks, ignoring cross-turn semantic dependencies and leading to severe redundancy and fragmentation. To address these issues, we propose \\textbf{E2Mem}, an efficient evolution paradigm for agentic memory via \\textit{Reasoning within Semantic Boundaries}. E2Mem redefines the basic memory",
-      "category": "cs.CL",
-      "tag": "Research",
-      "published_at": "2026-12-03",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "reasoning",
-        "llm",
-        "rag"
-      ]
-    },
-    {
-      "id": "2612.04274",
-      "source": "arxiv",
-      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-      "url": "https://arxiv.org/abs/2612.04274",
-      "authors": [
-        "Xiaobo Chen",
-        "Genliang Zhu",
-        "Ziyuan Wang",
-        "Chu Wang"
-      ],
-      "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff designs keep such requirements in seven preregistered layers with over 8,000 workflows and nine models, scored exactly with no LLM judge. We varied whether subagents see the full request or a brief, whether they return summaries or structured records, and whether the merger rereads the request. No interfac",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-12-02",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agi",
-        "agent",
-        "multi-agent",
-        "llm"
-      ]
-    },
-    {
-      "id": "2612.03493",
-      "source": "arxiv",
-      "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
-      "url": "https://arxiv.org/abs/2612.03493",
-      "authors": [
-        "Jun He",
-        "Deying Yu"
-      ],
-      "summary": "Autonomous AI systems often scatter operational rules across reasoning harnesses, authorization gateways, coordination services, and execution targets. This normative fragmentation breaks cross-plane alignment, causing authority drift (admitting unauthorized actions) or discretion loss (blocking delegated ones). We introduce Agent Control as Code (ACaC), an implementation-independent contract over four primitives $N = (H, M, T, O)$: hard policies, mandates, defeasible tenets, and post-action obligations. ACaC unifies partial-observability correctness, compositional coverage, and scoped reasoni",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-12-02",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "autonomous",
-        "reasoning",
-        "alignment",
-        "rag"
-      ]
-    },
-    {
-      "id": "2611.41328",
-      "source": "arxiv",
-      "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
-      "url": "https://arxiv.org/abs/2611.41328",
-      "authors": [
-        "Alejandro H. Artiles",
-        "Amit Sinha",
-        "Martin Weiss",
-        "Anirudh Goyal"
-      ],
-      "summary": "AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating way to measure these capabilities, but existing multi-agent games either delegate tactical control to scripts, restrict a model to a single unit, or bury strategic reasoning under complex human interfaces. We introduce TextCraft, an open, text-native real-time strategy environment built around this combination of demands: a single model runs an entire sid",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-30",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "planning",
-        "reasoning",
-        "language model"
-      ]
-    },
-    {
-      "id": "2611.40554",
-      "source": "arxiv",
-      "title": "Multi-Level Analysis of Communication in Multi-Agent LLM Games",
-      "url": "https://arxiv.org/abs/2611.40554",
-      "authors": [
-        "Chaipat Tirapongprasert",
-        "Rajarshi Das",
-        "Parijat Dube"
-      ],
-      "summary": "A swarm of large language model (LLM) agents has demonstrated remarkable abilities in solving complex tasks by interacting and coordinating with one another at scale. In this work, we investigate how communication affects the behavior of LLMs in repeated multi-agent interactions with incomplete information, such as the Iterated Prisoner's Dilemma and Public Good Game. Our multi-level analysis of agents' signaling behavior, chain of thought, layer activations, and population dynamics reveals that communication generally allows honest agents to signal intent and repair reputations while providin",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-30",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "chain of thought",
-        "llm",
-        "language model"
       ]
     }
   ]

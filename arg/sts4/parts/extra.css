@@ -242,14 +242,6 @@ button.footer-link{all:unset;cursor:pointer}
   #clock .cal.flip .wat{transform-box:fill-box;transform-origin:top;animation:wob .45s ease-in-out infinite}
   @keyframes wob{50%{transform:rotate(14deg)}}
 }
-#clock .proj{background:#0b1222;gap:8px}
-#clock .proj .pt{margin:0;font:700 12px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#94a3b8}
-#clock .proj .pn{margin:0;font:800 clamp(19px,5.4vw,26px) Outfit,system-ui,sans-serif;color:#f1f5f9}
-#clock .proj .pb{height:10px;border-radius:5px;background:#1e293b;overflow:hidden;margin-top:6px}
-#clock .proj .pb i{display:block;height:100%;width:0;background:#f59e0b}
-#clock .proj .ps{margin:0;font:600 13px "JetBrains Mono",monospace;color:#cbd5e1}
-#clock .proj .go2{all:unset;cursor:pointer;align-self:flex-start;margin-top:6px;padding:10px 22px;border-radius:999px;background:#f59e0b;color:#111827;font:700 14px "JetBrains Mono",monospace;letter-spacing:.08em}
-#clock .proj .go2:disabled{opacity:.4;cursor:default}
 #clock .pw{all:unset;cursor:pointer;position:relative;display:block;width:100%;height:100%}
 #clock .pw img{display:block;width:100%;height:100%;object-fit:cover;transition:filter .6s}
 #clock .pw[aria-pressed="true"] img{filter:grayscale(1) brightness(.18) contrast(1.1)}
@@ -321,3 +313,36 @@ button.footer-link{all:unset;cursor:pointer}
 #clock .lamp .cap2{position:absolute;left:calc(clamp(14px,5vw,30px) + clamp(60px,17vw,90px));right:12px;top:40%;z-index:2;font:700 clamp(15px,4.2vw,18px)/1.35 Inter,system-ui,sans-serif;color:#fbbf24}
 #clock .lamp.used .bub{}
 @media(prefers-reduced-motion:no-preference){#clock .lamp.on .lp{animation:hum 2.4s ease-in-out infinite}@keyframes hum{50%{transform:translateY(-1px)}}}
+
+/* Companion 2.0: the demo video. A logo, a site and an ad build themselves in 40 seconds. */
+#clock .demo{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;flex-direction:column;background:#0b1222;padding:0}
+#clock .dbar{display:flex;align-items:center;gap:6px;padding:8px 12px;font:500 12px "JetBrains Mono",monospace;color:#94a3b8;border-bottom:1px solid #1e293b}
+#clock .dbar b{color:#f1f5f9;font-weight:700}
+#clock .demo.done .dbar b{color:#fbbf24}
+#clock .dbar .dl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#clock .dbar .dt{margin-left:auto;font-style:normal;font-weight:800;font-size:15px;color:#fbbf24}
+#clock .stage{flex:1;min-height:0;display:grid;grid-template-columns:1fr 2fr 1fr;gap:8px;padding:10px}
+#clock .col{position:relative;background:#fff;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;gap:5%;padding:7%}
+#clock .pc{display:block;font-style:normal;opacity:0;transform:scale(.6);transition:opacity .25s,transform .35s cubic-bezier(.3,1.5,.5,1)}
+#clock .pc.on{opacity:1;transform:none}
+#clock .lg{align-items:center;justify-content:center;--o:0}
+#clock .c1{--o:0;width:62%;aspect-ratio:1;border-radius:50%;background:#f59e0b;position:absolute;top:22%}
+#clock .c2{--o:1;position:absolute;top:22%;width:62%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;font:900 clamp(18px,6vw,34px) Outfit,system-ui,sans-serif;color:#fff}
+#clock .c3{--o:2;position:absolute;bottom:14%;font:800 clamp(9px,2.8vw,14px) Outfit,system-ui,sans-serif;letter-spacing:.14em;color:#0f172a}
+#clock .s1{--o:3;height:9%;background:#0f172a;border-radius:3px}
+#clock .s2{--o:4;flex:1;background:linear-gradient(135deg,#fbbf24,#dc2626);border-radius:4px}
+#clock .s3{--o:5;height:6%;width:80%;background:#0f172a;border-radius:2px}
+#clock .s4{--o:6;height:4%;width:60%;background:#94a3b8;border-radius:2px}
+#clock .s5{--o:7;height:9%;width:34%;background:#f59e0b;border-radius:99px}
+#clock .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;height:20%}
+#clock .s6{--o:8;background:#e2e8f0;border-radius:3px}#clock .s7{--o:9;background:#e2e8f0;border-radius:3px}#clock .s8{--o:10;background:#e2e8f0;border-radius:3px}
+#clock .a1{--o:11;flex:1;background:linear-gradient(#7dd3fc 60%,#22c55e 60%);border-radius:4px}
+#clock .a2{--o:12;height:7%;background:#0f172a;border-radius:2px}
+#clock .a3{--o:13;height:5%;width:70%;background:#94a3b8;border-radius:2px}
+#clock .a4{--o:14;align-self:flex-start;padding:4% 10%;border-radius:99px;background:#f59e0b;color:#111827;font:800 clamp(8px,2.4vw,11px) Inter,system-ui,sans-serif}
+#clock .play{position:absolute;inset:34px 0 0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,.55);transition:opacity .3s}
+#clock .pb2{width:clamp(52px,15vw,68px);aspect-ratio:1;border-radius:50%;background:#f59e0b;box-shadow:0 6px 24px rgba(0,0,0,.5);position:relative}
+#clock .pb2::after{content:"";position:absolute;left:38%;top:28%;border-style:solid;border-width:clamp(11px,3.2vw,14px) 0 clamp(11px,3.2vw,14px) clamp(17px,5vw,22px);border-color:transparent transparent transparent #111827}
+#clock .demo.going .play,#clock .demo.done .play{opacity:0}
+#clock .dmsg{position:absolute;left:10px;right:10px;bottom:10px;padding:8px 10px;border-radius:8px;background:rgba(2,6,23,.9);color:#fbbf24;font:700 clamp(13px,3.6vw,15px)/1.3 Inter,system-ui,sans-serif;opacity:0;transition:opacity .4s}
+#clock .demo.done .dmsg{opacity:1}

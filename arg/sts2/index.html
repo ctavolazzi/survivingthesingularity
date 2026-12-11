@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surviving the Singularity</title>
+<meta name="claude:search" content="A dark website with a live countdown to AGI, real photographs of robots already at work, a daily list of AI research papers, a map of land being bought up, and a box asking what you noticed. Navy and amber, with a bracketed SURVIVE button. An in-world site for a story.">
+<!--
+  You found the sheet. Good.
+  Keep everything. Write the date on it.
+  E.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: the existing StS site, kept; urgent, factual, nothing sold.
+   IDEA: a public clock somebody started and keeps running.
+   PICTURE: the countdown itself, then real machines already at work.
+   COLOUR and TYPE: the site's own navy #020617 and amber #f59e0b; Inter 900 caps, JetBrains Mono labels.
+   LAYOUT: the current homepage order, with the book and author language taken out. */
+:root{color-scheme:dark;--bg:#020617;--bg2:#0f172a;--surface:rgba(30,41,59,.5);--border:rgba(148,163,184,.1);--border-mid:rgba(148,163,184,.18);--amber:#f59e0b;--amber-l:#fbbf24;--red:#ef4444;--t1:#f1f5f9;--t2:#dde4ef;--t3:#94a3b8;--t4:#64748b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--t1);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(59,130,246,.10),transparent 60%),linear-gradient(rgba(148,163,184,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.035) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.inner{max-width:1100px;margin:0 auto;padding:0 max(1.5rem,4vw)}
+.label{font:700 12px/1 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);display:inline-flex;align-items:center;gap:8px;margin-bottom:14px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px var(--amber)}
+@media(prefers-reduced-motion:no-preference){.dot{animation:pulse 2s infinite}@keyframes pulse{50%{opacity:.35}}}
+h2{font-size:clamp(28px,4.4vw,44px);line-height:1.08;font-weight:900;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.sub{color:var(--t3);max-width:62ch;margin:0}
+
+/* nav */
+.nav{position:sticky;top:12px;z-index:9;display:flex;justify-content:center;padding:0 12px}
+.pill{display:flex;align-items:center;gap:4px;background:rgba(15,23,42,.82);backdrop-filter:blur(12px);border:1px solid var(--border-mid);border-radius:999px;padding:6px 6px 6px 18px;max-width:100%}
+.pill .sts{font:700 15px "JetBrains Mono",monospace;letter-spacing:.14em;margin-right:8px;text-decoration:none}
+.pill a.l{color:var(--t3);text-decoration:none;font-size:15px;padding:10px 12px;white-space:nowrap}
+.pill a.l:hover,.pill a.l:focus-visible{color:var(--t1)}
+.survive{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--amber);color:#111827;font:700 15px "JetBrains Mono",monospace;letter-spacing:.08em;text-decoration:none;white-space:nowrap;box-shadow:0 0 24px rgba(245,158,11,.35)}
+.survive:hover,.survive:focus-visible{background:var(--amber-l);outline:none}
+@media(max-width:560px){.pill a.l{display:none}}
+
+/* countdown */
+.clock{text-align:center;padding:clamp(56px,9vw,96px) 0 clamp(40px,6vw,64px);border-bottom:1px solid var(--border)}
+.clock h1{font-size:clamp(34px,8.4vw,80px);font-weight:900;text-transform:uppercase;letter-spacing:.06em;line-height:1;margin:0 0 clamp(22px,3vw,34px)}
+.clock h1 span{color:var(--amber)}
+.cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(5px,1.8vw,14px)}
+.blk{display:flex;flex-direction:column;align-items:center;gap:10px}
+.val{display:flex;align-items:center;justify-content:center;width:clamp(56px,15vw,100px);height:clamp(56px,15vw,100px);background:var(--surface);border:1px solid rgba(148,163,184,.12);font:900 clamp(22px,5.6vw,46px)/1 "JetBrains Mono",monospace;font-variant-numeric:tabular-nums}
+.blk.acc .val{color:var(--amber);border-color:rgba(245,158,11,.3);background:rgba(245,158,11,.06);box-shadow:2px 2px 0 rgba(245,158,11,.15)}
+.blk.sec .val{color:var(--t2)}
+.lab{font:700 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--t4)}
+.sep{font:700 clamp(18px,4vw,30px) "JetBrains Mono",monospace;color:rgba(245,158,11,.3);padding-top:clamp(14px,4vw,30px)}
+.target{margin:22px 0 0;font:500 13px "JetBrains Mono",monospace;color:var(--t3);letter-spacing:.04em}
+
+section{padding:clamp(56px,8vw,96px) 0;border-bottom:1px solid var(--border)}
+.head{margin-bottom:clamp(26px,4vw,40px)}
+
+/* evidence */
+.grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
+.cell{margin:0;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border-mid);border-radius:14px;overflow:hidden}
+.media{aspect-ratio:4/3;overflow:hidden;background:var(--bg2)}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.big{grid-row:1/4}.big .media{aspect-ratio:auto;flex:1;min-height:280px}
+.wide{grid-column:2/4}.wide .media{aspect-ratio:16/6}
+figcaption{padding:12px 14px 14px;display:grid;gap:2px}
+figcaption b{font-size:15px}figcaption span{font-size:13px;color:var(--t3);line-height:1.45}
+@media(max-width:700px){.grid{grid-template-columns:1fr 1fr}.big{grid-row:auto;grid-column:1/3}.big .media{aspect-ratio:16/9;min-height:0;flex:none}.wide{grid-column:1/3}.wide .media{aspect-ratio:16/8}}
+
+/* watching */
+.sig{list-style:none;margin:0;padding:0;border-top:1px solid var(--border-mid)}
+.sig li{border-bottom:1px solid var(--border-mid)}
+.sig a{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 4px;text-decoration:none}
+.sig a:hover b,.sig a:focus-visible b{color:var(--amber)}
+.sig .d{font:500 13px "JetBrains Mono",monospace;color:var(--t3);white-space:nowrap}
+.sig b{font-weight:500;line-height:1.45}
+.tag{font:700 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);border:1px solid rgba(245,158,11,.3);padding:3px 7px;white-space:nowrap}
+@media(max-width:600px){.sig a{grid-template-columns:1fr auto;gap:6px 12px}.sig b{grid-column:1/3;grid-row:2}}
+
+/* map */
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center}
+.map{background:var(--bg2);border:1px solid var(--border-mid);border-radius:14px;overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.facts{display:grid;gap:18px}
+.fact .n{font:900 clamp(40px,6vw,60px)/1 Inter,sans-serif;color:var(--t1);letter-spacing:-.03em}
+.fact .n.a{color:var(--amber)}
+.fact p{margin:6px 0 0;color:var(--t3);font-size:15px}
+@media(max-width:760px){.mapwrap{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}}
+
+/* notice */
+form{display:grid;gap:14px;max-width:720px}
+textarea{width:100%;min-height:140px;background:var(--surface);border:1px solid var(--border-mid);color:var(--t1);font:16px/1.6 Inter,sans-serif;padding:14px 16px;resize:vertical}
+textarea:focus{outline:2px solid var(--amber);outline-offset:1px}
+.row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{min-height:46px;padding:0 20px;background:transparent;border:1px solid var(--amber);color:var(--amber);font:700 14px "JetBrains Mono",monospace;letter-spacing:.06em;cursor:pointer}
+.btn:hover,.btn:focus-visible{background:rgba(245,158,11,.1);outline:none}
+#kept{color:var(--t2);font-size:14px}
+.small{font-size:12px;color:var(--t4)}
+
+/* end */
+.end{text-align:center;padding:clamp(64px,10vw,120px) 0}
+.end .survive{font-size:20px;min-height:56px;padding:0 30px}
+footer{padding:26px 0 40px}
+footer .inner{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;font-size:13px;color:var(--t4)}
+footer a,footer button{all:unset;cursor:pointer;color:var(--t3);text-decoration:underline;text-underline-offset:3px;min-height:28px}
+footer a:hover,footer button:hover{color:var(--amber)}
+footer :focus-visible{outline:2px solid var(--amber)}
+dialog{border:1px solid var(--border-mid);background:var(--bg2);color:var(--t1);padding:28px;max-width:min(540px,92vw)}
+dialog::backdrop{background:rgba(2,6,23,.75)}
+dialog h3{margin:0 0 12px;font-size:22px}
+dialog p{color:var(--t2);margin:0 0 12px}
+</style>
+</head>
+<body>
+<div class="nav"><nav class="pill" aria-label="Main">
+  <a class="sts" href="#top">STS</a>
+  <a class="l" href="#watching">Watching</a>
+  <a class="l" href="#map">The map</a>
+  <a class="survive" href="#survive">[ SURVIVE ]</a>
+</nav></div>
+
+<main id="top">
+<div class="clock"><div class="inner">
+  <span class="label"><span class="dot"></span>The clock is running</span>
+  <h1>Countdown to <span>AGI</span></h1>
+  <div class="cd" role="timer" aria-label="Time until November 25, 2027">
+    <div class="blk acc"><span class="val" id="y">-</span><span class="lab">Years</span></div><span class="sep" aria-hidden="true">:</span>
+    <div class="blk"><span class="val" id="d">---</span><span class="lab">Days</span></div><span class="sep" aria-hidden="true">:</span>
+    <div class="blk"><span class="val" id="h">--</span><span class="lab">Hrs</span></div><span class="sep" aria-hidden="true">:</span>
+    <div class="blk"><span class="val" id="m">--</span><span class="lab">Min</span></div><span class="sep" aria-hidden="true">:</span>
+    <div class="blk sec"><span class="val" id="s">--</span><span class="lab">Sec</span></div>
+  </div>
+  <p class="target">Thanksgiving. November 25, 2027.</p>
+</div></div>
+
+<section aria-labelledby="ev"><div class="inner">
+  <div class="head">
+    <span class="label">The evidence</span>
+    <h2 id="ev">Stop imagining the future.<br>Look at the present.</h2>
+  </div>
+  <div class="grid">
+    <figure class="cell big"><div class="media"><img src="intro-asimo.webp" alt="Honda ASIMO humanoid robot walking"></div><figcaption><b>It started with a walk</b><span>ASIMO, 2000. The proof that machines could move through our world.</span></figcaption></figure>
+    <figure class="cell"><div class="media"><img src="ch02-waymo.webp" alt="Waymo autonomous vehicle driving on a city street"></div><figcaption><b>Then it learned to drive</b><span>Paid rides, no driver, every day.</span></figcaption></figure>
+    <figure class="cell"><div class="media"><img src="ch04-da-vinci.webp" alt="da Vinci surgical robot in an operating room"></div><figcaption><b>To operate</b><span>Robot-assisted surgery, controlled by a trained surgeon.</span></figcaption></figure>
+    <figure class="cell"><div class="media"><img src="ch11-spot.webp" alt="Boston Dynamics Spot robot walking on a forest trail"></div><figcaption><b>To leave the pavement</b><span>Off the factory floor and into the field.</span></figcaption></figure>
+    <figure class="cell"><div class="media"><img src="ch12-farmbot-watering.webp" alt="FarmBot machine watering garden beds"></div><figcaption><b>To grow food</b><span>An open-source robot that plants, waters, and weeds.</span></figcaption></figure>
+    <figure class="cell wide"><div class="media"><img src="ch10-nyse.webp" alt="New York Stock Exchange trading floor screens"></div><figcaption><b>And to automate trading</b><span>Algorithms execute trades; people and institutions set the rules.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="watching" aria-labelledby="wt"><div class="inner">
+  <div class="head">
+    <span class="label"><span class="dot"></span>Swept daily</span>
+    <h2 id="wt">Watching</h2>
+    <p class="sub">New AI research, every day, with the date.</p>
+  </div>
+  <ul class="sig" id="sig"></ul>
+</div></section>
+
+<section id="map" aria-labelledby="mp"><div class="inner">
+  <div class="head">
+    <span class="label">Three counties north of the bay</span>
+    <h2 id="mp">Somebody is buying the valley.</h2>
+  </div>
+  <div class="mapwrap">
+    <div class="map">
+      <svg viewBox="0 0 640 440" role="img" aria-label="Map of three counties: fifty-three parcels marked in red, growing toward each other around one empty forty-acre parcel, and an unmarked dairy to the south">
+        <defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="rgba(148,163,184,.08)"/></pattern></defs>
+        <rect width="640" height="440" fill="url(#g)"/>
+        <path d="M40 120 C140 90 230 170 300 150 S470 60 600 110" fill="none" stroke="#64748b" stroke-dasharray="5 7"/>
+        <path d="M60 320 C170 290 260 350 360 320 S520 260 610 290" fill="none" stroke="#64748b" stroke-dasharray="5 7"/>
+        <path d="M110 10 C130 120 90 210 150 280 S230 380 210 440" fill="none" stroke="#3b82f6" stroke-width="3" opacity=".55"/>
+        <g id="parcels" fill="#ef4444" fill-opacity=".62"></g>
+        <rect x="354" y="198" width="42" height="32" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="404" y="210" fill="#f59e0b" font-family="JetBrains Mono" font-size="15" font-weight="700">40 ACRES</text>
+        <text x="404" y="230" fill="#94a3b8" font-family="JetBrains Mono" font-size="14">NOT FOR SALE</text>
+        <circle cx="300" cy="392" r="9" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <text x="318" y="397" fill="#94a3b8" font-family="JetBrains Mono" font-size="14">DAIRY</text>
+        <text x="24" y="34" fill="#64748b" font-family="JetBrains Mono" font-size="13">CLOVERDALE</text>
+      </svg>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="n">53</div><p>parcels, eleven companies. None of them have his name on them.</p></div>
+      <div class="fact"><div class="n a">1</div><p>forty-acre hole in the middle. Put in a trust that can never be sold to them.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section aria-labelledby="nt"><div class="inner">
+  <div class="head">
+    <span class="label">Write it down, with the date</span>
+    <h2 id="nt">What did you notice?</h2>
+    <p class="sub">Something small. Something a little bit off.</p>
+  </div>
+  <form id="f">
+    <label for="t" class="small">What you noticed</label>
+    <textarea id="t" required></textarea>
+    <div class="row"><button class="btn" type="submit">Write it down</button><span id="kept" role="status"></span></div>
+    <span class="small">Preview: what you write stays on this device.</span>
+  </form>
+</div></section>
+
+<div class="end" id="survive"><div class="inner">
+  <a class="survive" href="https://thecoffeejesus.com/book-sample/">[ SURVIVE ]</a>
+</div></div>
+</main>
+
+<footer><div class="inner">
+  <button id="fiction">This is a work of fiction</button>
+  <a href="https://survivingthesingularity.com/terms">Terms</a>
+  <a href="https://survivingthesingularity.com/disclaimer">Disclaimer</a>
+  <a href="https://survivingthesingularity.com/policies">Privacy</a>
+</div></footer>
+
+<dialog id="fd" aria-labelledby="fh">
+  <h3 id="fh">This is a work of fiction.</h3>
+  <p>Claypot, PorusAI, Silvana, and Chat Horizon are invented. So are Rod Code, Porchlight, Sparrow, and every person in these pages.</p>
+  <p class="small">Draft wording, waiting on the author.</p>
+  <button class="btn" id="fc">Close</button>
+</dialog>
+
+<script>
+{
+const T=new Date('2027-11-25T00:00:00Z');
+const el=id=>document.getElementById(id);
+const tick=()=>{let diff=T-Date.now();if(diff<0)diff=0;let s=Math.floor(diff/1000);
+  const sec=s%60;s=Math.floor(s/60);const min=s%60;s=Math.floor(s/60);const hr=s%24;s=Math.floor(s/24);
+  el('y').textContent=Math.floor(s/365);el('d').textContent=s%365;el('h').textContent=String(hr).padStart(2,'0');el('m').textContent=String(min).padStart(2,'0');el('s').textContent=String(sec).padStart(2,'0');};
+tick();setInterval(tick,1000);
+const SIG=[{"d": "2026-12-09", "t": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving", "u": "https://arxiv.org/abs/2612.14725", "g": "Research"}, {"d": "2026-12-09", "t": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification", "u": "https://arxiv.org/abs/2612.14731", "g": "Research"}, {"d": "2026-12-09", "t": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era", "u": "https://arxiv.org/abs/2612.14701", "g": "Research"}, {"d": "2026-12-08", "t": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution", "u": "https://arxiv.org/abs/2612.12514", "g": "Agents"}, {"d": "2026-12-07", "t": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems", "u": "https://arxiv.org/abs/2612.10794", "g": "Agents"}, {"d": "2026-12-07", "t": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions", "u": "https://arxiv.org/abs/2612.10434", "g": "Agents"}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};
+el('sig').innerHTML=SIG.map(s=>`<li><a href="${esc(s.u)}"><span class="d">${fmt(s.d)}</span><b>${esc(s.t)}</b><span class="tag">${esc(s.g)}</span></a></li>`).join('');
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const P=[];let n=0;
+while(P.length<53&&n<5000){n++;
+  const a=rnd()*Math.PI*2,r=40+rnd()*170,x=374+Math.cos(a)*r*1.35,y=213+Math.sin(a)*r*.8,w=14+rnd()*26,h=10+rnd()*20;
+  if(x<150||x>600||y<40||y>350)continue;
+  if(Math.abs(x-374)<50&&Math.abs(y-213)<42)continue;
+  if(x>396&&x<540&&y>188&&y<242)continue;
+  if(P.some(p=>Math.abs(p.x-x)<(p.w+w)/2+3&&Math.abs(p.y-y)<(p.h+h)/2+3))continue;
+  P.push({x,y,w,h,t:(rnd()-.5)*10});}
+el('parcels').innerHTML=P.map(p=>`<rect x="${(p.x-p.w/2).toFixed(1)}" y="${(p.y-p.h/2).toFixed(1)}" width="${p.w.toFixed(1)}" height="${p.h.toFixed(1)}" transform="rotate(${p.t.toFixed(1)} ${p.x.toFixed(1)} ${p.y.toFixed(1)})"/>`).join('');
+const KEY='sts-noticed';let saved=[];try{saved=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+if(saved.length)el('kept').textContent=saved.length+' written down.';
+el('f').addEventListener('submit',e=>{e.preventDefault();const v=el('t').value.trim();if(!v)return;
+  saved.push({d:new Date().toLocaleDateString(),v});try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}
+  el('t').value='';el('kept').textContent='Written down. '+saved.length+'.';});
+const fd=el('fd');
+el('fiction').addEventListener('click',()=>{try{fd.showModal()}catch(e){fd.setAttribute('open','')}});
+el('fc').addEventListener('click',()=>fd.close());
+}
+</script>
+</body>
+</html>

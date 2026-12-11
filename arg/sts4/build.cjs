@@ -27,7 +27,7 @@ ${rd('parts/opening.html')}
 ${rd('parts/site.html')}
 ${rd('parts/world.html')}
 <script src="vendor/numberflow.js"></script>
-<script src="vendor/baffle.min.js"></script>
+<script src="vendor/anime.min.js"></script>
 <script>
 ${rd('parts/field.js')}
 ${rd('parts/app.js')}

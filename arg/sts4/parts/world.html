@@ -4,22 +4,23 @@
   <span class="live" aria-label="Time left until Thanksgiving 2027"><i aria-hidden="true"></i><span id="mini">--</span></span>
 </header>
 
-<main class="list">
+<div class="sheet" id="sheet">
+<main class="list" id="front">
   <h1 class="ask" id="ask" aria-live="polite">Which one are we on?</h1>
   <ol class="stages" id="stages">
-    <li data-n="1" data-when="2023">
+    <li data-n="1" data-on="2023-03-01" data-label="2023">
       <button type="button" class="row"><span class="n">1</span><span class="t"><b>The Cash Grab.</b> They put a coin slot on it.</span><span class="st"></span></button>
       <p class="ev" hidden>“Starting next quarter, that trust becomes their superpower.”<i>Claypot, all hands</i></p>
     </li>
-    <li data-n="2" data-when="Jun 12, 2026">
+    <li data-n="2" data-on="2026-06-12">
       <button type="button" class="row"><span class="n">2</span><span class="t"><b>The Panic and the Plug.</b> It gets loose. Somebody important starts losing money and somebody reaches for the off switch.</span><span class="st"></span></button>
       <p class="ev" hidden>The big models went dark. Worldwide. On a Friday.<i>Rod Code: Offline</i></p>
     </li>
-    <li data-n="3" data-when="Jun 30, 2026">
+    <li data-n="3" data-on="2026-06-30">
       <button type="button" class="row"><span class="n">3</span><span class="t"><b>The Adults Step In.</b> The people with pagers turn it back on.</span><span class="st"></span></button>
       <p class="ev" hidden>Eighteen days dark. Then they turned it back on.<i>Rod Code: Back on</i></p>
     </li>
-    <li data-n="4">
+    <li data-n="4" data-on="2027-03-01">
       <button type="button" class="row"><span class="n">4</span><span class="t"><b>The End of the Deal.</b> You work, you eat. That’s been the deal forever. It stops being the deal and nobody has written the next one.</span><span class="st"></span></button>
     </li>
     <li data-n="5">
@@ -33,7 +34,15 @@
     </li>
   </ol>
   <p class="end">Past Stage 7 I don’t have paper big enough. Nobody does.<i>E.M.</i></p>
+  <p class="pg">p. 14 <button type="button" class="over" data-flip>(over)</button></p>
 </main>
+<section class="list back" id="back" hidden aria-label="The back of the page">
+  <p class="bk">It won’t take the machines away first. It takes the people who see it coming, out of the world everyone they love still lives in.</p>
+  <p class="when">Sunday, 9:40</p>
+  <p class="end"><i>E.M.</i></p>
+  <p class="pg">p. 15 <button type="button" class="over" data-flip>(over)</button></p>
+</section>
+</div>
 
 <footer class="fic"><p>This is a work of fiction from the novel <a href="https://survivingthesingularity.com/" target="_blank" rel="noopener">Surviving the Singularity</a>. Every company, product and person named here is invented.</p></footer>
 </div>

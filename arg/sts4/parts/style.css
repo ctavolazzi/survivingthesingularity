@@ -59,6 +59,14 @@ li.ok .n::after{content:'✓';display:block;margin-top:6px;font-size:14px}
 li.next .st::after{content:'';display:inline-block;width:.55em;height:1em;margin-left:6px;vertical-align:-2px;background:var(--amb)}
 .ev{margin:0 0 16px calc(2.2ch + 18px);padding:12px 14px;border-left:2px solid var(--amb);background:var(--k2);font:500 clamp(15px,4.2vw,17px)/1.45 var(--dp)}
 .ev i{display:block;margin-top:8px;font:500 11px/1 var(--mo);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.pg{margin:28px 0 0;text-align:right;font:500 11px/1 var(--mo);letter-spacing:.1em;color:var(--dim)}
+.over{all:unset;cursor:pointer;display:inline-block;padding:14px 4px;margin:-14px -4px;color:var(--dim)}
+.over:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
+.back{min-height:calc(100svh - 46px);display:flex;flex-direction:column;justify-content:center}
+.bk{margin:0;font:700 clamp(24px,7vw,36px)/1.25 var(--dp);letter-spacing:-.01em}
+.when{margin:22px 0 0;font:500 12px/1 var(--mo);letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.back .end{margin-top:18px}
+li.new .st{color:var(--red)}
 .end{margin:34px 0 0;font:700 clamp(17px,4.8vw,20px)/1.45 var(--mo);color:var(--ink)}
 .end i{display:block;margin-top:12px;font-style:normal;letter-spacing:.2em;color:var(--amb)}
 .fic{padding:28px max(18px,5vw) max(28px,env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--ln)}

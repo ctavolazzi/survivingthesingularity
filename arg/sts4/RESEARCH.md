@@ -269,5 +269,12 @@ What was built from it
 - View transitions between the three screens (iOS 18 and up; a plain swap elsewhere).
 - Kept: one question before the reveal (the competition never asks), date stamps in mono (ai-2027), one sentence a
   screen (Doomsday Clock).
-- Next candidates, not built: a stage that unlocks on a date so the page changes between visits (Vault 33); a clue
-  in the fine print (TCKR); anime.js in place of baffle.
+- Built next (same day, CT: "Do it"):
+  - Dated stages (Vault 33): each stage carries a date (data-on, Pacific). A stage is done once its date passes; the
+    answer line counts them. A return visit skips the question and stamps New, in red, on a stage done since the last
+    visit (localStorage; works without it). Stage 4's date, 2027-03-01, is a placeholder for CT. ?at=YYYY-MM-DD
+    previews another day.
+  - A clue in the fine print (TCKR): "p. 14 (over)" under the list. It turns the page over (two 350 ms halves) to the
+    line Elijah writes under the stages after his mother's call: "It won't take the machines away first..."
+  - anime.js 5.0.1 (MIT) animate and scrambleText, bundled with esbuild as vendor/anime.min.js (16 KB gzip), in place
+    of baffle (unmaintained since 2016).

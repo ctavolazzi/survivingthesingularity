@@ -1,4 +1,5 @@
 /* THE FIELD: one artistic layer behind every screen (RESEARCH.md 11).
+   Only on the countdown: it fades out at Enter so it never sits behind reading text (CT, 2026-12-11).
    An ordered-dither (Bayer 8x8) glow rising from the bottom like a horizon, drawn at 3 CSS px a dot so it reads as print.
    Slow noise moves through it; a finger brightens it; key moments send one ring up from the bottom.
    Our own shader, no library. Low resolution, 30 fps, paused when hidden, still under reduced motion. */
@@ -18,7 +19,7 @@ void main(){
   vec2 px=gl_FragCoord.xy,uv=px/r;float as=r.x/r.y;vec2 q=vec2(uv.x*as,uv.y);
   float f=fbm(q*2.2+vec2(t*.02,-t*.035));
   float g=fbm(q*4.5+f*1.6+vec2(-t*.012,t*.024));
-  float hz=smoothstep(.55,0.,uv.y);
+  float hz=smoothstep(.45,0.,uv.y);
   float v=hz*hz*(.42+1.9*(g-.45))*hz;
   vec2 d=(uv-tp.xy)*vec2(as,1.);v+=tp.z*.42*exp(-dot(d,d)*22.);
   if(p>0.){float rr=length((uv-vec2(.5,-.05))*vec2(as,1.));v+=.5*(1.-p)*exp(-pow((rr-p*1.7)*8.,2.));}
@@ -47,8 +48,10 @@ const draw=now=>{
 let raf=0;
 const loop=now=>{raf=requestAnimationFrame(loop);if(now-last<33)return;last=now;draw(now)};
 if(RM){k=kTo;draw(0)}else raf=requestAnimationFrame(loop);
-document.addEventListener('visibilitychange',()=>{if(RM)return;cancelAnimationFrame(raf);if(!document.hidden)raf=requestAnimationFrame(loop)});
+document.addEventListener('visibilitychange',()=>{if(RM||gone)return;cancelAnimationFrame(raf);if(!document.hidden)raf=requestAnimationFrame(loop)});
 if(!RM)addEventListener('pointermove',e=>{tx=e.clientX/innerWidth;ty=1-e.clientY/innerHeight;ts=Math.min(1,ts+.12)},{passive:true});
 if(!RM)addEventListener('pointerdown',e=>{tx=e.clientX/innerWidth;ty=1-e.clientY/innerHeight;ts=1},{passive:true});
-return{level(v){kTo=v;if(RM){k=v;draw(0)}},pulse(){if(!RM)pulse=0}};
+let gone=false;
+const off=()=>{if(gone)return;gone=true;c.style.opacity='0';setTimeout(()=>{cancelAnimationFrame(raf);c.remove()},RM?0:450)};
+return{level(v){kTo=v;if(RM){k=v;draw(0)}},pulse(){if(!RM&&!gone)pulse=0},off};
 })();

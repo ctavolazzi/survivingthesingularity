@@ -19,7 +19,7 @@
 html{background:var(--bk)}
 body{margin:0;background:transparent;color:var(--ink);font:400 18px/1.5 var(--dp);overflow-x:clip;-webkit-font-smoothing:antialiased}
 [hidden]{display:none!important}
-#field{position:fixed;inset:0;width:100%;height:100%;z-index:-1;image-rendering:pixelated;opacity:.55;pointer-events:none}
+#field{position:fixed;inset:0;width:100%;height:100%;z-index:-1;image-rendering:pixelated;opacity:.55;pointer-events:none;transition:opacity .4s}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:var(--x1)}
 number-flow{font-variant-numeric:tabular-nums}
 
@@ -178,6 +178,7 @@ li.new .st{color:var(--red)}
 <script src="vendor/anime.min.js"></script>
 <script>
 /* THE FIELD: one artistic layer behind every screen (RESEARCH.md 11).
+   Only on the countdown: it fades out at Enter so it never sits behind reading text (CT, 2026-12-11).
    An ordered-dither (Bayer 8x8) glow rising from the bottom like a horizon, drawn at 3 CSS px a dot so it reads as print.
    Slow noise moves through it; a finger brightens it; key moments send one ring up from the bottom.
    Our own shader, no library. Low resolution, 30 fps, paused when hidden, still under reduced motion. */
@@ -197,7 +198,7 @@ void main(){
   vec2 px=gl_FragCoord.xy,uv=px/r;float as=r.x/r.y;vec2 q=vec2(uv.x*as,uv.y);
   float f=fbm(q*2.2+vec2(t*.02,-t*.035));
   float g=fbm(q*4.5+f*1.6+vec2(-t*.012,t*.024));
-  float hz=smoothstep(.55,0.,uv.y);
+  float hz=smoothstep(.45,0.,uv.y);
   float v=hz*hz*(.42+1.9*(g-.45))*hz;
   vec2 d=(uv-tp.xy)*vec2(as,1.);v+=tp.z*.42*exp(-dot(d,d)*22.);
   if(p>0.){float rr=length((uv-vec2(.5,-.05))*vec2(as,1.));v+=.5*(1.-p)*exp(-pow((rr-p*1.7)*8.,2.));}
@@ -226,10 +227,12 @@ const draw=now=>{
 let raf=0;
 const loop=now=>{raf=requestAnimationFrame(loop);if(now-last<33)return;last=now;draw(now)};
 if(RM){k=kTo;draw(0)}else raf=requestAnimationFrame(loop);
-document.addEventListener('visibilitychange',()=>{if(RM)return;cancelAnimationFrame(raf);if(!document.hidden)raf=requestAnimationFrame(loop)});
+document.addEventListener('visibilitychange',()=>{if(RM||gone)return;cancelAnimationFrame(raf);if(!document.hidden)raf=requestAnimationFrame(loop)});
 if(!RM)addEventListener('pointermove',e=>{tx=e.clientX/innerWidth;ty=1-e.clientY/innerHeight;ts=Math.min(1,ts+.12)},{passive:true});
 if(!RM)addEventListener('pointerdown',e=>{tx=e.clientX/innerWidth;ty=1-e.clientY/innerHeight;ts=1},{passive:true});
-return{level(v){kTo=v;if(RM){k=v;draw(0)}},pulse(){if(!RM)pulse=0}};
+let gone=false;
+const off=()=>{if(gone)return;gone=true;c.style.opacity='0';setTimeout(()=>{cancelAnimationFrame(raf);c.remove()},RM?0:450)};
+return{level(v){kTo=v;if(RM){k=v;draw(0)}},pulse(){if(!RM&&!gone)pulse=0},off};
 })();
 
 {
@@ -248,9 +251,9 @@ const tick=()=>{const now=Date.now(),sec=Math.floor(now/1000);if(sec!==last){las
 tick();
 
 /* three screens: the clock, the bet, the world */
-const F=window.FIELD,LV={clock:1,bet:.8,world:.22};
+const F=window.FIELD;
 const swap=id=>{for(const s of ['clock','bet','world'])$(s).hidden=s!==id;scrollTo(0,0)};
-const show=id=>{if(F){F.level(LV[id]);F.pulse()}
+const show=id=>{if(F&&id!=='clock')F.off();
   if(document.startViewTransition&&!RM){const v=document.startViewTransition(()=>swap(id));v.ready.catch(()=>{});v.finished.catch(()=>{})}else swap(id)};
 $('go').addEventListener('click',()=>show('bet'));
 $('survive').addEventListener('click',()=>show('world'));
@@ -287,14 +290,14 @@ const answer=pick=>{
   if(answered)return;answered=true;
   $('stages').classList.add('done');pick.classList.add('pick');ask.classList.add('a');
   store.save({guess:+pick.dataset.n});
-  scramble();if(F)F.pulse();
+  scramble();
   settle(true,[]);
 };
 if(store.v.guess){ /* a return visit */
   answered=true;$('stages').classList.add('done');ask.classList.add('a');ask.textContent=txt;
   const fresh=rows.filter(isDone).map(li=>+li.dataset.n).filter(n=>!seen.has(n));
   settle(false,fresh);
-  if(fresh.length)$('survive').addEventListener('click',()=>{setTimeout(()=>{scramble();if(F)F.pulse()},RM?0:500)},{once:true});
+  if(fresh.length)$('survive').addEventListener('click',()=>{setTimeout(scramble,RM?0:500)},{once:true});
 }
 rows.forEach(li=>li.querySelector('button').addEventListener('click',()=>{
   if(!answered)return answer(li);
@@ -308,7 +311,6 @@ const turn=()=>{if(turning)return;turning=true;
   const from=$('front').hidden?$('back'):$('front'),to=from===$('front')?$('back'):$('front');
   const flip=()=>{from.hidden=true;to.hidden=false;sheet.scrollIntoView({block:'start'});to.querySelector('[data-flip]').focus({preventScroll:true})};
   if(RM||!sheet.animate){flip();turning=false;return}
-  if(F)F.pulse();
   sheet.animate([{transform:'perspective(1200px) rotateY(0)'},{transform:'perspective(1200px) rotateY(90deg)'}],{duration:350,easing:'cubic-bezier(.4,0,1,1)'}).onfinish=()=>{
     flip();sheet.animate([{transform:'perspective(1200px) rotateY(-90deg)'},{transform:'perspective(1200px) rotateY(0)'}],{duration:350,easing:'cubic-bezier(0,0,.2,1)'}).onfinish=()=>{turning=false}};
 };

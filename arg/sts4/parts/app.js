@@ -14,9 +14,9 @@ const tick=()=>{const now=Date.now(),sec=Math.floor(now/1000);if(sec!==last){las
 tick();
 
 /* three screens: the clock, the bet, the world */
-const F=window.FIELD,LV={clock:1,bet:.8,world:.22};
+const F=window.FIELD;
 const swap=id=>{for(const s of ['clock','bet','world'])$(s).hidden=s!==id;scrollTo(0,0)};
-const show=id=>{if(F){F.level(LV[id]);F.pulse()}
+const show=id=>{if(F&&id!=='clock')F.off();
   if(document.startViewTransition&&!RM){const v=document.startViewTransition(()=>swap(id));v.ready.catch(()=>{});v.finished.catch(()=>{})}else swap(id)};
 $('go').addEventListener('click',()=>show('bet'));
 $('survive').addEventListener('click',()=>show('world'));
@@ -53,14 +53,14 @@ const answer=pick=>{
   if(answered)return;answered=true;
   $('stages').classList.add('done');pick.classList.add('pick');ask.classList.add('a');
   store.save({guess:+pick.dataset.n});
-  scramble();if(F)F.pulse();
+  scramble();
   settle(true,[]);
 };
 if(store.v.guess){ /* a return visit */
   answered=true;$('stages').classList.add('done');ask.classList.add('a');ask.textContent=txt;
   const fresh=rows.filter(isDone).map(li=>+li.dataset.n).filter(n=>!seen.has(n));
   settle(false,fresh);
-  if(fresh.length)$('survive').addEventListener('click',()=>{setTimeout(()=>{scramble();if(F)F.pulse()},RM?0:500)},{once:true});
+  if(fresh.length)$('survive').addEventListener('click',()=>{setTimeout(scramble,RM?0:500)},{once:true});
 }
 rows.forEach(li=>li.querySelector('button').addEventListener('click',()=>{
   if(!answered)return answer(li);
@@ -74,7 +74,6 @@ const turn=()=>{if(turning)return;turning=true;
   const from=$('front').hidden?$('back'):$('front'),to=from===$('front')?$('back'):$('front');
   const flip=()=>{from.hidden=true;to.hidden=false;sheet.scrollIntoView({block:'start'});to.querySelector('[data-flip]').focus({preventScroll:true})};
   if(RM||!sheet.animate){flip();turning=false;return}
-  if(F)F.pulse();
   sheet.animate([{transform:'perspective(1200px) rotateY(0)'},{transform:'perspective(1200px) rotateY(90deg)'}],{duration:350,easing:'cubic-bezier(.4,0,1,1)'}).onfinish=()=>{
     flip();sheet.animate([{transform:'perspective(1200px) rotateY(-90deg)'},{transform:'perspective(1200px) rotateY(0)'}],{duration:350,easing:'cubic-bezier(0,0,.2,1)'}).onfinish=()=>{turning=false}};
 };

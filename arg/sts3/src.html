@@ -26,14 +26,14 @@ button{font:inherit;color:inherit}
 [hidden]{display:none!important}
 
 /* ---------- the clock ---------- */
-#clock{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px 64px;position:relative;cursor:pointer;
+#clock{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px max(14px,4vw) 64px;position:relative;cursor:pointer;
   background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(59,130,246,.10),transparent 60%),linear-gradient(rgba(148,163,184,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.035) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px}
-.cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(5px,1.8vw,14px)}
-.blk{display:flex;flex-direction:column;align-items:center;gap:10px}
-.val{display:flex;align-items:center;justify-content:center;width:clamp(56px,15vw,100px);height:clamp(56px,15vw,100px);background:var(--surface);border:1px solid rgba(148,163,184,.12);font:900 clamp(22px,5.6vw,46px)/1 "JetBrains Mono",monospace;font-variant-numeric:tabular-nums}
+.cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(3px,1.2vw,12px);width:100%;max-width:600px}
+.blk{flex:1 1 0;max-width:100px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.val{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;background:var(--surface);border:1px solid rgba(148,163,184,.12);font:900 clamp(17px,5.4vw,46px)/1 "JetBrains Mono",monospace;font-variant-numeric:tabular-nums}
 .blk.acc .val{color:var(--amber);border-color:rgba(245,158,11,.3);background:rgba(245,158,11,.06);box-shadow:2px 2px 0 rgba(245,158,11,.15)}
-.lab{font:700 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--t4)}
-.sep{font:700 clamp(18px,4vw,30px) "JetBrains Mono",monospace;color:rgba(245,158,11,.3);padding-top:clamp(14px,4vw,30px)}
+.lab{font:700 clamp(10px,2.9vw,12px) "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--t4)}
+.sep{flex:none;font:700 clamp(13px,3.4vw,30px)/1 "JetBrains Mono",monospace;color:rgba(245,158,11,.3);padding-top:clamp(12px,4.6vw,34px)}
 .beat{min-height:9.5em;margin-top:clamp(26px,5vw,44px);text-align:center;max-width:22em;display:flex;flex-direction:column;align-items:center;gap:12px}
 .when{font:700 13px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);min-height:1.2em}
 .what{font-weight:700;font-size:clamp(21px,5.2vw,32px);line-height:1.22;letter-spacing:-.01em;text-wrap:balance;margin:0}
@@ -58,7 +58,8 @@ button{font:inherit;color:inherit}
 
 /* ---------- the white page ---------- */
 #page{min-height:100dvh;display:flex;flex-direction:column}
-.ph{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:10px max(16px,3vw)}
+.ph{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:clamp(4px,2vw,10px);padding:10px max(14px,3vw)}
+@media(max-width:380px){.wm{font-size:14px}.mini{font-size:12px!important;padding:10px 2px!important}#nbBtn{padding:9px 8px!important;font-size:12px!important}}
 .wm{font-weight:700;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}
 .mini{all:unset;cursor:pointer;font:700 13px "JetBrains Mono",monospace;font-variant-numeric:tabular-nums;color:var(--ink2);padding:10px 6px;white-space:nowrap}
 .mini:hover,.mini:focus-visible{color:var(--amber-d)}

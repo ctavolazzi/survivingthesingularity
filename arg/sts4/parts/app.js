@@ -16,9 +16,13 @@ tick();
 /* three screens: the clock, the bet, the world */
 const F=window.FIELD;
 const swap=id=>{for(const s of ['clock','bet','world'])$(s).hidden=s!==id;scrollTo(0,0)};
-const show=id=>{if(F&&id!=='clock')F.off();
+const show=id=>{if(F&&id==='world')F.off();
   if(document.startViewTransition&&!RM){const v=document.startViewTransition(()=>swap(id));v.ready.catch(()=>{});v.finished.catch(()=>{})}else swap(id)};
-$('go').addEventListener('click',()=>show('bet'));
+/* Enter: the dots ripple out from the button and vanish with the wave, then the next screen */
+let going=false;
+$('go').addEventListener('click',()=>{if(going)return;going=true;
+  const b=$('go').getBoundingClientRect(),ms=F?F.ripple(b.left+b.width/2,b.top+b.height/2):0;
+  setTimeout(()=>show('bet'),ms)});
 $('survive').addEventListener('click',()=>show('world'));
 
 /* the list. Each stage has a date (data-on, Pacific); a stage is done once its date has passed, so the page

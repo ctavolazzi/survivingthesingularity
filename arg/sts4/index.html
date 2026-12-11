@@ -81,9 +81,18 @@ li.next .st::after{content:'';display:inline-block;width:.55em;height:1em;margin
 li.new .st{color:var(--red)}
 .end{margin:34px 0 0;font:700 clamp(17px,4.8vw,20px)/1.45 var(--mo);color:var(--ink)}
 .end i{display:block;margin-top:12px;font-style:normal;letter-spacing:.2em;color:var(--amb)}
-.fic{padding:28px max(18px,5vw) max(28px,env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--ln)}
-.fic a{color:var(--ink)}
-.fic p{margin:0 auto;max-width:440px;font:500 12px/1.5 var(--mo);color:var(--dim)}
+.foot{padding:28px max(18px,5vw) max(28px,env(safe-area-inset-bottom));border-top:1px solid var(--ln);text-align:center;font:500 12px/1.5 var(--mo);color:var(--dim)}
+.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin-bottom:10px}
+.foot a{display:inline-block;padding:10px 2px;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+.foot a:hover,.foot a:focus-visible{color:var(--amb)}
+.foot p{margin:0}
+.page{width:100%;max-width:600px;min-height:calc(100svh - 46px);margin:0 auto;padding:clamp(24px,5svh,48px) max(18px,5vw) 48px}
+.page h1{margin:18px 0 6px;font:700 clamp(28px,8vw,40px)/1.1 var(--dp);letter-spacing:-.02em;outline:none}
+.page p{margin:0 0 16px;font:400 clamp(16px,4.4vw,18px)/1.55 var(--dp);color:var(--ink)}
+.page .upd{margin-bottom:26px;font:500 11px/1 var(--mo);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.page a{color:var(--amb)}
+.page .full{margin-top:28px;font:500 13px/1.5 var(--mo)}
+.bk2{display:inline-block;padding:10px 0;font:700 12px/1 var(--mo);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
 
 @media(prefers-reduced-motion:no-preference){
   .cap,.cd,#go{animation:rise var(--x2) var(--exp) both}
@@ -171,7 +180,53 @@ li.new .st{color:var(--red)}
 </section>
 </div>
 
-<footer class="fic"><p>This is a work of fiction from the novel <a href="https://survivingthesingularity.com/" target="_blank" rel="noopener">Surviving the Singularity</a>. Every company, product and person named here is invented.</p></footer>
+<article class="page" id="p-about" hidden aria-labelledby="h-about">
+  <a class="bk2" href="#/">Back</a>
+  <h1 id="h-about" tabindex="-1">About</h1>
+  <p class="upd">Last updated: 11 December 2026</p>
+  <p>Surviving the Singularity is a novel by Christopher Tavolazzi. It is set now and runs to Thanksgiving 2027.</p>
+  <p>This page belongs to the story. The countdown, the seven stages and the notes signed E.M. come from the novel. The stages are dated as the story moves, so the list can change between visits.</p>
+  <p class="full"><a href="https://survivingthesingularity.com/about" target="_blank" rel="noopener">More about the book and its author</a></p>
+</article>
+<article class="page" id="p-privacy" hidden aria-labelledby="h-privacy">
+  <a class="bk2" href="#/">Back</a>
+  <h1 id="h-privacy" tabindex="-1">Privacy</h1>
+  <p class="upd">Last updated: 11 December 2026</p>
+  <p>This page’s own code sets no cookies, runs no analytics and asks you for nothing.</p>
+  <p>It keeps two things in your browser’s local storage, on your device only: the stage you guessed, and which stages you have already seen. That is how a return visit knows what is new. Clearing this site’s data in your browser removes them.</p>
+  <p>The fonts load from Google Fonts, so your browser contacts Google to fetch them. The service hosting this page may keep its own server logs.</p>
+  <p class="full"><a href="https://survivingthesingularity.com/policies" target="_blank" rel="noopener">The full privacy policy for survivingthesingularity.com</a></p>
+</article>
+<article class="page" id="p-terms" hidden aria-labelledby="h-terms">
+  <a class="bk2" href="#/">Back</a>
+  <h1 id="h-terms" tabindex="-1">Terms</h1>
+  <p class="upd">Last updated: 11 December 2026</p>
+  <p>This page is a work of fiction from the novel Surviving the Singularity. Every company, product and person named here is invented. Any resemblance to real companies, products or people is coincidental.</p>
+  <p>Dates on the list are events in the story, not reports of real events.</p>
+  <p>The words and design are © 2026 Christopher Tavolazzi. The page is provided as is.</p>
+  <p class="full"><a href="https://survivingthesingularity.com/terms" target="_blank" rel="noopener">The full terms of use for survivingthesingularity.com</a></p>
+</article>
+<article class="page" id="p-disclaimer" hidden aria-labelledby="h-disclaimer">
+  <a class="bk2" href="#/">Back</a>
+  <h1 id="h-disclaimer" tabindex="-1">Disclaimer</h1>
+  <p class="upd">Last updated: 11 December 2026</p>
+  <p>Everything on this page is fiction. The seven stages are a list written by a character, E.M.</p>
+  <p>Nothing here is professional advice of any kind: financial, legal, medical, career or otherwise.</p>
+  <p class="full"><a href="https://survivingthesingularity.com/disclaimer" target="_blank" rel="noopener">The full disclaimer for survivingthesingularity.com</a></p>
+</article>
+<article class="page" id="p-accessibility" hidden aria-labelledby="h-accessibility">
+  <a class="bk2" href="#/">Back</a>
+  <h1 id="h-accessibility" tabindex="-1">Accessibility</h1>
+  <p class="upd">Last updated: 11 December 2026</p>
+  <p>With reduced motion turned on in your device settings, nothing on this page animates and the background dots hold still.</p>
+  <p>Every control works with a keyboard and shows where focus is. Elijah’s answer is announced to screen readers when it appears.</p>
+  <p>Known gaps: the theme is dark only, some secondary text is muted, and the countdown is not announced as it ticks.</p>
+  <p class="full"><a href="https://survivingthesingularity.com/accessibility" target="_blank" rel="noopener">The full accessibility statement for survivingthesingularity.com</a></p>
+</article>
+<footer class="foot">
+  <nav aria-label="Site"><a href="#/about">About</a><a href="#/privacy">Privacy</a><a href="#/terms">Terms</a><a href="#/disclaimer">Disclaimer</a><a href="#/accessibility">Accessibility</a></nav>
+  <p>© 2026 Christopher Tavolazzi</p>
+</footer>
 </div>
 
 <script src="vendor/numberflow.js"></script>
@@ -335,6 +390,16 @@ const turn=()=>{if(turning)return;turning=true;
     flip();sheet.animate([{transform:'perspective(1200px) rotateY(-90deg)'},{transform:'perspective(1200px) rotateY(0)'}],{duration:350,easing:'cubic-bezier(0,0,.2,1)'}).onfinish=()=>{turning=false}};
 };
 document.querySelectorAll('[data-flip]').forEach(b=>b.addEventListener('click',turn));
+
+/* footer pages, each with its own address: #/about #/privacy #/terms #/disclaimer #/accessibility. #/ is the list. */
+const PAGES=['about','privacy','terms','disclaimer','accessibility'];
+const route=()=>{const m=location.hash.match(/^#\/([a-z]+)$/),id=m&&PAGES.includes(m[1])?m[1]:null;
+  if(id&&$('world').hidden){if(F)F.off();swap('world')}
+  $('sheet').hidden=!!id;
+  PAGES.forEach(p=>{$('p-'+p).hidden=p!==id});
+  if(id){scrollTo(0,0);$('h-'+id).focus({preventScroll:true})}
+};
+addEventListener('hashchange',route);route();
 }
 
 </script>

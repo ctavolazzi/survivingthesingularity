@@ -82,4 +82,14 @@ const turn=()=>{if(turning)return;turning=true;
     flip();sheet.animate([{transform:'perspective(1200px) rotateY(-90deg)'},{transform:'perspective(1200px) rotateY(0)'}],{duration:350,easing:'cubic-bezier(0,0,.2,1)'}).onfinish=()=>{turning=false}};
 };
 document.querySelectorAll('[data-flip]').forEach(b=>b.addEventListener('click',turn));
+
+/* footer pages, each with its own address: #/about #/privacy #/terms #/disclaimer #/accessibility. #/ is the list. */
+const PAGES=['about','privacy','terms','disclaimer','accessibility'];
+const route=()=>{const m=location.hash.match(/^#\/([a-z]+)$/),id=m&&PAGES.includes(m[1])?m[1]:null;
+  if(id&&$('world').hidden){if(F)F.off();swap('world')}
+  $('sheet').hidden=!!id;
+  PAGES.forEach(p=>{$('p-'+p).hidden=p!==id});
+  if(id){scrollTo(0,0);$('h-'+id).focus({preventScroll:true})}
+};
+addEventListener('hashchange',route);route();
 }

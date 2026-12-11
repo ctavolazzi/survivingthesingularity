@@ -69,9 +69,18 @@ li.next .st::after{content:'';display:inline-block;width:.55em;height:1em;margin
 li.new .st{color:var(--red)}
 .end{margin:34px 0 0;font:700 clamp(17px,4.8vw,20px)/1.45 var(--mo);color:var(--ink)}
 .end i{display:block;margin-top:12px;font-style:normal;letter-spacing:.2em;color:var(--amb)}
-.fic{padding:28px max(18px,5vw) max(28px,env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--ln)}
-.fic a{color:var(--ink)}
-.fic p{margin:0 auto;max-width:440px;font:500 12px/1.5 var(--mo);color:var(--dim)}
+.foot{padding:28px max(18px,5vw) max(28px,env(safe-area-inset-bottom));border-top:1px solid var(--ln);text-align:center;font:500 12px/1.5 var(--mo);color:var(--dim)}
+.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin-bottom:10px}
+.foot a{display:inline-block;padding:10px 2px;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+.foot a:hover,.foot a:focus-visible{color:var(--amb)}
+.foot p{margin:0}
+.page{width:100%;max-width:600px;min-height:calc(100svh - 46px);margin:0 auto;padding:clamp(24px,5svh,48px) max(18px,5vw) 48px}
+.page h1{margin:18px 0 6px;font:700 clamp(28px,8vw,40px)/1.1 var(--dp);letter-spacing:-.02em;outline:none}
+.page p{margin:0 0 16px;font:400 clamp(16px,4.4vw,18px)/1.55 var(--dp);color:var(--ink)}
+.page .upd{margin-bottom:26px;font:500 11px/1 var(--mo);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.page a{color:var(--amb)}
+.page .full{margin-top:28px;font:500 13px/1.5 var(--mo)}
+.bk2{display:inline-block;padding:10px 0;font:700 12px/1 var(--mo);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
 
 @media(prefers-reduced-motion:no-preference){
   .cap,.cd,#go{animation:rise var(--x2) var(--exp) both}

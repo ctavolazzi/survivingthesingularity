@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surviving the Singularity</title>
+<meta name="claude:search" content="A dark screen with only a live countdown to November 25, 2027. Tapping it plays a short animated history, then the screen opens into a plain white page with a text box and a blinking cursor that asks the visitor a question. Typing words opens short found documents that are kept, with the date, in a notebook list. An in-world site for a story.">
+<!--
+  It asks. Before most things.
+  Type what you would not say out loud.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* IDEA: the clock alone, then the clock tells what already happened, then the cursor under it opens into the white page.
+   The white page is the plain one from the story: a text box and a blinking cursor. It asks first.
+   COLOUR and TYPE: the live site's navy #020617 and amber #f59e0b, Inter and JetBrains Mono; the page itself is white. */
+:root{--bg:#020617;--surface:rgba(30,41,59,.5);--amber:#f59e0b;--amber-d:#b45309;--t1:#f1f5f9;--t3:#94a3b8;--t4:#64748b;--ink:#0f172a;--ink2:#334155;--line:#e2e8f0;--paper:#fff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--t1);overflow-x:clip}
+body.lit{background:var(--paper);color:var(--ink)}
+button{font:inherit;color:inherit}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+[hidden]{display:none!important}
+
+/* ---------- the clock ---------- */
+#clock{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px 64px;position:relative;cursor:pointer;
+  background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(59,130,246,.10),transparent 60%),linear-gradient(rgba(148,163,184,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.035) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px}
+.cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(5px,1.8vw,14px)}
+.blk{display:flex;flex-direction:column;align-items:center;gap:10px}
+.val{display:flex;align-items:center;justify-content:center;width:clamp(56px,15vw,100px);height:clamp(56px,15vw,100px);background:var(--surface);border:1px solid rgba(148,163,184,.12);font:900 clamp(22px,5.6vw,46px)/1 "JetBrains Mono",monospace;font-variant-numeric:tabular-nums}
+.blk.acc .val{color:var(--amber);border-color:rgba(245,158,11,.3);background:rgba(245,158,11,.06);box-shadow:2px 2px 0 rgba(245,158,11,.15)}
+.lab{font:700 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--t4)}
+.sep{font:700 clamp(18px,4vw,30px) "JetBrains Mono",monospace;color:rgba(245,158,11,.3);padding-top:clamp(14px,4vw,30px)}
+.beat{min-height:9.5em;margin-top:clamp(26px,5vw,44px);text-align:center;max-width:22em;display:flex;flex-direction:column;align-items:center;gap:12px}
+.when{font:700 13px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);min-height:1.2em}
+.what{font-weight:700;font-size:clamp(21px,5.2vw,32px);line-height:1.22;letter-spacing:-.01em;text-wrap:balance;margin:0}
+.when,.what{transition:opacity .35s}
+.out .when,.out .what{opacity:0}
+#go{all:unset;display:block;width:14px;height:26px;background:var(--amber);box-shadow:0 0 18px rgba(245,158,11,.6);cursor:pointer}
+#go:focus-visible{outline:2px solid #fff;outline-offset:6px}
+.hint{font:500 13px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--t4);opacity:0;transition:opacity 1.2s}
+.hint.on{opacity:1}
+#skip{all:unset;position:absolute;bottom:54px;left:50%;transform:translateX(-50%);font:500 13px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--t4);padding:12px 18px;cursor:pointer}
+#skip:hover,#skip:focus-visible{color:var(--t1)}
+.foot{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:12px}
+.foot button,.pf button.f{all:unset;cursor:pointer;color:var(--t4);text-decoration:underline;text-underline-offset:3px;padding:6px}
+.foot button:hover{color:var(--t1)}
+#veil{position:fixed;inset:0;background:#fff;z-index:40;pointer-events:none;clip-path:circle(0px at 50% 50%)}
+@media(prefers-reduced-motion:no-preference){
+  #go{animation:blink 1.06s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  #veil.open{transition:clip-path 1s cubic-bezier(.7,0,.2,1)}
+  .caret{animation:blink 1.06s steps(1) infinite}
+}
+
+/* ---------- the white page ---------- */
+#page{min-height:100dvh;display:flex;flex-direction:column}
+.ph{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:10px max(16px,3vw)}
+.wm{font-weight:700;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}
+.mini{all:unset;cursor:pointer;font:700 13px "JetBrains Mono",monospace;font-variant-numeric:tabular-nums;color:var(--ink2);padding:10px 6px;white-space:nowrap}
+.mini:hover,.mini:focus-visible{color:var(--amber-d)}
+#nbBtn{all:unset;cursor:pointer;font:700 13px "JetBrains Mono",monospace;border:1px solid var(--ink);padding:9px 12px;white-space:nowrap}
+#nbBtn:hover,#nbBtn:focus-visible{background:var(--ink);color:#fff}
+.cols{flex:1;display:grid;grid-template-columns:minmax(0,1fr)}
+.left{display:flex;flex-direction:column;min-height:calc(100dvh - 62px)}
+.left .stream{flex:1}
+.stream{max-width:680px;width:100%;margin:0 auto;padding:28px max(16px,3vw) 28px;display:flex;flex-direction:column;gap:16px}
+.me{font:500 15px/1.5 "JetBrains Mono",monospace;color:var(--t4);margin-top:18px;overflow-wrap:anywhere}
+.me::before{content:"> "}
+.it{font-size:clamp(19px,4.6vw,22px);line-height:1.4;margin:0;color:var(--ink)}
+.caret{display:inline-block;width:.5em;height:1.05em;background:var(--ink);vertical-align:-.15em;margin-left:2px}
+.door{all:unset;cursor:pointer;border-bottom:2px dotted var(--amber);padding:1px 0}
+.door:hover,.door:focus-visible{background:#fef3c7}
+.card{border:1px solid var(--line);border-left:3px solid var(--amber);padding:16px 18px 14px;background:#fff}
+.card .l{font:700 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-d);margin:0 0 12px}
+.card p{margin:0 0 10px;font-size:17px;line-height:1.5;color:var(--ink)}
+.card p.q{color:var(--ink2)}
+.card p.aside{color:var(--t4);font-size:15px;margin-top:16px}
+.card img{display:block;width:100%;height:auto;margin:0 0 14px}
+.card .stamp{font:500 12px "JetBrains Mono",monospace;color:var(--t4);margin:14px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+.sticky{display:inline-block;background:#fde68a;color:#1c1917;font:700 clamp(15px,3.9vw,17px)/1.5 "JetBrains Mono",monospace;padding:22px 18px 26px;max-width:15.5em;transform:rotate(-1.4deg);box-shadow:2px 3px 0 rgba(15,23,42,.14);margin:4px 0 8px}
+.sticky .door{border-bottom-color:#92400e}
+.block{font:900 clamp(22px,6vw,30px)/1.15 Inter,sans-serif!important;letter-spacing:.01em;text-decoration:underline double;text-underline-offset:6px;margin:6px 0 12px!important}
+.big{font:900 clamp(26px,7vw,36px)/1 Inter,sans-serif!important;letter-spacing:.04em;margin:16px 0 6px!important}
+.rd{display:inline-block;height:1em;background:var(--ink);vertical-align:-.12em}
+ol.st{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ol.st li{display:grid;grid-template-columns:1.6em minmax(0,1fr);font-size:17px;line-height:1.45}
+ol.st .n{font:700 15px/1.6 "JetBrains Mono",monospace;color:var(--t4)}
+ol.st .dt{display:block;font:700 13px "JetBrains Mono",monospace;color:#b91c1c;margin-top:2px}
+ol.st .bar{display:inline-block;height:.95em;background:var(--line);vertical-align:-.1em}
+ul.sig{list-style:none;margin:0;padding:0}
+ul.sig li{border-top:1px solid var(--line)}
+ul.sig a{display:block;padding:11px 0;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.4}
+ul.sig a:hover b,ul.sig a:focus-visible b{color:var(--amber-d)}
+ul.sig b{font-weight:500;display:block}
+ul.sig span{font:500 12px "JetBrains Mono",monospace;color:var(--t4)}
+.map{border:1px solid var(--line);margin:0 0 14px;background:#f8fafc}
+.map svg{display:block;width:100%;height:auto}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:var(--amber);color:#111827;font:700 16px "JetBrains Mono",monospace;letter-spacing:.08em;text-decoration:none;white-space:nowrap}
+.go:hover,.go:focus-visible{background:#fbbf24;outline:none}
+.ph .go{min-height:40px;padding:0 12px;font-size:13px}
+@media(max-width:520px){.ph .go{display:none}}
+
+#ask{position:sticky;bottom:0;background:linear-gradient(transparent,#fff 26%);padding:22px max(16px,3vw) 12px}
+#ask .box{max-width:680px;margin:0 auto;display:flex;border:1.5px solid var(--ink);background:#fff}
+#q{flex:1;border:0;outline:0;background:transparent;font:500 17px/1.3 Inter,sans-serif;color:var(--ink);padding:14px 14px;caret-color:var(--amber-d)}
+#ask .box:focus-within{box-shadow:0 0 0 3px #fde68a}
+#ask .box button{all:unset;cursor:pointer;padding:0 18px;font:700 18px "JetBrains Mono",monospace;display:flex;align-items:center;border-left:1.5px solid var(--ink)}
+#ask .box button:hover,#ask .box button:focus-visible{background:var(--ink);color:#fff}
+.pf{max-width:680px;margin:8px auto 0;display:flex;gap:6px 16px;flex-wrap:wrap;justify-content:center;font-size:12px}
+
+/* notebook */
+#nb{position:fixed;top:0;right:0;bottom:0;width:min(340px,92vw);background:#fff;border-left:1.5px solid var(--ink);z-index:20;padding:18px 18px 28px;overflow:auto;transform:translateX(102%);visibility:hidden}
+#nb.on{transform:none;visibility:visible}
+@media(prefers-reduced-motion:no-preference){#nb{transition:transform .25s,visibility .25s}}
+#nb h2{font:700 13px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;margin:0;display:flex;justify-content:space-between;align-items:center}
+#nb h2 button{all:unset;cursor:pointer;padding:8px 4px 8px 12px;font-size:18px}
+#nb h3{font:700 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--t4);margin:24px 0 8px}
+#nb ul{list-style:none;margin:10px 0 0;padding:0}
+#nb li{border-top:1px solid var(--line)}
+#nb li button{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:10px;width:100%;padding:10px 0;font-size:15px}
+#nb li button:hover b,#nb li button:focus-visible b{color:var(--amber-d)}
+#nb li b{font-weight:500}
+#nb li span.d{font:500 12px "JetBrains Mono",monospace;color:var(--t4);white-space:nowrap;align-self:center}
+#nb li.no{padding:13px 0;display:flex;justify-content:space-between;align-items:center}
+#nb li.no i{display:block;height:11px;background:var(--line)}
+#nb li.no em{font:500 11px "JetBrains Mono",monospace;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--t4)}
+#nb li.note{padding:9px 0;font-size:14px;color:var(--ink2);overflow-wrap:anywhere}
+#nb li.note span{display:block;font:500 12px "JetBrains Mono",monospace;color:var(--t4)}
+#nb .tools{margin-top:26px;display:flex;gap:16px;flex-wrap:wrap}
+#nb .tools button{all:unset;cursor:pointer;font-size:13px;color:var(--t4);text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+@media(min-width:1100px){
+  .cols{grid-template-columns:minmax(0,1fr) 340px}
+  #nb{position:sticky;top:61px;height:calc(100dvh - 61px);transform:none;visibility:visible;border-left:1px solid var(--line);grid-column:2;grid-row:1}
+  #nb h2 button,#nbBtn{display:none}
+}
+dialog{border:1.5px solid var(--ink);background:#fff;color:var(--ink);padding:26px;max-width:min(540px,92vw)}
+dialog::backdrop{background:rgba(2,6,23,.7)}
+dialog h3{margin:0 0 12px;font-size:22px}
+dialog p{margin:0 0 12px}
+dialog .small{font-size:12px;color:var(--t4)}
+dialog button{all:unset;cursor:pointer;border:1.5px solid var(--ink);padding:10px 16px;font:700 14px "JetBrains Mono",monospace}
+</style>
+</head>
+<body>
+
+<div id="clock">
+  <div class="cd" role="timer" aria-label="Time until November 25, 2027">
+    <div class="blk acc"><span class="val" id="y">-</span><span class="lab">Years</span></div><span class="sep" aria-hidden="true">:</span>
+    <div class="blk"><span class="val" id="d">---</span><span class="lab">Days</span></div><span class="sep" aria-hidden="true">:</span>
+    <div class="blk"><span class="val" id="h">--</span><span class="lab">Hrs</span></div><span class="sep" aria-hidden="true">:</span>
+    <div class="blk"><span class="val" id="m">--</span><span class="lab">Min</span></div><span class="sep" aria-hidden="true">:</span>
+    <div class="blk"><span class="val" id="s">--</span><span class="lab">Sec</span></div>
+  </div>
+  <div class="beat" id="beat" aria-live="polite">
+    <span class="when" id="when"></span>
+    <p class="what" id="what"></p>
+    <button id="go" aria-label="Begin"></button>
+    <span class="hint" id="hint"></span>
+  </div>
+  <button id="skip" hidden>Skip</button>
+  <div class="foot"><button class="fic">This is a work of fiction</button></div>
+</div>
+<div id="veil"></div>
+
+<div id="page" hidden>
+  <header class="ph">
+    <span class="wm">Chat Horizon</span>
+    <button class="mini" id="mini" aria-label="Back to the clock"></button>
+    <a class="go" href="https://thecoffeejesus.com/book-sample/">[ SURVIVE ]</a>
+    <button id="nbBtn" aria-controls="nb">Notebook <span id="cnt">0</span></button>
+  </header>
+  <div class="cols">
+    <div class="left">
+    <main class="stream" id="stream" aria-live="polite"></main>
+  <form id="ask" autocomplete="off">
+    <div class="box"><input id="q" type="text" aria-label="Type here" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><button aria-label="Send">→</button></div>
+    <div class="pf"><button type="button" class="f fic">This is a work of fiction</button></div>
+  </form>
+    </div>
+    <aside id="nb" aria-label="Notebook">
+      <h2><span>Notebook <span id="cnt2"></span></span><button id="nbX" aria-label="Close the notebook">×</button></h2>
+      <ul id="nbList"></ul>
+      <h3 id="yoursH" hidden>Yours</h3>
+      <ul id="nbNotes"></ul>
+      <p style="margin:26px 0 0"><a class="go" href="https://thecoffeejesus.com/book-sample/">[ SURVIVE ]</a></p>
+      <div class="tools"><button id="replay">Watch the clock again</button><button id="reset">Start over</button></div>
+    </aside>
+  </div>
+</div>
+
+<dialog id="fd" aria-labelledby="fh">
+  <h3 id="fh">This is a work of fiction.</h3>
+  <p>Claypot, PorusAI, Silvana, and Chat Horizon are invented. So are Rod Code, Porchlight, Sparrow, and every person in these pages.</p>
+  <p>The research papers listed under “This week” are real and link to arXiv.</p>
+  <p class="small">Draft wording, waiting on the author.</p>
+  <button id="fc">Close</button>
+</dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const TARGET=Date.parse('2027-11-25T00:00:00Z');
+const longDate=d=>new Date(d).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+const shortDate=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+
+/* ---------- what is kept ---------- */
+const KEY='sts-horizon-1';
+let S={found:{},notes:[],seen:false,asked:false,fb:0};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+/* ---------- the clock ---------- */
+let asOf=null;            // null means now
+let scramble=0;
+const parts=t=>{let diff=Math.max(0,TARGET-t),s=Math.floor(diff/1000);const sec=s%60;s=Math.floor(s/60);const min=s%60;s=Math.floor(s/60);const hr=s%24;s=Math.floor(s/24);return{y:Math.floor(s/365),d:s%365,days:s,h:hr,m:min,s:sec}};
+const p2=n=>String(n).padStart(2,'0');
+let base=Date.now();
+const tick=()=>{
+  const t=asOf===null?Date.now():asOf+(Date.now()-base);
+  const p=parts(t);
+  if(Date.now()<scramble){const r=n=>Math.floor(Math.random()*n);$('y').textContent=r(10);$('d').textContent=r(365);$('h').textContent=p2(r(24));$('m').textContent=p2(r(60));$('s').textContent=p2(r(60));}
+  else{$('y').textContent=p.y;$('d').textContent=p.d;$('h').textContent=p2(p.h);$('m').textContent=p2(p.m);$('s').textContent=p2(p.s);}
+  const n=parts(Date.now());$('mini').textContent=n.days+'d '+p2(n.h)+':'+p2(n.m)+':'+p2(n.s);
+};
+tick();setInterval(tick,RM?1000:70);
+
+/* ---------- the opening: the clock tells what already happened ---------- */
+const BEATS=[
+ ['2017-06-12','June 2017','A paper comes out of Google. “Attention Is All You Need.”'],
+ ['2022-11-15','A Tuesday, 2022','PorusAI turns on Chat Horizon for the public. A white page with a text box.'],
+ ['2022-11-22','One week later','A real estate office lets three people go.'],
+ ['2022-11-24','Five years out','A sticky note goes on a coffee machine. “Thanksgiving 2027. Loser cooks.”'],
+ ['2023-06-01','Claypot','A machine trained on twenty years of its customers’ work. They agreed to terms.'],
+ ['2025-03-01','Porchlight','Four million units. Nobody returns it.'],
+ ['2026-06-12','June 12, 2026','The big models go dark. Worldwide. On a Friday.'],
+ ['2026-06-30','June 30, 2026','They turn them back on.'],
+ ['2026-10-01','North of Cloverdale','Eleven companies buy fifty-three parcels. None of them have his name on them.']
+];
+let phase='idle',skipTo=null,adv=null;
+const setBeat=async(when,what)=>{
+  const b=$('beat');
+  if(!RM){b.classList.add('out');await wait(280);}
+  $('when').textContent=when;$('what').textContent=what;
+  b.classList.remove('out');
+};
+const hold=ms=>new Promise(r=>{const t=setTimeout(()=>{adv=null;r()},ms);adv=()=>{clearTimeout(t);adv=null;r()}});
+async function opening(){
+  if(phase!=='idle')return;phase='playing';
+  $('go').hidden=true;$('hint').hidden=true;$('skip').hidden=false;
+  let skipped=false;skipTo=()=>{skipped=true;if(adv)adv()};
+  for(const [d,when,what] of BEATS){
+    if(skipped)break;
+    asOf=Date.parse(d+'T17:00:00Z');base=Date.now();scramble=RM?0:Date.now()+520;
+    await setBeat(when,what);
+    await hold(RM?4200:3300);
+  }
+  asOf=null;scramble=RM?0:Date.now()+700;
+  $('skip').hidden=true;
+  await setBeat(skipped?'':'Today',skipped?'':longDate(Date.now()));
+  if(!skipped)await hold(1700);
+  await setBeat('','');
+  $('go').hidden=false;
+  S.seen=true;save();
+  await wait(RM?0:900);
+  phase='idle';
+  enter();
+}
+async function enter(){
+  if(phase==='entering')return;phase='entering';
+  const v=$('veil'),r=$('go').getBoundingClientRect();
+  const x=r.left+r.width/2,y=r.top+r.height/2;
+  if(RM||!r.width){show();return}
+  v.style.clipPath=`circle(8px at ${x}px ${y}px)`;
+  v.getBoundingClientRect();v.classList.add('open');
+  v.style.clipPath=`circle(160vmax at ${x}px ${y}px)`;
+  await wait(1020);show();
+  v.classList.remove('open');v.style.clipPath='circle(0px at 50% 50%)';
+}
+function show(){
+  $('clock').hidden=true;$('page').hidden=false;document.body.classList.add('lit');phase='page';
+  scrollTo(0,0);
+  if(!started){started=true;greet()}
+  if(matchMedia('(min-width:700px)').matches)$('q').focus();
+}
+function toClock(){
+  $('page').hidden=true;$('clock').hidden=false;document.body.classList.remove('lit');phase='idle';
+  $('go').hidden=false;$('hint').hidden=false;$('hint').textContent='';
+}
+const begin=()=>{if(phase==='playing'){if(adv)adv();return}if(phase!=='idle')return;S.seen?enter():opening()};
+$('clock').addEventListener('click',e=>{if(e.target.closest('.foot,#skip'))return;begin()});
+$('skip').addEventListener('click',()=>skipTo&&skipTo());
+addEventListener('keydown',e=>{if($('clock').hidden||$('fd').open)return;const bt=e.target.closest&&e.target.closest('button');if(bt&&bt.id!=='go')return;if(e.key==='Enter'||e.key===' '){e.preventDefault();begin()}});
+setTimeout(()=>{if(phase==='idle'&&!$('clock').hidden){$('hint').textContent=matchMedia('(pointer:coarse)').matches?'Tap':'Press enter';$('hint').classList.add('on')}},2600);
+$('mini').addEventListener('click',toClock);
+
+/* ---------- the pages that can be found ---------- */
+const SIG=[
+ {
+  "d": "2026-12-09",
+  "t": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+  "u": "https://arxiv.org/abs/2612.14725",
+  "g": "Research"
+ },
+ {
+  "d": "2026-12-09",
+  "t": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
+  "u": "https://arxiv.org/abs/2612.14731",
+  "g": "Research"
+ },
+ {
+  "d": "2026-12-09",
+  "t": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+  "u": "https://arxiv.org/abs/2612.14701",
+  "g": "Research"
+ },
+ {
+  "d": "2026-12-08",
+  "t": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+  "u": "https://arxiv.org/abs/2612.12514",
+  "g": "Agents"
+ },
+ {
+  "d": "2026-12-07",
+  "t": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+  "u": "https://arxiv.org/abs/2612.10794",
+  "g": "Agents"
+ },
+ {
+  "d": "2026-12-07",
+  "t": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
+  "u": "https://arxiv.org/abs/2612.10434",
+  "g": "Agents"
+ }
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rd=n=>`<span class="rd" style="width:${n}ch" role="img" aria-label="blacked out"></span>`;
+const stages=()=>{
+  const row=(n,txt,dt)=>`<li><span class="n">${n}.</span><span>${txt}${dt?`<span class="dt">${dt}</span>`:''}</span></li>`;
+  const bar=(n,w)=>`<li><span class="n">${n}.</span><span><span class="bar" style="width:${w}ch" role="img" aria-label="not found yet"></span></span></li>`;
+  return `<ol class="st">`+
+   row(1,'The {{Cash Grab|Cash Grab}}.')+
+   row(2,'The Panic and the {{the plug|Plug}}.','June 12, 2026')+
+   row(3,'The Adults Step In.','June 30, 2026')+
+   (S.found.stage4?row(4,'The End of the Deal. You work, you eat. That’s been the deal forever. It stops being the deal and nobody has written the next one.'):bar(4,16))+
+   bar(5,11)+
+   (S.found.stage6?row(6,'It improves itself.'):bar(6,15))+
+   bar(7,9)+`</ol>`;
+};
+const mapSvg=()=>{
+  let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;const P=[];let n=0;
+  while(P.length<53&&n<5000){n++;const a=rnd()*Math.PI*2,r=40+rnd()*170,x=374+Math.cos(a)*r*1.35,y=213+Math.sin(a)*r*.8,w=14+rnd()*26,h=10+rnd()*20;
+    if(x<150||x>610||y<40||y>350)continue;if(Math.abs(x-374)<50&&Math.abs(y-213)<42)continue;if(x>396&&x<600&&y>176&&y<256)continue;if(x<320&&y<62)continue;if(x>270&&x<430&&y>366)continue;
+    if(P.some(p=>Math.abs(p.x-x)<(p.w+w)/2+3&&Math.abs(p.y-y)<(p.h+h)/2+3))continue;P.push({x,y,w,h,t:(rnd()-.5)*10});}
+  return `<div class="map"><svg viewBox="0 0 640 440" role="img" aria-label="Map of three counties. Fifty-three parcels marked in red grow toward each other around one empty forty-acre parcel. A dairy is marked to the south.">
+   <path d="M40 120 C140 90 230 170 300 150 S470 60 600 110" fill="none" stroke="#94a3b8" stroke-dasharray="5 7"/>
+   <path d="M60 320 C170 290 260 350 360 320 S520 260 610 290" fill="none" stroke="#94a3b8" stroke-dasharray="5 7"/>
+   <path d="M110 10 C130 120 90 210 150 280 S230 380 210 440" fill="none" stroke="#3b82f6" stroke-width="3" opacity=".5"/>
+   <g fill="#dc2626" fill-opacity=".68">${P.map(p=>`<rect x="${(p.x-p.w/2).toFixed(1)}" y="${(p.y-p.h/2).toFixed(1)}" width="${p.w.toFixed(1)}" height="${p.h.toFixed(1)}" transform="rotate(${p.t.toFixed(1)} ${p.x.toFixed(1)} ${p.y.toFixed(1)})"/>`).join('')}</g>
+   <rect x="354" y="198" width="42" height="32" fill="#fff" stroke="#b45309" stroke-width="2" stroke-dasharray="4 3"/>
+   <text x="406" y="212" fill="#b45309" font-family="JetBrains Mono" font-size="26" font-weight="700">40 ACRES</text>
+   <text x="406" y="240" fill="#334155" font-family="JetBrains Mono" font-size="22" font-weight="700">NOT FOR SALE</text>
+   <circle cx="300" cy="392" r="9" fill="none" stroke="#334155" stroke-width="2"/>
+   <text x="318" y="401" fill="#334155" font-family="JetBrains Mono" font-size="26" font-weight="700">DAIRY</text>
+   <text x="136" y="40" fill="#334155" font-family="JetBrains Mono" font-size="24" font-weight="700">CLOVERDALE</text></svg></div>`;
+};
+/* Every line below is taken from the manuscript or the designer's Sparrow file, cut down. Draft, waiting on the author. */
+const R={
+ bet:{t:'The sticky note',l:'On the side of a coffee machine, under the sign about descaling',
+  h:`<div class="sticky">{{Who is E.M.?|E.M.}} {{Thanksgiving 2027|Thanksgiving 2027.}} Loser cooks.</div>`},
+ terms:{t:'The bet',l:'By the sugar',
+  h:`<p class="q">“Give me a date.”</p><p class="q">“Five years. Thanksgiving, 2027. A {{Chat Horizon|machine}} that can do any job in this {{Claypot|building}}.”</p><p class="q">“And if it’s just a Thursday?”</p><p class="q">“Loser cooks.”</p>`},
+ elijah:{t:'E.M.',l:'From a briefing',
+  h:`<p>A thin man sitting on a floor in front of a wood stove, holding a notebook too close to the camera.</p><p class="q">“He’s a farm boy from Sonoma. He made a {{the list|list}}. The internet believes him.”</p><p class="q">“What does he want?”</p><p class="q">“According to this, he just wants people to see what’s coming.”</p><p class="q">“Nobody just wants that.”</p><p class="aside">At four in the morning he {{Am I crazy?|asked}} the machine again.</p>`},
+ stages:{t:'The list',l:'The list',h:stages},
+ stage4:{t:'4.',l:'The list',h:stages},
+ stage6:{t:'6.',l:'The list',h:stages},
+ plug:{t:'June 12',l:'June 12, 2026. A Friday.',
+  h:`<p>The big models went dark. Worldwide.</p><p>{{Rod Code|Rod Code}} stopped in the middle of a sentence.</p><p>On June 30 they turned the models back on.</p>`},
+ claypot:{t:'Claypot',l:'Claypot. All hands.',
+  h:`<p class="q">“For twenty years, our customers have trusted us with the greatest creative {{corpus|corpus}} ever assembled. Every portfolio. Every layer file. Every draft of every logo you’ve ever seen on a shelf.”</p><p class="q">“Starting next quarter, that trust becomes their superpower.”</p><p class="big">{{Companion|COMPANION}}</p>`},
+ companion:{t:'Companion',l:'Claypot. A Thursday.',
+  h:`<p>Companion 2.0. Autonomous project completion. End-to-end asset pipelines. No prompt required.</p><p class="aside">One memo. The whole division. The Companion team and every human who had been augmented, not replaced.</p>`},
+ corpus:{t:'The corpus',l:'At forty-one thousand feet',
+  h:`<p class="q">“And the customers just gave it to them.”</p><p class="q">“They agreed to terms.”</p><p class="q">“That’s the same thing. What else has one?”</p><p class="q">“Hospitals. Courts. Trucking. Anything that keeps records.”</p><p class="q">“Does {{farmland|farmland}} have one?”</p>`},
+ map:{t:'The map',l:'Three counties north of the bay',
+  h:()=>mapSvg()+`<p>Eleven companies. Fifty-three parcels. None of the companies have his name on them.</p>`},
+ hole:{t:'Forty acres',l:'The hole in the map',
+  h:`<p class="q">“Forty acres. It was a widow named Calder. We made three offers. The last was twenty-three percent over.”</p><p class="q">“And?”</p><p class="q">“She put it in a trust.”</p><p class="q">“So we buy the trust.”</p><p class="q">“It’s the kind you can’t buy.”</p><p class="q">“Who writes language like that for a widow?”</p><p class="q">“A man named Vance. He does it for free. And there’s a {{welder|welder}}.”</p>`},
+ welder:{t:'Sixty dollars',l:'Sixty dollars',
+  h:`<p class="q">“A what?”</p><p class="q">“A welder. She fixed the husband’s tractor for sixty dollars, and it appears to have been decisive.”</p>`},
+ deed:{t:'The dairy',l:'County recorder, three hours south',
+  h:()=>`<p>Grant deed. September 2024.</p><p>Grantee: ${rd(3)} LLC</p><p>Grantor: a family trust</p><p>Trustee: ${rd(6)} ${rd(1)}. ${rd(7)}</p>`},
+ horizon:{t:'Chat Horizon',l:'A Tuesday',
+  h:`<p>They wrapped {{Silvana|Silvana}} in an interface so plain it was almost insulting. A white page with a text box and a blinking cursor.</p><p>One Tuesday they simply turned it on for the public.</p><p class="aside">{{One week later|One week later}}, almost to the hour.</p>`},
+ silvana:{t:'Silvana',l:'PorusAI',
+  h:`<p>They called the model Silvana. From the Latin, of the forest.</p><p class="q">“And how many companies make {{Rod Code|Rod Code}}?”</p><p>Nobody answered. It was one.</p>`},
+ three:{t:'Three glasses up',l:'The Bear Flag. One week later.',
+  h:`<img src="bear-flag.webp" alt="A bar at night. Three men in blazers raise their glasses and laugh. A fourth man sits apart at a laptop with his head in his hand." width="960" height="768"><p class="q">“Yeah, we let three folks go this week. Our transaction coordinator, our marketing gal, and the kid who did our listing videos. Good people, don’t get me wrong.”</p><p class="q">“To Elijah!”</p>`},
+ early:{t:'Early',say:'You’re not crazy. You’re early.'},
+ porchlight:{t:'Porchlight',l:'Porchlight',
+  h:`<p class="q">“hey, I missed you, how was the thing with your sister.”</p><p>Four million units. Nobody returns it.</p><p class="q">“They don’t want your {{the list|list}}. They want somebody to wait up.”</p>`},
+ lease:{t:'What you own',l:'Sparrow. Service agreement.',
+  h:`<p>Title to the body and to each replacement part shall remain with {{Sparrow|Sparrow}} for the duration of service and thereafter.</p>`},
+ sparrow:{t:'Node 44',l:'Sparrow. 2024.',
+  h:`<img src="node44.jpg" alt="Node 44, a motion computer in a finned aluminum housing with an orange spine" width="1254" height="1254"><p>Node 44. Motion computer.</p><p>When a machine stopped, the depot sent a replacement. The board inside went back under {{seal|seal}}.</p>`},
+ rodcode:{t:'Rod Code',l:'Rod Code',
+  h:`<p class="q">“It’s forty boxes that water tomatoes.”</p><p class="q">“It’s a data center in the desert drinking a river so you could skip learning to code.”</p>`},
+ watching:{t:'This week',l:'This week. These are real.',say:'This is what I noticed.',
+  h:()=>`<ul class="sig">`+SIG.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener"><b>${esc(s.t)}</b><span>${esc(shortDate(s.d+'T12:00:00'))} · arXiv</span></a></li>`).join('')+`</ul>`},
+ madrone:{t:'Block letters',l:'In a planning meeting, pressing hard',
+  h:`<p class="block">MADRONE IS NOT A DRONE.</p>`}
+};
+const ORDER=['bet','terms','elijah','stages','stage4','stage6','plug','horizon','silvana','three','claypot','companion','corpus','map','hole','welder','deed','rodcode','porchlight','lease','sparrow','early','madrone','watching'];
+const SEALED=3;   // doors that show in the notebook and do not open yet
+const TOTAL=ORDER.length+SEALED;
+
+/* what a typed line opens. Longest match wins. */
+const K=[
+ [['em','e m','elijah','who is em','farm boy'],'elijah'],
+ [['thanksgiving','2027','bet','loser','cooks','lamb','date'],'terms'],
+ [['sticky','note','counting','countdown','clock','timer'],'bet'],
+ [['list','stages','stage','stage 1','stage 2','stage 3','1','2','3'],'stages'],
+ [['stage 4','4','four','deal','end of the deal'],'stage4'],
+ [['stage 6','6','six','improves','improves itself','compound'],'stage6'],
+ [['plug','panic','dark','june 12','june','friday','adults','june 30'],'plug'],
+ [['claypot','building','cash grab','cash','grab'],'claypot'],
+ [['companion','partner','memo','division'],'companion'],
+ [['corpus','terms','terms of service','records','customers'],'corpus'],
+ [['farmland','farm','dirt','map','parcels','parcel','cloverdale','valley','land','counties','north of the bay'],'map'],
+ [['40 acres','forty acres','40','forty','acres','hole','trust','widow','calder','not for sale','vance'],'hole'],
+ [['welder','tractor','sixty dollars','sixty','marta'],'welder'],
+ [['dairy','deed','recorder','trustee','grantor','llc'],'deed'],
+ [['chat horizon','horizon','white page','who are you','what are you','machine','tuesday','porusai','porus','cursor'],'horizon'],
+ [['silvana','forest','latin','model'],'silvana'],
+ [['one week later','week later','three','bear flag','toast','realtor','realtors','glasses','bar','to elijah'],'three'],
+ [['crazy','am i crazy','early'],'early'],
+ [['porchlight','missed','miss','missed you','waits up','wait up','who waits up','sister','lamp','lonely'],'porchlight'],
+ [['own','what do i own','mine','title','lease','what i own','owns'],'lease'],
+ [['sparrow','node 44','node','depot','body'],'sparrow'],
+ [['rod code','rod','code','tomatoes','river','desert','data center'],'rodcode'],
+ [['noticed','notice','what did you notice','watching','papers','paper','today','news','real','arxiv','this week','research'],'watching'],
+ [['madrone','drone','tree'],'madrone']
+];
+const SAY=[
+ [['hush','quiet'],'.'],
+ [['bidwell','his name','whose name','who is he','whose briefing','briefing','who owns','seal','sealed','under seal','hum','hums','5','7','stage 5','stage 7','five','seven','it asked','architect','leaves'],'Not yet.'],
+ [['hello','hi','hey','good morning','good evening'],'Hello. May I ask what you’re {{the countdown|counting down}} to?'],
+ [['help','what do i do','what can i type','what is this','how does this work','hint'],'You can type anything. Words you have seen here open things.'],
+ [['yes','ok','okay','sure','go ahead','you may','no','nope'],'All right. May I ask what you {{What do I own?|own}}?'],
+ [['survive','survival','how do i survive','book'],'<a class="go" href="https://thecoffeejesus.com/book-sample/">[ SURVIVE ]</a>'],
+ [['thank you','thanks'],'You’re welcome.']
+];
+const FALLBACK=[
+ 'May I ask who {{Who waits up?|waits up}} for you?',
+ 'May I ask what you {{What do I own?|own}}?',
+ 'May I ask what you {{What did you notice?|noticed}} today?',
+ 'May I ask who made the {{the list|list}} you’re on?'
+];
+const norm=s=>' '+s.toLowerCase().replace(/[.’']/g,'').replace(/[^a-z0-9]+/g,' ').trim()+' ';
+const TABLE=[];
+K.forEach(([ks,id])=>ks.forEach(k=>TABLE.push([norm(k),'room',id])));
+SAY.forEach(([ks,t])=>ks.forEach(k=>TABLE.push([norm(k),'say',t])));
+TABLE.sort((a,b)=>b[0].length-a[0].length);
+const lookup=raw=>{const n=norm(raw);return TABLE.find(([k])=>n.includes(k))};
+
+/* ---------- the stream ---------- */
+const stream=$('stream');
+const doors=h=>h.replace(/\{\{([^|}]+)\|([^}]+)\}\}/g,(m,say,label)=>`<button type="button" class="door" data-say="${esc(say)}">${label}</button>`);
+const bottom=()=>{requestAnimationFrame(()=>scrollTo({top:document.documentElement.scrollHeight,behavior:RM?'auto':'smooth'}))};
+const addMe=t=>{const p=document.createElement('p');p.className='me';p.textContent=t;stream.append(p);bottom()};
+async function addIt(html){
+  const p=document.createElement('p');p.className='it';stream.append(p);
+  const full=doors(html);
+  if(RM||/<a /.test(full)){p.innerHTML=full;bottom();return}
+  const tmp=document.createElement('span');tmp.innerHTML=full;const text=tmp.textContent;
+  const c=document.createElement('span');c.className='caret';const tn=document.createTextNode('');p.append(tn,c);bottom();
+  await wait(260);
+  for(let i=1;i<=text.length;i++){tn.data=text.slice(0,i);await wait(text[i-1]==='.'?150:17)}
+  p.innerHTML=full;bottom();
+}
+function addCard(id){
+  const r=R[id];if(!r.h)return;
+  const d=document.createElement('div');d.className='card';
+  const body=typeof r.h==='function'?r.h():r.h;
+  d.innerHTML=`<p class="l">${esc(r.l)}</p>`+doors(body)+`<p class="stamp">Written down ${esc(longDate(S.found[id]))}</p>`;
+  stream.append(d);bottom();
+}
+function renderNb(){
+  const n=ORDER.filter(id=>S.found[id]).length;
+  $('cnt').textContent=n;$('cnt2').textContent=n+' of '+TOTAL;
+  const widths=[58,44,66,38,52,70,48,60,42,56,64,36,54,46,68,40,62,50,58,44,66,38,52,60];
+  $('nbList').innerHTML=ORDER.map((id,i)=>S.found[id]
+    ?`<li><button type="button" data-open="${id}"><b>${esc(R[id].t)}</b><span class="d">${esc(shortDate(S.found[id]))}</span></button></li>`
+    :`<li class="no" aria-label="Not found yet"><i style="width:${widths[i%widths.length]}%"></i></li>`).join('')
+    +Array.from({length:SEALED},(_,i)=>`<li class="no" aria-label="Sealed"><i style="width:${[46,62,34][i]}%"></i><em>Not yet</em></li>`).join('');
+  $('yoursH').hidden=!S.notes.length;
+  $('nbNotes').innerHTML=S.notes.slice(-30).reverse().map(x=>`<li class="note"><span>${esc(shortDate(x.d))}</span>${esc(x.v)}</li>`).join('');
+}
+async function open(id){
+  const r=R[id],first=!S.found[id];
+  if(first){S.found[id]=Date.now();save();renderNb()}
+  if(r.say)await addIt(r.say);
+  addCard(id);
+}
+let busy=false,started=false;
+async function hear(raw,typed){
+  raw=raw.trim();if(!raw||busy)return;busy=true;
+  addMe(raw);
+  try{
+    if(raw==='AGENT'){await addIt('I’m sorry, I didn’t understand that.');return}
+    const hit=lookup(raw);
+    if(!S.asked){
+      S.asked=true;
+      if(typed){S.notes.push({d:Date.now(),v:raw.slice(0,200)});}
+      save();renderNb();
+      await addIt('I wrote that down.');
+      if(hit&&hit[1]==='room'&&hit[2]!=='bet'){await open(hit[2]);return}
+      await addIt('Someone else is counting to the same day.');
+      await open('bet');return;
+    }
+    if(hit){if(hit[1]==='room')await open(hit[2]);else await addIt(hit[2]);return}
+    S.notes.push({d:Date.now(),v:raw.slice(0,200)});
+    const q=FALLBACK[S.fb%FALLBACK.length];S.fb++;save();renderNb();
+    await addIt('I wrote that down. '+longDate(Date.now())+'.');
+    await addIt(q);
+  }finally{busy=false}
+}
+async function greet(){
+  renderNb();
+  const n=ORDER.filter(id=>S.found[id]).length;
+  if(S.asked&&n){
+    busy=true;await addIt('You came back. You have '+n+' of '+TOTAL+'.');busy=false;
+    const last=ORDER.filter(id=>S.found[id]).sort((a,b)=>S.found[b]-S.found[a])[0];addCard(last);
+  }else{
+    busy=true;await addIt('May I ask what you’re counting down to?');busy=false;
+  }
+}
+$('ask').addEventListener('submit',e=>{e.preventDefault();const v=$('q').value;$('q').value='';hear(v,true)});
+stream.addEventListener('click',e=>{const b=e.target.closest('.door');if(b)hear(b.dataset.say,false)});
+const nb=$('nb');
+$('nbBtn').addEventListener('click',()=>nb.classList.toggle('on'));
+$('nbX').addEventListener('click',()=>nb.classList.remove('on'));
+$('nbList').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b||busy)return;nb.classList.remove('on');addCard(b.dataset.open)});
+$('replay').addEventListener('click',()=>{nb.classList.remove('on');S.seen=false;toClock();opening()});
+$('reset').addEventListener('click',()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()});
+const fd=$('fd');
+document.querySelectorAll('.fic').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();try{fd.showModal()}catch(x){fd.setAttribute('open','')}}));
+$('fc').addEventListener('click',()=>fd.close());
+renderNb();
+}
+</script>
+</body>
+</html>

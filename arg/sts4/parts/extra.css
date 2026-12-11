@@ -198,10 +198,25 @@ button.footer-link{all:unset;cursor:pointer}
 #clock .hzb button{all:unset;cursor:pointer;width:38px;height:38px;border-radius:8px;background:#0f172a;color:#fff;display:flex;align-items:center;justify-content:center;font:700 18px Inter,system-ui,sans-serif}
 #clock .hza{margin:0;min-height:2.8em;width:min(100%,400px);font:500 clamp(14px,3.8vw,16px)/1.4 Inter,system-ui,sans-serif;color:#334155}
 #clock .three{position:relative;gap:clamp(6px,1.4svh,12px);background:#0b1222;padding:0 clamp(12px,4vw,36px)}
-#clock .three button{all:unset;cursor:pointer;position:relative;align-self:flex-start;white-space:nowrap;font:800 clamp(17px,5vw,28px)/1.2 Outfit,system-ui,sans-serif;color:#f1f5f9;padding:2px 0}
-#clock .three button::after{content:"";position:absolute;left:-4px;right:-4px;top:54%;height:3px;background:#f59e0b;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.6,0,.3,1)}
+#clock .three button{all:unset;cursor:pointer;display:flex;align-items:center;gap:clamp(8px,2.4vw,12px);align-self:flex-start;white-space:nowrap;font:800 clamp(16px,4.8vw,28px)/1.2 Outfit,system-ui,sans-serif;color:#f1f5f9;padding:2px 0}
+#clock .three .jt{position:relative}
+#clock .three .jt::after{content:"";position:absolute;left:-4px;right:-4px;top:54%;height:3px;background:#f59e0b;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.6,0,.3,1)}
 #clock .three button.cut{color:#64748b}
-#clock .three button.cut::after{transform:scaleX(1)}
+#clock .three button.cut .jt::after{transform:scaleX(1)}
+#clock .vis svg.face{display:block;flex:none;width:2.1em;height:2.1em;overflow:visible}
+#clock .three .tap{left:auto;top:auto;right:10px;bottom:10px}
+@media(max-height:640px){#clock .three{gap:2px}#clock .three button{font-size:15px}#clock .three .note{font-size:11px;margin-top:2px}}
+#clock .face .hd{fill:#fcd34d;transition:fill .6s}
+#clock .face .hr{fill:#92400e}
+#clock .face .ey{fill:#0f172a}
+#clock .face .sm,#clock .face .fr,#clock .face .bw{fill:none;stroke:#0f172a;stroke-width:2.2;stroke-linecap:round;transition:opacity .4s}
+#clock .face .fr,#clock .face .bw,#clock .face .tr{opacity:0}
+#clock .face .tr{fill:#60a5fa;transition:opacity .4s .5s,transform .9s .5s}
+#clock .cut .face .hd{fill:#94a3b8}
+#clock .cut .face .sm{opacity:0}
+#clock .cut .face .fr,#clock .cut .face .bw{opacity:1}
+#clock .cut .face .tr{opacity:1;transform:translateY(3px)}
+#clock .cut .face{transform:rotate(-6deg) translateY(2px);transition:transform .5s}
 #clock .three .note{margin:4px 0 0;min-height:1.3em;font:700 clamp(12px,3.4vw,14px) "JetBrains Mono",monospace;color:#f59e0b}
 #clock .cal{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;background:#fff;color:#0f172a}
 #clock .cal b{align-self:stretch;text-align:center;background:#dc2626;color:#fff;font:800 clamp(13px,3.4vw,16px) "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;padding:10px 0}

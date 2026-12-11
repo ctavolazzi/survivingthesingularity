@@ -2717,28 +2717,6 @@ button.footer-link{all:unset;cursor:pointer}
   #clock .cal.flip .wat{transform-box:fill-box;transform-origin:top;animation:wob .45s ease-in-out infinite}
   @keyframes wob{50%{transform:rotate(14deg)}}
 }
-#clock .tos{background:#f1f5f9;align-items:center}
-#clock .tos p,#clock .tos label{margin:0;width:min(100%,330px)}
-#clock .tos .t1{font:800 clamp(18px,5vw,24px) Outfit,system-ui,sans-serif;color:#0f172a}
-#clock .tos .t2{font:400 clamp(13px,3.6vw,15px)/1.4 Inter,system-ui,sans-serif;color:#334155;margin:6px 0 12px}
-#clock .tos .t3{display:flex;align-items:center;gap:10px;cursor:pointer;font:600 clamp(15px,4vw,17px) Inter,system-ui,sans-serif;color:#0f172a}
-#clock .tos .t3 input{position:absolute;opacity:0;width:1px;height:1px}
-#clock .tos .tick{width:24px;height:24px;border-radius:5px;border:2px solid #2563eb;position:relative;flex:none;box-sizing:border-box}
-#clock .tos input:checked+.tick{background:#2563eb}
-#clock .tos input:checked+.tick::after{content:"";position:absolute;left:6px;top:1px;width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
-#clock .tos input:focus-visible+.tick{outline:2px solid #f59e0b;outline-offset:2px}
-#clock .tos .t4{all:unset;cursor:pointer;box-sizing:border-box;margin-top:12px;width:min(100%,330px);text-align:center;background:#0f172a;color:#fff;border-radius:8px;padding:11px 0;font:600 15px Inter,system-ui,sans-serif}
-#clock .tos .t4:disabled{opacity:.35;cursor:default}
-#clock .tos .t5{margin-top:8px!important;min-height:1.3em;font:600 13px "JetBrains Mono",monospace;color:#b45309}
-#clock .porch{background:radial-gradient(ellipse at 30% 20%,#1e293b,#020617 70%);align-items:center;gap:10px}
-#clock .porch .n{width:min(100%,360px);background:rgba(241,245,249,.94);border-radius:18px;padding:12px 14px;color:#0f172a;box-shadow:0 10px 30px rgba(0,0,0,.5)}
-#clock .porch .a{margin:0 0 4px;display:flex;align-items:center;gap:8px;font:600 12px Inter,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#475569}
-#clock .porch .a em{margin-left:auto;font-style:normal;text-transform:none;letter-spacing:0}
-#clock .porch .ic{width:20px;height:20px;border-radius:5px;background:#f59e0b;box-shadow:inset 0 -6px 0 #b45309}
-#clock .porch .m{margin:0;font:500 clamp(16px,4.3vw,18px)/1.35 Inter,system-ui,sans-serif}
-#clock .porch .re{display:flex;gap:8px;width:min(100%,360px);justify-content:flex-end}
-#clock .porch .re button{all:unset;cursor:pointer;padding:9px 14px;border-radius:999px;background:#2563eb;color:#fff;font:600 14px Inter,system-ui,sans-serif}
-#clock .porch .lamp{margin:0;min-height:1.4em;width:min(100%,360px);font:600 clamp(15px,4vw,17px) Inter,system-ui,sans-serif;color:#fbbf24}
 #clock .proj{background:#0b1222;gap:8px}
 #clock .proj .pt{margin:0;font:700 12px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#94a3b8}
 #clock .proj .pn{margin:0;font:800 clamp(19px,5.4vw,26px) Outfit,system-ui,sans-serif;color:#f1f5f9}
@@ -2765,8 +2743,6 @@ button.footer-link{all:unset;cursor:pointer}
 #clock .st .sl{margin:0;display:flex;justify-content:space-between;font:600 11px "JetBrains Mono",monospace;color:#64748b}
 #clock .st .sc{margin:4px 0 0;min-height:1.3em;font:700 clamp(14px,3.8vw,16px) "JetBrains Mono",monospace;color:#0f172a}
 @media(prefers-reduced-motion:no-preference){
-  #clock .porch .n{transform:translateY(-30px);opacity:0;transition:transform .6s cubic-bezier(.2,.8,.2,1) .5s,opacity .4s .5s}
-  #clock .stop.on .porch .n{transform:none;opacity:1}
   #clock .tap{animation:tp 1.6s ease-in-out infinite}
   @keyframes tp{50%{transform:scale(1.08)}}
 }
@@ -2779,6 +2755,47 @@ button.footer-link{all:unset;cursor:pointer}
 #clock .cd{max-width:680px}
 #clock .blk{max-width:118px}
 #clock .val{font-size:clamp(20px,6.4vw,54px)}
+
+/* Claypot: the designers' work goes into the machine */
+#clock .cp{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:clamp(12px,4vw,28px);padding:0 clamp(12px,4vw,28px);background:#f1f5f9}
+#clock .cpw{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(5px,1.6vw,9px);width:min(52%,230px)}
+#clock .tile{position:relative;aspect-ratio:1;border-radius:6px;background:#fff;box-shadow:0 1px 3px rgba(15,23,42,.18);overflow:hidden;display:flex;align-items:center;justify-content:center}
+#clock .t-logo::after{content:"";width:46%;height:46%;border-radius:50%;background:#f59e0b;box-shadow:inset -6px -6px 0 #b45309}
+#clock .t-poster{background:linear-gradient(#dc2626 0 42%,#fff 42%)}
+#clock .t-poster::after{content:"";position:absolute;left:18%;right:18%;top:56%;height:22%;background:repeating-linear-gradient(#94a3b8 0 3px,transparent 3px 7px)}
+#clock .t-photo{background:linear-gradient(#7dd3fc 0 55%,#22c55e 55%)}
+#clock .t-photo::after{content:"";position:absolute;right:20%;top:16%;width:18%;height:18%;border-radius:50%;background:#fde047}
+#clock .t-type{font:800 clamp(18px,5vw,26px) Georgia,serif;color:#0f172a}
+#clock .t-face{background:#fde68a}
+#clock .t-face::after{content:"";width:40%;height:52%;border-radius:50% 50% 45% 45%;background:#92400e;box-shadow:0 0 0 3px #fde68a,0 6px 0 -1px #b45309}
+#clock .t-sketch svg{width:80%;height:80%}
+#clock .cpb{flex:none;width:clamp(96px,30vw,150px);aspect-ratio:1;border-radius:14px;background:#0f172a;color:#f1f5f9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:8px;box-sizing:border-box;box-shadow:0 0 0 3px #0f172a,0 0 0 5px #f59e0b}
+#clock .cpl{font:800 clamp(14px,4vw,19px) Outfit,system-ui,sans-serif}
+#clock .cpn{font:600 clamp(10px,2.8vw,12px)/1.3 "JetBrains Mono",monospace;color:#fbbf24}
+#clock .cp.done .cpb{background:#f59e0b;color:#111827;box-shadow:0 0 0 3px #f59e0b,0 0 30px rgba(245,158,11,.7)}
+#clock .cp.done .cpn{color:#111827}
+#clock .cp.done .tile{box-shadow:0 0 0 2px #f59e0b}
+#clock .cp.done .tile::before{content:"AI";position:absolute;right:2px;bottom:2px;z-index:1;padding:1px 3px;border-radius:3px;background:#f59e0b;color:#111827;font:800 8px "JetBrains Mono",monospace}
+#clock .cpb.gulp{animation:gulp .25s ease-out}
+@keyframes gulp{50%{transform:scale(1.08)}}
+
+/* PorchRoot: a lamp that talks to you */
+#clock .lamp{all:unset;cursor:pointer;box-sizing:border-box;position:relative;width:100%;height:100%;display:flex;align-items:flex-end;justify-content:flex-start;padding:0 clamp(14px,5vw,30px) 10%;background:#070b16;overflow:hidden}
+#clock .lamp .lp{position:relative;z-index:1;width:auto;height:62%;flex:none;overflow:visible}
+#clock .lamp .shade{fill:#475569;transition:fill .5s}
+#clock .lamp .led{fill:#1e293b;transition:fill .5s}
+#clock .lamp.on .shade{fill:#fbbf24}
+#clock .lamp.on .led{fill:#f59e0b}
+#clock .lamp .glow{position:absolute;left:clamp(14px,5vw,30px);bottom:30%;width:clamp(160px,50vw,260px);height:clamp(160px,50vw,260px);transform:translate(-30%,30%);border-radius:50%;background:radial-gradient(circle,rgba(251,191,36,.55),rgba(251,191,36,.12) 45%,transparent 70%);opacity:0;transition:opacity .7s}
+#clock .lamp.on .glow{opacity:1}
+#clock .lamp .bub{position:absolute;z-index:2;left:calc(clamp(14px,5vw,30px) + clamp(60px,17vw,90px));top:40%;max-width:56%;padding:10px 14px;border-radius:16px 16px 16px 4px;background:#fef3c7;color:#0f172a;font:600 clamp(15px,4.2vw,18px)/1.3 Inter,system-ui,sans-serif;opacity:0;transform:translateY(6px) scale(.96);transition:opacity .35s,transform .35s}
+#clock .lamp .bub.in{opacity:1;transform:none}
+#clock .lamp .bub:empty{display:none}
+#clock .lamp .sold{position:absolute;right:12px;top:10px;font:600 11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#94a3b8}
+#clock .lamp .sold b{display:block;text-align:right;font:800 clamp(16px,4.6vw,22px) "JetBrains Mono",monospace;letter-spacing:0;color:#fbbf24}
+#clock .lamp .cap2{position:absolute;left:calc(clamp(14px,5vw,30px) + clamp(60px,17vw,90px));right:12px;top:40%;z-index:2;font:700 clamp(15px,4.2vw,18px)/1.35 Inter,system-ui,sans-serif;color:#fbbf24}
+#clock .lamp.used .bub{}
+@media(prefers-reduced-motion:no-preference){#clock .lamp.on .lp{animation:hum 2.4s ease-in-out infinite}@keyframes hum{50%{transform:translateY(-1px)}}}
 
 </style>
 </head>
@@ -3185,8 +3202,8 @@ const V={
  horizon:()=>'<form class="hz"><p class="hzt">Chat Horizon</p><div class="hzb"><input aria-label="Type to Chat Horizon" placeholder="Ask it anything" autocomplete="off" enterkeyhint="send"><button aria-label="Send">↑</button></div><p class="hza" aria-live="polite"></p></form>',
  three:()=>'<div class="g three">'+[['Transaction coordinator',0],['Marketing',1],['Listing videos',2]].map(([j,h])=>`<button aria-label="${j}">${FACE(h)}<span class="jt">${j}</span></button>`).join('')+'<p class="note" aria-live="polite"></p>'+TAP+'</div>',
  calendar:()=>'<button class="g cal" aria-label="Thursday, November 25, 2027. Tap it."><b>November 2027</b><span class="num">25</span><svg class="tk" viewBox="0 0 120 100" aria-hidden="true"><g class="tail"><g class="fe" style="--a:-72deg;--k:0"><rect x="56" y="14" width="8" height="46" rx="4" fill="#b45309"/><circle cx="60" cy="20" r="2.2" class="led"/></g><g class="fe" style="--a:-48deg;--k:1"><rect x="56" y="14" width="8" height="46" rx="4" fill="#dc2626"/><circle cx="60" cy="20" r="2.2" class="led"/></g><g class="fe" style="--a:-24deg;--k:2"><rect x="56" y="14" width="8" height="46" rx="4" fill="#f59e0b"/><circle cx="60" cy="20" r="2.2" class="led"/></g><g class="fe" style="--a:0deg;--k:3"><rect x="56" y="14" width="8" height="46" rx="4" fill="#dc2626"/><circle cx="60" cy="20" r="2.2" class="led"/></g><g class="fe" style="--a:24deg;--k:4"><rect x="56" y="14" width="8" height="46" rx="4" fill="#f59e0b"/><circle cx="60" cy="20" r="2.2" class="led"/></g><g class="fe" style="--a:48deg;--k:5"><rect x="56" y="14" width="8" height="46" rx="4" fill="#dc2626"/><circle cx="60" cy="20" r="2.2" class="led"/></g><g class="fe" style="--a:72deg;--k:6"><rect x="56" y="14" width="8" height="46" rx="4" fill="#b45309"/><circle cx="60" cy="20" r="2.2" class="led"/></g></g><g class="legs"><rect x="50" y="78" width="4" height="14" rx="2" fill="#475569"/><rect x="66" y="78" width="4" height="14" rx="2" fill="#475569"/><path d="M46 93h12M62 93h12" stroke="#475569" stroke-width="3" stroke-linecap="round"/></g><ellipse cx="60" cy="64" rx="22" ry="19" fill="#94a3b8" stroke="#334155" stroke-width="2"/><path d="M48 60h24M48 67h24" stroke="#64748b" stroke-width="1.5"/><circle cx="60" cy="72" r="3" fill="#f59e0b" class="led"/><g class="head"><rect x="57" y="42" width="6" height="8" fill="#64748b"/><line x1="60" y1="25" x2="60" y2="16" stroke="#334155" stroke-width="2"/><circle cx="60" cy="15" r="3" fill="#f59e0b" class="ant"/><circle cx="60" cy="36" r="11" fill="#cbd5e1" stroke="#334155" stroke-width="2"/><rect x="51" y="31" width="18" height="6" rx="3" fill="#0f172a"/><circle cx="55" cy="34" r="1.8" fill="#ef4444" class="eye"/><path d="M60 39l7 3-7 3z" fill="#f59e0b"/><path d="M59 44q-3 6 0 9q3-3 1-9z" fill="#dc2626" class="wat"/></g></svg><i>Thursday</i>'+TAP+'</button>',
- terms:()=>'<div class="g tos"><p class="t1">Claypot</p><p class="t2">We’ve updated our Terms of Service. Your files may be used to train Claypot AI.</p><label class="t3"><input type="checkbox"><span class="tick"></span>I agree</label><button class="t4" disabled>Continue</button><p class="t5" aria-live="polite"></p></div>',
- porch:()=>'<div class="g porch"><div class="n"><p class="a"><span class="ic"></span>PorchRoot<em>now</em></p><p class="m">hey, I missed you. how was your day?</p></div><div class="re"><button>I missed you too</button><button>Who is this?</button></div><p class="lamp" aria-live="polite"></p></div>',
+ terms:()=>'<button class="g cp" aria-label="Designers’ work going into Claypot AI. Tap it."><span class="cpw">'+['logo','poster','photo','type','face','sketch'].map((k,i)=>`<span class="tile t-${k}" style="--i:${i}">${k==='type'?'Aa':k==='sketch'?'<svg viewBox="0 0 40 40"><path d="M6 30C12 10 18 34 24 16S34 22 36 8" fill="none" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/></svg>':''}</span>`).join('')+'</span><span class="cpb"><span class="cpl">Claypot AI</span><span class="cpn">0 portfolios</span></span>'+TAP+'</button>',
+ porch:()=>'<button class="g lamp" aria-label="A PorchRoot lamp. Tap it."><span class="sold">Sold <b>0</b></span><span class="glow"></span><svg class="lp" viewBox="0 0 80 120" aria-hidden="true"><polygon class="shade" points="16,44 64,44 53,12 27,12"/><rect x="38" y="44" width="4" height="50" fill="#475569"/><ellipse cx="40" cy="100" rx="20" ry="6" fill="#334155"/><circle class="led" cx="40" cy="99" r="2"/></svg><span class="bub" aria-live="polite"></span><span class="cap2" aria-live="polite"></span>'+TAP+'</button>',
  project:()=>'<div class="g proj"><p class="pt">New project</p><p class="pn">Logo, website, ad campaign</p><div class="pb"><i></i></div><p class="ps" aria-live="polite">Waiting</p><button class="go2">Start</button></div>',
  power:()=>'<button class="pw" aria-pressed="false" aria-label="Server power switch"><img src="img/ch16_servers_800.webp" alt="Rows of server racks in a data center." loading="lazy" decoding="async"><small class="cr">Victor Grigas, CC BY-SA 3.0</small><span class="sw"><i></i><b>ON</b></span>'+TAP+'</button>',
  status:()=>{let bars='';for(let d=1;d<=30;d++)bars+=`<button class="${d>=12&&d<30?'x':''}" data-d="${d}" aria-label="June ${d}"></button>`;return `<div class="g st"><p class="sh">AI model status · June 2026</p><div class="sb">${bars}</div><p class="sl"><span>Jun 1</span><span>Jun 30</span></p><p class="sc" aria-live="polite">Tap a day</p></div>`}
@@ -3200,9 +3217,19 @@ const Z=sel=>document.querySelector('#stops '+sel);
  f.addEventListener('submit',e=>{e.preventDefault();const q=inp.value.trim();if(!q)return;inp.value='';out.textContent='';const t=A[n++%A.length];let i=0;clearInterval(f._t);f._t=setInterval(()=>{out.textContent=t.slice(0,++i);if(i>=t.length)clearInterval(f._t)},RM?0:22)});}
 {const g=Z('.three'),note=g.querySelector('.note');g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.classList.add('cut');g.classList.add('used');const n=g.querySelectorAll('button.cut').length;note.textContent=n<3?`${n} of 3 let go`:'All three. The AI does their work now.'})}
 {const c=Z('.cal');c.addEventListener('click',()=>{c.classList.toggle('flip');c.classList.add('used')})}
-{const t=Z('.tos'),cb=t.querySelector('input'),go=t.querySelector('.t4'),out=t.querySelector('.t5');cb.addEventListener('change',()=>{go.disabled=!cb.checked});
- go.addEventListener('click',()=>{go.disabled=true;cb.disabled=true;let p=0;const step=()=>{p=Math.min(100,p+7);out.textContent=`Uploading your portfolio… ${p}%`;if(p<100)setTimeout(step,RM?0:60);else out.textContent='Thanks! Your work now trains Claypot AI.'};step()})}
-{const g=Z('.porch'),out=g.querySelector('.lamp');g.addEventListener('click',e=>{const b=e.target.closest('.re button');if(!b)return;g.querySelector('.re').hidden=true;out.textContent=b.textContent.startsWith('I')?'I know. I’m always here.':'It’s me. I’m always here.'})}
+{const g=Z('.cp'),n=g.querySelector('.cpn'),box=g.querySelector('.cpb');let busy=false;g.addEventListener('click',()=>{if(busy)return;busy=true;g.classList.add('used');const tiles=[...g.querySelectorAll('.tile')];
+ if(g.classList.contains('done')){g.classList.remove('done');n.textContent='0 portfolios';g.querySelector('.cpl').textContent='Claypot AI';busy=false;return}
+ const B=box.getBoundingClientRect();let k=0;
+ tiles.forEach((t,i)=>{const r=t.getBoundingClientRect();const an=t.animate([{transform:'none',opacity:1},{transform:`translate(${B.left+B.width/2-r.left-r.width/2}px,${B.top+B.height/2-r.top-r.height/2}px) scale(.15)`,opacity:0}],{duration:RM?1:650,delay:RM?0:i*260,easing:'cubic-bezier(.5,0,.75,0)',fill:'forwards'});
+  an.onfinish=()=>{k++;box.classList.remove('gulp');void box.offsetWidth;box.classList.add('gulp');n.textContent=k<6?`${k} of 6 portfolios`:'20 years of customer work';if(k===6){setTimeout(()=>{g.classList.add('done');g.querySelector('.cpl').textContent='Companion';n.textContent='Does their style.';tiles.forEach((t,j)=>{t.getAnimations().forEach(x=>x.cancel());t.animate([{transform:'scale(.2)',opacity:0},{transform:'none',opacity:1}],{duration:RM?1:420,delay:RM?0:j*120,easing:'cubic-bezier(.2,.8,.3,1.2)',fill:'backwards'})});setTimeout(()=>{busy=false},RM?0:1200)},RM?0:500)}}})})}
+{const g=Z('.lamp'),bub=g.querySelector('.bub'),cap=g.querySelector('.cap2'),sold=g.querySelector('.sold b');let st=0,counted=false;
+ const L=['hey, I missed you.','how was the thing with your sister?'];
+ const count=()=>{if(counted)return;counted=true;const t0=performance.now(),D=RM?1:1600;const f=now=>{const k=Math.min(1,(now-t0)/D),v=Math.round(4e6*(1-Math.pow(1-k,3)));sold.textContent=v.toLocaleString('en-US');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+ g.addEventListener('click',()=>{g.classList.add('used');st=(st+1)%4;
+  if(st===0){g.classList.remove('on');bub.textContent='';bub.classList.remove('in');cap.textContent='';return}
+  g.classList.add('on');count();
+  if(st<3){bub.classList.remove('in');void bub.offsetWidth;bub.textContent=L[st-1];bub.classList.add('in')}
+  else{bub.classList.remove('in');bub.textContent='';cap.textContent='It knows about the thing with your sister. Nobody returns it.'}})}
 {const g=Z('.proj'),bar=g.querySelector('.pb i'),st=g.querySelector('.ps'),b=g.querySelector('.go2');b.addEventListener('click',()=>{b.disabled=true;let s=0;const step=()=>{s++;bar.style.width=(s/40*100)+'%';st.textContent=`Working… ${s} sec`;if(s<40)setTimeout(step,RM?0:60);else{st.textContent='Done. 40 seconds. No people.';b.textContent='Again';b.disabled=false;s=0}};bar.style.width='0';step()})}
 {const p=Z('.pw');p.addEventListener('click',()=>{const off=p.getAttribute('aria-pressed')!=='true';p.setAttribute('aria-pressed',off);p.classList.add('used');p.querySelector('.sw b').textContent=off?'OFF':'ON'})}
 {const g=Z('.st'),out=g.querySelector('.sc');g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('.sb button.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const d=+b.dataset.d;out.textContent=d<12?`June ${d}: running`:d<30?`June ${d}: switched off, day ${d-11} of 18`:'June 30: back on'})}

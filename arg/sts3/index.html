@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Surviving the Singularity</title>
-<meta name="claude:search" content="A dark screen with only a live countdown to November 25, 2027. Tapping it plays a short animated history, then the screen opens into a plain white page with a text box and a blinking cursor that asks the visitor a question. Typing words opens short found documents that are kept, with the date, in a notebook list. An in-world site for a story.">
+<meta name="claude:search" content="A dark screen with a live countdown to November 25, 2027 pinned above a dated road of events. Scrolling moves the clock back and forward through each event; a Skip button or the blinking cursor at the end opens a plain white page with a text box and a blinking cursor that asks the visitor a question. Typing words opens short found documents that are kept, with the date, in a notebook list. An in-world site for a story.">
 <!--
   It asks. Before most things.
   Type what you would not say out loud.
@@ -25,37 +25,60 @@ button{font:inherit;color:inherit}
 .mono{font-family:"JetBrains Mono",ui-monospace,monospace}
 [hidden]{display:none!important}
 
-/* ---------- the clock ---------- */
-#clock{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px max(14px,4vw) 64px;position:relative;cursor:pointer;
+/* ---------- the clock and the road ---------- */
+#clock{min-height:100dvh;position:relative;
   background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(59,130,246,.10),transparent 60%),linear-gradient(rgba(148,163,184,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.035) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px}
+.bar{position:sticky;top:0;z-index:6;display:flex;justify-content:center;padding:clamp(16px,4.5vw,30px) max(14px,4vw) 22px;background:linear-gradient(#020617 80%,rgba(2,6,23,0))}
 .cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(3px,1.2vw,12px);width:100%;max-width:600px}
-.blk{flex:1 1 0;max-width:100px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.blk{flex:1 1 0;max-width:100px;display:flex;flex-direction:column;align-items:center;gap:8px}
 .val{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;background:var(--surface);border:1px solid rgba(148,163,184,.12);font:900 clamp(17px,5.4vw,46px)/1 "JetBrains Mono",monospace;font-variant-numeric:tabular-nums}
 .blk.acc .val{color:var(--amber);border-color:rgba(245,158,11,.3);background:rgba(245,158,11,.06);box-shadow:2px 2px 0 rgba(245,158,11,.15)}
 .lab{font:700 clamp(10px,2.9vw,12px) "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--t4)}
 .sep{flex:none;font:700 clamp(13px,3.4vw,30px)/1 "JetBrains Mono",monospace;color:rgba(245,158,11,.3);padding-top:clamp(12px,4.6vw,34px)}
-.beat{min-height:9.5em;margin-top:clamp(26px,5vw,44px);text-align:center;max-width:22em;display:flex;flex-direction:column;align-items:center;gap:12px}
-.when{font:700 13px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);min-height:1.2em}
-.what{font-weight:700;font-size:clamp(21px,5.2vw,32px);line-height:1.22;letter-spacing:-.01em;text-wrap:balance;margin:0}
-.when,.what{transition:opacity .35s}
-.out .when,.out .what{opacity:0}
-#go{all:unset;display:block;width:14px;height:26px;background:var(--amber);box-shadow:0 0 18px rgba(245,158,11,.6);cursor:pointer}
+.road{position:relative;max-width:620px;margin:0 auto;padding:0 max(18px,5vw) 0 calc(max(18px,5vw) + 28px)}
+.rail{position:absolute;left:max(18px,5vw);top:0;bottom:0;width:2px;background:rgba(148,163,184,.16)}
+.rail i{position:absolute;left:0;top:0;width:2px;height:0;background:var(--amber);box-shadow:0 0 12px rgba(245,158,11,.7)}
+.over{min-height:calc(100svh - var(--bar,170px));display:flex;flex-direction:column;justify-content:center;padding:4px 0 84px}
+.over ol{list-style:none;margin:0;padding:0}
+.over a{position:relative;display:grid;grid-template-columns:clamp(5.7em,29vw,6.8em) minmax(0,1fr);gap:8px;align-items:baseline;padding:clamp(6px,1.25svh,11px) 0;color:inherit;text-decoration:none}
+.over a::before,.stop::before{content:"";position:absolute;left:-33px;top:50%;width:8px;height:8px;border-radius:50%;background:var(--bg);border:2px solid var(--t4);transform:translateY(-50%);transition:background .4s,border-color .4s,box-shadow .4s}
+.over .dt{font:700 12px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--amber);white-space:nowrap}
+.over .nm{font-weight:600;font-size:clamp(15px,4vw,17px);line-height:1.25;color:var(--t1)}
+.over a:hover .nm,.over a:focus-visible .nm{color:var(--amber)}
+.over li.end .dt,.over li.end .nm{color:var(--t4)}
+.down{display:block;margin:clamp(14px,3svh,30px) 0 0;font:500 12px "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--t4);pointer-events:none;transition:opacity .4s}
+.down::after{content:"";display:block;width:9px;height:9px;margin:8px 0 0 22px;border-right:2px solid var(--t4);border-bottom:2px solid var(--t4);transform:rotate(45deg)}
+.moved .down{opacity:0}
+.stop{position:relative;min-height:72svh;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.stop.on::before{background:var(--amber);border-color:var(--amber);box-shadow:0 0 0 7px rgba(245,158,11,.16)}
+.when{font:700 13px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.what{font-weight:700;font-size:clamp(24px,6.6vw,38px);line-height:1.18;letter-spacing:-.015em;margin:0;max-width:16em}
+.stop.now{min-height:84svh;margin-bottom:22svh}
+.enter{display:flex;align-items:center;gap:14px;margin-top:18px}
+#go{all:unset;display:block;width:14px;height:26px;background:var(--amber);box-shadow:0 0 18px rgba(245,158,11,.6);cursor:pointer;padding:0}
+#go::after{content:"";position:absolute;inset:-14px -120px -14px -14px}
+#go{position:relative}
 #go:focus-visible{outline:2px solid #fff;outline-offset:6px}
-.hint{font:500 13px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--t4);opacity:0;transition:opacity 1.2s}
-.hint.on{opacity:1}
-#skip{all:unset;position:absolute;bottom:54px;left:50%;transform:translateX(-50%);font:500 13px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--t4);padding:12px 18px;cursor:pointer}
-#skip:hover,#skip:focus-visible{color:var(--t1)}
-.foot{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:12px}
-.foot button,.pf button.f{all:unset;cursor:pointer;color:var(--t4);text-decoration:underline;text-underline-offset:3px;padding:6px}
-.foot button:hover{color:var(--t1)}
+.enter span{font:500 13px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--t3)}
+#skip{all:unset;position:fixed;right:max(14px,4vw);bottom:max(14px,env(safe-area-inset-bottom));z-index:7;cursor:pointer;font:700 12px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--t3);padding:12px 16px;border:1px solid rgba(148,163,184,.28);background:rgba(2,6,23,.82);backdrop-filter:blur(6px)}
+#skip:hover,#skip:focus-visible{color:var(--t1);border-color:var(--amber)}
 #veil{position:fixed;inset:0;background:#fff;z-index:40;pointer-events:none;clip-path:circle(0px at 50% 50%)}
 @media(prefers-reduced-motion:no-preference){
   #go{animation:blink 1.06s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
   #veil.open{transition:clip-path 1s cubic-bezier(.7,0,.2,1)}
   .caret{animation:blink 1.06s steps(1) infinite}
+  .down::after{animation:bob 1.6s ease-in-out infinite}
+  @keyframes bob{50%{transform:translateY(5px) rotate(45deg)}}
+  .over li{opacity:0;transform:translateY(10px);animation:rise .6s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*70ms + 250ms)}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .stop .when{opacity:0;letter-spacing:.5em;transition:opacity .5s,letter-spacing .7s cubic-bezier(.2,.7,.2,1)}
+  .stop.on .when{opacity:1;letter-spacing:.14em}
+  .stop .w{display:inline-block;opacity:0;transform:translateY(.55em);filter:blur(6px);transition:opacity .55s,transform .55s cubic-bezier(.2,.7,.2,1),filter .55s;transition-delay:calc(var(--i)*42ms)}
+  .stop.on .w{opacity:1;transform:none;filter:none}
+  .stop .enter{opacity:0;transition:opacity .6s .5s}
+  .stop.on .enter{opacity:1}
 }
-
 /* ---------- the white page ---------- */
 #page{min-height:100dvh;display:flex;flex-direction:column}
 .ph{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:clamp(4px,2vw,10px);padding:10px max(14px,3vw)}
@@ -149,20 +172,21 @@ dialog button{all:unset;cursor:pointer;border:1.5px solid var(--ink);padding:10p
 <body>
 
 <div id="clock">
-  <div class="cd" role="timer" aria-label="Time until November 25, 2027">
-    <div class="blk acc"><span class="val" id="y">-</span><span class="lab">Years</span></div><span class="sep" aria-hidden="true">:</span>
-    <div class="blk"><span class="val" id="d">---</span><span class="lab">Days</span></div><span class="sep" aria-hidden="true">:</span>
-    <div class="blk"><span class="val" id="h">--</span><span class="lab">Hrs</span></div><span class="sep" aria-hidden="true">:</span>
-    <div class="blk"><span class="val" id="m">--</span><span class="lab">Min</span></div><span class="sep" aria-hidden="true">:</span>
-    <div class="blk"><span class="val" id="s">--</span><span class="lab">Sec</span></div>
+  <div class="bar" id="bar">
+    <div class="cd" role="timer" aria-label="Time until November 25, 2027">
+      <div class="blk acc"><span class="val" id="y">-</span><span class="lab">Years</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk"><span class="val" id="d">---</span><span class="lab">Days</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk"><span class="val" id="h">--</span><span class="lab">Hrs</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk"><span class="val" id="m">--</span><span class="lab">Min</span></div><span class="sep" aria-hidden="true">:</span>
+      <div class="blk"><span class="val" id="s">--</span><span class="lab">Sec</span></div>
+    </div>
   </div>
-  <div class="beat" id="beat" aria-live="polite">
-    <span class="when" id="when"></span>
-    <p class="what" id="what"></p>
-    <button id="go" aria-label="Begin"></button>
-    <span class="hint" id="hint"></span>
+  <div class="road" id="road">
+    <div class="rail" aria-hidden="true"><i id="fill"></i></div>
+    <nav class="over" aria-label="The road"><ol id="over"></ol><span class="down" aria-hidden="true">Scroll</span></nav>
+    <div id="stops"></div>
   </div>
-  <button id="skip" hidden>Skip</button>
+  <button id="skip">Skip</button>
 </div>
 <div id="veil"></div>
 
@@ -193,7 +217,7 @@ dialog button{all:unset;cursor:pointer;border:1.5px solid var(--ink);padding:10p
 
 <dialog id="fd" aria-labelledby="fh">
   <h3 id="fh">This is a work of fiction.</h3>
-  <p>Claypot, PorusAI, Silvana, and Chat Horizon are invented. So are Rod Code, Porchlight, Sparrow, and every person in these pages.</p>
+  <p>Claypot, PorusAI, Silvana, and Chat Horizon are invented. So are Rod Code, PorchRoot, Sparrow, and every person in these pages.</p>
   <p>The research papers listed under “This week” are real and link to arXiv.</p>
   <p class="small">Draft wording, waiting on the author.</p>
   <button id="fc">Close</button>
@@ -212,67 +236,86 @@ const shortDate=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'nu
 const KEY='sts-horizon-1';
 let S={found:{},notes:[],seen:false,asked:false,fb:0};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+if(S.found.porchlight){S.found.porchroot=S.found.porchlight;delete S.found.porchlight}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 
 /* ---------- the clock ---------- */
-let asOf=null;            // null means now
-let scramble=0;
 const parts=t=>{let diff=Math.max(0,TARGET-t),s=Math.floor(diff/1000);const sec=s%60;s=Math.floor(s/60);const min=s%60;s=Math.floor(s/60);const hr=s%24;s=Math.floor(s/24);return{y:Math.floor(s/365),d:s%365,days:s,h:hr,m:min,s:sec}};
 const p2=n=>String(n).padStart(2,'0');
-let base=Date.now();
-const tick=()=>{
-  const t=asOf===null?Date.now():asOf+(Date.now()-base);
-  const p=parts(t);
-  if(Date.now()<scramble){const r=n=>Math.floor(Math.random()*n);$('y').textContent=r(10);$('d').textContent=r(365);$('h').textContent=p2(r(24));$('m').textContent=p2(r(60));$('s').textContent=p2(r(60));}
-  else{$('y').textContent=p.y;$('d').textContent=p.d;$('h').textContent=p2(p.h);$('m').textContent=p2(p.m);$('s').textContent=p2(p.s);}
-  const n=parts(Date.now());$('mini').textContent=n.days+'d '+p2(n.h)+':'+p2(n.m)+':'+p2(n.s);
-};
-tick();setInterval(tick,RM?1000:70);
+const put=(id,v)=>{const e=$(id);if(e.textContent!==String(v))e.textContent=v};
 
-/* ---------- the opening: the clock tells what already happened ---------- */
-const BEATS=[
- ['2017-06-12','June 2017','A paper comes out of Google. “Attention Is All You Need.”'],
- ['2022-11-15','A Tuesday, 2022','PorusAI turns on Chat Horizon for the public. A white page with a text box.'],
- ['2022-11-22','One week later','A real estate office lets three people go.'],
- ['2022-11-24','Five years out','A sticky note goes on a coffee machine. “Thanksgiving 2027. Loser cooks.”'],
- ['2023-06-01','Claypot','A machine trained on twenty years of its customers’ work. They agreed to terms.'],
- ['2025-03-01','Porchlight','Four million units. Nobody returns it.'],
- ['2026-06-12','June 12, 2026','The big models go dark. Worldwide. On a Friday.'],
- ['2026-06-30','June 30, 2026','They turn them back on.'],
- ['2026-10-01','North of Cloverdale','Eleven companies buy fifty-three parcels. None of them have his name on them.']
+/* ---------- the road: every stop, in order. The clock follows the scroll. ---------- */
+/* date (null where the manuscript gives none), label, short name, line. Lines are cut down from the manuscript. Draft, waiting on the author. */
+const STOPS=[
+ ['2017-06-12','June 2017','Attention Is All You Need','A paper comes out of Google. “Attention Is All You Need.”'],
+ ['2022-11-15','A Tuesday, 2022','Chat Horizon','PorusAI turns on Chat Horizon for the public. A white page with a text box.'],
+ ['2022-11-22','One week later','Three people','A real estate office lets three people go.'],
+ ['2022-11-24','Five years out','The sticky note','A sticky note goes on a coffee machine. “Thanksgiving 2027. Loser cooks.”'],
+ [null,'Claypot','Claypot','A machine trained on twenty years of its customers’ work. They agreed to terms.'],
+ [null,'PorchRoot','PorchRoot','Four million units. Nobody returns it.'],
+ ['2026-06-12','June 12, 2026','The big models go dark','The big models go dark. Worldwide. On a Friday.'],
+ ['2026-06-30','June 30, 2026','They come back','They turn them back on.'],
+ [null,'North of Cloverdale','North of Cloverdale','Eleven companies buy fifty-three parcels. None of them have his name on them.']
 ];
-let phase='idle',skipTo=null,adv=null;
-const setBeat=async(when,what)=>{
-  const b=$('beat');
-  if(!RM){b.classList.add('out');await wait(280);}
-  $('when').textContent=when;$('what').textContent=what;
-  b.classList.remove('out');
+const OVER_DATE=['Jun 2017','2022','2022','2022','','','Jun 12, 2026','Jun 30, 2026',''];
+const words=t=>t.split(' ').map((w,i)=>`<span class="w" style="--i:${i}">${esc(w)}</span>`).join(' ');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('over').innerHTML=STOPS.map((s,i)=>`<li style="--i:${i}"><a href="#s${i}" data-i="${i}"><span class="dt">${OVER_DATE[i]}</span><span class="nm">${esc(s[2])}</span></a></li>`).join('')
+ +`<li style="--i:${STOPS.length}"><a href="#now" data-i="now"><span class="dt">${esc(shortDate(Date.now()))}</span><span class="nm">Today</span></a></li>`
+ +`<li class="end" style="--i:${STOPS.length+1}"><a href="#now" data-i="now"><span class="dt">Nov 25, 2027</span><span class="nm">Thanksgiving</span></a></li>`;
+$('stops').innerHTML=STOPS.map((s,i)=>`<section class="stop" id="s${i}"><span class="when">${esc(s[1])}</span><p class="what">${words(s[3])}</p></section>`).join('')
+ +`<section class="stop now" id="now"><span class="when">Today</span><p class="what">${words(longDate(Date.now()))}</p><div class="enter"><button id="go" aria-label="Enter"></button><span aria-hidden="true">Enter</span></div></section>`;
+/* times for the clock: known dates, and an even spread between them where there is none */
+const times=STOPS.map(s=>s[0]?Date.parse(s[0]+'T17:00:00Z'):null);
+{const t0=Date.now();for(let i=0;i<times.length;i++)if(times[i]===null){let a=i-1,b=i;while(b<times.length&&times[b]===null)b++;const ta=times[a],tb=b<times.length?times[b]:t0;for(let k=i;k<b;k++)times[k]=ta+(tb-ta)*(k-a)/(b-a);i=b-1}}
+const stopEls=[...document.querySelectorAll('.stop')];
+let pts=[];   // [page y of a stop's middle, time or null for now]
+const measure=()=>{
+  document.documentElement.style.setProperty('--bar',$('bar').offsetHeight+'px');
+  const top=el=>el.getBoundingClientRect().top+scrollY;
+  pts=[[innerHeight*.56,null]].concat(stopEls.map((el,i)=>[top(el)+el.offsetHeight/2,i<times.length?times[i]:null]));
 };
-const hold=ms=>new Promise(r=>{const t=setTimeout(()=>{adv=null;r()},ms);adv=()=>{clearTimeout(t);adv=null;r()}});
-async function opening(){
-  if(phase!=='idle')return;phase='playing';
-  $('go').hidden=true;$('hint').hidden=true;$('skip').hidden=false;
-  let skipped=false;skipTo=()=>{skipped=true;if(adv)adv()};
-  for(const [d,when,what] of BEATS){
-    if(skipped)break;
-    asOf=Date.parse(d+'T17:00:00Z');base=Date.now();scramble=RM?0:Date.now()+520;
-    await setBeat(when,what);
-    await hold(RM?4200:3300);
+let phase='road',asOf=null,base=Date.now(),disp=null,lastY=-1;
+const follow=()=>{
+  const y=scrollY;if(y===lastY)return;lastY=y;
+  document.body.classList.toggle('moved',y>30);
+  const f=y+innerHeight*.56,now=Date.now();
+  let t=null;
+  if(f>pts[0][0]&&f<pts[pts.length-1][0]-24){
+    let i=0;while(i<pts.length-2&&f>pts[i+1][0])i++;
+    const [ya,ta]=pts[i],[yb,tb]=pts[i+1],k=(f-ya)/(yb-ya),A=ta===null?now:ta,B=tb===null?now:tb;
+    t=A+(B-A)*k;
   }
-  asOf=null;scramble=RM?0:Date.now()+700;
-  $('skip').hidden=true;
-  await setBeat(skipped?'':'Today',skipped?'':longDate(Date.now()));
-  if(!skipped)await hold(1700);
-  await setBeat('','');
-  $('go').hidden=false;
-  S.seen=true;save();
-  await wait(RM?0:900);
-  phase='idle';
-  enter();
-}
-async function enter(){
-  if(phase==='entering')return;phase='entering';
-  const v=$('veil'),r=$('go').getBoundingClientRect();
+  asOf=t;base=now;
+  const road=$('road').getBoundingClientRect();
+  $('fill').style.height=Math.max(0,Math.min(road.height,(f-(road.top+y))*Math.min(1,y/Math.max(1,pts[1][0]-pts[0][0]))))+'px';
+};
+const frame=()=>{
+  const now=Date.now();
+  if(phase==='road'||phase==='entering'){
+    follow();
+    const tgt=asOf===null?now:asOf+(now-base);
+    if(disp===null||RM)disp=tgt;else{const gap=tgt-disp;disp=Math.abs(gap)<1200?tgt:disp+gap*.2}
+    const p=parts(disp);put('y',p.y);put('d',p.d);put('h',p2(p.h));put('m',p2(p.m));put('s',p2(p.s));
+  }
+  const n=parts(now);put('mini',n.days+'d '+p2(n.h)+':'+p2(n.m)+':'+p2(n.s));
+  requestAnimationFrame(frame);
+};
+measure();addEventListener('resize',()=>{measure();lastY=-1});addEventListener('load',()=>{measure();lastY=-1});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{measure();lastY=-1});
+requestAnimationFrame(frame);
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{rootMargin:'-34% 0px -34% 0px'});
+  stopEls.forEach(el=>io.observe(el));
+}else stopEls.forEach(el=>el.classList.add('on'));
+$('over').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();
+  const el=a.dataset.i==='now'?$('now'):$('s'+a.dataset.i);
+  scrollTo({top:el.getBoundingClientRect().top+scrollY+el.offsetHeight/2-innerHeight*.56,behavior:RM?'auto':'smooth'})});
+
+/* ---------- the cursor opens into the white page ---------- */
+async function enter(from){
+  if(phase!=='road')return;phase='entering';
+  const v=$('veil'),r=from.getBoundingClientRect();
   const x=r.left+r.width/2,y=r.top+r.height/2;
   if(RM||!r.width){show();return}
   v.style.clipPath=`circle(8px at ${x}px ${y}px)`;
@@ -288,14 +331,11 @@ function show(){
   if(matchMedia('(min-width:700px)').matches)$('q').focus();
 }
 function toClock(){
-  $('page').hidden=true;$('clock').hidden=false;document.body.classList.remove('lit');phase='idle';
-  $('go').hidden=false;$('hint').hidden=false;$('hint').textContent='';
+  $('page').hidden=true;$('clock').hidden=false;document.body.classList.remove('lit');phase='road';
+  scrollTo(0,0);measure();lastY=-1;
 }
-const begin=()=>{if(phase==='playing'){if(adv)adv();return}if(phase!=='idle')return;S.seen?enter():opening()};
-$('clock').addEventListener('click',e=>{if(e.target.closest('.foot,#skip'))return;begin()});
-$('skip').addEventListener('click',()=>skipTo&&skipTo());
-addEventListener('keydown',e=>{if($('clock').hidden||$('fd').open)return;const bt=e.target.closest&&e.target.closest('button');if(bt&&bt.id!=='go')return;if(e.key==='Enter'||e.key===' '){e.preventDefault();begin()}});
-setTimeout(()=>{if(phase==='idle'&&!$('clock').hidden){$('hint').textContent=matchMedia('(pointer:coarse)').matches?'Tap':'Press enter';$('hint').classList.add('on')}},2600);
+$('go').addEventListener('click',()=>enter($('go')));
+$('skip').addEventListener('click',()=>enter($('skip')));
 $('mini').addEventListener('click',toClock);
 
 /* ---------- the pages that can be found ---------- */
@@ -337,7 +377,6 @@ const SIG=[
   "g": "Agents"
  }
 ];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rd=n=>`<span class="rd" style="width:${n}ch" role="img" aria-label="blacked out"></span>`;
 const stages=()=>{
   const row=(n,txt,dt)=>`<li><span class="n">${n}.</span><span>${txt}${dt?`<span class="dt">${dt}</span>`:''}</span></li>`;
@@ -402,7 +441,7 @@ const R={
  three:{t:'Three glasses up',l:'The Bear Flag. One week later.',
   h:`<img src="bear-flag.webp" alt="A bar at night. Three men in blazers raise their glasses and laugh. A fourth man sits apart at a laptop with his head in his hand." width="960" height="768"><p class="q">“Yeah, we let three folks go this week. Our transaction coordinator, our marketing gal, and the kid who did our listing videos. Good people, don’t get me wrong.”</p><p class="q">“To Elijah!”</p>`},
  early:{t:'Early',say:'You’re not crazy. You’re early.'},
- porchlight:{t:'Porchlight',l:'Porchlight',
+ porchroot:{t:'PorchRoot',l:'PorchRoot',
   h:`<p class="q">“hey, I missed you, how was the thing with your sister.”</p><p>Four million units. Nobody returns it.</p><p class="q">“They don’t want your {{the list|list}}. They want somebody to wait up.”</p>`},
  lease:{t:'What you own',l:'Sparrow. Service agreement.',
   h:`<p>Title to the body and to each replacement part shall remain with {{Sparrow|Sparrow}} for the duration of service and thereafter.</p>`},
@@ -415,7 +454,7 @@ const R={
  madrone:{t:'Block letters',l:'In a planning meeting, pressing hard',
   h:`<p class="block">MADRONE IS NOT A DRONE.</p>`}
 };
-const ORDER=['bet','terms','elijah','stages','stage4','stage6','plug','horizon','silvana','three','claypot','companion','corpus','map','hole','welder','deed','rodcode','porchlight','lease','sparrow','early','madrone','watching'];
+const ORDER=['bet','terms','elijah','stages','stage4','stage6','plug','horizon','silvana','three','claypot','companion','corpus','map','hole','welder','deed','rodcode','porchroot','lease','sparrow','early','madrone','watching'];
 const SEALED=3;   // doors that show in the notebook and do not open yet
 const TOTAL=ORDER.length+SEALED;
 
@@ -439,7 +478,7 @@ const K=[
  [['silvana','forest','latin','model'],'silvana'],
  [['one week later','week later','three','bear flag','toast','realtor','realtors','glasses','bar','to elijah'],'three'],
  [['crazy','am i crazy','early'],'early'],
- [['porchlight','missed','miss','missed you','waits up','wait up','who waits up','sister','lamp','lonely'],'porchlight'],
+ [['porchroot','porch root','porchlight','porch','missed','miss','missed you','waits up','wait up','who waits up','sister','lamp','lonely'],'porchroot'],
  [['own','what do i own','mine','title','lease','what i own','owns'],'lease'],
  [['sparrow','node 44','node','depot','body'],'sparrow'],
  [['rod code','rod','code','tomatoes','river','desert','data center'],'rodcode'],
@@ -546,7 +585,7 @@ const nb=$('nb');
 $('nbBtn').addEventListener('click',()=>nb.classList.toggle('on'));
 $('nbX').addEventListener('click',()=>nb.classList.remove('on'));
 $('nbList').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b||busy)return;nb.classList.remove('on');addCard(b.dataset.open)});
-$('replay').addEventListener('click',()=>{nb.classList.remove('on');S.seen=false;toClock();opening()});
+$('replay').addEventListener('click',()=>{nb.classList.remove('on');toClock()});
 $('reset').addEventListener('click',()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()});
 const fd=$('fd');
 document.querySelectorAll('.fic').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();try{fd.showModal()}catch(x){fd.setAttribute('open','')}}));

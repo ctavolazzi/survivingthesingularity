@@ -3,7 +3,6 @@
 // The earlier build, which reused the live site's home page (snapshot/), is in git history before this commit.
 const fs = require('fs'), path = require('path');
 const D = __dirname, rd = f => fs.readFileSync(path.join(D, f), 'utf8');
-const SURVIVE = 'https://thecoffeejesus.com/book-sample/';   // stand-in, waiting on the author
 const T = JSON.parse(rd('parts/tokens.json'));
 const vars = Object.entries(T).filter(([k]) => !k.startsWith('$')).flatMap(([, g]) => Object.entries(g).filter(([k]) => !k.startsWith('$')).map(([k, t]) => `--${k}:${Array.isArray(t.$value) ? `cubic-bezier(${t.$value.join(',')})` : t.$value}`));
 const css = rd('parts/style.css').replace('/*TOKENS*/', `:root{${vars.join(';')}}`);
@@ -13,7 +12,7 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Surviving the Singularity</title>
-<meta name="claude:search" content="A dark one-screen page: a huge live count of days to AGI, Thanksgiving 2027, and one Enter button. Enter shows three overheard lines about a bet and one SURVIVE button. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
+<meta name="claude:search" content="A dark one-screen page: a huge live count of days to AGI, Thanksgiving 2027, and one Enter button. Enter shows three overheard lines about a bet and a SURVIVE button, which opens the in-world site: five screens, each a company's polished document (Claypot, PorchRoot, Rod Code, Sparrow, a county recorder) with a note signed E.M. breaking through, and a live countdown in the top bar. An in-world page for a story, like an alternate reality game, made to be the link in a social media bio.">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,8 +23,10 @@ ${css}
 </head>
 <body>
 ${rd('parts/opening.html')}
-${rd('parts/site.html').replaceAll('SURVIVE_URL', SURVIVE)}
+${rd('parts/site.html')}
+${rd('parts/world.html')}
 <script src="vendor/numberflow.js"></script>
+<script src="vendor/baffle.min.js"></script>
 <script>
 ${rd('parts/app.js')}
 </script>

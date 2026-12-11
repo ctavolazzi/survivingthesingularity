@@ -1,5 +1,7 @@
 /* VOICE: quiet, one thing at a time. The link in an Instagram bio: one screen, one action.
-   KIT: tokens.json. Two faces, black and paper, amber for AGI, Elijah and the one action. Grain over everything. */
+   KIT: tokens.json. Two faces, black and paper, amber for AGI, Elijah and the one action.
+   THE WORLD (RESEARCH.md 5): polished company pages on paper; E.M.'s notes break through them in the dark layer,
+   always signed the same way. Red only for a state that changes. One expressive moment a screen. */
 /*TOKENS*/
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bk);color:var(--ink);font:400 18px/1.5 var(--dp);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -21,17 +23,48 @@ number-flow{font-variant-numeric:tabular-nums}
 #go:hover,#go:focus-visible{background:var(--amb);color:var(--bk)}
 #go:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 
-#site{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
-main{flex:1;width:100%;max-width:640px;margin:0 auto;padding:max(48px,10svh) max(20px,6vw) 40px;display:flex;flex-direction:column;justify-content:center}
+#bet{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.betm{flex:1;width:100%;max-width:640px;margin:0 auto;padding:max(48px,10svh) max(20px,6vw) 40px;display:flex;flex-direction:column;justify-content:center}
 .q{margin:0 0 14px;font:700 clamp(22px,6vw,32px)/1.25 var(--dp);letter-spacing:-.01em}
-.aside{margin:28px 0 10px;color:var(--dim);font:400 clamp(15px,4vw,17px)/1.45 var(--dp)}
-.go2{align-self:flex-start;margin-top:30px;display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--amb);color:var(--bk);font:700 17px var(--mo);letter-spacing:.12em;text-decoration:none}
+.go2{all:unset;cursor:pointer;align-self:flex-start;margin-top:30px;display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--amb);color:var(--bk);font:700 17px var(--mo);letter-spacing:.12em;text-decoration:none}
 .go2:hover,.go2:focus-visible{background:var(--ink)}
+.go2:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+
+html.snap{scroll-snap-type:y proximity}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:max(12px,env(safe-area-inset-top)) max(18px,5vw) 12px;background:rgba(5,6,7,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln);font:700 13px/1 var(--mo);letter-spacing:.14em}
+.mk{color:var(--ink)}
+.live{display:inline-flex;align-items:center;gap:8px;color:var(--amb);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--amb)}
+.stop{min-height:calc(100svh - 46px);scroll-snap-align:start;scroll-margin-top:46px;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:560px;margin:0 auto;padding:32px max(18px,5vw) 40px}
+.idx{margin:0 0 12px;font:500 12px/1 var(--mo);letter-spacing:.22em;color:var(--dim)}
+.doc{background:var(--ppr);color:var(--pin);padding:22px 22px 26px;border-top:4px solid var(--pin)}
+.dh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 22px;padding-bottom:10px;border-bottom:1px solid rgba(17,17,17,.18);font:500 12px/1.2 var(--mo);letter-spacing:.14em;text-transform:uppercase;color:#55585e}
+.dh span{white-space:nowrap}
+.dh b{font:700 15px/1.2 var(--dp);letter-spacing:0;text-transform:none;color:var(--pin)}
+.dq{margin:0;font:500 clamp(19px,5.4vw,24px)/1.35 var(--dp);letter-spacing:-.005em}
+.dq.legal{font:400 clamp(17px,4.8vw,21px)/1.55 var(--mo);letter-spacing:0}
+.big{margin:18px 0 0;font:700 clamp(44px,14vw,84px)/.95 var(--dp);letter-spacing:-.03em}
+.big.num{margin:0 0 18px;display:flex;align-items:baseline;gap:.2em;font-family:var(--mo);letter-spacing:-.05em}
+.big small{font:700 clamp(15px,4.2vw,18px) var(--mo);letter-spacing:.06em;color:#55585e}
+.state{font-weight:700;color:var(--rdp)}
+.state[data-state="on"]{color:var(--pin)}
+.row{display:flex;align-items:baseline;gap:14px;margin:0;padding:8px 0;border-bottom:1px solid rgba(17,17,17,.12);font:500 clamp(16px,4.4vw,19px)/1.2 var(--dp)}
+.row number-flow{min-width:2.4ch;font:700 clamp(30px,9vw,44px)/1 var(--mo);text-align:right}
+.row.hole{border-bottom:0;color:var(--rdp)}
+.em{position:relative;z-index:1;margin:-12px 0 0 auto;width:92%;padding:16px 18px 14px;background:var(--bk);border:1px solid var(--amb);color:var(--amb);font:700 clamp(16px,4.6vw,19px)/1.45 var(--mo);opacity:0}
+.em i{display:block;margin-top:10px;text-align:right;font-style:normal;letter-spacing:.2em}
+.em.in{opacity:1}
+.fic{padding:28px max(18px,5vw) max(28px,env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--ln)}
+.fic p{margin:0 auto;max-width:440px;font:500 12px/1.5 var(--mo);color:var(--dim)}
 
 @media(prefers-reduced-motion:no-preference){
   .cap,.cd,#go{animation:rise var(--x2) var(--exp) both}
   .cd{animation-delay:.1s}#go{animation-delay:.3s}
-  #site:not([hidden]) main>*{animation:rise var(--x1) var(--exp) both}
-  main>:nth-child(2){animation-delay:.25s}main>:nth-child(3){animation-delay:.5s}main>:nth-child(4){animation-delay:1s}
+  #bet:not([hidden]) .betm>*{animation:rise var(--x1) var(--exp) both}
+  .betm>:nth-child(2){animation-delay:.25s}.betm>:nth-child(3){animation-delay:.5s}.betm>:nth-child(4){animation-delay:1s}
+  .stop .doc{opacity:0;transform:translateY(14px);transition:opacity var(--x1) var(--exp),transform var(--x1) var(--exp)}
+  .stop.in .doc{opacity:1;transform:none}
+  .em.in{animation:brk var(--x2) steps(1,end) both}
+  @keyframes brk{0%{opacity:0}12%{opacity:1;transform:translate(7px,-3px)}24%{transform:translate(-4px,2px)}36%{transform:translate(2px,0)}48%,100%{opacity:1;transform:none}}
   @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 }

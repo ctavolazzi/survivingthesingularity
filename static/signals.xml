@@ -5,7 +5,7 @@
     <link>https://survivingthesingularity.com/signals</link>
     <description>Algorithmically swept arXiv research ranked by singularity relevance. Not human-curated.</description>
     <language>en-us</language>
-   <lastBuildDate>Fri, 11 Dec 2026 06:28:56 +0000</lastBuildDate>
+   <lastBuildDate>Sun, 13 Dec 2026 13:11:12 +0000</lastBuildDate>
     <atom:link href="https://survivingthesingularity.com/signals.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</title>
@@ -83,13 +83,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.25898</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <description>Clinical large language models are usually judged by whether the final answer is right. Yet a model can reach a fluent, plausible output through invalid reasoning that static benchmarks do not detect, and confident hallucination, causally invalid inference, and spurious demographic shortcuts can pas... [Score: 10.0 | Flagged for: agent, multi-agent, agentic, reasoning, llm] Authors: Youssef ElNahas, Adel Ammar, et al.</description>
-    </item>
-    <item>
-      <title>Gradient-Aware AI Agents for Autonomous Turbulence Model Discovery via Differentiable CFD</title>
-      <link>https://arxiv.org/abs/2611.16082</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.16082</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Turbulence modeling relies on human choices of closure form, physical inputs, and tunable parameters. Training closures a posteriori is efficient only with gradients through long chaotic rollouts, which few solvers provide. Most a posteriori approaches therefore resort to gradient-free optimization,... [Score: 10.0 | Flagged for: agent, multi-agent, agentic, autonomous, llm] Authors: Yi Liu, Xiantao Fan, et al.</description>
     </item>
     <item>
       <title>USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education</title>
@@ -183,13 +176,6 @@
       <description>Mechanistic Interpretability (MI) has made significant progress in explaining the internal computations of Large Language Models (LLMs); however, these advances have yet to demonstrate comparable success in explaining the decision-making processes of LLM-based agents. This paper examines the challen... [Score: 9.0 | Flagged for: agent, agentic, interpretability, interpret, llm] Authors: Mohamed Aghzal, Mor Geva, et al.</description>
     </item>
     <item>
-      <title>Experience-Handoff Reinforcement Learning for Recursive Self-Improvement</title>
-      <link>https://arxiv.org/abs/2611.16409</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.16409</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>It is common to train Large Language Models (LLMs) for agentic tasks with Reinforcement Learning (RL) from scalar rewards. However, this throws away the fine-grained information about the environment that the agent experienced during the trial (e.g., error logs). To utilize this rich information, re... [Score: 9.0 | Flagged for: recursive self-improvement, agent, agentic, llm, language model] Authors: Doyoung Kim, Byeongguk Jeon, et al.</description>
-    </item>
-    <item>
       <title>The Vase Test: When Honest Work Fails the Check in Robot-Use Agents</title>
       <link>https://arxiv.org/abs/2612.17223</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.17223</guid>
@@ -216,6 +202,20 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.30997</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <description>Building general-purpose robots is a central goal in robotics. Agentic robotics pursues this goal with planners that control robots through tool calls. However, existing methods either rely on proprietary models accessed through APIs, which incur high costs and latency, or post-train a planner with ... [Score: 8.5 | Flagged for: agent, agentic, robot, robotics, llm] Authors: Xinxin Liu, Anh Dao, et al.</description>
+    </item>
+    <item>
+      <title>AMARIS: Merging Generalist and Specialist LLMs via Adaptive Subspace Inheritance</title>
+      <link>https://arxiv.org/abs/2611.27369</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.27369</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Domain specialization of large language models (LLMs) often improves target-domain performance but degrades broad capabilities. Model merging is an attractive training-free alternative, yet common parameter-space strategies (for example, interpolation and sparsified averaging) provide limited contro... [Score: 8.5 | Flagged for: agi, alignment, llm, language model, rag] Authors: Hwee Young Kang, Irwin De Tao Chin, et al.</description>
+    </item>
+    <item>
+      <title>Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving</title>
+      <link>https://arxiv.org/abs/2611.22880</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.22880</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Recent progress in integrating vision-language-action (VLA) models with world modeling has significantly advanced end-to-end autonomous driving by allowing systems to reason about imagined futures instead of merely reacting to current observations. However, most world VLA models generate future fram... [Score: 8.5 | Flagged for: agi, world model, agent, autonomous, planning] Authors: Guoqing Wang, Pin Tang, et al.</description>
     </item>
   </channel>
 </rss>

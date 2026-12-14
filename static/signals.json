@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:11:12Z",
+  "generated_at": "2026-12-14T13:15:01Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -60,6 +60,33 @@
       ]
     },
     {
+      "id": "2612.18668",
+      "source": "arxiv",
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+      "url": "https://arxiv.org/abs/2612.18668",
+      "authors": [
+        " Thinker Team",
+        "Peng Gao",
+        "Jichao Jiao",
+        "Wenhao Li"
+      ],
+      "summary": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation.\n  {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned ",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-11",
+      "score": 11.0,
+      "raw_score": 22,
+      "matched_keywords": [
+        "self-improving",
+        "agent",
+        "agentic",
+        "autonomous",
+        "reasoning",
+        "humanoid",
+        "robot"
+      ]
+    },
+    {
       "id": "2612.12514",
       "source": "arxiv",
       "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
@@ -111,34 +138,6 @@
         "llm",
         "language model",
         "rag"
-      ]
-    },
-    {
-      "id": "2611.18359",
-      "source": "arxiv",
-      "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-      "url": "https://arxiv.org/abs/2611.18359",
-      "authors": [
-        "Grid Robotics",
-        " :",
-        "Qingfeng Lan",
-        "Duo Li"
-      ],
-      "summary": "The release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many embodied benchmarks. Instead of training a dedicated policy for each family of tasks, an agentic robotic system applies a foundation model to open-world embodied tasks. It operates in a closed loop: observing the environment, interpreting user intent, reasoning about the task, invoking skills and tools, verifying outcomes, and adapting its strategy. Despite these advances, the community has yet to",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-13",
-      "score": 11.0,
-      "raw_score": 22,
-      "matched_keywords": [
-        "foundation model",
-        "agent",
-        "agentic",
-        "reasoning",
-        "interpret",
-        "embodied",
-        "robot",
-        "robotics"
       ]
     },
     {
@@ -509,6 +508,30 @@
       ]
     },
     {
+      "id": "2612.17761",
+      "source": "arxiv",
+      "title": "Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.17761",
+      "authors": [
+        "Milad Farjadnasab",
+        "Shahin Sirouspour"
+      ],
+      "summary": "Deploying heterogeneous multi-agent systems in dynamic, unknown environments poses significant coordination challenges, particularly when global state information is unavailable and communication is intermittent. Traditional map-based and synchronous coordination methods are inherently fragile in these settings, often failing when moving obstacles corrupt occupancy grids or variable task execution times disrupt step-by-step planning. To bridge this gap, we introduce the Memory-augmented Asynchronous Class-based Multi-Agent Transformer (MACMAT) framework, a decentralized architecture for maples",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-10",
+      "score": 9.0,
+      "raw_score": 18,
+      "matched_keywords": [
+        "agi",
+        "agent",
+        "multi-agent",
+        "planning",
+        "robot",
+        "rag"
+      ]
+    },
+    {
       "id": "2612.14725",
       "source": "arxiv",
       "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
@@ -609,29 +632,28 @@
       ]
     },
     {
-      "id": "2611.18514",
+      "id": "2612.19032",
       "source": "arxiv",
-      "title": "Can Mechanistic Interpretability Help Explain LLM Agent Failures? A Case Study on Web Element Hallucination",
-      "url": "https://arxiv.org/abs/2611.18514",
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.19032",
       "authors": [
-        "Mohamed Aghzal",
-        "Mor Geva",
-        "Gregory J. Stein",
-        "Ziyu Yao"
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Longfei Li",
+        "Chenxiao Zhang"
       ],
-      "summary": "Mechanistic Interpretability (MI) has made significant progress in explaining the internal computations of Large Language Models (LLMs); however, these advances have yet to demonstrate comparable success in explaining the decision-making processes of LLM-based agents. This paper examines the challenges MI tools face when applied to realistic agentic failures. We focus on one such failure: web agents hallucinating actions that are not available on a website. We apply a series of mechanistic analyzes to Qwen2.5-7B-Instruct as it interacts with live websites. We find that a linear probe trained o",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-13",
-      "score": 9.0,
-      "raw_score": 18,
+      "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual even",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-11",
+      "score": 8.5,
+      "raw_score": 17,
       "matched_keywords": [
+        "agi",
+        "foundation model",
         "agent",
         "agentic",
-        "interpretability",
-        "interpret",
-        "llm",
-        "language model"
+        "robot"
       ]
     },
     {
@@ -808,6 +830,32 @@
         "agentic",
         "llm",
         "language model"
+      ]
+    },
+    {
+      "id": "2612.18632",
+      "source": "arxiv",
+      "title": "Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization",
+      "url": "https://arxiv.org/abs/2612.18632",
+      "authors": [
+        "Alinjar Dan",
+        "Iryna Hurova",
+        "Arun Kumar Singh",
+        "Karl Kruusamäe"
+      ],
+      "summary": "Trajectory optimization is a powerful tool for bimanual manipulation, yet its effectiveness depends critically on the cost function. Existing imitation- and reinforcement-learning approaches remain restrictive: tuning weights over predefined terms barely reduces manual feature engineering, whereas black-box neural costs sacrifice interpretability and training stability. We instead leverage the mathematical reasoning and coding capabilities of frontier large language models (LLMs) in an iterative, closed-loop framework where GPT-Astra synthesizes executable symbolic cost functions for a samplin",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-11",
+      "score": 8.0,
+      "raw_score": 16,
+      "matched_keywords": [
+        "reasoning",
+        "interpretability",
+        "interpret",
+        "llm",
+        "language model",
+        "rag"
       ]
     },
     {
@@ -1157,31 +1205,6 @@
       ]
     },
     {
-      "id": "2611.18484",
-      "source": "arxiv",
-      "title": "From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration",
-      "url": "https://arxiv.org/abs/2611.18484",
-      "authors": [
-        "Ivana Ragusa",
-        "Lorenzo Guiducci",
-        "Filippo Cavallo"
-      ],
-      "summary": "AI-enabled remote patient monitoring is evolving beyond passive data collection toward agentic AI systems that interpret patient states, coordinate care, and initiate action across domestic and clinical settings. This structured scoping review finds that mature agentic care has not yet emerged: Most systems remain human led, while stronger decision-action coupling and embodied AI remain largely confined to prototypes and pilots. Healthcare robotics makes the transition from monitoring to action especially visible by translating AI-generated recommendations and decisions into speech, movement, ",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-13",
-      "score": 8.0,
-      "raw_score": 16,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "interpret",
-        "embodied",
-        "robot",
-        "robotics"
-      ]
-    },
-    {
       "id": "2612.16773",
       "source": "arxiv",
       "title": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
@@ -1471,49 +1494,27 @@
       ]
     },
     {
-      "id": "2612.17231",
+      "id": "2612.18226",
       "source": "arxiv",
-      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
-      "url": "https://arxiv.org/abs/2612.17231",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "url": "https://arxiv.org/abs/2612.18226",
       "authors": [
-        "Akshat Pandey",
-        "Aryan Jain",
-        "Sarwari Mallela",
-        "Mohith Kotiya"
+        "Qing Zong",
+        "Yue Guo",
+        "Zecong Tang",
+        "Yisen Gao"
       ],
-      "summary": "Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods. These approaches have two problems. They are costly, because they run a heavy model on every call, even for simple tasks that a small model could handle. They are also not deterministic: an LLM reviewer can hallucinate, so it may approve a wrong plan or break a correct one, and the outcome cannot ",
-      "category": "cs.AI",
+      "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. A cold start teaches the world model diverse text and code forms. During joint training, the agent keeps or revises each action based on world-model predictions, so the task outcome selects those that",
+      "category": "cs.CL",
       "tag": "Research",
-      "published_at": "2026-12-10",
+      "published_at": "2026-12-11",
       "score": 6.5,
       "raw_score": 13,
       "matched_keywords": [
+        "world model",
         "agent",
-        "planning",
         "llm",
-        "language model",
-        "automation"
-      ]
-    },
-    {
-      "id": "2612.17067",
-      "source": "arxiv",
-      "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
-      "url": "https://arxiv.org/abs/2612.17067",
-      "authors": [
-        "Matteo Fischetti"
-      ],
-      "summary": "Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar \"idea basins.\" We present Consensus-Gated Lateral Prompting (CG-Lateral), a reproducible black-box multi-agent protocol separating two complementary layers: (i) verification-disciplined orchestration combining parallel waves, counterexample-only auditing, hard answer quarantine vs. conditional framing tabu memory, and--for open conjectures--a cumulative certified ledger with parallel cross-family dual auditing; and (ii) stall-gated de Bono Provocation Operations (PO). Deployed on publicly available ",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-12-10",
-      "score": 6.5,
-      "raw_score": 13,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "reasoning",
-        "llm"
+        "language model"
       ]
     }
   ]

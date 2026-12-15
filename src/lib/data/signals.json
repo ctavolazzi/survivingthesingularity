@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-14T13:15:01Z",
+  "generated_at": "2026-12-15T13:13:51Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
+    {
+      "id": "2612.22941",
+      "source": "arxiv",
+      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "url": "https://arxiv.org/abs/2612.22941",
+      "authors": [
+        "Manyuan Zhang",
+        "Pingrui Zhang",
+        "Jinjia Lin",
+        "Guanglu Wan"
+      ],
+      "summary": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step.\n  We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-14",
+      "score": 12.5,
+      "raw_score": 25,
+      "matched_keywords": [
+        "foundation model",
+        "agent",
+        "agentic",
+        "reasoning",
+        "chain-of-thought",
+        "embodied",
+        "robot",
+        "language model",
+        "scaling"
+      ]
+    },
     {
       "id": "2612.17347",
       "source": "arxiv",
@@ -456,32 +485,6 @@
       ]
     },
     {
-      "id": "2611.19311",
-      "source": "arxiv",
-      "title": "Macro Control and Capability Evaluation of Black-Box World Models: A Two-Regime Framework for LLM-Agent Markets",
-      "url": "https://arxiv.org/abs/2611.19311",
-      "authors": [
-        "Zhiyang Niu",
-        "Chuanjie Li",
-        "Huayuan Shen",
-        "Mengmeng Zhao"
-      ],
-      "summary": "Large language model (LLM) agents can be organized into multi-agent markets that act as world models, mapping macro information to emergent macro dynamics while the evaluator observes only macro inputs and outputs. This paper separates a model's capability into two stages that a single aggregate score cannot separate: information simulation, from macro information to micro behavior, and macro emergence, from micro behavior to the macro outcome. We introduce a soft macro-control method that announces a public reference path day by day without touching individual decisions, orders, or matching, ",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-14",
-      "score": 9.5,
-      "raw_score": 19,
-      "matched_keywords": [
-        "world model",
-        "agent",
-        "multi-agent",
-        "llm",
-        "language model",
-        "emergent"
-      ]
-    },
-    {
       "id": "2612.17119",
       "source": "arxiv",
       "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
@@ -628,6 +631,81 @@
         "reasoning",
         "humanoid",
         "robot",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.22933",
+      "source": "arxiv",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "url": "https://arxiv.org/abs/2612.22933",
+      "authors": [
+        "Haoyan Yang",
+        "Sai Akhil Kogilathota",
+        "Xiang Li",
+        "Solha Park"
+      ],
+      "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduc",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-14",
+      "score": 8.5,
+      "raw_score": 17,
+      "matched_keywords": [
+        "self-improving",
+        "agent",
+        "multi-agent",
+        "autonomous",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.22670",
+      "source": "arxiv",
+      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.22670",
+      "authors": [
+        "Zhengyan Shi",
+        "Yixuan Su",
+        "Anqing Zheng",
+        "Billy Porter"
+      ],
+      "summary": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement. We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejec",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-14",
+      "score": 8.5,
+      "raw_score": 17,
+      "matched_keywords": [
+        "recursive self-improvement",
+        "agent",
+        "autonomous",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.22936",
+      "source": "arxiv",
+      "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.22936",
+      "authors": [
+        "Yuanzhe Ni",
+        "Zhangzheng Tu",
+        "Yao Mu"
+      ],
+      "summary": "Robot-use-agents (RUAs) built on multimodal large language models (MLLMs) can reason about tasks and generate control programs. However, manipulation tasks often involve complex physical interactions that are difficult to specify explicitly in natural language or code. Action foundation models learn such behaviors from interaction data but may struggle with complex task reasoning and failure recovery. We introduce PRIORA, a RUA harness built around an MLLM. PRIORA integrates multimodal reasoning and learned action priors through a shared action interface. Motion proposals from the action found",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-14",
+      "score": 8.5,
+      "raw_score": 17,
+      "matched_keywords": [
+        "foundation model",
+        "agent",
+        "reasoning",
+        "robot",
+        "llm",
         "language model"
       ]
     },
@@ -828,6 +906,80 @@
         "agent",
         "multi-agent",
         "agentic",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.22655",
+      "source": "arxiv",
+      "title": "FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.22655",
+      "authors": [
+        "Yaxuan Wang",
+        "Zeming Li",
+        "Ruizi Yu",
+        "Yaoming Li"
+      ],
+      "summary": "Multi-agent embodied systems can accomplish complex tasks through coordinated perception and action. However, when these systems are deployed on resource-constrained edge devices, small vision-language models (VLMs) must reason over growing interaction histories while handling inter-agent task dependencies and resource conflicts. We propose FRAME, a semi-centralized coordination framework designed for small VLMs. FRAME couples context management with execution scheduling through a shared coordination memory grounded in observations and execution feedback. This design provides compact, agent-sp",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-14",
+      "score": 8.0,
+      "raw_score": 16,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "reasoning",
+        "embodied",
+        "language model"
+      ]
+    },
+    {
+      "id": "2612.22690",
+      "source": "arxiv",
+      "title": "MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset",
+      "url": "https://arxiv.org/abs/2612.22690",
+      "authors": [
+        "Nitya Narahari",
+        "Prerana Somarapu",
+        "Ayush Pandey"
+      ],
+      "summary": "Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations (MARCS) from the Waymo Open Motion Dataset. This pipeline converts annotated real driving scenes into Scenic programs for CARLA. We use the WOMD-Reasoning dataset that describes each scene in natural language as questions and answers. We design four LLM agents, built on GPT 6 Luna, that specify the key elements of the ",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-14",
+      "score": 8.0,
+      "raw_score": 16,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "autonomous",
+        "reasoning",
+        "llm"
+      ]
+    },
+    {
+      "id": "2612.19555",
+      "source": "arxiv",
+      "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+      "url": "https://arxiv.org/abs/2612.19555",
+      "authors": [
+        "Koushik Ghosh",
+        "Avishek Arora",
+        "Crispin Velez",
+        "Neelima Reddy"
+      ],
+      "summary": "Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass Large Language Models (LLMs) can reason over such data, but they are prone to logical hallucinations during multi-step reasoning, degrade when long telemetry fills their context, and cannot verify their own conclusions.\n  This paper introduces a Multi-Agent Prover-Verifier Framework for automated RCA, inspired by inte",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-12",
+      "score": 8.0,
+      "raw_score": 16,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "reasoning",
         "llm",
         "language model"
       ]
@@ -1205,6 +1357,30 @@
       ]
     },
     {
+      "id": "2612.20517",
+      "source": "arxiv",
+      "title": "Learning Coordination from Drift in LLM-Based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.20517",
+      "authors": [
+        "Sangeun Park",
+        "Guhyeon Kang",
+        "Minhae Kwon"
+      ],
+      "summary": "Large language model (LLM)-based multi-agent systems have shown strong collaborative capabilities through communication, planning, and role specialization. However, improving individual decisions does not necessarily ensure stable team behavior over long-horizon interactions. Under partial observability, locally plausible decisions can become mutually incompatible over time, resulting in conflicting sub-goals, redundant work, and progress-free execution loops. We refer to these recurring failures as coordination drift. We propose DriCo, which uses coordination drift to learn and revise a share",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-13",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "planning",
+        "llm",
+        "language model"
+      ]
+    },
+    {
       "id": "2612.16773",
       "source": "arxiv",
       "title": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
@@ -1349,172 +1525,6 @@
         "reasoning",
         "interpret",
         "llm"
-      ]
-    },
-    {
-      "id": "2612.07863",
-      "source": "arxiv",
-      "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
-      "url": "https://arxiv.org/abs/2612.07863",
-      "authors": [
-        "Jamshed Kaikaus",
-        "Robert J. Brunner"
-      ],
-      "summary": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance w",
-      "category": "cs.CL",
-      "tag": "Research",
-      "published_at": "2026-12-04",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agi",
-        "interpret",
-        "llm",
-        "language model",
-        "rag"
-      ]
-    },
-    {
-      "id": "2612.06883",
-      "source": "arxiv",
-      "title": "Reasoning on Demand for Production Multi-Agent Assistants",
-      "url": "https://arxiv.org/abs/2612.06883",
-      "authors": [
-        "Rohit Kumar",
-        "Eeshan Dhawan",
-        "Prateek Kulkarni"
-      ],
-      "summary": "A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed. We study this trade-off in a deployed assistant for programmatic advertising, whose specialist agents retrieve campaign data, answer from documentation, and propose changes to live campaigns. Over identical agents, we compare continuous reasoning, upfront planning, and Reasoning on Demand (RoD), which executes an upfront ",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-12-04",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "planning",
-        "reasoning",
-        "llm"
-      ]
-    },
-    {
-      "id": "2612.06015",
-      "source": "arxiv",
-      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
-      "url": "https://arxiv.org/abs/2612.06015",
-      "authors": [
-        "Jiale Liu",
-        "Guanguan Ke",
-        "Shaokun Zhang",
-        "Xinchen Zhang"
-      ],
-      "summary": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. Each task provides an interactive sandbox with 3D rendering and an in-loop solver, wh",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-12-03",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "llm",
-        "language model",
-        "rag"
-      ]
-    },
-    {
-      "id": "2612.17333",
-      "source": "arxiv",
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "url": "https://arxiv.org/abs/2612.17333",
-      "authors": [
-        "Jiacheng Zhu",
-        "Yuxiang Wei",
-        "Fred Zhang",
-        "Kilian Lieret"
-      ],
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-12-10",
-      "score": 7.0,
-      "raw_score": 14,
-      "matched_keywords": [
-        "recursive self-improvement",
-        "agent",
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "2612.17071",
-      "source": "arxiv",
-      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
-      "url": "https://arxiv.org/abs/2612.17071",
-      "authors": [
-        "Tianyi Yang",
-        "Chenjin Wang",
-        "Zexuan Wen",
-        "Tiangang Luo"
-      ],
-      "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable m",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-12-10",
-      "score": 7.0,
-      "raw_score": 14,
-      "matched_keywords": [
-        "world model",
-        "agent",
-        "agentic",
-        "autonomous"
-      ]
-    },
-    {
-      "id": "2612.16198",
-      "source": "arxiv",
-      "title": "Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance",
-      "url": "https://arxiv.org/abs/2612.16198",
-      "authors": [
-        "Rafsun Sheikh",
-        "Shah J Miah"
-      ],
-      "summary": "The shift from reactive Generative AI models to autonomous Agentic AI offers a fundamental change in Information Systems practice. This is also adopted in high-stakes Financial Risk Compliance operations that face significant sociotechnical and algorithmic vulnerabilities. Current FinTech workflows and isolated single-agent models struggle to handle the strong emergence and generative novelty in multi-agent ecosystems, leading to a notable attribution gap regarding legal liability and epistemic authority. Using an enhanced Design Science Research approach this study designs a new adaptive tri-",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-12-10",
-      "score": 7.0,
-      "raw_score": 14,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "agentic",
-        "autonomous"
-      ]
-    },
-    {
-      "id": "2612.18226",
-      "source": "arxiv",
-      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-      "url": "https://arxiv.org/abs/2612.18226",
-      "authors": [
-        "Qing Zong",
-        "Yue Guo",
-        "Zecong Tang",
-        "Yisen Gao"
-      ],
-      "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. A cold start teaches the world model diverse text and code forms. During joint training, the agent keeps or revises each action based on world-model predictions, so the task outcome selects those that",
-      "category": "cs.CL",
-      "tag": "Research",
-      "published_at": "2026-12-11",
-      "score": 6.5,
-      "raw_score": 13,
-      "matched_keywords": [
-        "world model",
-        "agent",
-        "llm",
-        "language model"
       ]
     }
   ]

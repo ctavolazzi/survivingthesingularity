@@ -1,6 +1,9 @@
 #!/usr/bin/env node
 // The bridge from the command line. Run from anywhere in the repository.
 //
+//   node scripts/sts-bridge.mjs current                the version of the book and the file that is edited (MANUSCRIPT.json)
+//   node scripts/sts-bridge.mjs set-current VERSION "TITLE" [--new-doc]
+//                                                      change those two, when a new version or a new Doc becomes the book
 //   node scripts/sts-bridge.mjs status                 every copy of the book and which one is the book right now
 //   node scripts/sts-bridge.mjs check                  everything wrong with the map (exit 1 if anything)
 //   node scripts/sts-bridge.mjs where <name>           what a name is, what it links to, where it appears
@@ -16,8 +19,9 @@
 // <name> is an entry (elijah-madrone), a chapter (chapter-9) or a copy (site-reader).
 // READ.json is a saved result of the Docs connector's read_doc on the manuscript.
 // This script reads files. It never calls Google and never writes to a Doc.
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { createBridge } from '../src/lib/novel/bridge.js';
+import { withManuscript } from '../src/lib/novel/manuscript.js';
 import { planEdit, pendingSuggestions, verifyEdit, docIdentity } from '../src/lib/novel/docEdit.js';
 import { bridgePage, bridgeMarkdown, bridgeHtml } from '../src/lib/novel/bridgePage.js';
 
@@ -26,7 +30,9 @@ const load = (name) => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
 const novel = load('novel.json');
 const compendium = load('compendium.json');
 const protocol = load('bridge-protocol.json');
-const bridge = createBridge({ novel, compendium, instances: load('instances.json') });
+const manuscriptFile = new URL('../MANUSCRIPT.json', import.meta.url);
+const manuscript = JSON.parse(readFileSync(manuscriptFile, 'utf8'));
+const bridge = createBridge({ novel, compendium, instances: withManuscript(load('instances.json'), manuscript) });
 const texts = () => Object.fromEntries(novel.sections.map((s) => [s.id, readFileSync(new URL(s.file, root), 'utf8')]));
 
 const [command, ...rest] = process.argv.slice(2);
@@ -38,7 +44,42 @@ const has = (name) => rest.includes(`--${name}`);
 const first = rest.find((a, i) => !a.startsWith('--') && !(rest[i - 1] ?? '').match(/^--(find|replace|ids)$/));
 const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 
+function current() {
+  console.log(`VERSION: ${manuscript.version}`);
+  console.log(`SOURCE:  ${manuscript.source} (${manuscript.kind === 'google-doc' ? 'a Google Doc, by exact title' : manuscript.kind})`);
+  console.log(`Set on ${manuscript.set}, in MANUSCRIPT.json at the top of the repository.`);
+  return 0;
+}
+
+function setCurrent() {
+  const [version, title] = rest.filter((a) => !a.startsWith('--'));
+  if (!version || !title) {
+    console.log('Usage: set-current VERSION "TITLE"   for example: set-current v13 "StS v13 manuscript, editable"');
+    return 1;
+  }
+  const today = new Date().toISOString().slice(0, 10);
+  const next = { ...manuscript, version, source: title, set: today };
+  // Keep the map of copies in step. By default the Doc is the same one, renamed or
+  // moved to a new version. With --new-doc it is a new Doc and the old one stays listed.
+  const map = load('instances.json');
+  if (has('new-doc') || map.instances.some((c) => c.title === title)) {
+    for (const c of map.instances) if (c.current && c.title !== title) c.role = `Was the book until ${today}. ${c.role ?? ''}`.trim();
+  } else {
+    for (const c of map.instances) if (c.current) c.title = title;
+  }
+  const out = withManuscript(map, next);
+  for (const c of out.instances) if (c.id === 'manuscript-source') c.id = `doc-${version}-manuscript`;
+  writeFileSync(manuscriptFile, `${JSON.stringify(next, null, 2)}\n`);
+  writeFileSync(new URL('instances.json', root), `${JSON.stringify(out, null, 2)}\n`);
+  console.log(`VERSION: ${version}\nSOURCE:  ${title}`);
+  console.log('Written to MANUSCRIPT.json and the map of copies. Now: rename the Doc to match if it does not,');
+  console.log('run `node scripts/sts-bridge.mjs export md > manuscript/novel/BRIDGE.md`, and commit all three.');
+  return 0;
+}
+
 function status() {
+  current();
+  console.log('');
   const now = bridge.current();
   console.log(`As recorded on ${bridge.asOf}. The book right now: ${now?.title ?? 'not set'} (${now?.holds ?? '?'})\n`);
   for (const copy of bridgePage(bridge, protocol).copies) {
@@ -177,6 +218,10 @@ function exportPage(format) {
 }
 
 switch (command) {
+  case 'current':
+    process.exit(current());
+  case 'set-current':
+    process.exit(setCurrent());
   case 'status':
     process.exit(status());
   case 'check':
@@ -194,6 +239,6 @@ switch (command) {
   case 'export':
     process.exit(exportPage(first));
   default:
-    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 19).map((l) => l.replace(/^\/\/ ?/, '')).join('\n'));
+    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 22).map((l) => l.replace(/^\/\/ ?/, '')).join('\n'));
     process.exit(command ? 1 : 0);
 }

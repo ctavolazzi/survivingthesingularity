@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createBridge, parseRef, plainParagraphs } from '../../src/lib/novel/bridge.js';
+import { withManuscript } from '../../src/lib/novel/manuscript.js';
 
 const root = new URL('../../src/lib/data/novel/', import.meta.url);
 const load = (name) => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
@@ -42,7 +43,7 @@ const faults = [
   ['two copies marked current', (d) => (d.instances.instances[0].current = true), /2 copies are marked current/],
   ['no copy marked current', (d) => d.instances.instances.forEach((c) => delete c.current), /0 copies are marked current/],
   ['a copy made from one that is not in the map', (d) => (d.instances.instances[1].from = 'doc-lost'), /doc-lost/],
-  ['a copy holding a version that is not listed', (d) => (d.instances.instances[5].holds = 'v9'), /v9/]
+  ['a copy holding a version that is not listed', (d) => (d.instances.instances[5].holds = 'v99'), /v99/]
 ];
 for (const [name, breakIt, expected] of faults) {
   test(`check() reports ${name}`, () => {
@@ -121,18 +122,38 @@ test('each "First seen" fact names the section where the entry is first named', 
 
 test('status() says which copy is the book and how far each other copy is behind', () => {
   const bridge = createBridge(data());
-  assert.equal(bridge.current().id, 'doc-v4-final-draft');
+  const manuscript = JSON.parse(readFileSync(new URL('../../MANUSCRIPT.json', import.meta.url), 'utf8'));
+  assert.equal(bridge.current().title, manuscript.source);
   const byId = Object.fromEntries(bridge.status().map((s) => [s.id, s]));
-  assert.equal(byId['doc-v4-final-draft'].behind, 0);
-  assert.equal(byId['doc-revised-v3'].behind, 1);
-  assert.equal(byId['site-reader'].behind, 2);
-  assert.equal(byId['repo-manuscript'].behind, 5);
-  // The scaffold describes the same version as the book.
-  assert.equal(byId['doc-v4-scaffold'].behind, 0);
+  assert.equal(byId[bridge.current().id].behind, 0);
+  // Older copies are counted back from the current version, one step for each version between.
+  assert.equal(byId['doc-revised-v3'].behind - byId['doc-v4-final-draft'].behind, 1);
+  assert.equal(byId['site-reader'].behind - byId['doc-v4-final-draft'].behind, 2);
+  assert.equal(byId['repo-manuscript'].behind - byId['doc-v4-final-draft'].behind, 5);
+  // The scaffold describes the same version as the v4 Doc.
+  assert.equal(byId['doc-v4-scaffold'].behind, byId['doc-v4-final-draft'].behind);
 });
 
 test('no Google Doc id is written into the map', () => {
   const raw = readFileSync(new URL('instances.json', root), 'utf8') + readFileSync(new URL('compendium.json', root), 'utf8');
   assert.doesNotMatch(raw, /[A-Za-z0-9_-]{40,}/, 'a Drive id is about 44 characters; this repository is public');
   assert.doesNotMatch(raw, /docs\.google\.com/);
+});
+
+test('MANUSCRIPT.json decides which copy is the book', () => {
+  const manuscript = JSON.parse(readFileSync(new URL('../../MANUSCRIPT.json', import.meta.url), 'utf8'));
+  assert.ok(manuscript.version && manuscript.source);
+  const raw = load('instances.json').instances.find((c) => c.current);
+  assert.equal(raw.title, manuscript.source, 'instances.json and MANUSCRIPT.json name different copies: run set-current');
+  assert.equal(raw.holds, manuscript.version);
+  const map = withManuscript(load('instances.json'), manuscript);
+  const bridge = createBridge({ ...data(), instances: map });
+  assert.deepEqual(bridge.check(), []);
+  assert.equal(bridge.current().title, manuscript.source);
+  assert.equal(bridge.current().holds, manuscript.version);
+  // A title the map has never seen still becomes the one current copy.
+  const moved = createBridge({ ...data(), instances: withManuscript(load('instances.json'), { version: 'v13', source: 'A new Doc' }) });
+  assert.deepEqual(moved.check(), []);
+  assert.equal(moved.current().title, 'A new Doc');
+  assert.equal(moved.status().filter((c) => c.current).length, 1);
 });

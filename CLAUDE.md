@@ -22,19 +22,28 @@ of the current book. Do not describe URL/image resolution as factual support.
 ## The novel in progress
 
 The next version of the book is a novel. It is not the text in `src/lib/data/book/`.
-**Start with the bridge: read `manuscript/novel/BRIDGE.md`.** It says which copy is the book right
-now, lists every other copy, and gives the one way to change the manuscript. In short:
 
-- The manuscript is a Google Doc, and it moves between Docs. Do not assume which one from memory
-  or from an older note. `node scripts/sts-bridge.mjs status` marks exactly one copy CURRENT.
+**Two facts come first, and they live in one file: `MANUSCRIPT.json` at the top of the repository.**
+`version` is the version of the book right now. `source` is the one file that is edited, the
+source of truth for the manuscript (a Google Doc, named by its exact title). Read them with
+`node scripts/sts-bridge.mjs current`. Do not work out the current copy any other way: not from
+memory, an older note, a branch, or the newest-looking file in Drive. If the Doc with that title
+cannot be found, stop and ask him.
+
+- When a new version or a new Doc becomes the book, run
+  `node scripts/sts-bridge.mjs set-current VERSION "TITLE"` (add `--new-doc` if it is a new Doc and
+  not a rename), then `node scripts/sts-bridge.mjs export md > manuscript/novel/BRIDGE.md`, and
+  commit. Rename the Doc to match. Never rename the Doc alone.
+- `manuscript/novel/BRIDGE.md` lists every other copy and gives the one way to change the
+  manuscript. `node scripts/sts-bridge.mjs status` shows the two facts and marks one copy CURRENT.
 - To change the manuscript: read the current Doc fresh with the Docs connector, then
   `node scripts/sts-bridge.mjs edit READ.json --find "old words" --replace "new words"`. It checks
   that the passage appears exactly once and prints the request to send. Changes go in as
   suggestions the author accepts or rejects. A direct edit needs his say-so each time.
 - `node scripts/sts-bridge.mjs suggestions READ.json` lists what is waiting on him.
-- When a copy is made or the current one changes, update `src/lib/data/novel/instances.json`,
-  run `node scripts/sts-bridge.mjs export md > manuscript/novel/BRIDGE.md`, and remake the bridge
-  page in Google Drive ("sts-bridge: read this first"), which chats without code read.
+- When another copy is made, add it to `src/lib/data/novel/instances.json`, export BRIDGE.md again,
+  and remake the bridge page in Google Drive ("sts-bridge: read this first"), which chats without
+  code read.
 - `manuscript/novel/README.md` and `manuscript/tools/book.py` describe the method of 19 November,
   when the manuscript was "FINAL StS Manuscript". The repository copy made then is behind.
 - Each character has a folder in `manuscript/novel/characters/` and a notes file in Drive.

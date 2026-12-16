@@ -1,0 +1,7 @@
+{
+  "version": "v12",
+  "source": "StS v12 manuscript, editable",
+  "kind": "google-doc",
+  "set": "2026-12-16",
+  "note": "The two top-level facts about the novel. `version` is the version of the book right now. `source` is the one file that is edited: the source of truth for the manuscript. A Google Doc is named by its exact title (this repository is public, so its id stays out). Change both with `node scripts/sts-bridge.mjs set-current VERSION \"TITLE\"`, never by renaming the Doc alone. Everything else (the bridge, the map of copies, the site) reads this file."
+}

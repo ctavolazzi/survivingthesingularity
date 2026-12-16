@@ -1,13 +1,21 @@
 {
-  "asOf": "2026-11-23",
-  "note": "Every copy of the novel, which version each one holds, and what it was made from. Google Docs are named by title only: this repository is public, so their ids stay out of it. `holds` is what was recorded on the asOf date. `checked` says how that was established, or that it was not.",
+  "asOf": "2026-12-16",
+  "note": "Every copy of the novel, which version each one holds, and what it was made from. Google Docs are named by title only: this repository is public, so their ids stay out of it. `holds` is what was recorded on the asOf date. `checked` says how that was established, or that it was not. Which copy is current is not decided here: MANUSCRIPT.json at the top of the repository names the version and the source of truth, and the bridge marks that copy current.",
   "versions": [
     "2026-11-19",
     "final",
     "v1",
     "v2",
     "v3",
-    "v4"
+    "v4",
+    "v5",
+    "v6",
+    "v7",
+    "v8",
+    "v9",
+    "v10",
+    "v11",
+    "v12"
   ],
   "instances": [
     {
@@ -100,8 +108,7 @@
       "title": "StS Final Draft v4 Surviving the Singularity",
       "holds": "v4",
       "from": "doc-revised-v3",
-      "current": true,
-      "role": "The book right now, and the Doc being edited. Built from v3 by Claude Duet with the author's rulings of 22 and 23 November, then extended by the author on 23 November (the two robot arms, Grace's sister Faith and her father, the note in the amp's pouch, a new ending). It has the 19 pictures.",
+      "role": "Version 4, kept as it was on 24 November. The book was the current copy here until v5 was made from it. Do not edit it.",
       "checked": "Read on 23 November 2026 at 3:50 PM Pacific: 47 sections, 83,564 words of text, 19 pictures each with a caption, no suggestions or comments open. A code preflight (manuscript/tools/editor-pass/preflight.py) was run twice and is clean. The author is making his final pass in it."
     },
     {
@@ -114,6 +121,16 @@
       "from": "doc-v3-text-only",
       "role": "Topics and entries about the people, places and things in the book. Written from v3 as it stood on the morning of 22 November. Out of date since: it still says Second Crop (now Crop Dust), and its Items entry is the Fisher woodstove, which v3 has replaced with an amp.",
       "checked": "Every quotation in the six sample entries was searched for in that morning's text. Not checked against v3 since."
+    },
+    {
+      "id": "doc-v12-manuscript",
+      "kind": "google-doc",
+      "title": "StS v12 manuscript, editable",
+      "holds": "v12",
+      "from": "doc-v4-final-draft",
+      "role": "The book right now, and the one Doc that is edited. Made on 1 December as the editable copy of v11 (edits 1 to 605) and renamed v12 by the author on 16 December. Versions 5 to 11 between v4 and this one are Docs and PDFs in Drive (titles beginning \"StS v5\" to \"StS v11\", most marked OLD) and are not listed in this map.",
+      "checked": "Read on 16 December 2026: about 122,900 words, Chapters 0 to 39, five Meanwhiles, the Epilogue and back matter. Seven suggestions were waiting in it (the RVH rewording, Chapters 29, 33 and 37, a Meanwhile and the Appendix). Edit 606 (Chapter 27, the kitchen trailer scene) is logged in GitHub; whether it is in this Doc was not checked.",
+      "current": true
     }
   ],
   "notes": [

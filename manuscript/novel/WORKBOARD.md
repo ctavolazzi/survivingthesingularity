@@ -15,9 +15,12 @@ Where the files are: [`BRIDGE.md`](BRIDGE.md), or the Drive page "sts-bridge: re
 
 ## Working now
 
-**CT is making his own final pass in "StS Final Draft v4 Surviving the Singularity"** (Nov 23, evening).
-He types in it. **Do not place suggestions or edits in v4 during his pass unless he asks for one in so
-many words.** If he does ask, read the Doc fresh first and go through the bridge.
+**The book right now is named in `MANUSCRIPT.json` at the top of the repository** (16 December: v12, the
+Google Doc "StS v12 manuscript, editable"). Run `node scripts/sts-bridge.mjs current`. Everything below
+this section describes v4 on 23 November and is history.
+
+Seven suggestions are waiting in v12 (16 Dec): the RVH rewording in Chapters 29, 33 and 37, the
+Meanwhile after Chapter 23, and the Appendix. CT accepts or rejects them.
 
 No Claude session has a task open.
 

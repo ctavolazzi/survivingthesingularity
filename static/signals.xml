@@ -5,8 +5,15 @@
     <link>https://survivingthesingularity.com/signals</link>
     <description>Algorithmically swept arXiv research ranked by singularity relevance. Not human-curated.</description>
     <language>en-us</language>
-   <lastBuildDate>Tue, 15 Dec 2026 13:13:51 +0000</lastBuildDate>
+   <lastBuildDate>Wed, 16 Dec 2026 13:10:36 +0000</lastBuildDate>
     <atom:link href="https://survivingthesingularity.com/signals.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination</title>
+      <link>https://arxiv.org/abs/2612.23458</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23458</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Teams of unmanned aerial vehicles (UAVs), ground robots, and autonomous vehicles increasingly undertake missions that no single agent can complete. Such teams traditionally follow plans built within expert-defined constraints and rely on communication to stay coordinated. In remote or disaster-stric... [Score: 13.0 | Flagged for: agent, multi-agent, autonomous, autonomy, planning] Authors: Liangqi Yuan, Jonah McFadden, et al.</description>
+    </item>
     <item>
       <title>Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment</title>
       <link>https://arxiv.org/abs/2612.22941</link>
@@ -134,6 +141,13 @@
       <description>Large language models (LLMs) write fluent financial analyses but miscompute ratios, recall stale prices, and route questions to the wrong tool with high confidence. We ask which component should do each job in a financial question-answering assistant, and study it with FinVeriQA, an open-source mult... [Score: 9.5 | Flagged for: agent, multi-agent, tool use, llm, language model] Authors: Meenakshi Rajpurohit, Anna Phan, et al.</description>
     </item>
     <item>
+      <title>Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution</title>
+      <link>https://arxiv.org/abs/2612.24279</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24279</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the me... [Score: 9.0 | Flagged for: agi, agent, autonomous, planning, reasoning] Authors: Weicheng Zheng, Qiao Sun, et al.</description>
+    </item>
+    <item>
       <title>CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping</title>
       <link>https://arxiv.org/abs/2612.17119</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.17119</guid>
@@ -202,20 +216,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2612.19032</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an age... [Score: 8.5 | Flagged for: agi, foundation model, agent, agentic, robot] Authors: Juncheng Mu, Chengyu Bai, et al.</description>
-    </item>
-    <item>
-      <title>The Vase Test: When Honest Work Fails the Check in Robot-Use Agents</title>
-      <link>https://arxiv.org/abs/2612.17223</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.17223</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks. In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to foo... [Score: 8.5 | Flagged for: agi, agent, autonomous, robot, language model] Authors: Fred Defokue, Clément Hongler</description>
-    </item>
-    <item>
-      <title>An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection</title>
-      <link>https://arxiv.org/abs/2612.15425</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.15425</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and reca... [Score: 8.5 | Flagged for: agi, agent, multi-agent, autonomous, rag] Authors: Alaa Daoud, Hiba Alqasir, et al.</description>
     </item>
   </channel>
 </rss>

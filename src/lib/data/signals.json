@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-15T13:13:51Z",
+  "generated_at": "2026-12-16T13:10:36Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
+    {
+      "id": "2612.23458",
+      "source": "arxiv",
+      "title": "Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination",
+      "url": "https://arxiv.org/abs/2612.23458",
+      "authors": [
+        "Liangqi Yuan",
+        "Jonah McFadden",
+        "Stanislav Ponomarev",
+        "Christopher G. Brinton"
+      ],
+      "summary": "Teams of unmanned aerial vehicles (UAVs), ground robots, and autonomous vehicles increasingly undertake missions that no single agent can complete. Such teams traditionally follow plans built within expert-defined constraints and rely on communication to stay coordinated. In remote or disaster-stricken areas, however, link outages are common, and because the mission cannot wait, each agent must act without knowledge of the current tasks and findings of its teammates. Large language models (LLMs) can reason about much of this missing information, yet physical actions (e.g., a UAV entering restr",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-14",
+      "score": 13.0,
+      "raw_score": 26,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "autonomous",
+        "autonomy",
+        "planning",
+        "reasoning",
+        "robot",
+        "llm",
+        "language model"
+      ]
+    },
     {
       "id": "2612.22941",
       "source": "arxiv",
@@ -485,6 +514,32 @@
       ]
     },
     {
+      "id": "2612.24279",
+      "source": "arxiv",
+      "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+      "url": "https://arxiv.org/abs/2612.24279",
+      "authors": [
+        "Weicheng Zheng",
+        "Qiao Sun",
+        "Bin Zhang",
+        "Baoyun Wang"
+      ],
+      "summary": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise. A coding agent with tools judges such scenes well bu",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-15",
+      "score": 9.0,
+      "raw_score": 18,
+      "matched_keywords": [
+        "agi",
+        "agent",
+        "autonomous",
+        "planning",
+        "reasoning",
+        "rag"
+      ]
+    },
+    {
       "id": "2612.17119",
       "source": "arxiv",
       "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
@@ -911,6 +966,28 @@
       ]
     },
     {
+      "id": "2612.24761",
+      "source": "arxiv",
+      "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
+      "url": "https://arxiv.org/abs/2612.24761",
+      "authors": [
+        "Keita Nishimoto"
+      ],
+      "summary": "Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-world environments. Much prior work assumes that computational and communication resources are abundant and equitably distributed among agents. When agents operate in physical environments, however, the resources available to the LLMs controlling them may be constrained and unequally distributed. Autonomous LLM agents ",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-15",
+      "score": 8.0,
+      "raw_score": 16,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "autonomous",
+        "llm",
+        "language model"
+      ]
+    },
+    {
       "id": "2612.22655",
       "source": "arxiv",
       "title": "FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices",
@@ -922,8 +999,8 @@
         "Yaoming Li"
       ],
       "summary": "Multi-agent embodied systems can accomplish complex tasks through coordinated perception and action. However, when these systems are deployed on resource-constrained edge devices, small vision-language models (VLMs) must reason over growing interaction histories while handling inter-agent task dependencies and resource conflicts. We propose FRAME, a semi-centralized coordination framework designed for small VLMs. FRAME couples context management with execution scheduling through a shared coordination memory grounded in observations and execution feedback. This design provides compact, agent-sp",
-      "category": "cs.AI",
-      "tag": "Research",
+      "category": "cs.MA",
+      "tag": "Agents",
       "published_at": "2026-12-14",
       "score": 8.0,
       "raw_score": 16,
@@ -1357,6 +1434,79 @@
       ]
     },
     {
+      "id": "2612.25099",
+      "source": "arxiv",
+      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "url": "https://arxiv.org/abs/2612.25099",
+      "authors": [
+        "Xuan Zhong Feng",
+        "Keying Lyu",
+        "Anas H. Alzahrani"
+      ],
+      "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text difficult to verify. To address these problems, we present CPGLM, a model-independent, agentic prototype for rapid clinical practice guideline drafting. CPGLM connects a search guide",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-15",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "reasoning",
+        "language model",
+        "retrieval"
+      ]
+    },
+    {
+      "id": "2612.25038",
+      "source": "arxiv",
+      "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+      "url": "https://arxiv.org/abs/2612.25038",
+      "authors": [
+        "Shovan Roy",
+        "Lopamudra Praharaj",
+        "Maanak Gupta"
+      ],
+      "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonom",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-15",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "agentic",
+        "retrieval",
+        "rag"
+      ]
+    },
+    {
+      "id": "2612.24687",
+      "source": "arxiv",
+      "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+      "url": "https://arxiv.org/abs/2612.24687",
+      "authors": [
+        "Zijing Zhang",
+        "Xufang Luo",
+        "Zhiyuan He",
+        "Dongsheng Li"
+      ],
+      "summary": "Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct inductive biases in problem decomposition and tool use, yielding complementary task type specific strengths. This orchestration monoculture therefore prevents agents from learning jointly from diverse reasoning strategies and limits generalization across tasks. We therefore introduce Multi-Orchestration Reinforcement Lea",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-15",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "tool use",
+        "tool-use",
+        "reasoning",
+        "llm"
+      ]
+    },
+    {
       "id": "2612.20517",
       "source": "arxiv",
       "title": "Learning Coordination from Drift in LLM-Based Multi-Agent Systems",
@@ -1378,153 +1528,6 @@
         "planning",
         "llm",
         "language model"
-      ]
-    },
-    {
-      "id": "2612.16773",
-      "source": "arxiv",
-      "title": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
-      "url": "https://arxiv.org/abs/2612.16773",
-      "authors": [
-        "Zhicong Sun",
-        "Jacqueline T. Y. Lo",
-        "Jinxing Hu"
-      ],
-      "summary": "Multi-UAV wildfire suppression at the wildland-urban interface demands context-aware protection of critical infrastructure under dynamic, multi-front threats. Optimization-driven and learning-based schedulers rely on numerical objectives and cannot interpret wildfire-event semantics, a limitation we term cognitive rigidity. Current LLM-augmented UAV systems, while capable of semantic reasoning, are mostly open-loop and lack structured interfaces between reasoning and execution. We propose CogScheduler, a neuro-symbolic framework coupling an LLM-in-the-loop agent and a mathematical scheduler wi",
-      "category": "cs.RO",
-      "tag": "Robotics",
-      "published_at": "2026-12-10",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "reasoning",
-        "interpret",
-        "llm"
-      ]
-    },
-    {
-      "id": "2612.14731",
-      "source": "arxiv",
-      "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
-      "url": "https://arxiv.org/abs/2612.14731",
-      "authors": [
-        "Aniya Aggarwal",
-        "Shivangi Bithel",
-        "Ankush Gupta",
-        "Arvind Agarwal"
-      ],
-      "summary": "Verifying the factual accuracy of LLM-generated answers, particularly for complex questions involving multistep reasoning over structured data with implicit assumptions, remains challenging. Existing methods often rely on ground truth answers or do not scale to large tables. We propose an unsupervised, scalable, and automated evaluation framework that assesses factual correctness by using LLM's own reasoning steps, e.g., Chain of Thought, which consists of intermediate steps the model follows to reach its final answer. These steps guide the evaluation of whether the answer is logically derived",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-12-09",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agi",
-        "reasoning",
-        "chain of thought",
-        "llm",
-        "rag"
-      ]
-    },
-    {
-      "id": "2612.14701",
-      "source": "arxiv",
-      "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
-      "url": "https://arxiv.org/abs/2612.14701",
-      "authors": [
-        "Yuanchun Zhou",
-        "Hengshu Zhu",
-        "Hao Wang",
-        "Qingqing Long"
-      ],
-      "summary": "Next-generation artificial intelligence (AI) is evolving from LLM-based applications toward agentic AI systems with autonomous perception, planning, decision-making, and execution capabilities. Meanwhile, the service of scientific data sharing is shifting from \"whether scientists can find and access data\" to \"whether they can use those data effectively to make new scientific discoveries\". Based on this background, the concept of AI-ready scientific data has emerged, aiming to address the key question of how AI models can use scientific data. In the agentic AI era, AI for Science (AI4S) applica",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-12-09",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "autonomous",
-        "planning",
-        "llm"
-      ]
-    },
-    {
-      "id": "2612.10880",
-      "source": "arxiv",
-      "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
-      "url": "https://arxiv.org/abs/2612.10880",
-      "authors": [
-        "Yushan Wei",
-        "Yimeng Chen",
-        "Jen-tse Huang",
-        "Jürgen Schmidhuber"
-      ],
-      "summary": "As large language models (LLMs) become embedded across news production and distribution, including writing, editing, agentic journalism, and recommendation systems, they increasingly shape the emotional framing through which news influences public perception and interpretation. We introduce PATHOS, which evaluates emotional narrative in long-form LLM-generated news by combining a controlled, event-matched news corpus and generation protocol, a two-track affective evaluation framework, and segment- and article-level narrative measures. We evaluate six frontier LLMs across nine news topics and t",
-      "category": "cs.CL",
-      "tag": "Research",
-      "published_at": "2026-12-07",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "interpret",
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "2612.09314",
-      "source": "arxiv",
-      "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
-      "url": "https://arxiv.org/abs/2612.09314",
-      "authors": [
-        "Zihan Chen",
-        "Di Zhu",
-        "Lei Nico Zheng"
-      ],
-      "summary": "AI agents built on large language models delegate work to other AI agents, forming multi-agent teams, while human oversight stays with the person who delegated. Recursive Collective Intelligence (RCI) supplies a yardstick for such teams: a group earns credit only when it beats the same agents working apart at equal budget, and a recursively intelligent group lifts its next generation through its own output without a teacher, the collective counterpart of single-agent recursive self-improvement. Evaluation practice credits a team for beating a single attempt. Delegation theory suggests that a t",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-12-06",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "recursive self-improvement",
-        "agent",
-        "multi-agent",
-        "language model"
-      ]
-    },
-    {
-      "id": "2612.08550",
-      "source": "arxiv",
-      "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
-      "url": "https://arxiv.org/abs/2612.08550",
-      "authors": [
-        "Tianshi Cai",
-        "Zimu Wang",
-        "Xueqing Peng",
-        "Sophia Ananiadou"
-      ],
-      "summary": "LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive text scoring, with structured trails for evidence retrieved or computed during verification. Given an investment report, it employs a reasoning loop over three tool interfaces: semantic search over earnings-call transcripts, a sandboxed code interpreter for historical-price analysis, and web search f",
-      "category": "cs.CL",
-      "tag": "Research",
-      "published_at": "2026-12-05",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "agentic",
-        "reasoning",
-        "interpret",
-        "llm"
       ]
     }
   ]

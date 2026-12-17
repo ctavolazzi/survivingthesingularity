@@ -3,5 +3,33 @@
   "source": "StS v12 manuscript, editable",
   "kind": "google-doc",
   "set": "2026-12-16",
-  "note": "The two top-level facts about the novel. `version` is the version of the book right now. `source` is the one file that is edited: the source of truth for the manuscript. A Google Doc is named by its exact title (this repository is public, so its id stays out). Change both with `node scripts/sts-bridge.mjs set-current VERSION \"TITLE\"`, never by renaming the Doc alone. Everything else (the bridge, the map of copies, the site) reads this file."
+  "note": "The top-level facts about the novel. `version` is the version of the book right now. `source` is the one file whose words are edited. `bones` are the spreadsheets that decide what the story is: the words in `source` are the dressing on them. Each is named by its exact title (this repository is public, so ids stay out). Change version and source with `node scripts/sts-bridge.mjs set-current VERSION \"TITLE\"`, never by renaming the Doc alone. When a spreadsheet is renamed or replaced, change its title here in the same commit. Everything else (the bridge, the map of copies, the site) reads this file.",
+  "order": [
+    "The author's rulings, wherever he gave them: they beat everything below.",
+    "The bones: the spreadsheets listed here.",
+    "The character folders in manuscript/novel/characters/ and the character notes in Drive.",
+    "The words in the source Doc."
+  ],
+  "bones": [
+    {
+      "title": "StS character conflicts to reconcile (5 Dec, the book at edit 606)",
+      "holds": "Every place two records disagree about a character, with a column for the author's ruling. A row he has ruled on is settled: never raise it as open."
+    },
+    {
+      "title": "Surviving the Singularity: rising and falling action (edits 1 to 578)",
+      "holds": "The storylines (where each opens, climbs, peaks, eases and ends), each person (wants, hides, clashes, arc), the scene scores and the gaps."
+    },
+    {
+      "title": "Surviving the Singularity: scene sheet (edits 1 to 578)",
+      "holds": "Every scene in order: when, where, whose scene, what happens, what turns, the questions it opens and closes, and the numbers on the page."
+    },
+    {
+      "title": "Surviving the Singularity: story checks (edits 1 to 578)",
+      "holds": "Who knows what and when, the calendar, conversations, desires, money, objects, plants and payoffs, senses."
+    },
+    {
+      "title": "Surviving the Singularity: problems worked out on the page (edits 1 to 578)",
+      "holds": "Problems already found and how the page settled them. Check here before calling anything broken."
+    }
+  ]
 }

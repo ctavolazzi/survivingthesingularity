@@ -48,6 +48,12 @@ function current() {
   console.log(`VERSION: ${manuscript.version}`);
   console.log(`SOURCE:  ${manuscript.source} (${manuscript.kind === 'google-doc' ? 'a Google Doc, by exact title' : manuscript.kind})`);
   console.log(`Set on ${manuscript.set}, in MANUSCRIPT.json at the top of the repository.`);
+  if (manuscript.bones?.length) {
+    console.log('');
+    console.log('BONES (the spreadsheets decide the story; the Doc is the words on top). Read these first:');
+    for (const b of manuscript.bones) console.log(`  - ${b.title}`);
+    console.log('Where the Doc and a spreadsheet disagree, the Doc is what changes. His rulings beat both.');
+  }
   return 0;
 }
 

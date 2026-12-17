@@ -23,12 +23,28 @@ of the current book. Do not describe URL/image resolution as factual support.
 
 The next version of the book is a novel. It is not the text in `src/lib/data/book/`.
 
-**Two facts come first, and they live in one file: `MANUSCRIPT.json` at the top of the repository.**
+**The facts that come first live in one file: `MANUSCRIPT.json` at the top of the repository.**
 `version` is the version of the book right now. `source` is the one file that is edited, the
 source of truth for the manuscript (a Google Doc, named by its exact title). Read them with
 `node scripts/sts-bridge.mjs current`. Do not work out the current copy any other way: not from
 memory, an older note, a branch, or the newest-looking file in Drive. If the Doc with that title
 cannot be found, stop and ask him.
+
+**The spreadsheets are the bones. The words in the Doc are the dressing on them.**
+`MANUSCRIPT.json` lists them under `bones`, by exact title, and `current` prints them. The order of
+authority is: his rulings, then the spreadsheets, then the character folders and notes, then the Doc.
+
+- Before any audit, summary, plot line, character answer or edit, open the spreadsheets that bear on
+  it and read them. Then read the Doc. Never answer about the story from the Doc alone.
+- Where the Doc and a spreadsheet disagree, the Doc is wrong: change the Doc, as a suggestion.
+- Before calling anything open, broken or missing, check the conflicts sheet's ruling column and the
+  problems worked out sheet. If he has ruled on it, it is settled. Do not put it to him again.
+- A change to the story goes into the spreadsheet first, and the words follow. If he changes the words
+  himself, bring the spreadsheets up to the Doc and tell him what moved.
+- Each spreadsheet's title says which edit it was made at. If that is behind the Doc, say so with
+  every answer that leans on it.
+- If a spreadsheet with a listed title cannot be found, stop and ask him. When one is renamed or
+  replaced, change its title in `MANUSCRIPT.json` in the same commit.
 
 - When a new version or a new Doc becomes the book, run
   `node scripts/sts-bridge.mjs set-current VERSION "TITLE"` (add `--new-doc` if it is a new Doc and

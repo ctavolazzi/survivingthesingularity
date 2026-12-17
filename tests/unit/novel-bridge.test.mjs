@@ -157,3 +157,14 @@ test('MANUSCRIPT.json decides which copy is the book', () => {
   assert.equal(moved.current().title, 'A new Doc');
   assert.equal(moved.status().filter((c) => c.current).length, 1);
 });
+
+test('MANUSCRIPT.json names the spreadsheets that drive the book', () => {
+  const manuscript = JSON.parse(readFileSync(new URL('../../MANUSCRIPT.json', import.meta.url), 'utf8'));
+  assert.ok(Array.isArray(manuscript.bones) && manuscript.bones.length > 0, 'MANUSCRIPT.json needs a "bones" list');
+  for (const bone of manuscript.bones) {
+    assert.ok(bone.title && bone.holds, 'each spreadsheet needs a title and what it holds');
+    assert.ok(!bone.title.startsWith('OLD'), `${bone.title} is a retired copy`);
+    assert.doesNotMatch(JSON.stringify(bone), /[A-Za-z0-9_-]{40,}/, 'no Google file id is written into this public file');
+  }
+  assert.match(manuscript.order.join(' '), /rulings.*spreadsheets.*Doc/s, 'the order of authority is rulings, spreadsheets, Doc');
+});

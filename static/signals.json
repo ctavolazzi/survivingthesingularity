@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:10:36Z",
+  "generated_at": "2026-12-17T13:12:03Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -514,6 +514,32 @@
       ]
     },
     {
+      "id": "2612.26796",
+      "source": "arxiv",
+      "title": "Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments",
+      "url": "https://arxiv.org/abs/2612.26796",
+      "authors": [
+        "Aydin Saberi",
+        "Maryam Hosseini",
+        "Arash Mohammadi"
+      ],
+      "summary": "Assistive robots capable of understanding natural language instructions and performing complex manipulation tasks have the potential to enhance human--robot interaction in healthcare and rehabilitation environments. This work presents the evolution of the Embodied Large Language Model-enabled Robot (ELLMER) framework, which integrates GPT-4o with a Retrieval-Augmented Generation (RAG) architecture to enable a Kinova Gen3 robotic arm to execute long-horizon tasks based on verbal commands. The original framework was developed using ROS 1 and demonstrated the feasibility of autonomous task execut",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-16",
+      "score": 9.0,
+      "raw_score": 18,
+      "matched_keywords": [
+        "autonomous",
+        "embodied",
+        "robot",
+        "llm",
+        "language model",
+        "retrieval",
+        "rag"
+      ]
+    },
+    {
       "id": "2612.24279",
       "source": "arxiv",
       "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
@@ -941,26 +967,51 @@
       ]
     },
     {
-      "id": "2611.21259",
+      "id": "2612.27056",
       "source": "arxiv",
-      "title": "Evaluating Authorization and Trust Boundaries in Agentic Orchestration Frameworks",
-      "url": "https://arxiv.org/abs/2611.21259",
+      "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+      "url": "https://arxiv.org/abs/2612.27056",
       "authors": [
-        "Sahaya Jestus Lazer",
-        "Kshitiz Aryal",
-        "Maanak Gupta",
-        "Elisa Bertino"
+        "Milan Ganai",
+        "Jadelynn Dao",
+        "Finley R. Holt",
+        "Anushka Verma"
       ],
-      "summary": "Agentic AI systems extend large language models with tools, memory, and multi-agent collaboration, introducing security risks at orchestration boundaries. These risks depend on how identities are represented, operations are authorized, and instructions or information propagate between components. We evaluate LangChain, LangGraph, AutoGen, and OpenClaw through twelve experiments mapped to the OWASP Top 10 for Agentic Applications using a common LLM (gpt-4o-mini). The experiments cover prompt injection, unauthorized resource access and command execution, memory poisoning, and inter-agent trust a",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-16",
-      "score": 8.5,
-      "raw_score": 17,
+      "summary": "As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of autonomy. Conventional safety mechanisms provide physically grounded guarantees but struggle to accommodate implicit, context-dependent, and dynamically evolving hazards, while agentic reasoning offers semantic flexibility without the temporal and physical guarantees required for safety-critical execution. We test whether coordinating safety mechanisms across layers improves system-level safety and safe task completion compared with running the same mechanism",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-16",
+      "score": 8.0,
+      "raw_score": 16,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "autonomy",
+        "reasoning",
+        "embodied"
+      ]
+    },
+    {
+      "id": "2612.26870",
+      "source": "arxiv",
+      "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+      "url": "https://arxiv.org/abs/2612.26870",
+      "authors": [
+        "Justin Chih-Yao Chen",
+        "Zaid Khan",
+        "Joykirat Singh",
+        "Runchu Tian"
+      ],
+      "summary": "Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems. Majority voting selects the most frequent answer, so it discards correct answers that are not in the majority. Discussion lets agents read each other's solutions to reach a consensus, but agents tend to conform to the majority regardless of its correctness. Motivated by prediction markets, a human institution in which betting against a wrong majority is the most profitable action, we propose ReVa",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-16",
+      "score": 8.0,
+      "raw_score": 16,
       "matched_keywords": [
         "agent",
         "multi-agent",
-        "agentic",
+        "reasoning",
         "llm",
         "language model"
       ]
@@ -974,8 +1025,8 @@
         "Keita Nishimoto"
       ],
       "summary": "Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-world environments. Much prior work assumes that computational and communication resources are abundant and equitably distributed among agents. When agents operate in physical environments, however, the resources available to the LLMs controlling them may be constrained and unequally distributed. Autonomous LLM agents ",
-      "category": "cs.AI",
-      "tag": "Research",
+      "category": "cs.MA",
+      "tag": "Agents",
       "published_at": "2026-12-15",
       "score": 8.0,
       "raw_score": 16,
@@ -1359,78 +1410,50 @@
       ]
     },
     {
-      "id": "2611.21441",
+      "id": "2612.26944",
       "source": "arxiv",
-      "title": "Learning to Reason with Predictive Gains for Generative Recommendation",
-      "url": "https://arxiv.org/abs/2611.21441",
+      "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+      "url": "https://arxiv.org/abs/2612.26944",
       "authors": [
-        "Zhuoyang Li",
-        "Teng Shi",
-        "Jiakai Tang",
-        "Weijie Yu"
+        "Zhonghao Liu",
+        "Kangjie Feng",
+        "Mohammad Shikh-Bahaei"
       ],
-      "summary": "Reasoning-enhanced generative recommendation (GR) has attracted increasing attention for leveraging the reasoning capabilities of large language models (LLMs) to improve next-item prediction. However, existing methods primarily optimize reasoning through Group Relative Policy Optimization (GRPO) with rule-based rewards determined by final recommendation performance, which faces two key limitations: (i) unmeasured predictive contributions within reasoning, where the predictive contributions of individual reasoning steps are not directly reflected in optimization signals, and (ii) weakly discrim",
-      "category": "cs.AI",
+      "summary": "Healthcare IoT systems need to integrate contextual understanding, autonomous decision-making, and multi-agent collaboration to support complex service tasks in dynamic environments. Coordinating heterogeneous agents and jointly managing sensing, communication, computing, and control under changing task requirements and resource constraints remain key challenges. To address these challenges, this article presents an event-driven multi-agent framework for healthcare IoT that combines agent-side local intelligence with base-station-side global coordination. We introduce the framework's main char",
+      "category": "cs.LG",
       "tag": "Research",
-      "published_at": "2026-11-16",
-      "score": 8.0,
-      "raw_score": 16,
+      "published_at": "2026-12-16",
+      "score": 7.5,
+      "raw_score": 15,
       "matched_keywords": [
         "agi",
-        "reasoning",
-        "llm",
-        "language model",
-        "rag"
-      ]
-    },
-    {
-      "id": "2611.21373",
-      "source": "arxiv",
-      "title": "WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection",
-      "url": "https://arxiv.org/abs/2611.21373",
-      "authors": [
-        "Yipeng Du",
-        "Yuxi Li",
-        "Ying Zhang",
-        "Chong Sun"
-      ],
-      "summary": "Recent advances in video generation call for reliable detection grounded in explicit forensic evidence. However, current methods primarily depend on single-pass chain-of-thought reasoning that overlooks brief or localized artifacts, or on predefined multi-agent workflows that offer limited flexibility in selecting relevant inspections. Even with adaptive investigation, optimizing the investigation policy alone does not directly improve the forensic capabilities of fixed experts. We introduce WeVisForensics, an agentic framework in which a main investigator agent coordinates a self-evolving lib",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-16",
-      "score": 8.0,
-      "raw_score": 16,
-      "matched_keywords": [
         "agent",
         "multi-agent",
-        "agentic",
-        "reasoning",
-        "chain-of-thought"
+        "autonomous"
       ]
     },
     {
-      "id": "2611.21208",
+      "id": "2612.26279",
       "source": "arxiv",
-      "title": "Validating LLM-Based Essay Scorers: A Comparative Analysis in Critical Online Reasoning in Medical Education",
-      "url": "https://arxiv.org/abs/2611.21208",
+      "title": "Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI",
+      "url": "https://arxiv.org/abs/2612.26279",
       "authors": [
-        "Daniel Baumartz",
-        "Alexander Mehler",
-        "Mevlüt Bagci",
-        "Maxim Konca"
+        "Hanyi Zhang",
+        "Zsófia Somogyiné Nagy",
+        "Weilu Chai",
+        "Johannes Haubold"
       ],
-      "summary": "Automated essay scorers (AES) based on large language models (LLMs) promise human-level accuracy. However, training, fine-tuning, and evaluating LLMs for specific assessment tasks is costly. In particular, the question arises whether these AES should be trained for specific domains or whether models based on generic LLMs might be sufficient. Human annotations, by contrast, are often more valid but far more expensive. This study evaluates whether ensembles of AES systems based on general-purpose LLMs can approximate human ratings of medical-education writing tasks by leveraging encoded linguist",
-      "category": "cs.CL",
-      "tag": "Research",
-      "published_at": "2026-11-16",
-      "score": 8.0,
-      "raw_score": 16,
+      "summary": "Pancreatic cancer is one of the most lethal malignancies and is usually diagnosed at an advanced stage. Pancreatic cystic lesions (PCLs), some of which can progress to pancreatic cancer, and changes of the ductal system are important imaging indicators for early diagnosis. Although MRI is free of ionizing radiation and offers superior soft-tissue contrast, most existing studies rely on CT. Moreover, a comprehensive assessment requires evaluating PCLs together with the main pancreatic duct (MPD) and the common bile duct (CBD), yet no existing work on MRI assesses all three jointly. We develop P",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-16",
+      "score": 7.5,
+      "raw_score": 15,
       "matched_keywords": [
         "agi",
-        "reasoning",
-        "llm",
-        "language model",
-        "rag"
+        "agent",
+        "multi-agent",
+        "reasoning"
       ]
     },
     {
@@ -1468,8 +1491,8 @@
         "Maanak Gupta"
       ],
       "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonom",
-      "category": "cs.AI",
-      "tag": "Research",
+      "category": "cs.MA",
+      "tag": "Agents",
       "published_at": "2026-12-15",
       "score": 7.5,
       "raw_score": 15,
@@ -1504,30 +1527,6 @@
         "tool-use",
         "reasoning",
         "llm"
-      ]
-    },
-    {
-      "id": "2612.20517",
-      "source": "arxiv",
-      "title": "Learning Coordination from Drift in LLM-Based Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2612.20517",
-      "authors": [
-        "Sangeun Park",
-        "Guhyeon Kang",
-        "Minhae Kwon"
-      ],
-      "summary": "Large language model (LLM)-based multi-agent systems have shown strong collaborative capabilities through communication, planning, and role specialization. However, improving individual decisions does not necessarily ensure stable team behavior over long-horizon interactions. Under partial observability, locally plausible decisions can become mutually incompatible over time, resulting in conflicting sub-goals, redundant work, and progress-free execution loops. We refer to these recurring failures as coordination drift. We propose DriCo, which uses coordination drift to learn and revise a share",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-12-13",
-      "score": 7.5,
-      "raw_score": 15,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "planning",
-        "llm",
-        "language model"
       ]
     }
   ]

@@ -23,16 +23,26 @@ of the current book. Do not describe URL/image resolution as factual support.
 
 The next version of the book is a novel. It is not the text in `src/lib/data/book/`.
 
-**The facts that come first live in one file: `WHERE-THE-NOVEL-LIVES.json` at the top of the repository.**
-It holds no story. It is a signpost that names where the story lives. `version` is the version of
-the book right now. `bones` are the spreadsheets that are the source of truth for the story. `words`
-is the one Google Doc whose prose is edited, named by its exact title. Read them with
-`node scripts/sts-bridge.mjs current`. Do not work out the current copy any other way: not from
-memory, an older note, a branch, or the newest-looking file in Drive. If the Doc with that title
-cannot be found, stop and ask him.
+**Everything about the novel is indexed in one file: `SINGLE-SOURCE-OF-TRUTH.json` at the top of the repository.**
+Read it before anything else about the novel. It does not hold the book: it says where every part of it is.
+
+- `state` says the last edit and how far each sheet is behind it.
+- `ask` lists the kinds of question and, for each, which files to open and in what order. Answer from
+  those files. Do not read a whole chapter to answer what a sheet or a person's `lines.md` already holds.
+- `chapters` holds every scene: when, where, whose it is, who is on the page and what happens.
+- `people` names each person's branch, which holds their profile, every line they say and every scene.
+- `files` lists every file, the branch it is on, what it holds and the edit it was made at.
+- `version` is the version of the book right now. `bones` are the spreadsheets that are the source of
+  truth for the story. `words` is the one Google Doc whose prose is edited, named by its exact title.
+  Read these three with `node scripts/sts-bridge.mjs current`. Do not work out the current copy any other
+  way: not from memory, an older note, a branch, or the newest-looking file in Drive. If the Doc with
+  that title cannot be found, stop and ask him.
+- When a file is added, moved, renamed or brought up to a newer edit, change its entry in the same commit.
+  `node scripts/sts-bridge.mjs truth-check` says whether every file named is where the index says.
+- No Drive ids go in it. This repository is public.
 
 **The spreadsheets are the bones. The words in the Doc are the dressing on them.**
-`WHERE-THE-NOVEL-LIVES.json` lists them under `bones`, by exact title, and `current` prints them. The order of
+`SINGLE-SOURCE-OF-TRUTH.json` lists them under `bones`, by exact title, and `current` prints them. The order of
 authority is: his rulings, then the spreadsheets, then the character folders and notes, then the Doc.
 
 - Before any audit, summary, plot line, character answer or edit, open the spreadsheets that bear on
@@ -45,7 +55,7 @@ authority is: his rulings, then the spreadsheets, then the character folders and
 - Each spreadsheet's title says which edit it was made at. If that is behind the Doc, say so with
   every answer that leans on it.
 - If a spreadsheet with a listed title cannot be found, stop and ask him. When one is renamed or
-  replaced, change its title in `WHERE-THE-NOVEL-LIVES.json` in the same commit.
+  replaced, change its title in `SINGLE-SOURCE-OF-TRUTH.json` in the same commit.
 
 - When a new version or a new Doc becomes the book, run
   `node scripts/sts-bridge.mjs set-current VERSION "TITLE"` (add `--new-doc` if it is a new Doc and

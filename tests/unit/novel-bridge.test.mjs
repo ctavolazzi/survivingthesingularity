@@ -122,7 +122,7 @@ test('each "First seen" fact names the section where the entry is first named', 
 
 test('status() says which copy is the book and how far each other copy is behind', () => {
   const bridge = createBridge(data());
-  const signpost = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
+  const signpost = JSON.parse(readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8'));
   assert.equal(bridge.current().title, signpost.words);
   const byId = Object.fromEntries(bridge.status().map((s) => [s.id, s]));
   assert.equal(byId[bridge.current().id].behind, 0);
@@ -140,11 +140,11 @@ test('no Google Doc id is written into the map', () => {
   assert.doesNotMatch(raw, /docs\.google\.com/);
 });
 
-test('WHERE-THE-NOVEL-LIVES.json decides which copy is the book', () => {
-  const signpost = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
+test('SINGLE-SOURCE-OF-TRUTH.json decides which copy is the book', () => {
+  const signpost = JSON.parse(readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8'));
   assert.ok(signpost.version && signpost.words);
   const raw = load('instances.json').instances.find((c) => c.current);
-  assert.equal(raw.title, signpost.words, 'instances.json and WHERE-THE-NOVEL-LIVES.json name different copies: run set-current');
+  assert.equal(raw.title, signpost.words, 'instances.json and SINGLE-SOURCE-OF-TRUTH.json name different copies: run set-current');
   assert.equal(raw.holds, signpost.version);
   const map = withSignpost(load('instances.json'), signpost);
   const bridge = createBridge({ ...data(), instances: map });
@@ -158,13 +158,25 @@ test('WHERE-THE-NOVEL-LIVES.json decides which copy is the book', () => {
   assert.equal(moved.status().filter((c) => c.current).length, 1);
 });
 
-test('WHERE-THE-NOVEL-LIVES.json names the spreadsheets that drive the book', () => {
-  const signpost = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
-  assert.ok(Array.isArray(signpost.bones) && signpost.bones.length > 0, 'WHERE-THE-NOVEL-LIVES.json needs a "bones" list');
+test('SINGLE-SOURCE-OF-TRUTH.json names the spreadsheets that drive the book', () => {
+  const signpost = JSON.parse(readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8'));
+  assert.ok(Array.isArray(signpost.bones) && signpost.bones.length > 0, 'SINGLE-SOURCE-OF-TRUTH.json needs a "bones" list');
   for (const bone of signpost.bones) {
     assert.ok(bone.title && bone.holds, 'each spreadsheet needs a title and what it holds');
     assert.ok(!bone.title.startsWith('OLD'), `${bone.title} is a retired copy`);
     assert.doesNotMatch(JSON.stringify(bone), /[A-Za-z0-9_-]{40,}/, 'no Google file id is written into this public file');
   }
   assert.match(signpost.order.join(' '), /rulings.*spreadsheets.*Doc/s, 'the order of authority is rulings, spreadsheets, Doc');
+});
+
+test('SINGLE-SOURCE-OF-TRUTH.json is an index a chat can answer from', () => {
+  const text = readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8');
+  const truth = JSON.parse(text);
+  for (const key of ['state', 'branches', 'ask', 'people', 'chapters', 'files']) assert.ok(truth[key], `the index needs "${key}"`);
+  assert.ok(truth.ask.every((a) => a.q && a.read?.length), 'every question names what to read');
+  assert.ok(truth.files.every((f) => f.path && f.branch && f.holds && f.read), 'every file says where it is and what it holds');
+  assert.ok(truth.people.every((p) => p.branch === `character/${p.slug}`), 'every person names their branch');
+  assert.doesNotMatch(text, /[\u2013\u2014]/, 'no em or en dashes');
+  assert.doesNotMatch(text, /\b1[A-Za-z0-9_-]{32,}\b/, 'no Drive ids: this repository is public');
+  assert.doesNotMatch(text, /docs\.google\.com|drive\.google\.com/, 'no Drive links');
 });

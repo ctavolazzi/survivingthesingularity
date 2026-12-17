@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // The bridge from the command line. Run from anywhere in the repository.
 //
-//   node scripts/sts-bridge.mjs current                which version, which Doc holds the words, which spreadsheets hold the story (WHERE-THE-NOVEL-LIVES.json)
+//   node scripts/sts-bridge.mjs truth-check            is every file the index names where the index says it is?
+//   node scripts/sts-bridge.mjs current                which version, which Doc holds the words, which spreadsheets hold the story (SINGLE-SOURCE-OF-TRUTH.json)
 //   node scripts/sts-bridge.mjs set-current VERSION "TITLE" [--new-doc]
 //                                                      change those two, when a new version or a new Doc becomes the book
 //   node scripts/sts-bridge.mjs status                 every copy of the book and which one is the book right now
@@ -20,6 +21,7 @@
 // READ.json is a saved result of the Docs connector's read_doc on the manuscript.
 // This script reads files. It never calls Google and never writes to a Doc.
 import { readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { createBridge } from '../src/lib/novel/bridge.js';
 import { withSignpost } from '../src/lib/novel/signpost.js';
 import { planEdit, pendingSuggestions, verifyEdit, docIdentity } from '../src/lib/novel/docEdit.js';
@@ -30,7 +32,7 @@ const load = (name) => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
 const novel = load('novel.json');
 const compendium = load('compendium.json');
 const protocol = load('bridge-protocol.json');
-const signpostFile = new URL('../WHERE-THE-NOVEL-LIVES.json', import.meta.url);
+const signpostFile = new URL('../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url);
 const signpost = JSON.parse(readFileSync(signpostFile, 'utf8'));
 const bridge = createBridge({ novel, compendium, instances: withSignpost(load('instances.json'), signpost) });
 const texts = () => Object.fromEntries(novel.sections.map((s) => [s.id, readFileSync(new URL(s.file, root), 'utf8')]));
@@ -47,7 +49,7 @@ const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 function current() {
   console.log(`VERSION: ${signpost.version}`);
   console.log(`WORDS:   ${signpost.words} (${signpost.kind === 'google-doc' ? 'a Google Doc, by exact title' : signpost.kind})`);
-  console.log(`Set on ${signpost.set}, in WHERE-THE-NOVEL-LIVES.json at the top of the repository.`);
+  console.log(`Set on ${signpost.set}, in SINGLE-SOURCE-OF-TRUTH.json at the top of the repository.`);
   if (signpost.bones?.length) {
     console.log('');
     console.log('BONES (the spreadsheets decide the story; the Doc is the words on top). Read these first:');
@@ -55,6 +57,45 @@ function current() {
     console.log('Where the Doc and a spreadsheet disagree, the Doc is what changes. His rulings beat both.');
   }
   return 0;
+}
+
+// Every file the index names must be where the index says it is.
+function truthCheck() {
+  const have = (branch, path) => {
+    try {
+      execFileSync('git', ['cat-file', '-e', `origin/${branch}:${path}`], { stdio: 'ignore' });
+      return true;
+    } catch {
+      return false;
+    }
+  };
+  let missing = 0;
+  let checked = 0;
+  for (const f of signpost.files ?? []) {
+    if (f.path.includes('<')) continue; // a per-person path; people are checked below
+    const pieces = f.path.split(', ');
+    const folder = pieces[0].replace(/[^/]*\/?$/, '');
+    for (const piece of pieces) {
+      if (piece.includes('*')) continue; // a pattern
+      const full = (piece.startsWith('manuscript/') || piece.startsWith('publication/') || piece.startsWith('src/') || piece.startsWith('scripts/') ? piece : folder + piece).replace(/\/$/, '');
+      checked += 1;
+      if (!have(f.branch, full)) {
+        missing += 1;
+        console.log(`MISSING on ${f.branch}: ${full}`);
+      }
+    }
+  }
+  for (const p of signpost.people ?? []) {
+    for (const name of ['profile.md', 'lines.md', 'scenes.md', 'conflicts.md']) {
+      checked += 1;
+      if (!have(p.branch, `manuscript/novel/characters/${p.slug}/${name}`)) {
+        missing += 1;
+        console.log(`MISSING on ${p.branch}: ${name}`);
+      }
+    }
+  }
+  console.log(`${checked} paths checked, ${missing} missing. (Fetch the branches first if they are not here.)`);
+  return missing ? 1 : 0;
 }
 
 function setCurrent() {
@@ -78,7 +119,7 @@ function setCurrent() {
   writeFileSync(signpostFile, `${JSON.stringify(next, null, 2)}\n`);
   writeFileSync(new URL('instances.json', root), `${JSON.stringify(out, null, 2)}\n`);
   console.log(`VERSION: ${version}\nWORDS:   ${title}`);
-  console.log('Written to WHERE-THE-NOVEL-LIVES.json and the map of copies. Now: rename the Doc to match if it does not,');
+  console.log('Written to SINGLE-SOURCE-OF-TRUTH.json and the map of copies. Now: rename the Doc to match if it does not,');
   console.log('run `node scripts/sts-bridge.mjs export md > manuscript/novel/BRIDGE.md`, and commit all three.');
   return 0;
 }
@@ -226,6 +267,8 @@ function exportPage(format) {
 switch (command) {
   case 'current':
     process.exit(current());
+  case 'truth-check':
+    process.exit(truthCheck());
   case 'set-current':
     process.exit(setCurrent());
   case 'status':

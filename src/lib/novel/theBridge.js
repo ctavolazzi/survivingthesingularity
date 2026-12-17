@@ -7,10 +7,14 @@
 import novel from '$lib/data/novel/novel.json';
 import compendium from '$lib/data/novel/compendium.json';
 import instances from '$lib/data/novel/instances.json';
+// Named imports, so the site bundles only these four values and not the whole index.
+import { version, words, kind, set } from '../../../SINGLE-SOURCE-OF-TRUTH.json';
+const signpost = { version, words, kind, set };
 import { createBridge } from './bridge.js';
+import { withSignpost } from './signpost.js';
 import { loadSectionMarkdown } from './novelContent.js';
 
-export const bridge = createBridge({ novel, compendium, instances });
+export const bridge = createBridge({ novel, compendium, instances: withSignpost(instances, signpost) });
 
 let texts;
 

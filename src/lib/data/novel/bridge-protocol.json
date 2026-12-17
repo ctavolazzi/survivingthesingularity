@@ -1,9 +1,10 @@
 {
   "asOf": "2026-11-22",
-  "what": "The bridge is the one place that says where every copy of the novel is, which copy is the book right now, and how a chat changes the manuscript without breaking it. Any chat, on any surface, starts here.",
+  "what": "The bridge is the one place that says where the novel lives: which spreadsheets are the bones of the story, which Doc holds the words, where every other copy is, and how a chat changes the words without breaking them. Any chat, on any surface, starts here.",
   "editing": [
     "Check the workboard before you start (manuscript/novel/WORKBOARD.md, or the block \"Who is working on what\" at the top of the v4 scaffold), and claim your task there. Two sessions started the same job on 22 November without knowing.",
-    "Find the current manuscript. Exactly one copy in the map is marked CURRENT. Edit that one and no other.",
+    "Read the bones before the words. Open the spreadsheets listed at the top of this page that bear on your task. If the author has ruled on something there, it is settled: do not put it to him again. A change to the story goes into the spreadsheet first, and the words follow.",
+    "Find the Doc that holds the words. Exactly one copy in the map is marked CURRENT. Edit that one and no other.",
     "Read it fresh, right before the edit. The author and other chats type in it while you work, so a read from ten minutes ago is out of date.",
     "Make the change as a suggestion, so the author can accept or reject it. Make a direct edit only when he has said so, in so many words, in this conversation.",
     "Change words by exact match, never by position. Pick a short plain passage that appears exactly once in the whole Doc, and replace it.",
@@ -23,6 +24,7 @@
     "Reply to the author in a few short plain lines. Lead with what happened."
   ],
   "withCode": [
+    "node scripts/sts-bridge.mjs current             the version, the Doc that holds the words, and the spreadsheets that are the bones",
     "node scripts/sts-bridge.mjs status              every copy, and which one is the book right now",
     "node scripts/sts-bridge.mjs check               is the map sound",
     "node scripts/sts-bridge.mjs where <name>        an entry, a chapter (chapter-9), or a copy (site-reader)",
@@ -32,7 +34,8 @@
   ],
   "withoutCode": [
     "Open the bridge page in Google Drive (search Drive for \"sts-bridge\"). It lists every copy with a link and marks the current one.",
-    "Read the current manuscript with the Docs connector.",
+    "Open the spreadsheets listed under \"The bones\" and read the ones that bear on your task, before the Doc.",
+    "Read the Doc that holds the words with the Docs connector.",
     "Count how many times your passage appears. If it is not exactly once, lengthen it until it is.",
     "Send one replaceAllText request with writeControl.writeMode set to SUGGEST and matchCase true.",
     "Read the Doc again and find your suggestion."

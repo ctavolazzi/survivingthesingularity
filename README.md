@@ -236,12 +236,15 @@ The next version of the book is a novel, and it is kept in `manuscript/novel/` w
 history. It is a different text from the book the site sells now, which is the Markdown in
 `src/lib/data/book/` described above.
 
-- Start at [`manuscript/novel/README.md`](manuscript/novel/README.md). It says where the current
-  version is, how the branches work, and how to make a new version.
-- The manuscript is `manuscript/novel/FINAL-StS-Manuscript.md`. Christopher writes in a Google Doc
-  and that file is pulled from it.
-- The newest copy is on the version branch, `book/<version>`. `main` holds the last checkpoint.
-- `python3 manuscript/tools/book.py status` shows where everything stands.
+- Start at [`SINGLE-SOURCE-OF-TRUTH.json`](SINGLE-SOURCE-OF-TRUTH.json), at the top of the repository.
+  It is the index of where everything about the novel lives: the version, the Doc that holds the
+  words, the spreadsheets that hold the story, every scene, every person's branch, and which file
+  answers which kind of question. `node scripts/sts-bridge.mjs current` prints the first three.
+- The words are in a Google Doc, named there by title. `manuscript/novel/FINAL-StS-Manuscript.md` is
+  the repository copy of 19 November and is far behind.
+- The edit list, the story sheets and the tools are on the book branch the index names. They are not
+  on `main`.
+- [`manuscript/novel/README.md`](manuscript/novel/README.md) is the record of the earlier methods.
 - Each character has a folder in `manuscript/novel/characters/` and a branch, `character/<name>`.
 
 ### Blueprint content

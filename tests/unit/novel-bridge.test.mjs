@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createBridge, parseRef, plainParagraphs } from '../../src/lib/novel/bridge.js';
+import { withSignpost } from '../../src/lib/novel/signpost.js';
 
 const root = new URL('../../src/lib/data/novel/', import.meta.url);
 const load = (name) => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
@@ -42,7 +43,7 @@ const faults = [
   ['two copies marked current', (d) => (d.instances.instances[0].current = true), /2 copies are marked current/],
   ['no copy marked current', (d) => d.instances.instances.forEach((c) => delete c.current), /0 copies are marked current/],
   ['a copy made from one that is not in the map', (d) => (d.instances.instances[1].from = 'doc-lost'), /doc-lost/],
-  ['a copy holding a version that is not listed', (d) => (d.instances.instances[5].holds = 'v9'), /v9/]
+  ['a copy holding a version that is not listed', (d) => (d.instances.instances[5].holds = 'v99'), /v99/]
 ];
 for (const [name, breakIt, expected] of faults) {
   test(`check() reports ${name}`, () => {
@@ -121,18 +122,61 @@ test('each "First seen" fact names the section where the entry is first named', 
 
 test('status() says which copy is the book and how far each other copy is behind', () => {
   const bridge = createBridge(data());
-  assert.equal(bridge.current().id, 'doc-v4-final-draft');
+  const signpost = JSON.parse(readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8'));
+  assert.equal(bridge.current().title, signpost.words);
   const byId = Object.fromEntries(bridge.status().map((s) => [s.id, s]));
-  assert.equal(byId['doc-v4-final-draft'].behind, 0);
-  assert.equal(byId['doc-revised-v3'].behind, 1);
-  assert.equal(byId['site-reader'].behind, 2);
-  assert.equal(byId['repo-manuscript'].behind, 5);
-  // The scaffold describes the same version as the book.
-  assert.equal(byId['doc-v4-scaffold'].behind, 0);
+  assert.equal(byId[bridge.current().id].behind, 0);
+  // Older copies are counted back from the current version, one step for each version between.
+  assert.equal(byId['doc-revised-v3'].behind - byId['doc-v4-final-draft'].behind, 1);
+  assert.equal(byId['site-reader'].behind - byId['doc-v4-final-draft'].behind, 2);
+  assert.equal(byId['repo-manuscript'].behind - byId['doc-v4-final-draft'].behind, 5);
+  // The scaffold describes the same version as the v4 Doc.
+  assert.equal(byId['doc-v4-scaffold'].behind, byId['doc-v4-final-draft'].behind);
 });
 
 test('no Google Doc id is written into the map', () => {
   const raw = readFileSync(new URL('instances.json', root), 'utf8') + readFileSync(new URL('compendium.json', root), 'utf8');
   assert.doesNotMatch(raw, /[A-Za-z0-9_-]{40,}/, 'a Drive id is about 44 characters; this repository is public');
   assert.doesNotMatch(raw, /docs\.google\.com/);
+});
+
+test('SINGLE-SOURCE-OF-TRUTH.json decides which copy is the book', () => {
+  const signpost = JSON.parse(readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8'));
+  assert.ok(signpost.version && signpost.words);
+  const raw = load('instances.json').instances.find((c) => c.current);
+  assert.equal(raw.title, signpost.words, 'instances.json and SINGLE-SOURCE-OF-TRUTH.json name different copies: run set-current');
+  assert.equal(raw.holds, signpost.version);
+  const map = withSignpost(load('instances.json'), signpost);
+  const bridge = createBridge({ ...data(), instances: map });
+  assert.deepEqual(bridge.check(), []);
+  assert.equal(bridge.current().title, signpost.words);
+  assert.equal(bridge.current().holds, signpost.version);
+  // A title the map has never seen still becomes the one current copy.
+  const moved = createBridge({ ...data(), instances: withSignpost(load('instances.json'), { version: 'v13', words: 'A new Doc' }) });
+  assert.deepEqual(moved.check(), []);
+  assert.equal(moved.current().title, 'A new Doc');
+  assert.equal(moved.status().filter((c) => c.current).length, 1);
+});
+
+test('SINGLE-SOURCE-OF-TRUTH.json names the spreadsheets that drive the book', () => {
+  const signpost = JSON.parse(readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8'));
+  assert.ok(Array.isArray(signpost.bones) && signpost.bones.length > 0, 'SINGLE-SOURCE-OF-TRUTH.json needs a "bones" list');
+  for (const bone of signpost.bones) {
+    assert.ok(bone.title && bone.holds, 'each spreadsheet needs a title and what it holds');
+    assert.ok(!bone.title.startsWith('OLD'), `${bone.title} is a retired copy`);
+    assert.doesNotMatch(JSON.stringify(bone), /[A-Za-z0-9_-]{40,}/, 'no Google file id is written into this public file');
+  }
+  assert.match(signpost.order.join(' '), /rulings.*spreadsheets.*Doc/s, 'the order of authority is rulings, spreadsheets, Doc');
+});
+
+test('SINGLE-SOURCE-OF-TRUTH.json is an index a chat can answer from', () => {
+  const text = readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8');
+  const truth = JSON.parse(text);
+  for (const key of ['state', 'branches', 'ask', 'people', 'chapters', 'files']) assert.ok(truth[key], `the index needs "${key}"`);
+  assert.ok(truth.ask.every((a) => a.q && a.read?.length), 'every question names what to read');
+  assert.ok(truth.files.every((f) => f.path && f.branch && f.holds && f.read), 'every file says where it is and what it holds');
+  assert.ok(truth.people.every((p) => p.branch === `character/${p.slug}`), 'every person names their branch');
+  assert.doesNotMatch(text, /[\u2013\u2014]/, 'no em or en dashes');
+  assert.doesNotMatch(text, /\b1[A-Za-z0-9_-]{32,}\b/, 'no Drive ids: this repository is public');
+  assert.doesNotMatch(text, /docs\.google\.com|drive\.google\.com/, 'no Drive links');
 });

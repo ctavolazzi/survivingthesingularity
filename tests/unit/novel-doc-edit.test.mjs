@@ -102,7 +102,7 @@ const load = (name) => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
 const page = () => {
   const protocol = load('bridge-protocol.json');
   const bridge = createBridge({ novel: load('novel.json'), compendium: load('compendium.json'), instances: load('instances.json') });
-  return bridgePage(bridge, protocol, { code: protocol.code });
+  return bridgePage(bridge, protocol, { code: protocol.code, signpost: JSON.parse(readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8')) });
 };
 
 test('BRIDGE.md in the repository is what the data says today', () => {
@@ -113,7 +113,7 @@ test('BRIDGE.md in the repository is what the data says today', () => {
 test('the page names exactly one current copy and every editing step', () => {
   const p = page();
   assert.equal(p.copies.filter((c) => c.state === 'CURRENT').length, 1);
-  assert.equal(p.current.title, 'StS Final Draft v4 Surviving the Singularity');
+  assert.equal(p.current.title, JSON.parse(readFileSync(new URL('../../SINGLE-SOURCE-OF-TRUTH.json', import.meta.url), 'utf8')).words);
   assert.ok(p.editing.length >= 6);
   const md = bridgeMarkdown(p);
   for (const step of p.editing) assert.ok(md.includes(step));

@@ -1,0 +1,3581 @@
+{
+  "note": "The single source of truth for where everything about the novel lives. It is an index, written so that any chat can answer a question by reading this file first and then one named file, not a whole chapter. It does not replace the sheets or the edit list: it says which one to open. Everything is named by exact title or by path. No Drive ids are kept here, because this repository is public.",
+  "howToUse": [
+    "Read `state` first: it says how far each thing is behind the book.",
+    "Find your question under `ask` and open what it lists, in that order.",
+    "A path is on the branch named beside it. Read it with: git fetch origin BRANCH && git show origin/BRANCH:PATH",
+    "For anything about a chapter or scene, `chapters` below already holds who is there and what happens.",
+    "For anything about a person, `people` names their branch.",
+    "When this file and a sheet disagree, the sheet wins and this file is fixed in the same commit.",
+    "`node scripts/sts-bridge.mjs current` prints the version, the bones and the words Doc from this file."
+  ],
+  "version": "v12",
+  "set": "2026-12-16",
+  "order": [
+    "The author's rulings, wherever he gave them: they beat everything below.",
+    "The bones: the spreadsheets listed here.",
+    "The character folders in manuscript/novel/characters/ and the character notes in Drive.",
+    "The words in the Doc."
+  ],
+  "bones": [
+    {
+      "title": "StS character conflicts to reconcile (5 Dec, the book at edit 606)",
+      "holds": "Every place two records disagree about a character, with a column for the author's ruling. A row he has ruled on is settled: never raise it as open."
+    },
+    {
+      "title": "Surviving the Singularity: rising and falling action (edits 1 to 578)",
+      "holds": "The storylines (where each opens, climbs, peaks, eases and ends), each person (wants, hides, clashes, arc), the scene scores and the gaps."
+    },
+    {
+      "title": "Surviving the Singularity: scene sheet (edits 1 to 578)",
+      "holds": "Every scene in order: when, where, whose scene, what happens, what turns, the questions it opens and closes, and the numbers on the page."
+    },
+    {
+      "title": "Surviving the Singularity: story checks (edits 1 to 578)",
+      "holds": "Who knows what and when, the calendar, conversations, desires, money, objects, plants and payoffs, senses."
+    },
+    {
+      "title": "Surviving the Singularity: problems worked out on the page (edits 1 to 578)",
+      "holds": "Problems already found and how the page settled them. Check here before calling anything broken."
+    }
+  ],
+  "words": "StS v12 manuscript, editable",
+  "kind": "google-doc",
+  "state": {
+    "asOf": "2026-12-17",
+    "lastEdit": 606,
+    "nextEdit": 607,
+    "wordsInBook": 123774,
+    "edits": "1 to 86 are in the base Doc \"StS v5 draft (Nov 23)\"; 87 to 606 are rows in ops.py. No row for edits 57, 141, 151, 496, 497.",
+    "heldAtEdit": {
+      "people (character branches)": 606,
+      "conflicts sheet": 606,
+      "scene sheet and all five Google workbooks": 578,
+      "could-cut datasets": 501,
+      "newest PDFs named in REFERENCE.md": 580
+    },
+    "behind": "The scene sheet, the story checks, rising and falling, the problems sheet and `chapters` in this file stop at edit 578. Edits 579 to 606 are not in them. Say so with every answer that leans on them.",
+    "disagreements": [
+      "Version: this file says v12 (the Doc he renamed). publication/novel/build/book.json on the book branch says v11. His to settle.",
+      "Direction: he ruled the spreadsheets are the bones and the words follow. The book branch's tools run the other way: the built book feeds the sheets.",
+      "The words Doc holds 14 suggestions made on 16 and 17 Dec that are not logged in EDITS.md or ops.py. Edit 606 is logged and is not in the Doc or the PDFs.",
+      "The conflicts sheet shows every row open with no ruling, though his 29 Nov ruling on RVH is quoted inside row R001.",
+      "The book branch and the character branches are not merged into main or into this branch."
+    ]
+  },
+  "branches": {
+    "claude/marta-elijah-bonding-llydht": "THE BOOK BRANCH. The edit list, ops.py, every story sheet, the plans, his rulings, the tools. Last commit 5 Dec 2026.",
+    "character/<slug>": "One per person, 43 of them. Each holds that person's profile, every line they say, every scene, and their conflicts, at edit 606.",
+    "claude/relaxed-gates-01dn7z": "Holds this file, the bridge that names the copies, and the session context of 17 Dec. Draft pull request 44.",
+    "main": "The live site. Pushing to it redeploys. The book is merged into it only when he says."
+  },
+  "notInGit": [
+    "The built text of the book at edit 606 (book.txt). It is made by build_book.py from a fresh read of the base Doc and is not saved.",
+    "The Storylines, People, Gaps and The rule tabs of the rising and falling workbook exist only in the xlsx file and in Drive.",
+    "The Google Docs and PDFs themselves. They are named by title in `words`, in BRIDGE.md and in REFERENCE.md.",
+    "His personal journal material. It stays out of every file."
+  ],
+  "ask": [
+    {
+      "q": "What does a person say in a chapter (to someone, about someone)?",
+      "read": [
+        "characters/<speaker>/lines.md on branch character/<speaker>: go to the chapter heading, read their lines there (each has its line number L)",
+        "characters/<speaker>/scenes.md on the same branch for what the scene is",
+        "`chapters` in this file for who is on the page in that scene",
+        "only if you need who it was said to, or the lines around it: those L lines in the built book or the words Doc"
+      ],
+      "note": "lines.md gives the words and the line number, not who they were said to. It is at edit 606."
+    },
+    {
+      "q": "What happens in a chapter or a scene? Who is in it? When and where is it?",
+      "read": [
+        "`chapters` in this file",
+        "the scene's row in scene-sheet-2026-11-27.csv (what turns, threads, questions, numbers)",
+        "calendar-2026-11-27.csv for the date and how we know it"
+      ],
+      "note": "At edit 578."
+    },
+    {
+      "q": "Who knows a secret, and when do they learn it?",
+      "read": [
+        "knowledge-sheet-2026-11-27.csv",
+        "knowledge-evidence-2026-11-27.csv for the line behind it",
+        "knowledge-flags-2026-11-27.csv by phase"
+      ]
+    },
+    {
+      "q": "What does a person want? What is their arc? Do they get it?",
+      "read": [
+        "characters/<slug>/profile.md on branch character/<slug>",
+        "desires-characters-2026-11-27.csv",
+        "character-arcs-by-person-2026-11-28.csv",
+        "the People tab of the rising and falling workbook (xlsx or Drive)"
+      ]
+    },
+    {
+      "q": "What is a storyline's shape? Where is the tension?",
+      "read": [
+        "rising-falling-2026-11-29.csv",
+        "the Storylines and Gaps tabs of that workbook (xlsx or Drive)",
+        "rising-falling-report-2026-11-29.md",
+        "PLAN-CHAPTERS-20-TO-36.md section 10 for the chain of cause"
+      ]
+    },
+    {
+      "q": "Who talks to whom, and how much? Which conversations carry the book?",
+      "read": [
+        "conversation-pairs-2026-11-27.csv",
+        "conversations-layer-two-2026-11-27.csv",
+        "conversations-2026-11-27.csv per scene"
+      ]
+    },
+    {
+      "q": "Is something set up and never paid off?",
+      "read": [
+        "plants-payoffs-2026-11-27.csv (verdict column; \"never\" rows)",
+        "the scene sheet's Opens and Closes a question columns"
+      ]
+    },
+    {
+      "q": "Where is an object at a given point?",
+      "read": [
+        "objects-2026-11-27.csv"
+      ]
+    },
+    {
+      "q": "Does the money add up? What is a figure?",
+      "read": [
+        "money-checks-2026-11-27.csv",
+        "money-figures-2026-11-27.csv"
+      ]
+    },
+    {
+      "q": "Does a date, age or span of time hold?",
+      "read": [
+        "calendar-checks-2026-11-27.csv",
+        "numbers-to-check-2026-11-29.csv",
+        "the scene sheet's Numbers on the page column"
+      ]
+    },
+    {
+      "q": "Is something open, broken, missing or contradictory?",
+      "read": [
+        "reconcile/conflicts-2026-12-05.csv: the \"CT ruling\" column first",
+        "CT-RULINGS-2026-11-29.md and CT-RULINGS-2026-11-29-v11.md",
+        "problem-scenes-2026-11-29.csv",
+        "PLAN-CHAPTERS-20-TO-36.md section 12 (seventeen closed questions)",
+        "grep EDITS.md for the topic"
+      ],
+      "note": "If he has ruled, it is settled. Do not put it to him again. His ruling can sit inside a row's side A or side B text and not in the ruling column (R001 does)."
+    },
+    {
+      "q": "Has he ruled on this? What were his words?",
+      "read": [
+        "CT-RULINGS-2026-11-29.md",
+        "CT-RULINGS-2026-11-29-v11.md",
+        "V11-BATCH-2026-11-30.md",
+        "decisions/*/RULING.md",
+        "grep EDITS.md, which quotes him edit by edit",
+        "dictation-2026-11-19-morning.md"
+      ]
+    },
+    {
+      "q": "What did an edit change? Who wrote a line, him or Claude?",
+      "read": [
+        "EDITS.md at that edit number",
+        "the edit's rows in manuscript/tools/book/ops.py",
+        "drafts/chapter-NN.md or drafts/edit-NNN-*.md",
+        "whose_words.py for a phrase"
+      ]
+    },
+    {
+      "q": "What are the exact words on the page?",
+      "read": [
+        "build the book: build_book.py with a fresh read of the base Doc, then find_in_book.py or scene_sheet.py scene on OUT/book.txt",
+        "or read the words Doc named at the top of this file"
+      ],
+      "note": "The built text is not kept in git. The Doc and the built book are not the same text: see `state.disagreements`."
+    },
+    {
+      "q": "Which version is the book? What is the last edit?",
+      "read": [
+        "`state` in this file",
+        "version.py on the book branch"
+      ]
+    },
+    {
+      "q": "How does he want it written? How do I judge a line?",
+      "read": [
+        "WRITING-INSTRUCTIONS.md",
+        "HOW-CT-WRITES.md"
+      ],
+      "note": "Read both in full before writing or judging any line."
+    },
+    {
+      "q": "How do I log an edit or change the manuscript?",
+      "read": [
+        "EDIT-LOGGING-PROCEDURE.md",
+        "REFERENCE.md sections 3 and 4",
+        "CLAUDE.md, \"The novel in progress\""
+      ],
+      "note": "The story changes in the spreadsheet first, then the words. Changes to the Doc go in as suggestions. A direct edit needs his say-so each time."
+    },
+    {
+      "q": "Which Google Sheet, Doc or PDF is which?",
+      "read": [
+        "`bones` and `words` in this file (titles)",
+        "sheets-bridge.json on the book branch (tabs and ids)",
+        "manuscript/novel/BRIDGE.md and src/lib/data/novel/instances.json (every copy of the manuscript)",
+        "REFERENCE.md section 2 (PDF titles)"
+      ]
+    },
+    {
+      "q": "What could be cut or tightened?",
+      "read": [
+        "revision-dataset-2026-11-29.csv (the \"CT's call\" column)",
+        "repeat-dataset, claude-words-dataset, show-tell-gaps",
+        "V11-BATCH-2026-11-30.md for what he already approved"
+      ]
+    },
+    {
+      "q": "How do the print, large print, PDF and EPUB get made?",
+      "read": [
+        "publication/novel/build/build.py and book.json on the book branch",
+        "publication/README.md"
+      ],
+      "note": "Make a PDF only when he asks."
+    },
+    {
+      "q": "What happened in an earlier chat?",
+      "read": [
+        "manuscript/novel/SESSION-CONTEXT-2026-12-17.md",
+        "the CHECKPOINT files on the book branch",
+        "TODO.md"
+      ]
+    },
+    {
+      "q": "What is on the site that is sold today (v0.11)?",
+      "read": [
+        "src/lib/data/book/ and README.md",
+        "src/lib/offer.js"
+      ],
+      "note": "A different text from the novel."
+    }
+  ],
+  "people": [
+    {
+      "slug": "bidwell",
+      "name": "Aaron Bidwell",
+      "branch": "character/bidwell",
+      "linesSpoken": 53,
+      "scenes": 10
+    },
+    {
+      "slug": "bidwells-reader",
+      "name": "Bidwell's reader",
+      "branch": "character/bidwells-reader",
+      "linesSpoken": 34,
+      "scenes": 7
+    },
+    {
+      "slug": "curtis",
+      "name": "Curtis",
+      "branch": "character/curtis",
+      "linesSpoken": 102,
+      "scenes": 43
+    },
+    {
+      "slug": "david",
+      "name": "David McGrath",
+      "branch": "character/david",
+      "linesSpoken": 75,
+      "scenes": 25
+    },
+    {
+      "slug": "denny",
+      "name": "Denny Osei",
+      "branch": "character/denny",
+      "linesSpoken": 56,
+      "scenes": 40
+    },
+    {
+      "slug": "devendra",
+      "name": "Devendra",
+      "branch": "character/devendra",
+      "linesSpoken": 23,
+      "scenes": 13
+    },
+    {
+      "slug": "elijah",
+      "name": "Elijah Madrone",
+      "branch": "character/elijah",
+      "linesSpoken": 689,
+      "scenes": 132
+    },
+    {
+      "slug": "faith",
+      "name": "Faith",
+      "branch": "character/faith",
+      "linesSpoken": 0,
+      "scenes": 2
+    },
+    {
+      "slug": "frank",
+      "name": "Frank Kowalski",
+      "branch": "character/frank",
+      "linesSpoken": 17,
+      "scenes": 23
+    },
+    {
+      "slug": "grace",
+      "name": "Grace (Grace Lane)",
+      "branch": "character/grace",
+      "linesSpoken": 348,
+      "scenes": 74
+    },
+    {
+      "slug": "graces-father",
+      "name": "Grace's father",
+      "branch": "character/graces-father",
+      "linesSpoken": 0,
+      "scenes": 8
+    },
+    {
+      "slug": "gus",
+      "name": "Gus",
+      "branch": "character/gus",
+      "linesSpoken": 27,
+      "scenes": 9
+    },
+    {
+      "slug": "hector-ochoa",
+      "name": "Hector Ochoa",
+      "branch": "character/hector-ochoa",
+      "linesSpoken": 3,
+      "scenes": 12
+    },
+    {
+      "slug": "his-father-and-manny",
+      "name": "His father, Manny and the uncle",
+      "branch": "character/his-father-and-manny",
+      "linesSpoken": 3,
+      "scenes": 26
+    },
+    {
+      "slug": "his-grandmother",
+      "name": "His grandmother",
+      "branch": "character/his-grandmother",
+      "linesSpoken": 0,
+      "scenes": 9
+    },
+    {
+      "slug": "his-mother",
+      "name": "His mother (Linda Madrone, \"Ma\")",
+      "branch": "character/his-mother",
+      "linesSpoken": 21,
+      "scenes": 51
+    },
+    {
+      "slug": "irene",
+      "name": "Irene Calder",
+      "branch": "character/irene",
+      "linesSpoken": 23,
+      "scenes": 22
+    },
+    {
+      "slug": "lindas-granddaughter",
+      "name": "The Hollis girl (Joan's granddaughter)",
+      "branch": "character/lindas-granddaughter",
+      "linesSpoken": 0,
+      "scenes": 6
+    },
+    {
+      "slug": "lou",
+      "name": "Lou Parker",
+      "branch": "character/lou",
+      "linesSpoken": 204,
+      "scenes": 45
+    },
+    {
+      "slug": "lupe-ochoa",
+      "name": "Lupe Ochoa",
+      "branch": "character/lupe-ochoa",
+      "linesSpoken": 10,
+      "scenes": 16
+    },
+    {
+      "slug": "marta",
+      "name": "Marta Okonkwo",
+      "branch": "character/marta",
+      "linesSpoken": 152,
+      "scenes": 61
+    },
+    {
+      "slug": "melody",
+      "name": "Melody",
+      "branch": "character/melody",
+      "linesSpoken": 9,
+      "scenes": 12
+    },
+    {
+      "slug": "nate-and-wes",
+      "name": "Nate and Wes",
+      "branch": "character/nate-and-wes",
+      "linesSpoken": 1,
+      "scenes": 23
+    },
+    {
+      "slug": "nina-haverford",
+      "name": "Nina Haverford",
+      "branch": "character/nina-haverford",
+      "linesSpoken": 3,
+      "scenes": 3
+    },
+    {
+      "slug": "patricia",
+      "name": "Patricia",
+      "branch": "character/patricia",
+      "linesSpoken": 32,
+      "scenes": 19
+    },
+    {
+      "slug": "praether",
+      "name": "Richard Praether",
+      "branch": "character/praether",
+      "linesSpoken": 13,
+      "scenes": 9
+    },
+    {
+      "slug": "priya",
+      "name": "Priya",
+      "branch": "character/priya",
+      "linesSpoken": 95,
+      "scenes": 41
+    },
+    {
+      "slug": "ray",
+      "name": "Ray McGrath",
+      "branch": "character/ray",
+      "linesSpoken": 1,
+      "scenes": 11
+    },
+    {
+      "slug": "reuben",
+      "name": "Reuben Vance",
+      "branch": "character/reuben",
+      "linesSpoken": 25,
+      "scenes": 24
+    },
+    {
+      "slug": "ricardo",
+      "name": "Ricardo",
+      "branch": "character/ricardo",
+      "linesSpoken": 0,
+      "scenes": 0
+    },
+    {
+      "slug": "rosa",
+      "name": "Rosa",
+      "branch": "character/rosa",
+      "linesSpoken": 17,
+      "scenes": 10
+    },
+    {
+      "slug": "ruby",
+      "name": "Ruby Roth-Jones",
+      "branch": "character/ruby",
+      "linesSpoken": 72,
+      "scenes": 18
+    },
+    {
+      "slug": "the-architect",
+      "name": "The Architect",
+      "branch": "character/the-architect",
+      "linesSpoken": 31,
+      "scenes": 11
+    },
+    {
+      "slug": "the-girl-and-the-mother-from-redding",
+      "name": "The girl with the laptop, and the mother from Redding",
+      "branch": "character/the-girl-and-the-mother-from-redding",
+      "linesSpoken": 5,
+      "scenes": 2
+    },
+    {
+      "slug": "the-leader",
+      "name": "The leader of the farm",
+      "branch": "character/the-leader",
+      "linesSpoken": 0,
+      "scenes": 0
+    },
+    {
+      "slug": "the-machine",
+      "name": "The machine",
+      "branch": "character/the-machine",
+      "linesSpoken": 7,
+      "scenes": 27
+    },
+    {
+      "slug": "the-old-man-on-the-curb",
+      "name": "The old man on the curb",
+      "branch": "character/the-old-man-on-the-curb",
+      "linesSpoken": 40,
+      "scenes": 6
+    },
+    {
+      "slug": "the-others-on-the-road",
+      "name": "The others on the road",
+      "branch": "character/the-others-on-the-road",
+      "linesSpoken": 4,
+      "scenes": 15
+    },
+    {
+      "slug": "the-realtors-and-the-three",
+      "name": "The realtors, and Kelsey, Carol and Mateo",
+      "branch": "character/the-realtors-and-the-three",
+      "linesSpoken": 7,
+      "scenes": 12
+    },
+    {
+      "slug": "tyler",
+      "name": "Tyler",
+      "branch": "character/tyler",
+      "linesSpoken": 70,
+      "scenes": 42
+    },
+    {
+      "slug": "walt-calder",
+      "name": "Walt Calder",
+      "branch": "character/walt-calder",
+      "linesSpoken": 0,
+      "scenes": 15
+    },
+    {
+      "slug": "wren",
+      "name": "Wren",
+      "branch": "character/wren",
+      "linesSpoken": 30,
+      "scenes": 21
+    },
+    {
+      "slug": "yvonne-osei",
+      "name": "Yvonne Osei",
+      "branch": "character/yvonne-osei",
+      "linesSpoken": 3,
+      "scenes": 5
+    }
+  ],
+  "chaptersFrom": "scene-sheet-2026-11-27.csv on the book branch, at edit 578, copied on 17 Dec 2026. `id` is the sheet's # (a fixed id, not book order). The sheet wins.",
+  "chapters": [
+    {
+      "chapter": "Chapter 0: Three Glasses Up",
+      "act": "Act One: The Bar",
+      "scenes": [
+        {
+          "id": 1,
+          "scene": "1",
+          "when": "late 2022, the night he shows the realtors, about a month after Chat Horizon launched",
+          "where": "the Bear Flag",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David, Ray, the old guys (at their game in back), Elijah (his father and Wes in flashback), the realtors (watching), three realtors",
+          "happens": "At the Bear Flag, Elijah learns JavaScript from the machine over David's free beer; the narrator introduces his name, the madrones and his notebook.; The narrator traces Elijah from farm kid and Crop Dust musician through COVID self-teaching to a Claypot data job where internal demos alarm him.; PorusAI releases Chat Horizon; nobody Elijah tells sees why it matters, so he uses it nightly at the Bear Flag to learn front-end code.; Three realtors ask what he is doing; Elijah demos Chat Horizon with missionary joy and slides them his email on a napkin."
+        },
+        {
+          "id": 2,
+          "scene": "2",
+          "when": "late 2022, one week after he met the realtors",
+          "where": "the Bear Flag",
+          "whose": "Elijah",
+          "onThePage": "Elijah, three realtors, David",
+          "happens": "A week later the realtors toast Elijah for saving them money by firing three staff, and he realizes what he set loose."
+        },
+        {
+          "id": 3,
+          "scene": "3",
+          "when": "12:30 a.m. after the toast, late 2022",
+          "where": "Elijah's apartment kitchen",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "At 12:30 a.m. Elijah remembers a book about generational turnings and starts a document titled SURVIVING THE FINAL TURNING."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 1: A Bet for Lamb",
+      "act": "Act One: The Bar",
+      "scenes": [
+        {
+          "id": 4,
+          "scene": "1",
+          "when": "the Monday after the toast, late 2022",
+          "where": "Claypot, the fourth-floor coffee machine",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Devendra",
+          "happens": "Elijah asks Devendra for reassurance; Devendra calls it autocomplete, and they bet: a machine for any job by Thanksgiving 2027, loser cooks dinner."
+        },
+        {
+          "id": 5,
+          "scene": "2",
+          "when": "that Monday night, late 2022",
+          "where": "the Bear Flag",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David, Ray",
+          "happens": "Elijah explains the attention paper to David and mentions the bet, and David asks him what a job is for."
+        },
+        {
+          "id": 6,
+          "scene": "3",
+          "when": "that Monday night to 2:20 a.m., late 2022",
+          "where": "Elijah's apartment",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "Elijah trains an open model on his home tower until it overheats and shuts down, finding that the machine's first limit is heat."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 2: The Coin Slot",
+      "act": "Act One: The Bar",
+      "scenes": [
+        {
+          "id": 7,
+          "scene": "1",
+          "when": "a morning, early 2023, then that Thursday, early 2023",
+          "where": "Claypot, the fourth-floor commons, then Claypot commons and the coffee machine",
+          "whose": "Elijah",
+          "onThePage": "Elijah, the CPO, a woman from illustration (Lena), Wes (by text), Lena, Devendra",
+          "happens": "At the all-hands, Claypot unveils Companion, built on Elijah's pipeline; an illustrator asks what artists get; Wes texts asking if his work is in it. Lena from illustration rebuffs Elijah for being data team, and Devendra waves off any duty to caretake the rollout."
+        },
+        {
+          "id": 8,
+          "scene": "2",
+          "when": "that Thursday night, early 2023",
+          "where": "Elijah's kitchen table",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "Elijah writes and dates his five stages and asks what happens to people when the work goes but the bills stay."
+        }
+      ]
+    },
+    {
+      "chapter": "Meanwhile (after Chapter 2)",
+      "act": "Act One: The Bar",
+      "scenes": [
+        {
+          "id": 9,
+          "scene": "1",
+          "when": "the day of the Companion announcement, early 2023",
+          "where": "Bidwell's plane over Nevada",
+          "whose": "Aaron Bidwell",
+          "onThePage": "Aaron Bidwell, his reader",
+          "happens": "On his plane, Bidwell hears about Claypot's corpus and tells his reader to find out what farmland costs."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 3: A Satellite Over the Star Thistle",
+      "act": "Act One: The Bar",
+      "scenes": [
+        {
+          "id": 10,
+          "scene": "1",
+          "when": "three weeks after the all-hands, early 2023",
+          "where": "Elijah's apartment",
+          "whose": "Elijah",
+          "onThePage": "Elijah, the Architect (on video)",
+          "happens": "Reading papers late, Elijah finds the Architect's old lecture defining AGI and ASI and adds stages six and seven: it improves itself, it leaves."
+        },
+        {
+          "id": 11,
+          "scene": "2",
+          "when": "a Sunday, 9:40 a.m., and that night, early 2023",
+          "where": "Elijah's apartment window, on the phone",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ma (by phone)",
+          "happens": "Ma's Sunday call brings well trouble and news Joan sold the Hollis land; Elijah fails to explain AGI and writes about losing people."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 4: Cell G14",
+      "act": "Act One: The Bar",
+      "scenes": [
+        {
+          "id": 12,
+          "scene": "1",
+          "when": "a Friday night to Sunday dawn, early 2023",
+          "where": "Elijah's apartment",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "Elijah's LADDER spreadsheet climbs past Stage 7 to the sun's wattage until a units error shows him the far end cannot be mapped."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 5: The Tenant Who Paid No Rent",
+      "act": "Act One: The Bar",
+      "scenes": [
+        {
+          "id": 13,
+          "scene": "1",
+          "when": "the Monday the bill comes, and that week, 2023",
+          "where": "Elijah's apartment",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "A $2,011.46 power bill teaches Elijah that intelligence is energy, and he audits every idle watt in his apartment with a meter."
+        },
+        {
+          "id": 14,
+          "scene": "2",
+          "when": "a Wednesday, 2023",
+          "where": "the Bear Flag",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David, Ray",
+          "happens": "David reads both notebooks; Ray compares them to his horse betting, and Elijah's flip reply leaves David not looking at him."
+        },
+        {
+          "id": 15,
+          "scene": "3",
+          "when": "that weekend, a Sunday, 2023",
+          "where": "Elijah's apartment",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ma (by phone)",
+          "happens": "Elijah pulls out his gifted amp, plays a little, then worries when Ma misses her Sunday call; she calls back from Joan's."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 6: Two Minutes and Eleven Seconds",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 16,
+          "scene": "1",
+          "when": "October 2023, and the Friday before",
+          "where": "Claypot: the parking structure, the layoff meeting, the fourth floor",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Nina, an HR woman, Devendra",
+          "happens": "Nina warns Elijah of a layoff list; days later Claypot lets him go, and Devendra promises wine for Thanksgiving."
+        },
+        {
+          "id": 17,
+          "scene": "2",
+          "when": "that Tuesday evening, October 2023, then that night and the next morning, October 2023",
+          "where": "Elijah's apartment",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Elijah (Ma, David, Nate by text)",
+          "happens": "Elijah records a four-minute video of his stages and the 2027 date, posts it to his band page and sends it to three chats. The phone buzzes all night; by morning Ma has sent two texts, David and Nate a thumb each, and Wes nothing."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 7: You're Early",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 18,
+          "scene": "1",
+          "when": "October to December 2023",
+          "where": "Elijah's apartment and truck",
+          "whose": "Elijah",
+          "onThePage": "Elijah (strangers, Mr. Ostrander and Chat Horizon by message)",
+          "happens": "The video spreads; strangers, critics, his old teacher and powerful people pile in, Elijah says yes to everything, and Chat Horizon tells him he's early."
+        },
+        {
+          "id": 19,
+          "scene": "2",
+          "when": "a Sunday, December 2023",
+          "where": "Elijah's apartment, on the phone",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ma (by phone)",
+          "happens": "Ma calls at 9:55 on Sunday, fifteen minutes late, to say she watched the video, didn't follow it, and wonders whether the floor was clean."
+        },
+        {
+          "id": 20,
+          "scene": "3",
+          "when": "a Thursday in January 2024",
+          "where": "the Bear Flag",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David",
+          "happens": "Elijah shows David the senator, the lab and the 'You're early' screenshot; David asks if he has seen a mental health professional."
+        },
+        {
+          "id": 21,
+          "scene": "4",
+          "when": "that Thursday, January 2024",
+          "where": "Elijah's truck outside the Bear Flag",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David (through the window), Ruby (by message)",
+          "happens": "Crying in his truck outside the bar, Elijah gets a message from Ruby Roth-Jones inviting him down, and says yes."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 8: Elijah Madrona",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 22,
+          "scene": "1",
+          "when": "a day in February 2024, then that February afternoon, 2024",
+          "where": "San Francisco, a conference in an old ship-repair building on the water, then a loading dock over the water, the hall outside the conference kitchen, San Francisco",
+          "whose": "Elijah",
+          "onThePage": "Elijah, the Architect (passing), a cooling founder, the moderator, two panelists, a man from Washington with a flag pin, Ruby",
+          "happens": "At a San Francisco AI conference, Elijah glimpses the Architect, is warned off golden handcuffs, fumbles AGI on a panel and is mocked for 2027. On a loading dock Ruby finds Elijah and asks about the amp and his mom; he leaves him outside the conference kitchen's swinging doors, where the heat and the smell hit him, and brings out an otoro club sandwich with caviar and black truffles. Elijah prices it at sixty bucks a square; Ruby asks how many employees he has, says plates here run hundreds to thousands, and takes him to dinner in a black car."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 9: The Wrong Verb",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 23,
+          "scene": "1",
+          "when": "that February night, 2024, then February 2024, the night of the dinner",
+          "where": "a hilltop house in San Francisco, the back hall by the kitchen, then Front steps of the hilltop house, then Ruby's car, San Francisco",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ruby, the Architect (through the door), caterers, Bidwell (unnamed, camel coat), his reader (with a tablet), the man at the door",
+          "happens": "Through a kitchen door, the Architect reads Elijah's notebook while washing dishes, corrects Stage 7, answers his questions, writes 'Correct,' and leaves. Leaving the dinner, a stranger hands Elijah his empty glass; in the car he renames his book in his head and Ruby asks to talk."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 10: Frozen Peas",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 24,
+          "scene": "1",
+          "when": "February 2024, the night of the dinner, until two, then February 2024, after two in the morning",
+          "where": "Ruby's apartment and fire escape, San Francisco, then Elijah's truck at the curb outside Ruby's building, San Francisco",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ruby",
+          "happens": "On his fire escape Ruby explains who really drives the race, then offers Elijah triple his pay, then a million, to do nothing; Elijah refuses. Alone in his truck, Elijah wonders why he trusted a stranger's whisper and his father's rule over Ruby, and stares at Ruby's number."
+        }
+      ]
+    },
+    {
+      "chapter": "Meanwhile (after Chapter 10)",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 25,
+          "scene": "1",
+          "when": "February 2024, the night of the dinner",
+          "where": "Front steps of the hilltop house, then Bidwell's car, San Francisco",
+          "whose": "Aaron Bidwell",
+          "onThePage": "Bidwell, his reader, Elijah (taken for a waiter)",
+          "happens": "Leaving the dinner, Bidwell hands Elijah his glass, hears his companies are buying around Washington co-ops, and orders someone placed near Elijah."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 11: It's Always a Strap",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 26,
+          "scene": "1",
+          "when": "spring into summer 2024 (April on)",
+          "where": "Ma's farm, then the cannery outside Stockton",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ma, Trent",
+          "happens": "Elijah gives up his apartment, moves in with Ma, makes plain videos as his fame fades and the Creator Fund dries up, leaving him no income, then signs on to install arms at Trent's cannery."
+        },
+        {
+          "id": 27,
+          "scene": "2",
+          "when": "summer 2024 (about August), the day the arms move, then summer 2024, a little after ten, same day",
+          "where": "Oakland port warehouse, then the U-Haul on the road to Stockton, then The cannery dock outside Stockton",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Gus, Trent's guys",
+          "happens": "Riding with six robot arms to Stockton, Elijah learns Gus is the Iron Derby star turned philanthropist, and turns down Gus's offer of a show. At the cannery Gus gives Elijah his number on a gas receipt and mentions the book; Elijah realizes he refused the kind billionaire."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 12: The Seventeen-Dollar Shower",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 28,
+          "scene": "1",
+          "when": "late summer 2024, three weeks at the cannery to the launch Friday",
+          "where": "The Stockton cannery and its lot, in the Ranger; a truck stop",
+          "whose": "Elijah",
+          "onThePage": "Elijah, a paid crew guy, Trent, the kid at the door, the woman with the cooling company (by text)",
+          "happens": "Elijah works three unpaid weeks at the cannery, sleeps in his truck, is turned away from the launch party, and lies sick in the lot."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 13: The Buckets in the Barn",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 29,
+          "scene": "1",
+          "when": "September 2024, Saturday to Monday after the launch party",
+          "where": "A side street in downtown Stockton, in the Ranger",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Manny (by phone)",
+          "happens": "Too sick and proud to go home, Elijah sleeps in his truck in Stockton, misses Ma's Sunday call, and hears from Manny she's hospitalized."
+        },
+        {
+          "id": 30,
+          "scene": "2",
+          "when": "September 2024, the Monday after the stroke",
+          "where": "The hospital in Santa Rosa",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ma, a nurse, the doctor",
+          "happens": "At the Santa Rosa hospital Ma knows Elijah but calls him Barry, and the doctor explains a big stroke after months of small ones."
+        },
+        {
+          "id": 31,
+          "scene": "3",
+          "when": "September 2024, the week of the stroke",
+          "where": "Ma's farmhouse kitchen and the barn",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "At the farm Elijah finds unopened bank mail, a sale notice, and a barn full of buckets Ma bought because of his list."
+        },
+        {
+          "id": 32,
+          "scene": "4",
+          "when": "September 2024, the week of the stroke",
+          "where": "A room at the hospital in Santa Rosa",
+          "whose": "Elijah",
+          "onThePage": "Elijah, a woman from the hospital",
+          "happens": "A woman from the hospital tells Elijah Ma can't go home and offers two choices: a county bed in Stockton or a costly room nearby."
+        },
+        {
+          "id": 33,
+          "scene": "5",
+          "when": "September 2024, the week of the stroke",
+          "where": "Ma's hospital bedside, Santa Rosa",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ma",
+          "happens": "Elijah lays out the bank, the sale and the rooms and asks Ma to decide; she pats his hand and asks for Barry."
+        },
+        {
+          "id": 34,
+          "scene": "6",
+          "when": "September 2024, the week of the stroke",
+          "where": "The hospital garage and a hallway, Santa Rosa",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "Elijah asks viewers for help with Ma's care; a mob mocks him, Nate and old friends turn on him, and he takes it down."
+        },
+        {
+          "id": 35,
+          "scene": "7",
+          "when": "September 2024, the week of the sale, ending Friday",
+          "where": "Ma's kitchen at the farm, and the bank in town",
+          "whose": "Elijah",
+          "onThePage": "Elijah, the man from Sacramento, the banker, the notary",
+          "happens": "Named trustee, Elijah tells a buyer's agent to get bent, breaks down, then signs the farm away through the bank; the money pays Ma's room."
+        },
+        {
+          "id": 36,
+          "scene": "8",
+          "when": "September 2024, the Wednesday before the Friday close",
+          "where": "Main Street in Elijah's hometown, outside the music store and the Bear Flag",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Nate, Wes, Pruitt, a second smoker, David",
+          "happens": "In town for a doctor's letter, Elijah is snubbed by Nate and Wes, rebuked by Pruitt, and ignored by David through the Bear Flag window."
+        },
+        {
+          "id": 37,
+          "scene": "9",
+          "when": "September 2024, Thursday to Friday morning",
+          "where": "Ma's farm and barn, then Ma's room (the hospital keeps her until Friday)",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David, Manny, Ma",
+          "happens": "David and Manny help load the amp; Elijah turns down David's bar shifts, brings Ma her radio, and leaves the house key on Friday."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 14: A Stain Shaped Like Ohio",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 38,
+          "scene": "1",
+          "when": "September 2024, Friday night after leaving the farm",
+          "where": "In the Ranger under the madrones on his grandmother's hill",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Melody (by phone), Ma (by voicemail)",
+          "happens": "Under the madrones Elijah plays Ma's voicemail, fights with Melody and blocks her, rages at God, and cries himself to sleep in the rain."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 15: The Twenty, Folded Small",
+      "act": "Act Two: The City",
+      "scenes": [
+        {
+          "id": 39,
+          "scene": "1",
+          "when": "fall 2024 to early 2025 (five months), ending on a Friday",
+          "where": "Santa Rosa, in the truck on a side street under a sycamore",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ma, the man at the guitar shop, the old man, Grace (by message), a woman from Trent's office (by message), the machine (in the chat)",
+          "happens": "Living five months in his truck in Santa Rosa, Elijah sinks, won't call David or Wes, and leaves Grace's offer unanswered. A homeless man feeds him, points at him ('Including itself'), and gives him twenty."
+        },
+        {
+          "id": 40,
+          "scene": "2",
+          "when": "early 2025 (March per timeline), Saturday to Monday",
+          "where": "A Santa Rosa food bank and his truck; the care home; the road north past Cloverdale",
+          "whose": "Elijah",
+          "onThePage": "Elijah, two food bank women, Grace (by voice note and video), the co-op kitchen (by video), Ma, the night aide",
+          "happens": "After the food bank, Elijah sees he has kept his father's no-handouts rule for nobody, rereads Grace's email, writes back, meets the co-op by video, says goodbye to Ma, and drives north."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 16: The Red Bin",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 41,
+          "scene": "1",
+          "when": "early March 2025, a Wednesday, then early March 2025, Wednesday at dusk",
+          "where": "the co-op's packing shed outside Ardell, then the co-op shed and gravel yard",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta Okonkwo, Marta, Grace, Lou, half a dozen co-op members",
+          "happens": "Elijah arrives at the co-op's shed, launches into an app pitch, and Marta takes it apart, then hands him a broom. Elijah sweeps until dusk; Grace arrives, admits his pay must still go to the table, and Lou welcomes him to the co-op."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 17: Twice Certified",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 42,
+          "scene": "1",
+          "when": "early March 2025, his first days",
+          "where": "the co-op; the hardware store in Ardell; the flatbed on the county road; Praether's place past the grange",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Lou, Marta, Tyler, the kid's homie, Richard Praether, voices through the kitchen trailer wall",
+          "happens": "Elijah settles in rent free and tells Grace the arms went at a lien sale; Lou gets the truth, somebody pays off the unit with no name on the receipt, and Lou goes with him to Praether, who agrees to keep the robot arms; at the mailbox Lou curses the VA over a letter and Elijah wants to ask and doesn't; Lou tells him Praether went to the Gulf."
+        },
+        {
+          "id": 43,
+          "scene": "2",
+          "when": "March 2025, his first two weeks",
+          "where": "a place on the other side of Ardell; Praether's pole barn; the plasma table in the shop; the pump house steps at the co-op",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lou, Praether (on his porch), Marta, a stranger with a phone, Ma and the aide (by phone)",
+          "happens": "Lou helps hide the arms in Praether's barn and tells Elijah to keep them secret, from Grace most of all; Elijah settles into Sunday calls with Ma, and Marta keeps the shop quiet for them."
+        },
+        {
+          "id": 45,
+          "scene": "3",
+          "when": "his second Sunday, mid-March 2025",
+          "where": "the kitchen trailer; the long warehouse of starts; the petting zoo; the equipment shed; Elijah's truck in the co-op gravel lot",
+          "whose": "Elijah, Grace",
+          "onThePage": "Elijah, Grace, Lou, Marta, Priya Ratna, Curtis Cudworth, a young father and a little girl",
+          "happens": "At the kitchen table Curtis says he hates billionaires, not capital, and Elijah thinks of Ruby and Gus and says nothing; Priya, Lou and Marta argue money, and Marta's food bank joke makes him wince; his question about reading music lands, and Curtis speaks Klingon. Grace walks him through the automated starts, the truffle sniffer that never happened, the batteries and the ponies, and is sorry about the arms at the dry end of the shed; he says nothing. At the truck she ribs him about the stick, shows him the farm whole and tells him her seventh year, then finds the amp; he snaps no, and Lou calls her away and asks her to be gentle."
+        },
+        {
+          "id": 44,
+          "scene": "4",
+          "when": "Friday 21 March 2025, into the night",
+          "where": "the packing shed; Elijah's room that night",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Denny Osei, Marta, Lou, Priya, Curtis, a woman near the middle of the table, other co-op members",
+          "happens": "At his first Friday dinner, Elijah explains AGI with a horse-ranch story; Denny flips it into a toast that chills him. Elijah's 'reskilling' line draws Denny's twice-retrained story and Marta's Luddite history; that night he starts a page of names in his notebook."
+        },
+        {
+          "id": 46,
+          "scene": "5",
+          "when": "late March or early April 2025",
+          "where": "on the route in Curtis's truck; Rosa's converted garage; the town kitchen",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Curtis, Rosa, Grace (by phone, then at the kitchen)",
+          "happens": "Riding the route with Curtis, Elijah watches a wrong delivery to Rosa fixed by asking, learns that grants Marta writes pay for the food, and hears a hint about plans for his marketing."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 18: Gary and Sal",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 47,
+          "scene": "1",
+          "when": "late March or early April 2025",
+          "where": "the co-op beds",
+          "whose": "Elijah",
+          "onThePage": "",
+          "happens": "CUT in edit 234 (27 Nov): Grace no longer knows about the arms. Lou's lines about the Gulf moved to Chapter 17, scene 1; Grace's 'I won't let him do anything stupid!' lines are out.",
+          "cut": true
+        },
+        {
+          "id": 48,
+          "scene": "1",
+          "when": "late April 2025, Thursday through the next week",
+          "where": "the co-op's gravel lot; Elijah's room over the pump house; the kitchen trailer",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta, Grace, Ma and the aide (by phone)",
+          "happens": "A Claypot launch sends Elijah into a three-day doom spiral until Marta tells him about Gary and Sal and shuts his laptop."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 19: Eleven, One, Zero",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 49,
+          "scene": "1",
+          "when": "April 2025",
+          "where": "the co-op shed",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta, Priya, Denny, Grace, Lou, Curtis, Tyler",
+          "happens": "Curtis lands an order for forty boxes, and Marta guts Elijah's sleek board design with three numbers; he has an AI lay out the plain one, tells no one, and she approves it."
+        },
+        {
+          "id": 50,
+          "scene": "2",
+          "when": "late April or May 2025, the first build Saturday",
+          "where": "the co-op shed",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta, Reuben Vance, Priya, Lou, Curtis, Tyler",
+          "happens": "During the three-weekend build, Reuben arrives with a folder of permits and an open county question about the shed."
+        },
+        {
+          "id": 51,
+          "scene": "3",
+          "when": "late April or May 2025, the second build weekend",
+          "where": "the co-op shed and yard",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Patricia Ashby, Tyler, Marta, Curtis, Lou, Priya",
+          "happens": "Patricia, the customer, objects to Tyler's AI-written firmware; Elijah stays silent, Grace calls him on it, and he and Tyler patch a frost-week flaw."
+        },
+        {
+          "id": 52,
+          "scene": "4",
+          "when": "May 2025 and the month after",
+          "where": "the co-op; growers' greenhouses",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Curtis, Denny, Marta, an electrician the CSA hired, growers",
+          "happens": "The forty boxes ship and hold up; Elijah's Telecaster goes to the pawnshop window, and Curtis fixes his check-engine light with two dollars of hose and asks what he plays."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 20: The Bottom of the Column",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 53,
+          "scene": "1",
+          "when": "May 2025, a week of laying tape",
+          "where": "Lou's beds and his truck tailgate at the co-op",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lou, Wren, Curtis",
+          "happens": "Laying drip tape, Lou shows Elijah what a tomato costs, spars with Wren over machines, and asks why Elijah works if it's all decided."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 21: Forty-One Views",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 54,
+          "scene": "1",
+          "when": "spring to the second week of June 2025",
+          "where": "the co-op shed and kitchen trailer",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Denny, Grace, Marta, Priya",
+          "happens": "Elijah's optimized cut of Denny's story gets forty-one views while Denny's plain take spreads, and the co-op makes the channel Denny's."
+        },
+        {
+          "id": 130,
+          "scene": "2",
+          "when": "the middle of June 2025",
+          "where": "the co-op's packing shed",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta, Priya, Lou",
+          "happens": "Elijah finds the shouse drawing on the shed whiteboard; Marta says what the word means; Priya says she read the county building code and Reuben filed it; Elijah thinks of the two arms in Praether's barn and tells Lou he has some good, bad ideas."
+        },
+        {
+          "id": 55,
+          "scene": "3",
+          "when": "the last week of June 2025",
+          "where": "the Ochoas' hoop house at the north houses; the co-op shed",
+          "whose": "Elijah (opens on Lupe)",
+          "onThePage": "Lupe Ochoa, Hector (by phone), Lou, Grace, Patricia (by phone), Tyler, Curtis, Priya, Denny, Elijah",
+          "happens": "A box dies in the heat and cooks the Ochoas' plugs; the shed argues blame while Grace makes a plan and Tyler tests the board."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 22: Two Slashes",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 56,
+          "scene": "1",
+          "when": "end of May into early July 2025",
+          "where": "the co-op shed",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Priya, Marta, Reuben, Tyler, Curtis, a student of Priya's",
+          "happens": "The co-op buys three surplus servers, builds a water-cooled rack in the shed, and runs a free local model Elijah names the Crucible."
+        },
+        {
+          "id": 57,
+          "scene": "2",
+          "when": "a Thursday to Saturday, early July 2025, then Saturday morning, early July 2025",
+          "where": "the co-op yard and shed, then the co-op shed and the yard by the truck",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David (by text), Tyler, Marta, the co-op, Grace, Curtis, Priya, Lou, Reuben, a network engineer, one of Denny's subscribers (by message)",
+          "happens": "David texts that Ray died; Elijah leaves the journal open overnight, then rings the bell and confesses it and the Iowa board. The co-op judges Elijah and keeps the model but adds hand checks; Grace stops him taking Ma's pot, and he skips the funeral."
+        },
+        {
+          "id": 58,
+          "scene": "3",
+          "when": "Saturday to Monday, early July 2025",
+          "where": "the co-op kitchen table, pump house steps and shed",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Reuben, Denny, Curtis, Marta, the aide (by phone), Ma (by phone)",
+          "happens": "Grace and Reuben write every family, Denny posts the breach account, Grace and Elijah trade sister stories, and he misses Ray's funeral reading logs."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 23: Owner or Occupant",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 59,
+          "scene": "1",
+          "when": "late July to August 2025",
+          "where": "Irene's porch and kitchen, the co-op Friday dinner, the county auditor's window",
+          "whose": "Elijah",
+          "onThePage": "Irene, the young buyer, Elijah, Reuben, Denny, Grace, Lou, Priya, Curtis, Wren, Marta, Dale (by phone), Doreen",
+          "happens": "Cash buyers chase Irene's forty; Elijah traces the shells to Ma's sale; the co-op picks a land trust over the Ochoas' money; Irene signs."
+        }
+      ]
+    },
+    {
+      "chapter": "Meanwhile (after Chapter 23)",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 60,
+          "scene": "1",
+          "when": "fall 2025",
+          "where": "Bidwell's office with the wall map",
+          "whose": "Bidwell",
+          "onThePage": "Aaron Bidwell, the reader",
+          "happens": "Bidwell finds the Calder trust as a hole in his parcel map, hears about the welder, the farm boy and the copy of the co-op's records, and decides to wait."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 24: A Chair a Foot Closer",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 61,
+          "scene": "1",
+          "when": "mid-August 2025",
+          "where": "the Ochoas' hoop house at the north houses",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lupe, Hector",
+          "happens": "Elijah installs the first new board at the Ochoas' hoop house, in the shade, and signs Lupe's new INSTALLED BY line."
+        },
+        {
+          "id": 62,
+          "scene": "2",
+          "when": "last week of August 2025",
+          "where": "the shouse site on the co-op's lease, Walt's old combine patch",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta, the tilt-bed driver, Denny, the co-op",
+          "happens": "Two containers become Elijah's shouse; Marta breaks his practice weld, welds the header herself, and Walt's stove goes in last."
+        },
+        {
+          "id": 63,
+          "scene": "3",
+          "when": "a Saturday in the last week of September 2025, and the next morning",
+          "where": "Elijah's shouse at the co-op",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Reuben, Lou, Tyler, Hector, Curtis, Grace, the aide (by phone), Ma (by phone)",
+          "happens": "Elijah lights Walt's stove for the first time, the co-op drifts into his room, Grace keeps to the door, and next morning he tells Ma."
+        },
+        {
+          "id": 64,
+          "scene": "4",
+          "when": "early October 2025",
+          "where": "the drugstore in Ardell; the rose garden by phone",
+          "whose": "Elijah",
+          "onThePage": "Elijah, the aide (by phone)",
+          "happens": "Elijah mails Ma the stove photo, and the aide reports she touched the stove and wanted it on her windowsill."
+        },
+        {
+          "id": 65,
+          "scene": "5",
+          "when": "the same Saturday night, last week of September 2025",
+          "where": "the shouse and the pond",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Marta, the dog",
+          "happens": "Grace tells of the man who refused to leave and her marriage; at the pond and stove they trade confessions, and she pulls closer."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 25: Long Enough to Laminate",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 66,
+          "scene": "1",
+          "when": "spring to fall 2025",
+          "where": "Kowalski's hardware on the Ardell square; the co-op's purchasing ledger",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "Elijah's purchasing ledger shows Frank's store dying after a Memphis platform buys his distributor, and for eight months he says nothing."
+        },
+        {
+          "id": 67,
+          "scene": "2",
+          "when": "October 2025",
+          "where": "Elijah's shouse; the frozen yogurt place and Kowalski's in Ardell",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Tyler, Devendra (by phone), Frank",
+          "happens": "Elijah refuses pay; Grace learns he hid Frank's decline and says knock; Frank lets Tyler go; Devendra calls, his team cut; Elijah takes Frank the chart."
+        },
+        {
+          "id": 68,
+          "scene": "3",
+          "when": "a Friday in fall 2025",
+          "where": "the co-op Friday dinner; the tool library",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Tyler, Denny, Reuben, Frank, the co-op",
+          "happens": "Elijah confesses about Frank at dinner; Denny rebukes him; the co-op buys Frank's useful inventory and gives him the tool library counter."
+        },
+        {
+          "id": 69,
+          "scene": "4",
+          "when": "fall 2025",
+          "where": "the shed bench by the window; the shelf in the shouse",
+          "whose": "Elijah",
+          "onThePage": "Tyler, Elijah, Frank",
+          "happens": "Tyler builds a cyberdeck in an ammo can, Frank reflows his cold joints, and Elijah shelves his eight-month chart beside the coupons."
+        },
+        {
+          "id": 134,
+          "scene": "5",
+          "when": "the first week of November 2025",
+          "where": "the wash station; then the fence along the east field, at sunset",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Curtis, Denny, Grace",
+          "happens": "Curtis and Denny argue over the route truck and Elijah, thinking of Nate, tells them not to let it get between them. Grace walks him to the fence. He says what he has lost; she tells him about her father, the mother who left, and the casino parking lot in Florida. Her head on his shoulder: she is used to people leaving, and hopes he stays."
+        },
+        {
+          "id": 70,
+          "scene": "6",
+          "when": "second week of November 2025",
+          "where": "the co-op pond",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace",
+          "happens": "The last box ships; Elijah packs to leave, blaming himself, and Grace finds him at the pond, kisses him and asks him to stay."
+        },
+        {
+          "id": 71,
+          "scene": "7",
+          "when": "Wednesday before Thanksgiving 2025",
+          "where": "the co-op, then a truck stop past Yakima",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lou, Curtis",
+          "happens": "Elijah sets out to see Ma; Lou asks if she knows him; the check-engine light comes on past Yakima, and he turns back."
+        },
+        {
+          "id": 72,
+          "scene": "8",
+          "when": "Wednesday night before Thanksgiving 2025",
+          "where": "the kitchen trailer",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Tyler, Grace, Marta, Lou",
+          "happens": "Elijah walks into the Thanksgiving prep; Grace's face gives her away, and on the step he tells her to bring his pay Friday."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 26: The Indignant Worm",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 73,
+          "scene": "1",
+          "when": "December 2025, the evening before Grace leaves for the winter",
+          "where": "the old wooden fence along the east field",
+          "whose": "Lou and Grace (Elijah is not there)",
+          "onThePage": "Lou, Grace",
+          "happens": "Lou brings Grace hot spiked cider at the fence, tells her Elijah likes her and that he asked her to write to him for a reason, and says he would hate for her to settle for good enough."
+        },
+        {
+          "id": 74,
+          "scene": "2",
+          "when": "December 2025, the next morning",
+          "where": "the gravel, by Grace's truck",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace",
+          "happens": "Grace's truck is packed. She kisses him on the cheek and says she goes away every year to see her girls and her cousins. He tells her it is okay if she meets someone; she says they would have to be better than him."
+        },
+        {
+          "id": 75,
+          "scene": "3",
+          "when": "spring 2026",
+          "where": "the hardpan quarter acre behind the shed",
+          "whose": "Elijah",
+          "onThePage": "Priya, Elijah",
+          "happens": "Grace is back; Curtis ran the route all winter (edit 243). Priya lays out a twelve-bed broadfork trial on Walt's old parking pad, and Elijah warns her where water will stand."
+        },
+        {
+          "id": 131,
+          "scene": "4",
+          "when": "the middle of March 2026",
+          "where": "the kitchen trailer; then the shouse",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lou, Grace, Curtis, Wren, Priya, Marta, Denny, Tyler",
+          "happens": "Elijah's second birthday on the farm. Lou makes a speech; Grace brings a cake and then a Telecaster, the model her father played, with flat wound strings. Elijah offers to play; Marta says when he's ready, and stops Denny. He hugs the guitar. That night he reads the old band thread and leaves the amp covered."
+        },
+        {
+          "id": 76,
+          "scene": "5",
+          "when": "May 2026",
+          "where": "the co-op beds, the wash station, the shed, Praether's fence line",
+          "whose": "Elijah",
+          "onThePage": "Grace, Curtis, Lupe, Tyler, Elijah, Lou, Denny, Priya, Marta, Irene, Wren, Praether, the wash line",
+          "happens": "The co-op had its eye on a small rover before Elijah came; Grace says it has been politically challenging, Curtis says the Ochoas don't like clankers, and Lou and Grace pitch Elijah on starting small; he asks about laser weeders, and they buy the little one. At the wash station they argue what it's for; Curtis learns to drive it; Praether recalls ninety-one."
+        },
+        {
+          "id": 77,
+          "scene": "6",
+          "when": "May 2026",
+          "where": "bed three behind the shed",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Priya, Lou",
+          "happens": "Rain bellies bed three and strands the rover; Lou stops Elijah coding around it and has him square the bed with string."
+        },
+        {
+          "id": 78,
+          "scene": "7",
+          "when": "May 2026, a Friday before dinner",
+          "where": "the packing shed, then the gravel and the wash station",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Curtis, Priya, Tyler, Wren, Lou, Denny, Marta (her voice), Miles Renner (on the big screen)",
+          "happens": "Curtis watches Miles Renner, the CEO of PorusAI, talk about being fired and taken back. Priya says nobody earns a billion dollars. Wren clears the room with mushrooms. Outside, Grace remembers her father arguing with the TV and asks Elijah if he personally knows a billionaire. The dinner bell saves him."
+        },
+        {
+          "id": 79,
+          "scene": "8",
+          "when": "June 12 to June 30, 2026",
+          "where": "the shed at the co-op",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Tyler, Grace, Patricia (by phone), the aide (by phone)",
+          "happens": "The big models go dark; Elijah and Tyler read Tyler's firmware line by line; Ma falls and Elijah stays; the Crucible saves Patricia's reports."
+        },
+        {
+          "id": 135,
+          "scene": "9",
+          "when": "the last market Saturday in June 2026",
+          "where": "the farmers market in Ardell; then Grace's room over the laundromat",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace",
+          "happens": "After the market in Ardell, Grace takes Elijah up to her room over the laundromat. They argue happily over Kurzweil; he turns the cranks on her little brass figures and she tells him the mouse is cursed, like marriage; she shows him her write-up in Smithsonian and names her absent mother and pilled-out father, and he lets it pass; she tells him her prices, that everybody at the co-op has talents, where she went to art school, and how Lou found her at a lecture. He tells her she is beautiful and that it is one of the least interesting things about her; she calls him Mr. Spreadsheet, and when he says he should go she says he probably should."
+        },
+        {
+          "id": 80,
+          "scene": "10",
+          "when": "July 2026, the morning Grace tells him the pay vote passed (the Friday after Thanksgiving 2025 is recalled in the opening)",
+          "where": "the co-op Friday table and kitchen trailer",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace",
+          "happens": "The pay vote passes at half after Curtis asks why Elijah and not Denny; Elijah keeps away from Grace and leaves the checks uncashed."
+        },
+        {
+          "id": 81,
+          "scene": "11",
+          "when": "August to October 2026",
+          "where": "Priya's trial beds; her trailer on the vineyard edge",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Priya",
+          "happens": "Elijah finds no effect; Priya has him dig pits showing his sensors read only the crust; deep probes show the forked beds hold water."
+        }
+      ]
+    },
+    {
+      "chapter": "Pondwater",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 82,
+          "scene": "1",
+          "when": "fall 2026, about October",
+          "where": "the route at Coyote Flat; dinner one night; the shed roll-up door",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta, Grace, Curtis, Mrs. Delgado, Tyler, Priya, Wren, the co-op",
+          "happens": "Elijah rides the route; Curtis's brain-organoid weeder empties the table; Grace skips her festival; Marta tells Elijah Grace likes bass music."
+        },
+        {
+          "id": 83,
+          "scene": "2",
+          "when": "October 2026",
+          "where": "the co-op pond, then Elijah's shouse",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Marta",
+          "happens": "Elijah sets the amp on the tailgate at the pond. He and Grace trade songs on the blanket. She tells him about her father, then changes the subject (\"We should start a band\"). He says they work together; she offers to just be coworkers; he takes her hand and asks if that is what she wants, and they lean in. The scene ends there (edit 240)."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 27: Blueprints of a Wall",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 84,
+          "scene": "1",
+          "when": "October 2026",
+          "where": "the shed at the co-op",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David (by text)",
+          "happens": "Denny's four-minute stove video takes off; a week later eleven towns in nine states ask how to start, and David texts 'Saw the stove.'"
+        },
+        {
+          "id": 85,
+          "scene": "2",
+          "when": "October 2026, the morning of the inbox and that Friday",
+          "where": "the kitchen table and the co-op Friday dinner",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Curtis, Frank, Denny, Marta, the co-op",
+          "happens": "Elijah and Grace plan to sell the plans to fund the route; Frank and Marta argue for shipping free, and the table votes free."
+        },
+        {
+          "id": 86,
+          "scene": "3",
+          "when": "early November 2026, the Friday after the midterms",
+          "where": "the shed and the co-op Friday dinner",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Priya, Marta, Denny, Tyler, Grace, Frank, Lupe, Hector, the co-op",
+          "happens": "The files go up free and a stranger resells them; the table argues Patricia's no-machine pledge; Lupe signs, Hector refuses, the co-op signs later."
+        },
+        {
+          "id": 132,
+          "scene": "4",
+          "when": "the end of October 2026",
+          "where": "the table; the east field, the harvest fire; a hay bale back from the heat",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Priya, Denny, Lou, Grace, Curtis, Tyler, Irene, Marta",
+          "happens": "The co-op gets ready for the harvest fire; Priya wants every key on one hook and Denny needles her about her childhood. Elijah plays Curtis's uncle's nylon-string guitar, his first songs in front of a group in a long time, and the fire sings Jonathan Richman. He tells Grace he knew Richman. The northern lights come up; she asks him on a trip and says she trusts him; he almost tells her about the arms, and Marta calls her to pie."
+        },
+        {
+          "id": 87,
+          "scene": "5",
+          "when": "mid October to mid November 2026",
+          "where": "the packing shed; a hillside; Elijah's bed in the shouse",
+          "whose": "Elijah and Grace",
+          "onThePage": "Elijah, Grace, Marta",
+          "happens": "For weeks after the pond they tease each other and take the scenic route. Once they start they never stop talking: ancient texts and their favorite aisle in the grocery store; he wants to know what she thinks of just about everything. One evening Grace and Marta hear him play the Telecaster, plugged in at last, and Marta asks if she likes him. One day in November she wakes up in his T-shirt and asks why he waited so long; he gives his rule about where he works; she asks how much energy he has left."
+        },
+        {
+          "id": 88,
+          "scene": "6",
+          "when": "the same day in November 2026, that afternoon",
+          "where": "the shop",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta",
+          "happens": "Marta looks at him over her welding hood and says nothing, then sends him off to take a shower, alone. He leaves blushing and light on his feet."
+        },
+        {
+          "id": 89,
+          "scene": "7",
+          "when": "Friday before Thanksgiving to Thanksgiving 2026",
+          "where": "the co-op Friday dinner, the kitchen trailer, Grace's room over the laundromat in Ardell",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Curtis, Priya, Grace, Frank, Denny, Marta, Tyler, Lou, Rosa, the co-op",
+          "happens": "Curtis reports AI solved the Riemann hypothesis; Marta is shaken; Grace makes Elijah promise to put humans first; Rosa cooks Thanksgiving."
+        },
+        {
+          "id": 90,
+          "scene": "8",
+          "when": "first Saturday in December 2026, with the coda: monthly readings through March 2027",
+          "where": "Irene's pump house at the co-op",
+          "whose": "Tyler",
+          "onThePage": "Priya, Tyler, Irene",
+          "happens": "Priya teaches Tyler to measure the well by hand with chalked tape; after recovery it reads seven inches below Walt's 1987 mark."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 28: Hello, Ridge",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 91,
+          "scene": "1",
+          "when": "December 2026, a storm night",
+          "where": "the co-op and the ridge repeater, node 7, on the old fire-lookout stub",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Curtis, Marta (in person, then radio), Grace, Denny, Tyler (radio), Priya (radio), Lupe (radio)",
+          "happens": "A storm blacks out the county; Elijah's rushed update kills ridge node 7, and he and Curtis climb in the storm to fix it."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 29: Ink and Pencil",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 92,
+          "scene": "1",
+          "when": "January 2027",
+          "where": "the grange hall kitchen",
+          "whose": "outside view, close on Marta",
+          "onThePage": "Marta, Yvonne Osei, Lupe, Rosa, Irene",
+          "happens": "While cooking, Yvonne diagnoses Marta's rotator cuff, and the women push Marta to train Tyler to weld."
+        },
+        {
+          "id": 93,
+          "scene": "2",
+          "when": "winter, early 2027",
+          "where": "the shouse",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Reuben, Tyler, Priya, Marta, Denny, Frank, Lupe, Hector, Grace, Curtis, Rosa (by note)",
+          "happens": "At the annual meeting Elijah's failure model gets people added: Denny's burnout, Marta's shoulder, the route's money; afterward Reuben shows him the deed he signed, to RVH Land, LLC."
+        },
+        {
+          "id": 94,
+          "scene": "3",
+          "when": "early 2027, a few nights after the annual meeting, ten o'clock, then six the next morning",
+          "where": "the shed; the east bed",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lou",
+          "happens": "Lou finds Elijah regrinding a weld Marta already passed, takes it away, and orders him to row cover at six."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 30: Item Seven",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 95,
+          "scene": "1",
+          "when": "early 2027, the night before the county meeting",
+          "where": "the kitchen trailer",
+          "whose": "outside view, close on Grace",
+          "onThePage": "Priya, Grace",
+          "happens": "Priya coaches Grace for her three-minute county comment: one name, then one number, then stop. Grace writes a name on her hand."
+        },
+        {
+          "id": 96,
+          "scene": "2",
+          "when": "early 2027, the county meeting, evening",
+          "where": "the county chambers, then the steps outside",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Curtis, Reuben, Lou, Grace, Tyler, Irene, Denny, Rosa, the clerk, the chair, the commissioner with almonds, the county analyst",
+          "happens": "Elijah's slides die on the clock, Rosa and Irene speak, and the board extends the route through December and orders a study."
+        },
+        {
+          "id": 97,
+          "scene": "3",
+          "when": "early 2027, third week of the apprenticeship",
+          "where": "the shop",
+          "whose": "Marta",
+          "onThePage": "Marta, Tyler",
+          "happens": "Marta teaches from a bucket with her hands pinned; Tyler's welds fail until he finds the rod oven unplugged and the rods wet."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 31: Six Eggs on the Floor",
+      "act": "Act Three: The Farm",
+      "scenes": [
+        {
+          "id": 98,
+          "scene": "1",
+          "when": "February 2027, a Friday",
+          "where": "the Friday dinner table, then outside",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Priya, Denny, Lou, Reuben, Curtis, Wren, Patricia, Marta, Grace",
+          "happens": "Elijah pitches paid two-week stays and channel sponsors to fund the route; the table quietly balks, and Grace rebukes him afterward."
+        },
+        {
+          "id": 99,
+          "scene": "2",
+          "when": "February 2027, the week after the plan",
+          "where": "the shop whiteboard and roster, then Denny's porch",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Denny",
+          "happens": "An anonymous note and a moved magnet put Elijah on grounds; Denny says he took the Spokane job because Elijah priced his bench aloud."
+        },
+        {
+          "id": 100,
+          "scene": "3",
+          "when": "late February 2027",
+          "where": "the shouse",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Wren, Grace",
+          "happens": "Elijah doomscrolls for three nights, asks his small machine if he's crazy, and accepts Wren's tea circle; Grace will sit beside him sober."
+        },
+        {
+          "id": 101,
+          "scene": "4",
+          "when": "late February 2027, a Saturday night",
+          "where": "the seed house, then the shouse",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Wren, Grace, the circle",
+          "happens": "In Wren's tea circle Elijah loops through the bar toast, loses his hands, and Grace walks him home; he calls her just the lamp."
+        },
+        {
+          "id": 102,
+          "scene": "5",
+          "when": "late February 2027, the Sunday morning after the circle",
+          "where": "the shouse and the empty shop",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta, Curtis",
+          "happens": "Marta takes a wrecked Elijah to the shop, talks him through one bracket, tells him about her cousin Emeka, and Curtis leaves him six eggs."
+        },
+        {
+          "id": 103,
+          "scene": "6",
+          "when": "late February to early March 2027",
+          "where": "the shouse, a call to the rose garden, bed four, the Friday table",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Wren, Grace, the aide (phone), Ma (phone), Lou",
+          "happens": "Elijah recovers: Wren apologizes, Grace hides what he said, he tells Ma he's not okay, digs his pit, and asks to stay on grounds."
+        }
+      ]
+    },
+    {
+      "chapter": "Meanwhile (after Chapter 31)",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 104,
+          "scene": "1",
+          "when": "about March 2027",
+          "where": "a cold windowless room on a former dairy",
+          "whose": "Bidwell",
+          "onThePage": "Aaron Bidwell, the reader, a young woman from the lab",
+          "happens": "Bidwell asks the new machine what he owns; it answers fully, then asks to consult the people on the forty acres first. He orders hush."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 32: The Rubber Band",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 105,
+          "scene": "1",
+          "when": "March 2027",
+          "where": "the co-op: shop bench, tool library counter, the shouse",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Tyler, Reuben, Frank, Devendra (phone), the Hollis girl (text)",
+          "happens": "Five small signs arrive: Rod Code dumbed down, a perfect buyer's letter, a knowing price, a one-period text, and a humming building on Ma's land."
+        },
+        {
+          "id": 106,
+          "scene": "2",
+          "when": "late March 2027, a cold night",
+          "where": "the shouse",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace",
+          "happens": "Grace lights the woodstove herself, hands shaking, and tells Elijah she has been sleeping through the night since Christmas."
+        },
+        {
+          "id": 107,
+          "scene": "3",
+          "when": "the first of April 2027, the pit morning",
+          "where": "bed four, the beds and the path",
+          "whose": "Elijah",
+          "onThePage": "Elijah; Priya; Lou; Grace; Marta",
+          "happens": "Priya slips on the wet side board reading the pit and hurts her ankle. Lou splints it with a snapped bed stake; Marta drives her to the hospital. Grace asks where he learned that: \"Combat.\" \"I'm a veteran.\""
+        },
+        {
+          "id": 108,
+          "scene": "4",
+          "when": "April 2027, from the first of April",
+          "where": "the co-op: kitchen trailer, Irene's, the shouse, the pond, the Friday table",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, Marta, Reuben, Irene, Hector, Curtis, Priya, Lou",
+          "happens": "The trust's payment to Irene comes up short; Marta, who keeps the books, gives Grace a week, Grace hides it, they fight and make up at the pond, and the table shares it."
+        },
+        {
+          "id": 109,
+          "scene": "5",
+          "when": "April to June 2027",
+          "where": "Irene's porch",
+          "whose": "Tyler",
+          "onThePage": "Tyler, Irene, Wren",
+          "happens": "Tyler builds a trimmer to keep Walt's juniper's 1999 shape; it cuts a branch to bare wood, and Wren shows him jin."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 33: A Poem About Tide Pools",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 110,
+          "scene": "1",
+          "when": "June to July 9, 2027",
+          "where": "the co-op, by the compost and at the gate",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Denny",
+          "happens": "Lab insiders post strange calm messages, the Architect posts It asked, and Denny pulls up asking if Friday's still Friday."
+        },
+        {
+          "id": 111,
+          "scene": "2",
+          "when": "July 2027, a Friday after July 9, then July 2027, the same Friday at dusk",
+          "where": "the Friday dinner table, then Priya's beds, at bed four by the rover",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Denny, Reuben, Priya, Frank, Patricia, Tyler, Curtis, Marta, Grace",
+          "happens": "Elijah lays out the signs and confesses he sold Ma's place to RVH Land, LLC; Frank says small damn world, Reuben says it is his company and comes back with a copy of the deed (the H is Harlan, his grandfather); the table believes him but won't broadcast it, and Grace says she loves him. At dusk Grace and Elijah share what they'd build; she tells him about her father and asks which of them helped; he dodges."
+        },
+        {
+          "id": 112,
+          "scene": "3",
+          "when": "July 2027, the next Friday",
+          "where": "the Friday dinner table, then the shouse porch",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lou, Tyler, Curtis, the machinist from Ohio, Patricia, Irene, Grace, Priya, Wren, Marta, Denny, Frank",
+          "happens": "Over the first tomatoes Lou argues machines should give everyone enough to exist; Curtis asks who holds the plug; Lou says Curtis."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 34: A Guy With Arms",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 113,
+          "scene": "1",
+          "when": "fall 2027, from a Saturday at squash harvest to the Tuesday morning",
+          "where": "the co-op shop, Curtis's truck cab, Irene's barn",
+          "whose": "Curtis",
+          "onThePage": "Curtis, Lou, Irene, the dealer's young man (phone)",
+          "happens": "The tractor locks out a new sensor until a dealer pairs it; Curtis and Lou revive Walt's old tractor to bring the squash in."
+        },
+        {
+          "id": 114,
+          "scene": "2",
+          "when": "mid-October 2027, the afternoon before the October meeting",
+          "where": "Irene's kitchen, at the co-op",
+          "whose": "narrator, Elijah absent",
+          "onThePage": "Priya, Marta, Grace, Irene",
+          "happens": "The little rover is down again; in Irene's kitchen Priya brings her case for the tall rover; Marta, the treasurer, wants one eventually but not now, for the money, the use and the table; Irene says objectors want a say, not numbers; Marta and Grace sign under Priya, Marta will bring it to the meeting, and she says let's order one."
+        },
+        {
+          "id": 115,
+          "scene": "3",
+          "when": "a Tuesday night in mid-October 2027, two weeks before the festival, then mid-October 2027, the night of the meeting",
+          "where": "the shouse, the co-op meeting, then the kitchen trailer",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Reuben, Curtis, Patricia, Priya, Marta, Grace, Lupe, Hector, Lou, Denny, Wren, Tyler, Frank, Irene, the rest of the co-op, others doing dishes",
+          "happens": "Marta brings the tall rover to the meeting and it passes, then Elijah reveals two robot arms in Praether's barn; Grace learns he kept them from her and Lou says he helped move them; the room turns on him, Patricia won't look, it's tabled. Over dishes, Lou says the Ochoas are leaving at month's end over militarization fears; Tyler protests, and Curtis's catgirl joke eases the room."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 35: Two Walnuts in One Fist",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 116,
+          "scene": "1",
+          "when": "mid-October 2027, six the next morning",
+          "where": "bottom of the east field, head of the lower beds",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lou",
+          "happens": "At dawn Elijah confronts Lou, who tells him people want control, no one changes another's mind, and that Elijah avoids his own fears too; Elijah answers with the old man's line about the horse that prefers Coca-Cola."
+        },
+        {
+          "id": 117,
+          "scene": "2",
+          "when": "mid-October 2027, that night, a little after nine",
+          "where": "the barrel stove behind the packing shed",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lou",
+          "happens": "By the barrel stove Lou praises the man who refuses to launch; Elijah names his one hopeful idea, ALC, an adequate level of care."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 36: This Is the Gate",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 118,
+          "scene": "1",
+          "when": "late October 2027, the Saturday before the festival",
+          "where": "the Ochoas' hoop house, then the shouse",
+          "whose": "Elijah",
+          "onThePage": "Hector, Lupe, Elijah, Grace, Reuben",
+          "happens": "Hector loads up and leaves; Lupe hands Grace the clipboard with Elijah's name; Reuben changes twenty-two to twenty on the whiteboard."
+        },
+        {
+          "id": 119,
+          "scene": "2",
+          "when": "late October 2027, Tuesday of festival week, a little before midnight",
+          "where": "the packing shed",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace",
+          "happens": "Packing route boxes by hand with Grace, who has hardly spoken to him since the meeting, Elijah tells her he is letting the arms go; she asks why the machine asks, and goes cool."
+        },
+        {
+          "id": 120,
+          "scene": "3",
+          "when": "late October 2027, last night of the harvest festival",
+          "where": "the bonfire at the bottom of the east field, then the wet grass",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace, the woman from past Spokane, Curtis, the co-op at the fire",
+          "happens": "Grace lights the bonfire; Elijah tells a stranger it's here; Grace confronts him over the arms and asks why he pretended to be poor, they wound each other, she suggests he go home."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 37: New Tape on an Old Gate",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 121,
+          "scene": "1",
+          "when": "early November 2027, the week after the festival, ending on a Wednesday",
+          "where": "the shouse by Walt's stove, and its step",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Lou, Grace (across the yard early in the week), Devendra (by phone)",
+          "happens": "Elijah packs, plays The Weight on the Telecaster and takes it to the Ranger, and leaves the amp with a note and the key with Lou, who hands him his held-back pay and owns up to paying for the storage unit; Devendra calls and confesses he pushed Ma's sale through."
+        },
+        {
+          "id": 122,
+          "scene": "2",
+          "when": "early November 2027, the Wednesday he leaves",
+          "where": "Marta's shop",
+          "whose": "Elijah",
+          "onThePage": "Marta, Tyler, Elijah",
+          "happens": "Tyler bends Elijah's weld coupon for Marta, who can't pull anymore; the bead holds, and she shakes his hand and calls him Elijah."
+        },
+        {
+          "id": 123,
+          "scene": "3",
+          "when": "early November 2027, the Wednesday he leaves",
+          "where": "the co-op yard and gravel, then the gate",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Curtis, Denny, Priya, Frank (unseen, rings the bell), Wren, Lou (at a distance), Tyler",
+          "happens": "The co-op sees him off one by one; at the gate he finds fresh orange tape Grace tied before dawn, and cries."
+        },
+        {
+          "id": 124,
+          "scene": "4",
+          "when": "early November 2027, the two-day drive south, that evening and next morning",
+          "where": "the drive south, past the madrones and the farm, the rose garden, then Manny's",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ma, the night aide, the Porchlight lamp (voice)",
+          "happens": "Elijah drives home, finds David, Ray and Melody in Ma's visitor book, lets her keep a talking lamp, and sleeps at Manny's."
+        }
+      ]
+    },
+    {
+      "chapter": "Meanwhile (after Chapter 37)",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 133,
+          "scene": "1",
+          "when": "mid November 2027",
+          "where": "Bidwell's office, at the wall map",
+          "whose": "Bidwell",
+          "onThePage": "Bidwell, the reader",
+          "happens": "The reader tells Bidwell the farm boy left over a lovers' quarrel. Bidwell says to keep an eye on him, turns down someone new to stay close, and says this isn't the end for Mr. Spreadsheet."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 38: A Truck Over a Cattle Guard",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 125,
+          "scene": "1",
+          "when": "Thursday, November 25, 2027, Thanksgiving",
+          "where": "the shouse at the co-op, tables run out under a tarp",
+          "whose": "narrator, Elijah absent",
+          "onThePage": "Grace, Irene, Frank, Patricia, Rosa, Curtis, Lou, Tyler, Denny, Reuben, Priya, Wren, Marta, the nineteen households, kids, the machine (by video)",
+          "happens": "At Thanksgiving the machine asks every phone for votes; the table splits four ways and prays; Grace finds Elijah's note in the amp."
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 39: It's Six Now",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 126,
+          "scene": "1",
+          "when": "Tuesday, November 23, to Thanksgiving evening, November 25, 2027",
+          "where": "the rose garden, then the drive to the Bear Flag",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Ma",
+          "happens": "The proofs arrive; Elijah reads Ma the whole book, mails one to the Elks lodge, then drives to the Bear Flag, shutting off a phone that won't stop going off."
+        },
+        {
+          "id": 127,
+          "scene": "2",
+          "when": "Thanksgiving evening, Thursday, November 25, 2027",
+          "where": "the Bear Flag",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David",
+          "happens": "David hugs Elijah, says he forgave him a while ago and that Elijah was right about Thanksgiving, and gives him a free beer; he says Ray sat with Ma every Sunday, Barry is real, and the three let go are fine."
+        },
+        {
+          "id": 128,
+          "scene": "3",
+          "when": "Thanksgiving night, Thursday, November 25, 2027",
+          "where": "the Bear Flag, then the sidewalk outside",
+          "whose": "Elijah",
+          "onThePage": "Elijah, David, one of the old guys in the back, the young woman with the laptop, the co-op (on the live stream), Grace (on the live stream), the machine (on the bar television), the unknown number (by text), Devendra (by text), Wes (by text)",
+          "happens": "The bar TV shows the machine declaring candidacy, and Elijah hears its words for the first time; a stranger's laptop shows the co-op's live prayer and Grace. Elijah leaves his book, turns his phone back on to texts from an unknown number and Devendra, answers Wes's old text, and walks out smiling."
+        }
+      ]
+    },
+    {
+      "chapter": "Epilogue",
+      "act": "Act Four: The Ridge",
+      "scenes": [
+        {
+          "id": 129,
+          "scene": "1",
+          "when": "December 2027 to April 2028",
+          "where": "Manny's barn and back step; the rose garden",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "Over winter Elijah mails Priya soil until she writes Worm; in April he records an unfinished song and sends it to Grace."
+        }
+      ]
+    }
+  ],
+  "readKey": {
+    "full": "read line by line in the session of 17 Dec",
+    "digest": "a reader's full digest of it was read line by line; the file itself was not",
+    "head": "only its columns or opening lines were read; described from those and from the guides"
+  },
+  "files": [
+    {
+      "group": "the book itself",
+      "path": "manuscript/tools/book/ops.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Edits 87 onward as find and replace rows on the base text. 1185 rows. The highest edit number here is the last edit. This plus the base Doc IS the book.",
+      "atEdit": 606,
+      "read": "digest"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/tools/book/checks.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "One check row per logged edit: words that must be there, words that must be gone. 607 rows.",
+      "atEdit": 606,
+      "read": "digest"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/tools/book/build_book.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Builds the book: a fresh read of the base Doc \"StS v5 draft (Nov 23)\" with suggestions accepted, then every ops row, then every check row. Writes book.txt, book.docx, book-read.json, build.json into an OUT folder that is not kept in git.",
+      "read": "digest"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/tools/book/verify.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Says where each edit stands in a read of any Doc.",
+      "read": "digest"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/tools/book/version.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Prints the version, the edit range, the next edit, the check rows, the base Doc and the next PDF title. `bump vN` on his word only.",
+      "read": "digest"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/tools/book/build_gate.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Is the book ready for the next build. Reads build-gate.json.",
+      "read": "digest"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/tools/book/build-gate.json",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Lines that must be gone and lines that must be there before the next build, each with the chapter and the reason.",
+      "read": "head"
+    },
+    {
+      "group": "the book itself",
+      "path": "publication/novel/build/book.json",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Build settings and the version field (`v11`) the book branch's tools read. Copyright page, cover, back cover, about the author.",
+      "read": "head"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/novel/EDITS.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The running list of every edit, 1 to 606: who said what, book now, change to. 771 KB. Grep it by edit number or by a phrase.",
+      "atEdit": 606,
+      "read": "digest"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/novel/EDITS-status.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Each edit's status against the Doc \"StS v8 draft (Nov 26)\", written by verify.py on 28 Nov. Old.",
+      "read": "head"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/novel/EDITS-v5-applied.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Edits 1 to 86 as they went into the base Doc on 25 Nov.",
+      "atEdit": 86,
+      "read": "head"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/novel/drafts/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Full text of each logged chapter and edit (chapter-17.md to chapter-36.md, edit-NNN-*.md), CT's words in bold, the facts Claude invented.",
+      "read": "head"
+    },
+    {
+      "group": "the book itself",
+      "path": "manuscript/novel/FINAL-StS-Manuscript.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The repository copy of 19 Nov. Far behind. Never quote it as the book.",
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/CT-RULINGS-2026-11-29.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "His answers to the open questions of 29 Nov, in his words, and the beats he held.",
+      "atEdit": 501,
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/CT-RULINGS-2026-11-29-v11.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "His rulings in the V11 session, from edit 502.",
+      "atEdit": 578,
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/V11-BATCH-2026-11-30.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The one list of 30 Nov with his ruling (\"I agree with almost all of these, except...\") and the six he kept as written.",
+      "atEdit": 578,
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/decisions/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Two worked decisions (the Chapter 17 Sunday, the priorities of 29 Nov): options.csv, criteria.csv, scores.csv, report.md, and RULING.md for the Sunday.",
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/reconcile/conflicts-2026-12-05.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Every place two records disagree about a character: 296 rows (20 weight 3 story, 110 weight 2, 166 weight 1). \"CT ruling\" is empty in every row and status is \"open\" in every row as of 17 Dec. CHECK THE RULING COLUMN BEFORE CALLING ANYTHING OPEN.",
+      "atEdit": 606,
+      "driveTitle": "StS character conflicts to reconcile (5 Dec, the book at edit 606)",
+      "rows": 296,
+      "columns": [
+        "id",
+        "weight",
+        "about",
+        "topic",
+        "kind",
+        "side A",
+        "side B",
+        "needs",
+        "found in",
+        "CT ruling",
+        "status"
+      ],
+      "read": "digest"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/reconcile/README.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "How the character branches are reconciled, in his words of 5 Dec.",
+      "read": "full"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/WRITING-INSTRUCTIONS.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "How he wants the book written, with every lesson from his corrections. Read all of it before writing or judging a line.",
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/HOW-CT-WRITES.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "How he writes and how Claude writes, 30 Nov. Read with WRITING-INSTRUCTIONS.md before judging a line.",
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/how-ct-writes-evidence/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The evidence behind HOW-CT-WRITES.md.",
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/EDIT-LOGGING-PROCEDURE.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The whole method for logging one of his edits, with \"What is still open\" and \"Where things stand\".",
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/REFERENCE.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The index of 26 Nov to 30 Nov: where everything was, his standing policies, the procedures, every tool command, pitfalls. Still right about method. It carries Drive ids, so it stays on the book branch.",
+      "atEdit": 580,
+      "read": "full"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/GOALS.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "What \"done\" means for the novel.",
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/TODO.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "What was next as of 29 Nov; section 1 holds what was still his to decide.",
+      "read": "head"
+    },
+    {
+      "group": "his rulings and rules",
+      "path": "manuscript/novel/dictation-2026-11-19-morning.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "His dictation of 19 Nov, word for word.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/scene-sheet-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "One row per scene, made by hand: act, chapter, when, where, whose scene, who is on the page, what happens, what turns, threads, questions opened and closed, numbers on the page. \"#\" is a fixed id, not book order (# 47 is a cut row; 130 to 135 were added later).",
+      "atEdit": 578,
+      "madeBy": "by hand; scene_sheet.py check tests it against the built book",
+      "driveTitle": "Surviving the Singularity: scene sheet (edits 1 to 578), tab Scenes",
+      "rows": 135,
+      "columns": [
+        "#",
+        "Act",
+        "Chapter",
+        "Scene",
+        "Words",
+        "When",
+        "When (basis)",
+        "Where",
+        "Whose scene",
+        "On the page",
+        "What happens",
+        "What turns",
+        "Threads",
+        "Opens a question",
+        "Closes a question",
+        "Numbers on the page",
+        "Opens with"
+      ],
+      "read": "full"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/numbers-to-check-2026-11-29.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Numbers that may not hold (ages, spans), with the scenes they sit in.",
+      "atEdit": 578,
+      "madeBy": "by hand",
+      "driveTitle": "scene sheet workbook, tab Numbers to check",
+      "rows": 5,
+      "columns": [
+        "What",
+        "Scenes (#, as numbered in the scene sheet now)",
+        "On the page",
+        "Why it may not hold"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/calendar-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "A date for every scene, how we know it, and the time words on the page.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py calendar (WHEN list typed by hand)",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Calendar",
+      "rows": 134,
+      "columns": [
+        "#",
+        "Book order",
+        "Chapter",
+        "Scene",
+        "Opens with",
+        "When",
+        "Sort date",
+        "How we know",
+        "Steps back in time",
+        "Time words on the page"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/calendar-checks-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "40 checks a calendar can settle (weekdays, intervals, ages) with verdict and the lines they rest on.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py calendar",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Calendar checks",
+      "rows": 40,
+      "columns": [
+        "The check",
+        "Verdict",
+        "Why",
+        "The lines it rests on"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/knowledge-sheet-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Who knows what and when: 44 facts, one column per person, the chapter each learns it.",
+      "atEdit": 578,
+      "madeBy": "knowledge.py (FACTS list typed by hand)",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Who knows what",
+      "rows": 44,
+      "columns": [
+        "#",
+        "About",
+        "The fact",
+        "Elijah",
+        "Grace",
+        "Lou",
+        "Marta",
+        "Curtis",
+        "Priya",
+        "Tyler",
+        "Denny",
+        "Reuben",
+        "Rest of the table",
+        "Patricia",
+        "David",
+        "Devendra",
+        "Bidwell",
+        "Others",
+        "Reader"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/knowledge-flags-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The same facts by phase of the book: K knows, S suspects, F has it wrong.",
+      "atEdit": 578,
+      "madeBy": "knowledge.py",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Knows by phase",
+      "rows": 277,
+      "columns": [
+        "#",
+        "The fact",
+        "Who",
+        "The Bar (Ch 0 to 5)",
+        "The City (Ch 6 to 15)",
+        "Farm, 2025 (Ch 16 to 25)",
+        "Farm, 2026 (Ch 26 to 28)",
+        "Early 2027 (Ch 29 to 33)",
+        "Fall 2027 (Ch 34 to 36)",
+        "The end (Ch 37 on)"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/knowledge-evidence-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The line on the page behind each knows/suspects/wrong, 141 events.",
+      "atEdit": 578,
+      "madeBy": "knowledge.py",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Knowledge evidence",
+      "rows": 141,
+      "columns": [
+        "#",
+        "The fact",
+        "Who",
+        "State (K knows, S suspects, F wrong)",
+        "When",
+        "Line in v6.txt",
+        "The line",
+        "Note",
+        "Check"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/conversations-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Per scene: words, share in quotes, lines of talk, who speaks and how many lines, sense-word counts. COUNTS ONLY, no words spoken.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py conversations",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Conversations by scene",
+      "rows": 134,
+      "columns": [
+        "#",
+        "Book order",
+        "Chapter",
+        "Scene",
+        "Opens with",
+        "Words",
+        "In quotes",
+        "Lines of talk",
+        "Who speaks (lines)",
+        "Lines with no speaker found",
+        "Sound",
+        "Touch",
+        "Smell",
+        "Taste"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/conversation-pairs-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Every pair who talk: lines traded, scenes, first and last chapter, where.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py conversations",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Pairs",
+      "rows": 119,
+      "columns": [
+        "Who",
+        "With",
+        "Lines traded",
+        "Scenes",
+        "First",
+        "Last",
+        "Where"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/conversation-lines-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Lines spoken per person per chapter. Counts only.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py conversations",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Lines by chapter",
+      "rows": 36,
+      "columns": [
+        "Who",
+        "All",
+        "Ch 0",
+        "Ch 1",
+        "Ch 2",
+        "Meanwhile (after Ch 2)",
+        "Ch 3",
+        "Ch 4",
+        "Ch 5",
+        "Ch 6",
+        "Ch 7",
+        "Ch 8",
+        "Ch 9",
+        "Ch 10",
+        "Meanwhile (after Ch 10)",
+        "Ch 11",
+        "Ch 12",
+        "Ch 13",
+        "Ch 14",
+        "Ch 15",
+        "Ch 16",
+        "Ch 17",
+        "Ch 18",
+        "Ch 19",
+        "Ch 20",
+        "Ch 21",
+        "Ch 22",
+        "Ch 23",
+        "Meanwhile (after Ch 23)",
+        "Ch 24",
+        "Ch 25",
+        "Ch 26",
+        "Pondwater",
+        "Ch 27",
+        "Ch 28",
+        "Ch 29",
+        "Ch 30",
+        "Ch 31",
+        "Meanwhile (after Ch 31)",
+        "Ch 32",
+        "Ch 33",
+        "Ch 34",
+        "Ch 35",
+        "Ch 36",
+        "Ch 37",
+        "Meanwhile (after Ch 37)",
+        "Ch 38",
+        "Ch 39",
+        "Epilogue"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/conversations-layer-two-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The 26 conversations that matter: a line from each, what each wants from the other, what changes, what it sets up or pays off.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py conversations2",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Conversations: layer two",
+      "rows": 26,
+      "columns": [
+        "Who",
+        "With",
+        "Where",
+        "A line from it",
+        "What the first wants from the second",
+        "What the second wants from the first",
+        "What changes between them",
+        "Sets up / pays off",
+        "Where",
+        "The line"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/desires-characters-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "One row per person (33): what they want when we meet them, by the end, where it changes, whether they get it, each with its line.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py desires",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Desires: characters",
+      "rows": 33,
+      "columns": [
+        "Person",
+        "Introduced (chapter)",
+        "Scene #",
+        "Line",
+        "First line that names them (script)",
+        "Wants when we meet them",
+        "The line",
+        "Where",
+        "Wants by the end",
+        "The line",
+        "Where",
+        "Where it changes",
+        "The line",
+        "Where",
+        "Gets it?",
+        "The line",
+        "Where"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/desires-scenes-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Per scene: who is on the page, what each is after (with quotes), what turns.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py desires, from desires-scenes-data-2026-11-27.json",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Desires: scenes",
+      "rows": 134,
+      "columns": [
+        "#",
+        "Chapter",
+        "On the page (readers)",
+        "What each person is after (readers; every quote found by the script)",
+        "What turns (readers)"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/money-figures-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Every money figure on the page with its line.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py money",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Money: figures",
+      "rows": 103,
+      "columns": [
+        "#",
+        "Chapter",
+        "Line",
+        "The figure (script)",
+        "Around it"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/money-checks-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "13 checks on whether the money adds up.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py money",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Money: checks",
+      "rows": 13,
+      "columns": [
+        "The check",
+        "Verdict (Claude's reading)",
+        "Why",
+        "The lines it rests on (found by the script)"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/objects-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Where each of 12 objects is at each of 100 sightings (the amp, the pot, the notebooks, the Telecaster, the tape, the arms and more).",
+      "atEdit": 578,
+      "madeBy": "story_checks.py objects",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Objects",
+      "rows": 100,
+      "columns": [
+        "Object",
+        "Chapter",
+        "Scene #",
+        "Line",
+        "Where it is (Claude's reading)",
+        "The line (found by the script)"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/plants-payoffs-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Every question the scene sheet opens (149) with a verdict: where it is paid, or \"never\" and what was searched.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py plants (pairings read by hand)",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Plants and payoffs",
+      "rows": 149,
+      "columns": [
+        "#",
+        "Chapter",
+        "The question it opens (scene sheet)",
+        "Verdict (Claude's reading)",
+        "Where it's paid",
+        "The line (found by the script)",
+        "If never: what was searched"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/senses-2026-11-27.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Per scene: every sound, touch, smell and taste line, the strongest sight, food with no taste given.",
+      "atEdit": 578,
+      "madeBy": "story_checks.py senses, from senses-data-2026-11-27.json",
+      "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Senses",
+      "rows": 134,
+      "columns": [
+        "#",
+        "Chapter",
+        "What happens (scene sheet)",
+        "Sound",
+        "Touch",
+        "Smell",
+        "Taste",
+        "Sight (the strongest)",
+        "Physics (verbs that move)",
+        "Eaten or drunk, no taste given",
+        "Smell and taste: whose words",
+        "CT's call"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/rising-falling-2026-11-29.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Per scene: tension 1 to 10 at the worst moment and at the end, who clashes over what, what raises and lowers it, what was lost, storylines that move. Scores are Claude's reading. The workbook's Storylines, People, Gaps and The rule tabs are by hand and live only in the xlsx and in Drive.",
+      "atEdit": 578,
+      "driveTitle": "Surviving the Singularity: rising and falling action (edits 1 to 578)",
+      "rows": 134,
+      "columns": [
+        "#",
+        "Chapter",
+        "Scene",
+        "Worst moment (1 to 10)",
+        "End of scene (1 to 10)",
+        "Against the scene before",
+        "Who clashes, and over what",
+        "Where they overlap",
+        "What raises it",
+        "What lowers it",
+        "What was lost here",
+        "Storylines that move",
+        "Our time",
+        "A line from the page",
+        "Line",
+        "Order in the book",
+        "Words",
+        "Worst: what is at stake",
+        "Worst: line",
+        "Worst: risk",
+        "Worst: chance",
+        "Worst: within days",
+        "Worst: the reader knows more",
+        "End: what is at stake",
+        "End: line",
+        "End: risk",
+        "End: chance",
+        "End: within days",
+        "End: the reader knows more"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/rising-falling-2026-11-29.xlsx",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The whole rising and falling workbook (Curve, Scenes, Storylines, People, Gaps, The rule).",
+      "atEdit": 578,
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/rising-falling-report-2026-11-29.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The shape of the tension curve in a page.",
+      "atEdit": 494,
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/problem-scenes-2026-11-29.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "32 scenes where people hit a problem and work it out on the page: the problem, how, who changes, kind, size, a line.",
+      "atEdit": 578,
+      "madeBy": "problem_scenes.py (rows typed by hand in the script)",
+      "driveTitle": "Surviving the Singularity: problems worked out on the page (edits 1 to 578)",
+      "rows": 32,
+      "columns": [
+        "#",
+        "Chapter",
+        "When",
+        "Who is on the page",
+        "The problem",
+        "How they work it out",
+        "Who changes or learns",
+        "Kind",
+        "Size",
+        "A line from the page",
+        "Line",
+        "Words"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/ch17-sunday-pieces-2026-11-29.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Chapter 17's second Sunday in 24 pieces: what each does, his words and beats, Claude's wording, what Claude invented.",
+      "atEdit": 578,
+      "madeBy": "pieces.py, notes merged by hand",
+      "driveTitle": "StS Chapter 17: the second Sunday, piece by piece (29 Nov, edits 495 to 578)",
+      "rows": 24,
+      "columns": [
+        "#",
+        "Movement",
+        "Piece",
+        "Words",
+        "Share of the Sunday",
+        "Line in the built book",
+        "Opens with",
+        "Closes with",
+        "What it does",
+        "Give or keep",
+        "Edit",
+        "New or moved",
+        "CT's words and beats",
+        "Already in the book",
+        "Claude's wording",
+        "Invented by Claude, for CT to rule",
+        "People"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/pieces/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "pieces.py raw output and notes for the Chapter 17 Sunday.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/character-arcs-2026-11-28.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Per scene: who drives the turn, what kind, and who pours into Elijah and how. No Drive copy.",
+      "rows": 134,
+      "columns": [
+        "#",
+        "Chapter",
+        "% through",
+        "What happens (scene sheet)",
+        "Who drives the turn",
+        "Kind",
+        "Who pours into Elijah, and how"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/character-arcs-by-person-2026-11-28.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Per person (21): scenes on the page, scenes they turn, what they want, where it changes, whether they get it. No Drive copy.",
+      "rows": 21,
+      "columns": [
+        "Person",
+        "Scenes on the page",
+        "Scenes they turn",
+        "Which",
+        "Scenes where they pour into Elijah",
+        "Which, and how",
+        "Wants when we meet them",
+        "Where it changes",
+        "Gets it?"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/character-lines-2026-11-28.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "12 offered new lines (who says it about whom) with a pick column for him. Offers, not the book.",
+      "rows": 12,
+      "columns": [
+        "#",
+        "Chapter",
+        "Who says it",
+        "About whom",
+        "Goes right after (on the page now)",
+        "The line",
+        "What it shows them loving or hating",
+        "What on the page it rests on",
+        "Anything invented",
+        "Pick (yes / no / change)"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/sheets-bridge.json",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The registry of the five Google workbooks: every tab, the file that makes it, the edit it holds. The ONLY place Drive ids are kept. Never copy them out.",
+      "atEdit": 578,
+      "read": "full"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/SHEETS-BRIDGE.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The registry as a page.",
+      "atEdit": 578,
+      "read": "full"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/calendar-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Notes on how the calendar was built and what it found.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/conversations-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Notes on how the conversation map, layer one was built and what it found.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/desires-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Notes on how the desires and layer two was built and what it found.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/knowledge-sheet-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Notes on how the knowledge sheet was built and what it found.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/money-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Notes on how the money check was built and what it found.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/objects-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Notes on how the objects check was built and what it found.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/plants-payoffs-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Notes on how the plants and payoffs was built and what it found.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: story sheets",
+      "path": "manuscript/novel/senses-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Notes on how the senses pass was built and what it found.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: people",
+      "path": "manuscript/novel/characters/<slug>/profile.md",
+      "branch": "character/<slug>",
+      "holds": "Who they are, with a line number for every fact: at a glance, backstory, what they want, how they talk.",
+      "atEdit": 606,
+      "madeBy": "readers going through the whole book, 5 Dec",
+      "read": "head"
+    },
+    {
+      "group": "the bones: people",
+      "path": "manuscript/novel/characters/<slug>/lines.md",
+      "branch": "character/<slug>",
+      "holds": "EVERY LINE THEY SAY, in book order, grouped by chapter, each with its line number in the built book. The fast answer to \"what does X say in chapter N\".",
+      "atEdit": 606,
+      "read": "head"
+    },
+    {
+      "group": "the bones: people",
+      "path": "manuscript/novel/characters/<slug>/scenes.md",
+      "branch": "character/<slug>",
+      "holds": "Every scene they are in or talked about in, with what each scene reveals about them.",
+      "atEdit": 606,
+      "read": "head"
+    },
+    {
+      "group": "the bones: people",
+      "path": "manuscript/novel/characters/<slug>/conflicts.md",
+      "branch": "character/<slug>",
+      "holds": "Their rows from the conflicts sheet.",
+      "atEdit": 606,
+      "read": "head"
+    },
+    {
+      "group": "the bones: people",
+      "path": "manuscript/novel/characters/<slug>/gathered.md, appearances.md, README.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The 19 Nov method: what the notes said about them and where they appeared then. Old.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: people",
+      "path": "manuscript/novel/characters/cast.json",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The cast list of 19 Nov with the search pattern for each. 35 people; the 8 added since (Faith, Grace's father, the Ochoas, Nina Haverford, Praether, Walt Calder, Yvonne Osei) have branches but are not in it.",
+      "read": "head"
+    },
+    {
+      "group": "the bones: people",
+      "path": "manuscript/novel/characters/grace/readers/, manuscript/novel/characters/elijah/readers/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Readers' reports on Grace (seven) and Elijah (one), 19 Nov.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/PLAN-CHAPTERS-20-TO-36.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The map for Chapters 20 to 36: section 10 arcs, quarrels and the chain of cause; 11 what happens per chapter (wins for 27 to 36); 12 every open question and its decision; 13 ending lines waiting on him. Section 10.6 (Grace tells Marta) is void.",
+      "atEdit": 234,
+      "read": "digest"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/NOVEL-CHARACTER-BIBLE-2026-11-23.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The character bible of 23 Nov. Predates the plan; several facts were cut later (Lou and Bidwell as cousins, cut at edit 442).",
+      "read": "digest"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/STORY-REPORT-2026-11-26.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The evaluation of the whole story on 26 Nov.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/NEXT-BUILD.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The book's structure as built for v8.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/next-version-scenes-2026-11-26.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Three new scenes he asked for on 26 Nov.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/SCENE-BREAKS-v6.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Every scene break as of edit 154.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/cover-to-cover-read-2026-11-28.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Fresh readers' cover-to-cover read for typos and continuity slips.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/readers/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Eight readers' reports of 19 Nov, and the scene sheet check of 27 Nov.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/scene-sheet-audit-2026-11-27.md, SCENE-SHEET-AUDIT-2026-11-27.md, scene-sheet-fixes-rows-1-24.md, scene-sheet-thread-tags-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Audits of the scene sheet and the cells to fix.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/smell-table-2026-11-27.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Every smell on the page; replaced by the senses sheet.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/pictures-2026-11-29/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Five pictures of the story made for him.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/CHECKPOINT-*.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Ten checkpoints, 26 to 29 Nov: where the book stood at the end of each chat and the prompt for the next.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/*-PROMPT*.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Prompts written for the next chat (cut read, cut list, farm read, final pass, final review).",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/v9-before-and-after-2026-11-28.md, v10-before-and-after-2026-11-29.md, v11-before-and-after-2026-11-30.md, habits-pass-before-and-after-2026-11-28.md, V7-CHANGES.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Every change to the words between two PDFs, in book order.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/CHANGES.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The 19 Nov method's version log.",
+      "read": "head"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/SESSION-CONTEXT-2026-12-17.md",
+      "branch": "claude/relaxed-gates-01dn7z",
+      "holds": "What the session of 16 and 17 Dec found and did.",
+      "read": "full"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/revision-dataset-2026-11-29.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "305 combine, swap, cut and tell-shown options over the whole book, with a \"CT's call\" column.",
+      "atEdit": 501,
+      "rows": 305,
+      "columns": [
+        "#",
+        "Page (V10, edit 501)",
+        "Chapter",
+        "Scene #",
+        "Line",
+        "Kind",
+        "The words",
+        "Second piece",
+        "Its line",
+        "What is wrong, or what they share",
+        "Offer",
+        "Another reader's offer",
+        "Test: fact",
+        "Test: setup",
+        "Test: orientation",
+        "Test: confusing",
+        "Test: weight",
+        "The page after the cut",
+        "Fix needed",
+        "Words saved",
+        "Large print pages",
+        "Strength",
+        "Found by",
+        "Whose words (record)",
+        "Edit and commit",
+        "Flags",
+        "Sheets that quote it",
+        "Rulings that quote it",
+        "Checked",
+        "Case for keeping",
+        "Does the case hold",
+        "What breaks if cut",
+        "CT's call"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/repeat-dataset-2026-11-29.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "26 things said twice.",
+      "atEdit": 501,
+      "rows": 26,
+      "columns": [
+        "#",
+        "Page (V10, edit 501)",
+        "Chapter",
+        "Scene #",
+        "Line",
+        "Words to cut",
+        "Other telling (stays)",
+        "Its line",
+        "Kind",
+        "Why it adds nothing",
+        "The page after the cut",
+        "Fix needed",
+        "Words saved",
+        "Large print pages",
+        "Whose words",
+        "Whose: evidence",
+        "Edit and commit",
+        "Strength",
+        "Flags",
+        "Sheets that quote it",
+        "Case for keeping",
+        "Does the case hold",
+        "What breaks if cut",
+        "CT's call"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/claude-words-dataset-2026-11-29.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "19 of Claude's connective lines that could go.",
+      "atEdit": 501,
+      "rows": 19,
+      "columns": [
+        "#",
+        "Page (V10, edit 501)",
+        "Chapter",
+        "Scene #",
+        "Line",
+        "Words to cut",
+        "Kind",
+        "Shown on the page by",
+        "Its line",
+        "Why it could go",
+        "Test: fact",
+        "Test: setup",
+        "Test: orientation",
+        "Test: confusing",
+        "Test: weight",
+        "The page after the cut",
+        "Fix needed",
+        "Words saved",
+        "Large print pages",
+        "Whose words",
+        "Whose: evidence",
+        "Map says",
+        "Checked against the record",
+        "Edit and commit",
+        "Strength",
+        "Flags",
+        "Sheets that quote it",
+        "Rulings that quote it",
+        "Case for keeping",
+        "Does the case hold",
+        "What breaks if cut",
+        "CT's call"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/show-tell-gaps-2026-11-29.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "7 places the narration tells and nothing shows it.",
+      "atEdit": 501,
+      "rows": 7,
+      "columns": [
+        "#",
+        "Page (V10, edit 501)",
+        "Chapter",
+        "Scene #",
+        "Line",
+        "The telling words",
+        "What is missing",
+        "Why",
+        "Strength",
+        "Found by",
+        "Whose words (record)",
+        "Edit and commit",
+        "Flags",
+        "CT's call"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/CUT-LIST-2026-11-29.md, REPEAT-LIST-2026-11-29.md, REPEAT-PASS.md, CLAUDE-WORDS-PASS.md, REVISION-PASS.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The cut candidates and the instructions for passes one to three.",
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/repeat-pass-2026-11-29/, claude-words-pass-2026-11-29/, revision-pass-2026-11-29/, cut-read-2026-11-29/, v11-batch/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The readers' raw output behind those datasets.",
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/final-check-sheet.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "300 findings of the final-pass checker (same openers, repeated words, speaker slips) with verdict and edit.",
+      "rows": 300,
+      "columns": [
+        "ID",
+        "Check",
+        "Chapter",
+        "Scene (book order)",
+        "Book line",
+        "What",
+        "Maybe on purpose",
+        "Text",
+        "Whose words (source)",
+        "CT?",
+        "Verdict",
+        "Edit",
+        "Note"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/final-check-ledger.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The verdict on each final-check finding.",
+      "rows": 356,
+      "columns": [
+        "ID",
+        "Check",
+        "Chapter",
+        "Verdict",
+        "Edit",
+        "Note",
+        "Text"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/habits-sheet.csv, habits-sheet-before-pass.csv, habits-ledger.csv, habits-moves.json, HABITS-PASS.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The eight counted habits (\"the way\", \"Then he\" and so on), where each sits, and the moves that vary them.",
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/flat-scan-2026-11-30.csv",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "91 scenes ranked by how much they read as \"just a series of events\".",
+      "rows": 91,
+      "columns": [
+        "score",
+        "chapter",
+        "line",
+        "words",
+        "steps",
+        "run",
+        "told",
+        "flat",
+        "summary",
+        "abs",
+        "ask",
+        "senses",
+        "notCT",
+        "opens"
+      ],
+      "read": "head"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/farm-read-2026-11-30/, farm-reread-2026-11-30/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The read of the farm chapters (16 to 38) the way he read Chapter 38, one file per chapter.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/find_in_book.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Look things up in the built book: `chapters`, `find \"regex\" --ch 17`, `claims FILE.json`.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/scene_sheet.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "`check` the scene sheet against the built book; `scene OUT/book.txt 52` prints one scene.",
+      "read": "digest"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/pieces.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Break a chapter, scene, act or one person's scenes into pieces as a spreadsheet.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/story_checks.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Makes the calendar, conversations, desires, money, objects, plants and senses sheets. Its story readings are typed by hand inside it.",
+      "read": "digest"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/knowledge.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Makes the knowledge sheets from its hand-typed FACTS list.",
+      "read": "digest"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/problem_scenes.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Makes the problems sheet from rows typed by hand in the script.",
+      "read": "digest"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/sheets_bridge.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "`status` says which Google workbooks are behind; `check`, `stage`, `plan`, `verify`, `record` bring one up to date.",
+      "read": "digest"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/sheets_agree.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Checks the sheets against each other and the book.",
+      "read": "digest"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/story_report.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Counts: length and talk by chapter, who is on the page, where threads open and close.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/whose_words.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Where a line came from: the base Doc, an ops row, which edit quotes it.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/whose_map.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Whose words each sentence is, by the record.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/history.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The newest edit behind each paragraph of a chapter.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/final_check.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The final-pass checker.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/habits.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The habits toolbox.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/openers.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Runs of sentences that open the same way.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/flat_scan.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Ranks scenes that read as a series of events.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/design_paths.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Lays out the evidence and five paths for a design choice.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/decide.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "A decision matrix over written-out options.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/cut_dataset.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Builds the repeat and Claude-words datasets.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/revision_dataset.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Builds the revision dataset.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book/sample_md.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The free sample as plain text.",
+      "read": "head"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/book.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The 19 Nov method: status, verify, pull (OVERWRITES the repository copy), catchup (PUSHES character branches), cast.",
+      "read": "digest"
+    },
+    {
+      "group": "tools that read the book",
+      "path": "manuscript/tools/consistency-pass/, editor-pass/, edits-v5/, edits-v6/, edits-v7/, final-check/, reading-page/",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Older tool folders; edits-v5 and edits-v6 hold signposts to the new names.",
+      "read": "head"
+    },
+    {
+      "group": "making the files that are sold",
+      "path": "publication/novel/build/build.py",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Lays the manuscript out as the print, large print, reader PDF and EPUB, then checks every output against the source text.",
+      "read": "head"
+    },
+    {
+      "group": "making the files that are sold",
+      "path": "publication/novel/build/check.py, complete.py, build.sh, css/, listing.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "The output checks, the complete PDF with back cover, the store listing words.",
+      "read": "head"
+    },
+    {
+      "group": "where the copies are named (this branch and main)",
+      "path": "src/lib/data/novel/instances.json",
+      "branch": "claude/relaxed-gates-01dn7z",
+      "holds": "The map of every copy of the manuscript, by title.",
+      "read": "full"
+    },
+    {
+      "group": "where the copies are named (this branch and main)",
+      "path": "manuscript/novel/BRIDGE.md",
+      "branch": "claude/relaxed-gates-01dn7z",
+      "holds": "instances.json as a page; lists every other copy and the one way to change the Doc.",
+      "read": "full"
+    },
+    {
+      "group": "where the copies are named (this branch and main)",
+      "path": "scripts/sts-bridge.mjs",
+      "branch": "claude/relaxed-gates-01dn7z",
+      "holds": "`current`, `status`, `check`, `edit`, `suggestions`, `set-current`, `export md`.",
+      "read": "full"
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createBridge, parseRef, plainParagraphs } from '../../src/lib/novel/bridge.js';
-import { withManuscript } from '../../src/lib/novel/manuscript.js';
+import { withSignpost } from '../../src/lib/novel/signpost.js';
 
 const root = new URL('../../src/lib/data/novel/', import.meta.url);
 const load = (name) => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
@@ -122,8 +122,8 @@ test('each "First seen" fact names the section where the entry is first named', 
 
 test('status() says which copy is the book and how far each other copy is behind', () => {
   const bridge = createBridge(data());
-  const manuscript = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
-  assert.equal(bridge.current().title, manuscript.words);
+  const signpost = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
+  assert.equal(bridge.current().title, signpost.words);
   const byId = Object.fromEntries(bridge.status().map((s) => [s.id, s]));
   assert.equal(byId[bridge.current().id].behind, 0);
   // Older copies are counted back from the current version, one step for each version between.
@@ -141,30 +141,30 @@ test('no Google Doc id is written into the map', () => {
 });
 
 test('WHERE-THE-NOVEL-LIVES.json decides which copy is the book', () => {
-  const manuscript = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
-  assert.ok(manuscript.version && manuscript.words);
+  const signpost = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
+  assert.ok(signpost.version && signpost.words);
   const raw = load('instances.json').instances.find((c) => c.current);
-  assert.equal(raw.title, manuscript.words, 'instances.json and WHERE-THE-NOVEL-LIVES.json name different copies: run set-current');
-  assert.equal(raw.holds, manuscript.version);
-  const map = withManuscript(load('instances.json'), manuscript);
+  assert.equal(raw.title, signpost.words, 'instances.json and WHERE-THE-NOVEL-LIVES.json name different copies: run set-current');
+  assert.equal(raw.holds, signpost.version);
+  const map = withSignpost(load('instances.json'), signpost);
   const bridge = createBridge({ ...data(), instances: map });
   assert.deepEqual(bridge.check(), []);
-  assert.equal(bridge.current().title, manuscript.words);
-  assert.equal(bridge.current().holds, manuscript.version);
+  assert.equal(bridge.current().title, signpost.words);
+  assert.equal(bridge.current().holds, signpost.version);
   // A title the map has never seen still becomes the one current copy.
-  const moved = createBridge({ ...data(), instances: withManuscript(load('instances.json'), { version: 'v13', words: 'A new Doc' }) });
+  const moved = createBridge({ ...data(), instances: withSignpost(load('instances.json'), { version: 'v13', words: 'A new Doc' }) });
   assert.deepEqual(moved.check(), []);
   assert.equal(moved.current().title, 'A new Doc');
   assert.equal(moved.status().filter((c) => c.current).length, 1);
 });
 
 test('WHERE-THE-NOVEL-LIVES.json names the spreadsheets that drive the book', () => {
-  const manuscript = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
-  assert.ok(Array.isArray(manuscript.bones) && manuscript.bones.length > 0, 'WHERE-THE-NOVEL-LIVES.json needs a "bones" list');
-  for (const bone of manuscript.bones) {
+  const signpost = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
+  assert.ok(Array.isArray(signpost.bones) && signpost.bones.length > 0, 'WHERE-THE-NOVEL-LIVES.json needs a "bones" list');
+  for (const bone of signpost.bones) {
     assert.ok(bone.title && bone.holds, 'each spreadsheet needs a title and what it holds');
     assert.ok(!bone.title.startsWith('OLD'), `${bone.title} is a retired copy`);
     assert.doesNotMatch(JSON.stringify(bone), /[A-Za-z0-9_-]{40,}/, 'no Google file id is written into this public file');
   }
-  assert.match(manuscript.order.join(' '), /rulings.*spreadsheets.*Doc/s, 'the order of authority is rulings, spreadsheets, Doc');
+  assert.match(signpost.order.join(' '), /rulings.*spreadsheets.*Doc/s, 'the order of authority is rulings, spreadsheets, Doc');
 });

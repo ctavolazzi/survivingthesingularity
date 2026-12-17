@@ -102,7 +102,7 @@ const load = (name) => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
 const page = () => {
   const protocol = load('bridge-protocol.json');
   const bridge = createBridge({ novel: load('novel.json'), compendium: load('compendium.json'), instances: load('instances.json') });
-  return bridgePage(bridge, protocol, { code: protocol.code });
+  return bridgePage(bridge, protocol, { code: protocol.code, signpost: JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8')) });
 };
 
 test('BRIDGE.md in the repository is what the data says today', () => {

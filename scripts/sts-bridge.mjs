@@ -21,7 +21,7 @@
 // This script reads files. It never calls Google and never writes to a Doc.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createBridge } from '../src/lib/novel/bridge.js';
-import { withManuscript } from '../src/lib/novel/manuscript.js';
+import { withSignpost } from '../src/lib/novel/signpost.js';
 import { planEdit, pendingSuggestions, verifyEdit, docIdentity } from '../src/lib/novel/docEdit.js';
 import { bridgePage, bridgeMarkdown, bridgeHtml } from '../src/lib/novel/bridgePage.js';
 
@@ -30,9 +30,9 @@ const load = (name) => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
 const novel = load('novel.json');
 const compendium = load('compendium.json');
 const protocol = load('bridge-protocol.json');
-const manuscriptFile = new URL('../WHERE-THE-NOVEL-LIVES.json', import.meta.url);
-const manuscript = JSON.parse(readFileSync(manuscriptFile, 'utf8'));
-const bridge = createBridge({ novel, compendium, instances: withManuscript(load('instances.json'), manuscript) });
+const signpostFile = new URL('../WHERE-THE-NOVEL-LIVES.json', import.meta.url);
+const signpost = JSON.parse(readFileSync(signpostFile, 'utf8'));
+const bridge = createBridge({ novel, compendium, instances: withSignpost(load('instances.json'), signpost) });
 const texts = () => Object.fromEntries(novel.sections.map((s) => [s.id, readFileSync(new URL(s.file, root), 'utf8')]));
 
 const [command, ...rest] = process.argv.slice(2);
@@ -45,13 +45,13 @@ const first = rest.find((a, i) => !a.startsWith('--') && !(rest[i - 1] ?? '').ma
 const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 
 function current() {
-  console.log(`VERSION: ${manuscript.version}`);
-  console.log(`WORDS:   ${manuscript.words} (${manuscript.kind === 'google-doc' ? 'a Google Doc, by exact title' : manuscript.kind})`);
-  console.log(`Set on ${manuscript.set}, in WHERE-THE-NOVEL-LIVES.json at the top of the repository.`);
-  if (manuscript.bones?.length) {
+  console.log(`VERSION: ${signpost.version}`);
+  console.log(`WORDS:   ${signpost.words} (${signpost.kind === 'google-doc' ? 'a Google Doc, by exact title' : signpost.kind})`);
+  console.log(`Set on ${signpost.set}, in WHERE-THE-NOVEL-LIVES.json at the top of the repository.`);
+  if (signpost.bones?.length) {
     console.log('');
     console.log('BONES (the spreadsheets decide the story; the Doc is the words on top). Read these first:');
-    for (const b of manuscript.bones) console.log(`  - ${b.title}`);
+    for (const b of signpost.bones) console.log(`  - ${b.title}`);
     console.log('Where the Doc and a spreadsheet disagree, the Doc is what changes. His rulings beat both.');
   }
   return 0;
@@ -64,7 +64,7 @@ function setCurrent() {
     return 1;
   }
   const today = new Date().toISOString().slice(0, 10);
-  const next = { ...manuscript, version, words: title, set: today };
+  const next = { ...signpost, version, words: title, set: today };
   // Keep the map of copies in step. By default the Doc is the same one, renamed or
   // moved to a new version. With --new-doc it is a new Doc and the old one stays listed.
   const map = load('instances.json');
@@ -73,9 +73,9 @@ function setCurrent() {
   } else {
     for (const c of map.instances) if (c.current) c.title = title;
   }
-  const out = withManuscript(map, next);
-  for (const c of out.instances) if (c.id === 'manuscript-source') c.id = `doc-${version}-manuscript`;
-  writeFileSync(manuscriptFile, `${JSON.stringify(next, null, 2)}\n`);
+  const out = withSignpost(map, next);
+  for (const c of out.instances) if (c.id === 'words-doc') c.id = `doc-${version}-manuscript`;
+  writeFileSync(signpostFile, `${JSON.stringify(next, null, 2)}\n`);
   writeFileSync(new URL('instances.json', root), `${JSON.stringify(out, null, 2)}\n`);
   console.log(`VERSION: ${version}\nWORDS:   ${title}`);
   console.log('Written to WHERE-THE-NOVEL-LIVES.json and the map of copies. Now: rename the Doc to match if it does not,');
@@ -213,7 +213,7 @@ function quotes(file) {
 }
 
 function exportPage(format) {
-  const page = bridgePage(bridge, protocol, { code: protocol.code ?? null });
+  const page = bridgePage(bridge, protocol, { code: protocol.code ?? null, signpost });
   if (format === 'md') console.log(bridgeMarkdown(page));
   else if (format === 'html') console.log(bridgeHtml(page, flag('ids') ? readJson(flag('ids')) : {}));
   else {

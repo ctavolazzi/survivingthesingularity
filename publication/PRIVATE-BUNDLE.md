@@ -8,7 +8,7 @@ browser-friendly, offline reading guide. It explains extraction on phones and
 computers, PDF versus EPUB, importing into a reader, Kindle delivery, and access
 recovery. The same instructions remain available as plain-text Markdown.
 Its exact contents and hash are in the active `src/lib/data/bundleManifest.js`.
-The storage object has **not** been uploaded or remotely verified in this workspace.
+The storage object was rebuilt on 17 December 2026 (only the research PDF changed, re-typeset; its 227 source blocks were checked), uploaded to the private `downloads` bucket, and read back with matching size and SHA-256.
 
 ## Prepare and verify locally
 

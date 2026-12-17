@@ -14,14 +14,14 @@
  */
 export default Object.freeze({
   "schema": 1,
-  "generated_at": "2026-10-13T03:03:01Z",
+  "generated_at": "2026-12-17T02:59:12Z",
   "generator": "scripts/build_bonus.py",
   "bundle": {
     "root": "The-Precedent-File",
     "object": "research-bundle-book-v0.11.0.zip",
     "bucket": "downloads",
-    "bytes": 28280000,
-    "sha256": "8b437b324b076809b6a024396d098d06fe4ffb8ca5a4518b871945659504f7c1",
+    "bytes": 28281970,
+    "sha256": "e79bc926e2a4cdb396411c5633e57dd452f36201a18022948fc1a82a5668de5d",
     "entries": 11
   },
   "book": {
@@ -126,8 +126,8 @@ export default Object.freeze({
       "label": "The Precedent File, 31 cases (PDF)",
       "format": "pdf",
       "role": "primary",
-      "bytes": 89308,
-      "sha256": "b7abe6e954bcfade804084ecf92bff59f992de55206c9d0142cd05a0c7488b25"
+      "bytes": 91269,
+      "sha256": "8b7c247c4c8fd91faf1d906bd43485c39272d907ce0140f5513578f20a0ba323"
     },
     {
       "path": "The-Precedent-File/book/Surviving-the-Singularity.epub",

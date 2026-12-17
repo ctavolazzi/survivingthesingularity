@@ -160,3 +160,42 @@ the plan and bible files.
 - What happens to PR 44 against the book branch.
 - The buyers' PDF at edit 578, the preorder bundle, the sample, the large print page count, the ISBN.
 - The conflicts sheet's weight-3 rows that have no ruling.
+
+## Added after the readers finished
+
+Everything listed above as "handed to background readers" was then read in full by readers, every
+line. Claude read their short reports, not the full digests. What they reported:
+
+- **In the code, the book drives the spreadsheets, not the other way.** In `sheets_bridge.py`,
+  `sheets_agree.py`, `scene_sheet.py`, `story_checks.py`, `knowledge.py` and `problem_scenes.py` the
+  built `book.txt` is the input. Who knows what, scene dates, verdicts and object locations are typed
+  by hand inside the Python. A ruling changed in a Google Sheet does not reach these tools. This is
+  the opposite of the "spreadsheets are the bones" rule in `CLAUDE.md`.
+- `ops.py` has 1185 rows for edits 87 to 606, with no rows for 141, 151, 496 or 497. `checks.py` has
+  607 rows for edits 1 to 606, with none for 57. Later edits often undo earlier ones.
+- The last edit is 606 (Chapter 27, Marta and Elijah). It is not in the PDFs or the Doc. Next is 607.
+- The check and dataset tools read and report only. The exception is the old
+  `manuscript/tools/book.py`: `pull` overwrites the repository copy of the manuscript, `cast`
+  rewrites the character folders, `catchup` pushes character branches.
+- `final_check.py gate` fails while any finding has no verdict.
+- Several tools are pinned to old points: "V10, edit 501", "edit 494", sheets dated 27 and 29 Nov,
+  the file name `scene-sheet-2026-11-27.csv`, Chapter 11 as the first chapter in scope.
+- **RVH.** CT's ruling is logged at edits 469 to 473 and 487: Reuben's company and the buyer of Ma's
+  farm are "the same company", "no contradiction". Still on the page: Bidwell's "I have eleven
+  companies up there", Devendra's "RVH. That was us." and Reuben's "why I had to go and look". The
+  log marks these "not changed, and not asked again". `story_checks.py` requires Devendra's line and
+  marks "How is the buyer of Ma's farm Reuben's company?" as never answered. The conflicts file
+  lists it as R001 with no ruling.
+- CT, 26 Nov: Chapter 37 to the Epilogue stay. The work is Chapters 20 to 36. The plan for those
+  chapters is Claude's draft and was never logged as edits.
+- CT, 27 Nov (edit 234): Grace does not know about the arms until the table in Chapter 34. Lou,
+  Elijah and Praether know. The plan's section 10.6 still has Grace telling Marta, which that ruling
+  voids. Edit 178 puts the arms in the equipment shed in Chapter 37 while edit 230 leaves them in
+  Praether's barn.
+- Marta is the treasurer (465). Lou and Bidwell are no longer related (442). Lou paid the storage
+  unit (453).
+- Rosa: edit 576 gave "What does this mean?" to Irene so that "Sit down, Curtis" is Rosa's first
+  line; edit 580 then has Rosa say "What does that mean?" Flagged for CT, as is "Lou had cooked."
+- The character bible is older than the plan: no Ochoas, no Praether, and Denny never leaves.
+- Not read by anyone: `sheets-bridge.json`, the scene sheet CSV and the other data files the scripts
+  read.

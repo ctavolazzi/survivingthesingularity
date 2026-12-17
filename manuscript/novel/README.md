@@ -7,7 +7,14 @@ CT, 19 November 2026: "I'd like you to have version changes and the most current
 version in the GitHub repository with like a version history as well." "We need to have a version
 branch, just like version control for any software, but version control for a book."
 
-## Read this first: the book moved on 20 November
+## Read this first: the index
+
+**As of 17 December 2026, start with `SINGLE-SOURCE-OF-TRUTH.json` at the top of the repository.** It
+says which version is the book, which Doc holds the words, which spreadsheets hold the story, and
+which file answers which kind of question. Everything below this section is the record of earlier
+methods.
+
+## The book moved on 20 November
 
 **As of the evening of 22 November 2026 the current text is the Google Doc "StS Final Draft v4
 Surviving the Singularity."** It is not "FINAL StS Manuscript," and the copy in this folder is five

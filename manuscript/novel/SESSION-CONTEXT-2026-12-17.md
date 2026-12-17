@@ -18,7 +18,8 @@ Where it says "inferred", nobody checked.
 6. Work on the depth and details of the book. Show the plot lines for each character.
 7. Make the spreadsheets drive the manuscript: "The spreadsheets should be the bones. The manuscript
    words the dressings on top of those bones."
-8. Fix the bad name of `MANUSCRIPT.json` (now `WHERE-THE-NOVEL-LIVES.json`).
+8. Fix the bad name of `MANUSCRIPT.json` (it became `WHERE-THE-NOVEL-LIVES.json`, and on 17 Dec
+   was folded into `SINGLE-SOURCE-OF-TRUTH.json`).
 9. Walk through the sources of truth. "Do it again. What are you missing."
 10. "Read all of those files in full."
 11. "Read the code that drives the book." Save this context to the repo.
@@ -66,7 +67,8 @@ There are two systems that both claim to say where the book is, and they disagre
   branch copy the ruling column is empty and every status is "open".
 
 **The newer one** was made in this session on `claude/relaxed-gates-01dn7z` (draft PR 44), from
-`main`, without knowledge of the first: `WHERE-THE-NOVEL-LIVES.json` (version `v12`, five spreadsheet
+`main`, without knowledge of the first: `WHERE-THE-NOVEL-LIVES.json` (since 17 Dec
+`SINGLE-SOURCE-OF-TRUTH.json`; version `v12`, five spreadsheet
 titles as `bones`, the Doc "StS v12 manuscript, editable" as `words`), `src/lib/novel/signpost.js`,
 and changes to the bridge script, page, protocol, tests and `CLAUDE.md`.
 
@@ -156,7 +158,7 @@ the plan and bible files.
 ## Open, and CT's to decide
 
 - What to do with the 14 unlogged suggestions in the Doc.
-- Which version variable wins: `book.json` (v11) or `WHERE-THE-NOVEL-LIVES.json` (v12).
+- Which version variable wins: `book.json` (v11) or `SINGLE-SOURCE-OF-TRUTH.json` (v12).
 - What happens to PR 44 against the book branch.
 - The buyers' PDF at edit 578, the preorder bundle, the sample, the large print page count, the ISBN.
 - The conflicts sheet's weight-3 rows that have no ruling.
@@ -199,3 +201,24 @@ line. Claude read their short reports, not the full digests. What they reported:
 - The character bible is older than the plan: no Ochoas, no Praether, and Denny never leaves.
 - Not read by anyone: `sheets-bridge.json`, the scene sheet CSV and the other data files the scripts
   read.
+
+## Added on 17 Dec: the single source of truth
+
+CT: "create a new file called single source of truth ... something that you can refer to from now
+on", so that a complex question is answered by looking in one file for where the answer is, and not
+by reading the book.
+
+- Claude then read `sheets-bridge.json` and the scene sheet in full, the guides on the book branch
+  (`REFERENCE.md`, `SHEETS-BRIDGE.md`, the novel README, the reconcile and cast READMEs), the columns
+  and first row of every data sheet, the opening of every document, the summary of every tool, and
+  what each of the 43 character branches holds.
+- `SINGLE-SOURCE-OF-TRUTH.json` at the top of the repository is the result. It replaces
+  `WHERE-THE-NOVEL-LIVES.json` and keeps its `version`, `bones` and `words`. It adds `state`, `ask`
+  (which files answer which kind of question), `chapters` (all 135 scenes), `people` (43 branches)
+  and `files` (126 entries, each marked `full`, `digest` or `head` for how well it was read).
+- `node scripts/sts-bridge.mjs truth-check` confirms every file named is where the index says:
+  322 paths, 0 missing. The bridge tests pass, 42 of 42. The site builds.
+- Each character branch has a `lines.md`: every line that person says, by chapter, at edit 606.
+- Limits: `chapters` is the scene sheet at edit 578. Most `files` entries were read at `head` or
+  `digest` depth. The files it points to are on the book branch and the character branches, which
+  are not merged into `main`.

@@ -23,15 +23,16 @@ of the current book. Do not describe URL/image resolution as factual support.
 
 The next version of the book is a novel. It is not the text in `src/lib/data/book/`.
 
-**The facts that come first live in one file: `MANUSCRIPT.json` at the top of the repository.**
-`version` is the version of the book right now. `source` is the one file that is edited, the
-source of truth for the manuscript (a Google Doc, named by its exact title). Read them with
+**The facts that come first live in one file: `WHERE-THE-NOVEL-LIVES.json` at the top of the repository.**
+It holds no story. It is a signpost that names where the story lives. `version` is the version of
+the book right now. `bones` are the spreadsheets that are the source of truth for the story. `words`
+is the one Google Doc whose prose is edited, named by its exact title. Read them with
 `node scripts/sts-bridge.mjs current`. Do not work out the current copy any other way: not from
 memory, an older note, a branch, or the newest-looking file in Drive. If the Doc with that title
 cannot be found, stop and ask him.
 
 **The spreadsheets are the bones. The words in the Doc are the dressing on them.**
-`MANUSCRIPT.json` lists them under `bones`, by exact title, and `current` prints them. The order of
+`WHERE-THE-NOVEL-LIVES.json` lists them under `bones`, by exact title, and `current` prints them. The order of
 authority is: his rulings, then the spreadsheets, then the character folders and notes, then the Doc.
 
 - Before any audit, summary, plot line, character answer or edit, open the spreadsheets that bear on
@@ -44,14 +45,14 @@ authority is: his rulings, then the spreadsheets, then the character folders and
 - Each spreadsheet's title says which edit it was made at. If that is behind the Doc, say so with
   every answer that leans on it.
 - If a spreadsheet with a listed title cannot be found, stop and ask him. When one is renamed or
-  replaced, change its title in `MANUSCRIPT.json` in the same commit.
+  replaced, change its title in `WHERE-THE-NOVEL-LIVES.json` in the same commit.
 
 - When a new version or a new Doc becomes the book, run
   `node scripts/sts-bridge.mjs set-current VERSION "TITLE"` (add `--new-doc` if it is a new Doc and
   not a rename), then `node scripts/sts-bridge.mjs export md > manuscript/novel/BRIDGE.md`, and
   commit. Rename the Doc to match. Never rename the Doc alone.
 - `manuscript/novel/BRIDGE.md` lists every other copy and gives the one way to change the
-  manuscript. `node scripts/sts-bridge.mjs status` shows the two facts and marks one copy CURRENT.
+  manuscript. `node scripts/sts-bridge.mjs status` shows the version and the Doc and marks one copy CURRENT.
 - To change the manuscript: read the current Doc fresh with the Docs connector, then
   `node scripts/sts-bridge.mjs edit READ.json --find "old words" --replace "new words"`. It checks
   that the passage appears exactly once and prints the request to send. Changes go in as

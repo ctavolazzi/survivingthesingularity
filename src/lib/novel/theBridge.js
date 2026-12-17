@@ -7,7 +7,7 @@
 import novel from '$lib/data/novel/novel.json';
 import compendium from '$lib/data/novel/compendium.json';
 import instances from '$lib/data/novel/instances.json';
-import manuscript from '../../../MANUSCRIPT.json';
+import manuscript from '../../../WHERE-THE-NOVEL-LIVES.json';
 import { createBridge } from './bridge.js';
 import { withManuscript } from './manuscript.js';
 import { loadSectionMarkdown } from './novelContent.js';

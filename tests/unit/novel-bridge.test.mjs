@@ -122,8 +122,8 @@ test('each "First seen" fact names the section where the entry is first named', 
 
 test('status() says which copy is the book and how far each other copy is behind', () => {
   const bridge = createBridge(data());
-  const manuscript = JSON.parse(readFileSync(new URL('../../MANUSCRIPT.json', import.meta.url), 'utf8'));
-  assert.equal(bridge.current().title, manuscript.source);
+  const manuscript = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
+  assert.equal(bridge.current().title, manuscript.words);
   const byId = Object.fromEntries(bridge.status().map((s) => [s.id, s]));
   assert.equal(byId[bridge.current().id].behind, 0);
   // Older copies are counted back from the current version, one step for each version between.
@@ -140,27 +140,27 @@ test('no Google Doc id is written into the map', () => {
   assert.doesNotMatch(raw, /docs\.google\.com/);
 });
 
-test('MANUSCRIPT.json decides which copy is the book', () => {
-  const manuscript = JSON.parse(readFileSync(new URL('../../MANUSCRIPT.json', import.meta.url), 'utf8'));
-  assert.ok(manuscript.version && manuscript.source);
+test('WHERE-THE-NOVEL-LIVES.json decides which copy is the book', () => {
+  const manuscript = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
+  assert.ok(manuscript.version && manuscript.words);
   const raw = load('instances.json').instances.find((c) => c.current);
-  assert.equal(raw.title, manuscript.source, 'instances.json and MANUSCRIPT.json name different copies: run set-current');
+  assert.equal(raw.title, manuscript.words, 'instances.json and WHERE-THE-NOVEL-LIVES.json name different copies: run set-current');
   assert.equal(raw.holds, manuscript.version);
   const map = withManuscript(load('instances.json'), manuscript);
   const bridge = createBridge({ ...data(), instances: map });
   assert.deepEqual(bridge.check(), []);
-  assert.equal(bridge.current().title, manuscript.source);
+  assert.equal(bridge.current().title, manuscript.words);
   assert.equal(bridge.current().holds, manuscript.version);
   // A title the map has never seen still becomes the one current copy.
-  const moved = createBridge({ ...data(), instances: withManuscript(load('instances.json'), { version: 'v13', source: 'A new Doc' }) });
+  const moved = createBridge({ ...data(), instances: withManuscript(load('instances.json'), { version: 'v13', words: 'A new Doc' }) });
   assert.deepEqual(moved.check(), []);
   assert.equal(moved.current().title, 'A new Doc');
   assert.equal(moved.status().filter((c) => c.current).length, 1);
 });
 
-test('MANUSCRIPT.json names the spreadsheets that drive the book', () => {
-  const manuscript = JSON.parse(readFileSync(new URL('../../MANUSCRIPT.json', import.meta.url), 'utf8'));
-  assert.ok(Array.isArray(manuscript.bones) && manuscript.bones.length > 0, 'MANUSCRIPT.json needs a "bones" list');
+test('WHERE-THE-NOVEL-LIVES.json names the spreadsheets that drive the book', () => {
+  const manuscript = JSON.parse(readFileSync(new URL('../../WHERE-THE-NOVEL-LIVES.json', import.meta.url), 'utf8'));
+  assert.ok(Array.isArray(manuscript.bones) && manuscript.bones.length > 0, 'WHERE-THE-NOVEL-LIVES.json needs a "bones" list');
   for (const bone of manuscript.bones) {
     assert.ok(bone.title && bone.holds, 'each spreadsheet needs a title and what it holds');
     assert.ok(!bone.title.startsWith('OLD'), `${bone.title} is a retired copy`);

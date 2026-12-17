@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // The bridge from the command line. Run from anywhere in the repository.
 //
-//   node scripts/sts-bridge.mjs current                the version of the book and the file that is edited (MANUSCRIPT.json)
+//   node scripts/sts-bridge.mjs current                which version, which Doc holds the words, which spreadsheets hold the story (WHERE-THE-NOVEL-LIVES.json)
 //   node scripts/sts-bridge.mjs set-current VERSION "TITLE" [--new-doc]
 //                                                      change those two, when a new version or a new Doc becomes the book
 //   node scripts/sts-bridge.mjs status                 every copy of the book and which one is the book right now
@@ -30,7 +30,7 @@ const load = (name) => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
 const novel = load('novel.json');
 const compendium = load('compendium.json');
 const protocol = load('bridge-protocol.json');
-const manuscriptFile = new URL('../MANUSCRIPT.json', import.meta.url);
+const manuscriptFile = new URL('../WHERE-THE-NOVEL-LIVES.json', import.meta.url);
 const manuscript = JSON.parse(readFileSync(manuscriptFile, 'utf8'));
 const bridge = createBridge({ novel, compendium, instances: withManuscript(load('instances.json'), manuscript) });
 const texts = () => Object.fromEntries(novel.sections.map((s) => [s.id, readFileSync(new URL(s.file, root), 'utf8')]));
@@ -46,8 +46,8 @@ const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 
 function current() {
   console.log(`VERSION: ${manuscript.version}`);
-  console.log(`SOURCE:  ${manuscript.source} (${manuscript.kind === 'google-doc' ? 'a Google Doc, by exact title' : manuscript.kind})`);
-  console.log(`Set on ${manuscript.set}, in MANUSCRIPT.json at the top of the repository.`);
+  console.log(`WORDS:   ${manuscript.words} (${manuscript.kind === 'google-doc' ? 'a Google Doc, by exact title' : manuscript.kind})`);
+  console.log(`Set on ${manuscript.set}, in WHERE-THE-NOVEL-LIVES.json at the top of the repository.`);
   if (manuscript.bones?.length) {
     console.log('');
     console.log('BONES (the spreadsheets decide the story; the Doc is the words on top). Read these first:');
@@ -64,7 +64,7 @@ function setCurrent() {
     return 1;
   }
   const today = new Date().toISOString().slice(0, 10);
-  const next = { ...manuscript, version, source: title, set: today };
+  const next = { ...manuscript, version, words: title, set: today };
   // Keep the map of copies in step. By default the Doc is the same one, renamed or
   // moved to a new version. With --new-doc it is a new Doc and the old one stays listed.
   const map = load('instances.json');
@@ -77,8 +77,8 @@ function setCurrent() {
   for (const c of out.instances) if (c.id === 'manuscript-source') c.id = `doc-${version}-manuscript`;
   writeFileSync(manuscriptFile, `${JSON.stringify(next, null, 2)}\n`);
   writeFileSync(new URL('instances.json', root), `${JSON.stringify(out, null, 2)}\n`);
-  console.log(`VERSION: ${version}\nSOURCE:  ${title}`);
-  console.log('Written to MANUSCRIPT.json and the map of copies. Now: rename the Doc to match if it does not,');
+  console.log(`VERSION: ${version}\nWORDS:   ${title}`);
+  console.log('Written to WHERE-THE-NOVEL-LIVES.json and the map of copies. Now: rename the Doc to match if it does not,');
   console.log('run `node scripts/sts-bridge.mjs export md > manuscript/novel/BRIDGE.md`, and commit all three.');
   return 0;
 }

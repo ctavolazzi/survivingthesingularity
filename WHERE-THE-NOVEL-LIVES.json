@@ -1,14 +1,12 @@
 {
+  "note": "A signpost. It holds no story: it names where the story lives. `version` is the version of the book right now. `bones` are the spreadsheets that are the source of truth for what happens. `words` is the one Google Doc whose prose is edited: the dressing on the bones. Everything is named by its exact title (this repository is public, so ids stay out). Change version and words with `node scripts/sts-bridge.mjs set-current VERSION \"TITLE\"`, never by renaming the Doc alone. When a spreadsheet is renamed or replaced, change its title here in the same commit.",
   "version": "v12",
-  "source": "StS v12 manuscript, editable",
-  "kind": "google-doc",
   "set": "2026-12-16",
-  "note": "The top-level facts about the novel. `version` is the version of the book right now. `source` is the one file whose words are edited. `bones` are the spreadsheets that decide what the story is: the words in `source` are the dressing on them. Each is named by its exact title (this repository is public, so ids stay out). Change version and source with `node scripts/sts-bridge.mjs set-current VERSION \"TITLE\"`, never by renaming the Doc alone. When a spreadsheet is renamed or replaced, change its title here in the same commit. Everything else (the bridge, the map of copies, the site) reads this file.",
   "order": [
     "The author's rulings, wherever he gave them: they beat everything below.",
     "The bones: the spreadsheets listed here.",
     "The character folders in manuscript/novel/characters/ and the character notes in Drive.",
-    "The words in the source Doc."
+    "The words in the Doc."
   ],
   "bones": [
     {
@@ -31,5 +29,7 @@
       "title": "Surviving the Singularity: problems worked out on the page (edits 1 to 578)",
       "holds": "Problems already found and how the page settled them. Check here before calling anything broken."
     }
-  ]
+  ],
+  "words": "StS v12 manuscript, editable",
+  "kind": "google-doc"
 }

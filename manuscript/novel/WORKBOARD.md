@@ -15,7 +15,7 @@ Where the files are: [`BRIDGE.md`](BRIDGE.md), or the Drive page "sts-bridge: re
 
 ## Working now
 
-**The book right now is named in `MANUSCRIPT.json` at the top of the repository** (16 December: v12, the
+**The book right now is named in `WHERE-THE-NOVEL-LIVES.json` at the top of the repository** (16 December: v12, the
 Google Doc "StS v12 manuscript, editable"). Run `node scripts/sts-bridge.mjs current`. Everything below
 this section describes v4 on 23 November and is history.
 

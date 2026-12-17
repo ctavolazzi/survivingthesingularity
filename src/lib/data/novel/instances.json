@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-16",
-  "note": "Every copy of the novel, which version each one holds, and what it was made from. Google Docs are named by title only: this repository is public, so their ids stay out of it. `holds` is what was recorded on the asOf date. `checked` says how that was established, or that it was not. Which copy is current is not decided here: MANUSCRIPT.json at the top of the repository names the version and the source of truth, and the bridge marks that copy current.",
+  "note": "Every copy of the novel, which version each one holds, and what it was made from. Google Docs are named by title only: this repository is public, so their ids stay out of it. `holds` is what was recorded on the asOf date. `checked` says how that was established, or that it was not. Which copy is current is not decided here: WHERE-THE-NOVEL-LIVES.json at the top of the repository names the version and the source of truth, and the bridge marks that copy current.",
   "versions": [
     "2026-11-19",
     "final",

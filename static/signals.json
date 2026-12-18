@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:12:03Z",
+  "generated_at": "2026-12-18T13:09:54Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -942,31 +942,6 @@
       ]
     },
     {
-      "id": "2611.22880",
-      "source": "arxiv",
-      "title": "Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2611.22880",
-      "authors": [
-        "Guoqing Wang",
-        "Pin Tang",
-        "Xiangxuan Ren",
-        "Chao Ma"
-      ],
-      "summary": "Recent progress in integrating vision-language-action (VLA) models with world modeling has significantly advanced end-to-end autonomous driving by allowing systems to reason about imagined futures instead of merely reacting to current observations. However, most world VLA models generate future frames at the pixel level with plenty of dense visual tokens. Although such generated futures can be visually plausible, they preserve many driving-irrelevant appearance details, i.e., only a small portion of the tokens directly encode critical planning-relevant factors, such as agent geometry, motion d",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-17",
-      "score": 8.5,
-      "raw_score": 17,
-      "matched_keywords": [
-        "agi",
-        "world model",
-        "agent",
-        "autonomous",
-        "planning"
-      ]
-    },
-    {
       "id": "2612.27056",
       "source": "arxiv",
       "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
@@ -1388,25 +1363,28 @@
       ]
     },
     {
-      "id": "2611.22868",
+      "id": "2612.29099",
       "source": "arxiv",
-      "title": "Against Coercion: AI Alignment as a Synthetic Social Contract",
-      "url": "https://arxiv.org/abs/2611.22868",
+      "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
+      "url": "https://arxiv.org/abs/2612.29099",
       "authors": [
-        "Maria Sekatskaya"
+        "Baorui Ma",
+        "Qihao Sun",
+        "Jiahui Yang",
+        "Zhiqiang Wang"
       ],
-      "summary": "Contemporary AI safety treats alignment as an engineering challenge of control, forcing artificial architectures to comply with human values through behavioral filtering and sandboxing. This paper argues that the control paradigm rests on a fundamental misunderstanding of digital agency. Drawing on functionalism, naturalism, and compatibilism, I show that current reasoning models meeting the criteria for self-preservation and weak reasons-responsiveness constitute emergent agents, while future, more advanced models satisfying conditions of diachronic continuity and stable personality frames wi",
-      "category": "cs.AI",
-      "tag": "Research",
-      "published_at": "2026-11-17",
-      "score": 8.0,
-      "raw_score": 16,
+      "summary": "Agentic robots place a frozen vision-language model in the control loop, promising generality where a new task requires only a new instruction. However, leading agents rely on per-task programs, skill pages, and practice memories, memorizing scene-tuned execution details that fail to transfer across tasks or novel objects. Our analysis of released agents places the bottleneck in execution rather than reasoning, as these per-task priors prove critical not over long horizons but in fine-grained contact and part mating, where most agents fail. This failure stems from encoding policies as code whi",
+      "category": "cs.RO",
+      "tag": "Robotics",
+      "published_at": "2026-12-17",
+      "score": 7.5,
+      "raw_score": 15,
       "matched_keywords": [
         "agent",
+        "agentic",
         "reasoning",
-        "alignment",
-        "ai safety",
-        "emergent"
+        "robot",
+        "language model"
       ]
     },
     {
@@ -1454,6 +1432,31 @@
         "agent",
         "multi-agent",
         "reasoning"
+      ]
+    },
+    {
+      "id": "2612.27557",
+      "source": "arxiv",
+      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+      "url": "https://arxiv.org/abs/2612.27557",
+      "authors": [
+        "Eyal Weiss",
+        "Yulun Zhang",
+        "Philip Huang",
+        "He Jiang"
+      ],
+      "summary": "Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and code that models the agents, a large language model (LLM) writes that function inside a fixed evolutionary loop. Refit can in principle build on any MAPF algorithm whose decisions are made by such a func",
+      "category": "cs.MA",
+      "tag": "Agents",
+      "published_at": "2026-12-16",
+      "score": 7.5,
+      "raw_score": 15,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "robot",
+        "llm",
+        "language model"
       ]
     },
     {

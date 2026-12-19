@@ -258,8 +258,11 @@ against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 - **Brought up to edit 606 in GitHub on 19 Dec:** the scene sheet (rows 136 to 139 are new), the story checks (calendar,
   conversations, desires, money, objects, plants, senses, knowledge), the problems sheet and the character arcs sheet.
   `scene_sheet.py check` passes on structure, words and openings.
-- **Not done:** the map (`rising-falling-2026-11-29`: no rows for scenes 136 to 139, its links and line pointers are
-  at edit 578, and scene 125's row still scores the whole dinner); the Chapter 17 Sunday sheet; all five workbooks in
+- **The map, later on 19 Dec** (`rising-falling-2026-11-29`, GitHub only): rows for scenes 136 to 139, scene 125
+  rewritten for the dinner up to the video (139 keeps the scores 125 had), scene 126 without the phone, the Curve and
+  its chart run to 138 scenes, links and `Line` pointers at edit 606. The six new or changed scores are one reader's,
+  by the rule on the map's last tab, with no second reader: CT has not seen them. The Gaps tab was not recounted.
+- **Not done:** the Chapter 17 Sunday sheet; all five workbooks in
   Drive (each still holds edit 578); `verify.py` and `EDITS-status.md` for 579 to 606; the Drive mirror of the edit
   list; the free sample. Edit 606 is not in the Doc or the PDFs.
 

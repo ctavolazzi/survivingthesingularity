@@ -3057,11 +3057,6 @@
         "person": "Wren",
         "want": "some things kept for people, not given to machines",
         "quote": "I just think some things are meant to be done by people."
-      },
-      {
-        "person": "Elijah",
-        "want": "to do something about the machines",
-        "quote": "He had come north to do something about it"
       }
     ],
     "turn": "Lou asks why Elijah is on his knees in the tomatoes if the machine is already decided, and Elijah has no answer."
@@ -4988,6 +4983,68 @@
     "turn": "Marta cuts Elijah off twice and sends him to shower, and he goes off blushing."
   },
   {
+    "sheet": 136,
+    "chapter": "Ch 27",
+    "people": [
+      "Elijah",
+      "Marta"
+    ],
+    "wants": [
+      {
+        "person": "Elijah",
+        "want": "not to mess things up where he works",
+        "quote": "I'm not going to bite the hand that feeds me."
+      },
+      {
+        "person": "Elijah",
+        "want": "to be told he is right that men are evil",
+        "quote": "That's all I'm trying to say."
+      },
+      {
+        "person": "Marta",
+        "want": "him to stop putting his pain on everyone around him",
+        "quote": "It is a mistake to project your pain out onto everyone around you."
+      },
+      {
+        "person": "Marta",
+        "want": "her peace without what it cost",
+        "quote": "I wish the peace I have here didn't come with such a painful price tag."
+      }
+    ],
+    "turn": "from 'Men are evil' to 'Not all men are evil'; the first he has seen of this side of Marta"
+  },
+  {
+    "sheet": 137,
+    "chapter": "Ch 27",
+    "people": [
+      "Elijah",
+      "Grace"
+    ],
+    "wants": [
+      {
+        "person": "Grace",
+        "want": "to know whether he likes what she made",
+        "quote": "You like it?"
+      },
+      {
+        "person": "Grace",
+        "want": "to make something with the tool she was afraid of",
+        "quote": "I couldn't have done this without it, and I'm pretty happy with the result."
+      },
+      {
+        "person": "Elijah",
+        "want": "her to stop calling her art a silly little thing",
+        "quote": "I don't know who convinced you that it was, but they were wrong."
+      },
+      {
+        "person": "Elijah",
+        "want": "to tell her he loves her, and gets as far as her art",
+        "quote": "I love your art"
+      }
+    ],
+    "turn": "from 'some silly little thing' to 'I love your art'; from Grace against the machines to making something with Rod Code"
+  },
+  {
     "sheet": 89,
     "chapter": "Ch 27",
     "people": [
@@ -6894,6 +6951,63 @@
     "chapter": "Ch 38",
     "people": [
       "Curtis",
+      "Frank",
+      "Grace",
+      "Irene",
+      "Lou",
+      "Patricia",
+      "Priya",
+      "Rosa"
+    ],
+    "wants": [
+      {
+        "person": "Lou",
+        "want": "Elijah's place kept at the table",
+        "quote": "He's got a place."
+      },
+      {
+        "person": "Curtis",
+        "want": "Lou to accept that Elijah is not coming",
+        "quote": "He's not coming."
+      },
+      {
+        "person": "Lou",
+        "want": "a place kept for Elijah at the table",
+        "quote": "He's got a place."
+      },
+      {
+        "person": "Rosa",
+        "want": "to know what the warning means",
+        "quote": "What does that mean?"
+      }
+    ],
+    "turn": "from grace at one table to every phone going off at once"
+  },
+  {
+    "sheet": 138,
+    "chapter": "Ch 38",
+    "people": [
+      "Elijah"
+    ],
+    "wants": [
+      {
+        "person": "Elijah",
+        "want": "not to talk to anybody on this drive",
+        "quote": "He didn't want to talk to anybody."
+      },
+      {
+        "person": "Elijah",
+        "want": "not to know what the phone wants",
+        "quote": "Don't want to know what that's about."
+      }
+    ],
+    "turn": "from reachable to phone off, on the night it comes"
+  },
+  {
+    "sheet": 139,
+    "chapter": "Ch 38",
+    "people": [
+      "Curtis",
       "Denny",
       "Frank",
       "Grace",
@@ -6911,18 +7025,8 @@
     "wants": [
       {
         "person": "Lou",
-        "want": "Elijah's place kept at the table",
-        "quote": "He's got a place."
-      },
-      {
-        "person": "Lou",
         "want": "the table to keep eating",
         "quote": "Somebody eat the damn squash."
-      },
-      {
-        "person": "Curtis",
-        "want": "Lou to accept that Elijah is not coming",
-        "quote": "He's not coming."
       },
       {
         "person": "Tyler",
@@ -7045,7 +7149,7 @@
         "quote": "It wants to run for office"
       }
     ],
-    "turn": "The machine's video splits the table, Patricia confesses her daily use, Curtis sits back down, the table says the Lord's Prayer, and Grace sings 'The Weight' by the amp, types Come home and deletes it, then turns off Denny's live feed."
+    "turn": "from one table to four sides; from Grace closed to Grace reading his I love you too"
   },
   {
     "sheet": 126,
@@ -7074,11 +7178,6 @@
         "person": "Ma",
         "want": "Barry",
         "quote": "Barry?"
-      },
-      {
-        "person": "Elijah",
-        "want": "not to talk to anybody on this drive",
-        "quote": "He didn't want to talk to anybody."
       }
     ],
     "turn": "Elijah reads his mother the book, then shuts off the phone that keeps going off and goes into the Bear Flag."

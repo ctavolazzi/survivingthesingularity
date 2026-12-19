@@ -504,6 +504,14 @@
     {
       "file": "show-tell-gaps-2026-11-29.csv",
       "why": "pass three's show-don't-tell places where the narration tells and nothing on the page shows it (CT, 29 Nov: \"let's also do a \\\"show don't tell\\\" check\"); made by revision_dataset.py"
+    },
+    {
+      "file": "flat-scan-2026-11-30.csv",
+      "why": "flat_scan.py's ranking of the farm scenes at edit 580; a measure, no Drive copy"
+    },
+    {
+      "file": "reconcile/conflicts-2026-12-05.csv",
+      "why": "the conflicts sheet from the character branches (5 Dec); CT's rulings go in its ruling column; no Drive copy named here"
     }
   ],
   "pointers": [

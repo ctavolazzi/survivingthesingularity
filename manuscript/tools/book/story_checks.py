@@ -129,50 +129,54 @@ WHEN = """
 90|2026-10-31|The end of October 2026, two weeks after the pond: the harvest fire (edit 441)|stated
 91|2026-11-10|October to November 2026: the weeks after the pond; the morning in his T-shirt|stated
 92|2026-11-10|That afternoon, in the shop: Marta's look|stated
-93|2026-11-20|Friday 20 November 2026; Thanksgiving is the 26th|stated
-94|2026-12-05|Saturday 5 December 2026: the well|stated
-95|2026-12-15|December 2026: the storm|stated
-96|2027-01|January 2027: the grange kitchen|stated
-97|2027-01|January 2027: the annual meeting|worked
-98|2027-01|A few nights after|stated
-99|2027-02|The night before the county meeting|stated
-100|2027-02|The county meeting|worked
-101|2027-02|The third week of the apprenticeship|stated
-102|2027-02-12|February 2027, a Friday: the plan|stated
-103|2027-02-15|The Monday after, and two days later|stated
-104|2027-02-16|That week|stated
-105|2027-02-20|Saturday 20 February 2027: the tea|worked
-106|2027-02-21|Sunday 21 February: Marta, the brake|stated
-107|2027-02-28|Sunday 28 February, Monday 1 March (the pit), and that Friday|worked
-108|2027-03|March 2027, on the dairy|worked
-109|2027-03|March 2027: five small things|stated
-110|2027-03-28|Late March 2027|stated
-111|2027-04-01|The first of April 2027, the pit: Priya's ankle|stated
-112|2027-04-01|Thursday 1 April 2027 to the next Friday|stated
-113|2027-04-10|April to June 2027: the juniper|stated
-114|2027-06|June to Friday 9 July 2027|stated
-115|2027-07-09|Friday dinner, 9 July 2027; then the same evening|worked
-116|2027-07-16|The next Friday|stated
-117|2027-10-02|Early October 2027, a Saturday to Tuesday: the tractor|stated
-118|2027-10-11|The afternoon before the October meeting|stated
-119|2027-10-12|A Tuesday in the middle of October 2027: the meeting; then the same night|stated
-120|2027-10-13|Six the next morning|stated
-121|2027-10-13|That night|stated
-122|2027-10-23|The Saturday before the festival|stated
-123|2027-10-26|The Tuesday of festival week (edit 480)|stated
-124|2027-10-30|The last night of the festival: the fire|worked
-125|2027-11-01|The week after; he packs on Wednesday 10 November 2027 (edit 480)|worked
-126|2027-11-10|The same Wednesday|stated
-127|2027-11-10|The same Wednesday|stated
-128|2027-11-10|Two days south; the rose garden; Manny's|stated
-129|2027-11-15|Mid November 2027: Bidwell hears he left (edit 442)|worked
-130|2027-11-25|Thursday 25 November 2027|stated
-131|2027-11-23|Tuesday 23 to Thursday 25 November 2027; at six on Thanksgiving he drives to the Bear Flag with the phone off (edits 454, 462)|stated
-132|2027-11-25|Thanksgiving night, the Bear Flag|stated
-133|2027-11-25|The same night|stated
-134|2027-12|December 2027 to April 2028|stated
+93|2026-11-10|That evening, in the kitchen trailer: Marta, 'Men are evil' (edit 606)|stated
+94|2026-11-14|A few nights later: Grace's cyberdeck (edit 581)|stated
+95|2026-11-20|Friday 20 November 2026; Thanksgiving is the 26th|stated
+96|2026-12-05|Saturday 5 December 2026: the well|stated
+97|2026-12-15|December 2026: the storm|stated
+98|2027-01|January 2027: the grange kitchen|stated
+99|2027-01|January 2027: the annual meeting|worked
+100|2027-01|A few nights after|stated
+101|2027-02|The night before the county meeting|stated
+102|2027-02|The county meeting|worked
+103|2027-02|The third week of the apprenticeship|stated
+104|2027-02-12|February 2027, a Friday: the plan|stated
+105|2027-02-15|The Monday after, and two days later|stated
+106|2027-02-16|That week|stated
+107|2027-02-20|Saturday 20 February 2027: the tea|worked
+108|2027-02-21|Sunday 21 February: Marta, the brake|stated
+109|2027-02-28|Sunday 28 February, Monday 1 March (the pit), and that Friday|worked
+110|2027-03|March 2027, on the dairy|worked
+111|2027-03|March 2027: five small things|stated
+112|2027-03-28|Late March 2027|stated
+113|2027-04-01|The first of April 2027, the pit: Priya's ankle|stated
+114|2027-04-01|Thursday 1 April 2027 to the next Friday|stated
+115|2027-04-10|April to June 2027: the juniper|stated
+116|2027-06|June to Friday 9 July 2027|stated
+117|2027-07-09|Friday dinner, 9 July 2027; then the same evening|worked
+118|2027-07-16|The next Friday|stated
+119|2027-10-02|Early October 2027, a Saturday to Tuesday: the tractor|stated
+120|2027-10-11|The afternoon before the October meeting|stated
+121|2027-10-12|A Tuesday in the middle of October 2027: the meeting; then the same night|stated
+122|2027-10-13|Six the next morning|stated
+123|2027-10-13|That night|stated
+124|2027-10-23|The Saturday before the festival|stated
+125|2027-10-26|The Tuesday of festival week (edit 480)|stated
+126|2027-10-30|The last night of the festival: the fire|worked
+127|2027-11-01|The week after; he packs on Wednesday 10 November 2027 (edit 480)|worked
+128|2027-11-10|The same Wednesday|stated
+129|2027-11-10|The same Wednesday|stated
+130|2027-11-10|Two days south; the rose garden; Manny's|stated
+131|2027-11-15|Mid November 2027: Bidwell hears he left (edit 442)|worked
+132|2027-11-25|Thursday 25 November 2027|stated
+133|2027-11-25|At the same time, in his truck: Elijah turns his phone off (edit 580)|stated
+134|2027-11-25|The same dinner: the video, the table in four, the note in the amp (edit 580)|stated
+135|2027-11-23|Tuesday 23 to Thursday 25 November 2027; at six on Thanksgiving he drives to the Bear Flag (his phone goes off in Chapter 38 since edit 580)|stated
+136|2027-11-25|Thanksgiving night, the Bear Flag|stated
+137|2027-11-25|The same night|stated
+138|2027-12|December 2027 to April 2028|stated
 """
-BACK_ON_PURPOSE = {36, 48, 52, 56, 65, 66, 83, 131}  # book order as it stands at edit 489 (was keyed to an older count)  # scenes the book tells out of order
+BACK_ON_PURPOSE = {36, 48, 52, 56, 65, 66, 83, 135}  # book order as it stands at edit 606 (was keyed to an older count)  # scenes the book tells out of order
 
 
 def D(y, m, d):
@@ -245,8 +249,8 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
      lambda: (day(D(2026, 10, 31)) == "Saturday", "31 October 2026 is a Saturday, so 'the table the night before' is a Friday dinner, and the pond is about 17 October. The scene before it in the book runs to Friday 6 November, so the book steps back a week here (edit 441).")),
     ("His father is 'ten years gone' in September 2024, late February 2025 and November 2025", ["His father was ten years gone.", "My dad's been gone ten years.", "Elijah had signed a page at twenty-six"],
      lambda: (True, "He signed the trust after the funeral, at twenty-six (March 2014 to March 2015, with a mid March 1988 birthday). A death in late 2014 or early 2015 is about ten years before all three: Chapter 13, Chapter 15 (edit 434) and the fence (edit 458).")),
-    ("Thanksgiving night 2027: the video reaches the farm and Elijah's truck at once, and the old guys at the Bear Flag saw it 'an hour ago'", ["At six he tucked a copy in his jacket and took the truck.", "The phone started going off on the seat before he was out of the lot.", "They all went at once.", "While they bickered and argued on the farm about what to do", "They had seen it an hour ago, the same as everybody"],
-     lambda: (True, "Washington and California keep the same clock. The video lands a little after six, on every phone at the farm's table and on his seat; edit 462 ties the two. He drives the long way and talks with David first, so he watches it about an hour later, when the old guys, who never come in before seven, are at their game.")),
+    ("Thanksgiving night 2027: the video reaches the farm and Elijah's truck at once, and the old guys at the Bear Flag saw it 'an hour ago'", ["At six he tucked a copy in his jacket and took the truck.", "At the same time, Elijah's phone buzzed on the bench seat of his truck.", "all of the phones on the table buzzed at the same exact time.", "While they bickered and argued on the farm about what to do", "They had seen it an hour ago, the same as everybody"],
+     lambda: (True, "Washington and California keep the same clock. The video lands a little after six, on every phone at the farm's table and on his seat; edit 580 ties the two ('At the same time'). He drives the long way and talks with David first, so he watches it about an hour later, when the old guys, who never come in before seven, are at their game.")),
     ("A machine beat one of the best Go players 'eleven years back' from Thanksgiving 2027", ["A machine had beaten one of the best Go players alive eleven years back"],
      lambda: (2027 - 2016 == 11, "AlphaGo beat Lee Sedol in March 2016 (edit 457); November 2027 is eleven years and eight months on. The page names neither.")),
     ("Wes's 'is my stuff in that thing' is 'five years' back on Thanksgiving night 2027", ["In the band chat he scrolled back five years, to a text from Wes he had never really answered.", "Above the box, still, was Wes. is my stuff in that thing."],
@@ -259,8 +263,8 @@ CHECKS = [  # (what, [quotes], function -> (verdict, detail))
      lambda: (False, "The tractor scene is at least nine days before the mid October meeting, and the squash 'has to come in this week'; at the meeting and in festival week it is still in the field. (Already in the scene sheet audit.)")),
     ("The route's money runs to the coming June", ["The route lived on grants.", "\"The route's got no money past June.\""],
      lambda: (True, "It is October 2026 and the route is running: Elijah says it has no money past the coming June, and Grace says the same a few lines on. The narration said 'ran out in June' until edit 299 and 'would run out in June' until edit 553 (30 Nov), which cut the clause as a repeat.")),
-    ("TIGHT, NOT BROKEN: the board is 'ours' in April", ["Earlier that April the order had come", "The first design had already eaten the better part of a month", "In April Marta had run her finger along the drawing of that board", "I saw it in April."],
-     lambda: (None, "The order comes in April, the first design takes 'the better part of a month', and Marta and Tyler both place the finished board in April. It holds only if the order came in the first days of April; the build weekends then run into May, when the boxes ship.")),
+    ("TIGHT, NOT BROKEN: the board is 'ours' in April", ["Earlier that April the order had come", "The first design had already eaten the better part of a month", "I saw it in April."],
+     lambda: (None, "The order comes in April, the first design takes 'the better part of a month', and Tyler places the finished board in April (Marta's April line went out at edit 591). It holds only if the order came in the first days of April; the build weekends then run into May, when the boxes ship.")),
     ("FIXED (edit 362): route boxes are packed the night before the route", ["He told Grace on the Tuesday of festival week, in the packing shed, a little before midnight.", "They were building route boxes by hand."],
      lambda: (True, "The route runs on Wednesdays (edit 480) and the boxes are packed on the Tuesday night. It was 'the Monday of festival week' from edit 362, and Wednesday before that.")),
 ]
@@ -570,7 +574,7 @@ DESIRES = [
      "yes, for now", "\"It's Thanksgiving,\" he said to it. \"Here's ours.\""),
     ("Curtis", r"\bCurtis\b", "a fence against the unprepared", "That's who you plan for. That's who you fence out.",
      "to know who holds the plug; at the end, the internet cut", "Somebody needs to shut off our internet connection right now",
-     "on the ridge, Elijah is on his side of the fence", "You're just on this side of it.",
+     "on the ridge, Elijah is on his side of the fence", "Now I'm holding your rain fly. Still want the fence,",
      "no: it is in the walls", "It's in the walls. He put it in the walls."),
     ("Priya", r"\bPriya\b", "the measurement, not the picture", "What would you measure?",
      "the truth at thirty centimeters", "That's ours. That's the names column.",
@@ -1023,7 +1027,9 @@ PLANTS = {
     "Will his hidden AI board come out?": ("paid", "I gave it to a company in Iowa, and their machine did it in two nights"),
     "What will the county say about the shed?": ("paid", "By then Reuben's yellow tab had an answer stapled to it"),
     "Can anyone read what's inside the boxes?": ("same scene", "The last number on her whiteboard was still a zero."),
-    "If it's all decided, what is Elijah doing on his knees?": ("paid", "It was coming down a bed he'd just spent an hour holding straight."),
+    "If it's all decided, what is Elijah doing on his knees?": ("paid", "He looked at his hands, which were brown to the wrist."),
+    "When will he say I love you?": ("paid", "It said I love you too, in his handwriting, with his name under it."),
+    "What is he about to go do?": ("paid", "Behind the Bear Flag he turned the engine off and went in."),
     "Will the attention draw wingnuts?": ("paid", "We have a copy from the summer. They left the door open for a night."),
     "Is Elijah's AI-laid board to blame?": ("paid", "The part that cooked Lupe's plugs is the one it packed in tight against the motor driver."),
     "What goes wrong after five weeks?": ("same scene", "He didn't put it back."),

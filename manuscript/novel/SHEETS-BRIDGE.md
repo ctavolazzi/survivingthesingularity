@@ -98,6 +98,8 @@ Drive id `1GcbbKyCLdajeN6QeSEOXWrGsXjPD85hTJAh24mla8H4`; mode: in-place; made fr
 - `claude-words-dataset-2026-11-29.csv`: pass two, Claude's connective words, as a dataset (CT, 29 Nov: "Cut nothing: you are building a dataset of options, and I decide later"); made by cut_dataset.py --pass claude-words from claude-words-pass-2026-11-29/
 - `revision-dataset-2026-11-29.csv`: pass three, the revision pass, as a dataset: combine, swap, cut and tell-shown options over the whole book, with passes one and two and the 29 Nov cut list folded in (CT, 29 Nov: "streamlining scenes by combining things together to reduce overhead when it's possible, relevant, and worth doing"); made by revision_dataset.py from revision-pass-2026-11-29/
 - `show-tell-gaps-2026-11-29.csv`: pass three's show-don't-tell places where the narration tells and nothing on the page shows it (CT, 29 Nov: "let's also do a \"show don't tell\" check"); made by revision_dataset.py
+- `flat-scan-2026-11-30.csv`: flat_scan.py's ranking of the farm scenes at edit 580; a measure, no Drive copy
+- `reconcile/conflicts-2026-12-05.csv`: the conflicts sheet from the character branches (5 Dec); CT's rulings go in its ruling column; no Drive copy named here
 
 ## Bringing a workbook up to date
 

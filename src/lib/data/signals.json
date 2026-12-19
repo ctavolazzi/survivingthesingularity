@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:09:54Z",
+  "generated_at": "2026-12-19T13:09:16Z",
   "source": "arxiv",
   "item_count": 60,
   "items": [
@@ -484,33 +484,6 @@
         "robot",
         "robotics",
         "scaling"
-      ]
-    },
-    {
-      "id": "2611.25071",
-      "source": "arxiv",
-      "title": "FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification",
-      "url": "https://arxiv.org/abs/2611.25071",
-      "authors": [
-        "Meenakshi Rajpurohit",
-        "Anna Phan",
-        "Ravikumar Komandur Narayanan",
-        "Gunanidhi Ramakrishnan"
-      ],
-      "summary": "Large language models (LLMs) write fluent financial analyses but miscompute ratios, recall stale prices, and route questions to the wrong tool with high confidence. We ask which component should do each job in a financial question-answering assistant, and study it with FinVeriQA, an open-source multi-agent research prototype over SEC filings and live market data: a compact typed-decision model (Laya) routes each question and screens out advice requests, Python computes every number, retrieval and tools fetch evidence, Mistral-7B writes a cited answer, a code validator checks that cited IDs exi",
-      "category": "cs.MA",
-      "tag": "Agents",
-      "published_at": "2026-11-18",
-      "score": 9.5,
-      "raw_score": 19,
-      "matched_keywords": [
-        "agent",
-        "multi-agent",
-        "tool use",
-        "llm",
-        "language model",
-        "retrieval",
-        "job"
       ]
     },
     {
@@ -1338,31 +1311,6 @@
       ]
     },
     {
-      "id": "2611.24049",
-      "source": "arxiv",
-      "title": "A Hybrid RAG Framework for Deceptive Review Detection: Integrating RoBERTa-LoRA, FAISS-Based Retrieval, and LLM Reasoning",
-      "url": "https://arxiv.org/abs/2611.24049",
-      "authors": [
-        "Andrei Kostin",
-        "José Ángel Diaz-Garcia",
-        "Karel Gutiérrez-Batista"
-      ],
-      "summary": "The growth of deceptive online opinions poses a critical risk of misinformation and fraud. This paper proposes a Retrieval-Augmented Generation (RAG) system to automatically distinguish spam reviews. The architecture integrates RoBERTa with Low-Rank Adaptation (LoRA) classification, FAISS semantic vector retrieval, and a Large Language Model (LLM) for final reasoning. The system was evaluated across balanced and severely imbalanced real-world scenarios. Results demonstrate that five epochs of fine-tuning enable robust domain transfer, achieving an F1-score of 0.90 in cross-domain evaluation, o",
-      "category": "cs.CL",
-      "tag": "Research",
-      "published_at": "2026-11-18",
-      "score": 8.0,
-      "raw_score": 16,
-      "matched_keywords": [
-        "reasoning",
-        "deceptive",
-        "llm",
-        "language model",
-        "retrieval",
-        "rag"
-      ]
-    },
-    {
       "id": "2612.29099",
       "source": "arxiv",
       "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
@@ -1530,6 +1478,56 @@
         "tool-use",
         "reasoning",
         "llm"
+      ]
+    },
+    {
+      "id": "2612.29155",
+      "source": "arxiv",
+      "title": "Building Agentic Inference Platforms: The Case for Storage",
+      "url": "https://arxiv.org/abs/2612.29155",
+      "authors": [
+        "Jonathan Terner",
+        "Lei Pan",
+        "Vasily Tarasov",
+        "Radu Stoica"
+      ],
+      "summary": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and that working set can exceed the aggregate HBM and DRAM of the GPU fleet serving it. Scaling that capacity by adding GPU servers ties a memory problem to an accelerator purchase. A storage tier breaks that coupling, and a distributed one scales capacity and bandwidth without touching the compute footprint. This allows an e",
+      "category": "cs.AI",
+      "tag": "Research",
+      "published_at": "2026-12-17",
+      "score": 7.0,
+      "raw_score": 14,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "llm",
+        "scaling",
+        "rag"
+      ]
+    },
+    {
+      "id": "2612.28759",
+      "source": "arxiv",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.28759",
+      "authors": [
+        "Max Ruiz Luyten",
+        "Rahul Duggal",
+        "Tomas Pfister",
+        "Mihaela van der Schaar"
+      ],
+      "summary": "Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? Intuition suggests that additional agents, through specialized workflows and separate context windows, should improve performance by scaling test-time compute, dividing subtasks, and avoiding context contamination; we ask whether an optimized SAS can match those gains on modern backbones. We compare optimized SAS and MAS across reasoning, business automation, document research, and software engineering tasks with Claude Sonnet 4.6 and 5, Gemini 3.8 Flash, and Qwen3-235B. With the newest models tested (S",
+      "category": "cs.CL",
+      "tag": "Research",
+      "published_at": "2026-12-17",
+      "score": 7.0,
+      "raw_score": 14,
+      "matched_keywords": [
+        "agent",
+        "multi-agent",
+        "reasoning",
+        "scaling",
+        "automation"
       ]
     }
   ]

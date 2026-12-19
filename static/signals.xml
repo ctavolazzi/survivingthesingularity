@@ -5,7 +5,7 @@
     <link>https://survivingthesingularity.com/signals</link>
     <description>Algorithmically swept arXiv research ranked by singularity relevance. Not human-curated.</description>
     <language>en-us</language>
-   <lastBuildDate>Fri, 18 Dec 2026 13:09:54 +0000</lastBuildDate>
+   <lastBuildDate>Sat, 19 Dec 2026 13:09:16 +0000</lastBuildDate>
     <atom:link href="https://survivingthesingularity.com/signals.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination</title>
@@ -134,13 +134,6 @@
       <description>Agentic Robotics, in which foundation models act as coding agents to control robots through executable programs, has emerged as a compelling paradigm for embodied intelligence. Yet unlike software engineering, where massive executable environments power post-training, robotics remains constrained by... [Score: 9.5 | Flagged for: foundation model, agent, agentic, embodied, robot] Authors: Jinkun Liu, Yingze Wang, et al.</description>
     </item>
     <item>
-      <title>FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification</title>
-      <link>https://arxiv.org/abs/2611.25071</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.25071</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Large language models (LLMs) write fluent financial analyses but miscompute ratios, recall stale prices, and route questions to the wrong tool with high confidence. We ask which component should do each job in a financial question-answering assistant, and study it with FinVeriQA, an open-source mult... [Score: 9.5 | Flagged for: agent, multi-agent, tool use, llm, language model] Authors: Meenakshi Rajpurohit, Anna Phan, et al.</description>
-    </item>
-    <item>
       <title>Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments</title>
       <link>https://arxiv.org/abs/2612.26796</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.26796</guid>
@@ -216,6 +209,13 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2612.22936</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <description>Robot-use-agents (RUAs) built on multimodal large language models (MLLMs) can reason about tasks and generate control programs. However, manipulation tasks often involve complex physical interactions that are difficult to specify explicitly in natural language or code. Action foundation models learn... [Score: 8.5 | Flagged for: foundation model, agent, reasoning, robot, llm] Authors: Yuanzhe Ni, Zhangzheng Tu, et al.</description>
+    </item>
+    <item>
+      <title>Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation</title>
+      <link>https://arxiv.org/abs/2612.19032</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.19032</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an age... [Score: 8.5 | Flagged for: agi, foundation model, agent, agentic, robot] Authors: Juncheng Mu, Chengyu Bai, et al.</description>
     </item>
   </channel>
 </rss>

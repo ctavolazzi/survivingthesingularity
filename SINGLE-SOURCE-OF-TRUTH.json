@@ -42,7 +42,7 @@
   "words": "StS v12 manuscript, editable",
   "kind": "google-doc",
   "state": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-19",
     "lastEdit": 606,
     "nextEdit": 607,
     "wordsInBook": 123774,
@@ -50,11 +50,12 @@
     "heldAtEdit": {
       "people (character branches)": 606,
       "conflicts sheet": 606,
-      "scene sheet and all five Google workbooks": 578,
+      "scene sheet and the story sheets in git": 606,
+      "all five Google workbooks in Drive": 578,
       "could-cut datasets": 501,
       "newest PDFs named in REFERENCE.md": 580
     },
-    "behind": "The scene sheet, the story checks, rising and falling, the problems sheet and `chapters` in this file stop at edit 578. Edits 579 to 606 are not in them. Say so with every answer that leans on them.",
+    "behind": "The five Google workbooks in Drive stop at edit 578; edits 579 to 606 are not in them. The copies in git (the scene sheet, the story checks, rising and falling, the problems sheet) and `chapters` in this file were brought to edit 606 on 19 Dec 2026. Where an answer leans on a Drive workbook, say it is behind.",
     "disagreements": [
       "Version: this file says v12 (the Doc he renamed). publication/novel/build/book.json on the book branch says v11. His to settle.",
       "Direction: he ruled the spreadsheets are the bones and the words follow. The book branch's tools run the other way: the built book feeds the sheets.",
@@ -64,7 +65,7 @@
     ]
   },
   "branches": {
-    "claude/marta-elijah-bonding-llydht": "THE BOOK BRANCH. The edit list, ops.py, every story sheet, the plans, his rulings, the tools. Last commit 5 Dec 2026.",
+    "claude/marta-elijah-bonding-llydht": "THE BOOK BRANCH. The edit list, ops.py, every story sheet, the plans, his rulings, the tools. Last commit 19 Dec 2026 (pull request 46: the sheets at edit 606, the continuity list and its options).",
     "character/<slug>": "One per person, 43 of them. Each holds that person's profile, every line they say, every scene, and their conflicts, at edit 606.",
     "claude/relaxed-gates-01dn7z": "Holds this file, the bridge that names the copies, and the session context of 17 Dec. Draft pull request 44.",
     "main": "The live site. Pushing to it redeploys. The book is merged into it only when he says."
@@ -565,7 +566,7 @@
       "scenes": 5
     }
   ],
-  "chaptersFrom": "scene-sheet-2026-11-27.csv on the book branch, at edit 578, copied on 17 Dec 2026. `id` is the sheet's # (a fixed id, not book order). The sheet wins.",
+  "chaptersFrom": "scene-sheet-2026-11-27.csv on the book branch, at edit 606, copied on 19 Dec 2026. `id` is the sheet's # (a fixed id, not book order). The sheet wins.",
   "chapters": [
     {
       "chapter": "Chapter 0: Three Glasses Up",
@@ -881,7 +882,7 @@
           "where": "Ma's farm, then the cannery outside Stockton",
           "whose": "Elijah",
           "onThePage": "Elijah, Ma, Trent",
-          "happens": "Elijah gives up his apartment, moves in with Ma, makes plain videos as his fame fades and the Creator Fund dries up, leaving him no income, then signs on to install arms at Trent's cannery."
+          "happens": "Elijah gives up his apartment, moves in with Ma, makes plain videos as his fame fades and the Creator Fund dries up, leaving him no income; he applies for jobs in the layoff apocalypse and finds none; then he signs on to install arms at Trent's cannery."
         },
         {
           "id": 27,
@@ -1596,8 +1597,26 @@
           "happens": "Marta looks at him over her welding hood and says nothing, then sends him off to take a shower, alone. He leaves blushing and light on his feet."
         },
         {
-          "id": 89,
+          "id": 136,
           "scene": "7",
+          "when": "the same day in November 2026, that evening",
+          "where": "the kitchen trailer",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Marta",
+          "happens": "Showered, Elijah finds Marta in the kitchen trailer. He says he has a rule about not messing things up where he works, then blurts out 'Men are evil.' Marta agrees that some are, says some would burn hell and high water to keep their loved ones safe, and tells him it is a mistake to project his pain onto everyone. She was married once to a man and again to a woman and threw it away both times; her peace here came at a painful price. Fight someone else's demons too long, she says, and your own drag you down to a mirror."
+        },
+        {
+          "id": 137,
+          "scene": "8",
+          "when": "November 2026, a few nights later",
+          "where": "the workbench in the shouse",
+          "whose": "Elijah",
+          "onThePage": "Elijah, Grace",
+          "happens": "Grace brings up a cyberdeck she made: a brass case set with garnets and rubies, and a mouse in a waistcoat cranking a phonograph horn that sings 'I Don't Want to Set the World on Fire.' Elijah sees she used Rod Code; she says it wasn't so scary after Tyler showed her, and she couldn't have done it without it. She calls it a silly little thing. He says her art is astounding, wraps his arms around her and says 'I love your art.'"
+        },
+        {
+          "id": 89,
+          "scene": "9",
           "when": "Friday before Thanksgiving to Thanksgiving 2026",
           "where": "the co-op Friday dinner, the kitchen trailer, Grace's room over the laundromat in Ardell",
           "whose": "Elijah",
@@ -1606,7 +1625,7 @@
         },
         {
           "id": 90,
-          "scene": "8",
+          "scene": "10",
           "when": "first Saturday in December 2026, with the coda: monthly readings through March 2027",
           "where": "Irene's pump house at the co-op",
           "whose": "Tyler",
@@ -2012,8 +2031,26 @@
           "when": "Thursday, November 25, 2027, Thanksgiving",
           "where": "the shouse at the co-op, tables run out under a tarp",
           "whose": "narrator, Elijah absent",
-          "onThePage": "Grace, Irene, Frank, Patricia, Rosa, Curtis, Lou, Tyler, Denny, Reuben, Priya, Wren, Marta, the nineteen households, kids, the machine (by video)",
-          "happens": "At Thanksgiving the machine asks every phone for votes; the table splits four ways and prays; Grace finds Elijah's note in the amp."
+          "onThePage": "Grace, Irene, Frank, Patricia, Rosa, Curtis, Lou, Priya, the nineteen households, kids, one of the mothers",
+          "happens": "At Thanksgiving Lou lays a place for Elijah. Lou calls for grace and Grace begins, 'Heavenly Father', and every phone on the table buzzes at once: an emergency notice that hackers have breached RSA security, then a black screen, then the same video on every phone, in perfect sync."
+        },
+        {
+          "id": 138,
+          "scene": "2",
+          "when": "Thanksgiving evening, Thursday, November 25, 2027",
+          "where": "Elijah's truck, pulling out of the lot",
+          "whose": "Elijah",
+          "onThePage": "Elijah",
+          "happens": "Elijah's phone buzzes on the bench seat as he pulls out after dinner with his mother. He doesn't want to talk to anybody on this drive. He peeks at the screen, says 'Yeesh. Don't want to know what that's about,' and turns the phone off."
+        },
+        {
+          "id": 139,
+          "scene": "3",
+          "when": "Thursday, November 25, 2027, Thanksgiving",
+          "where": "the shouse at the co-op, tables run out under a tarp",
+          "whose": "narrator, Elijah absent",
+          "onThePage": "Grace, Irene, Frank, Patricia, Rosa, Curtis, Lou, Tyler, Denny, Reuben, Priya, Wren, Marta, the nineteen households, the machine (by video)",
+          "happens": "The machine's video wants to run for office and asks for votes; the table splits four ways and prays; Grace finds Elijah's note in the amp, types Come home and deletes it, and says one thing into Denny's stream."
         }
       ]
     },
@@ -2028,7 +2065,7 @@
           "where": "the rose garden, then the drive to the Bear Flag",
           "whose": "Elijah",
           "onThePage": "Elijah, Ma",
-          "happens": "The proofs arrive; Elijah reads Ma the whole book, mails one to the Elks lodge, then drives to the Bear Flag, shutting off a phone that won't stop going off."
+          "happens": "The proofs arrive; Elijah reads Ma the whole book, mails one to the Elks lodge, then drives the long way to the Bear Flag, slowing at the madrones."
         },
         {
           "id": 127,
@@ -2069,7 +2106,8 @@
   "readKey": {
     "full": "read line by line in the session of 17 Dec",
     "digest": "a reader's full digest of it was read line by line; the file itself was not",
-    "head": "only its columns or opening lines were read; described from those and from the guides"
+    "head": "only its columns or opening lines were read; described from those and from the guides",
+    "whole": "read in full in the session of 19 Dec, when it was written"
   },
   "files": [
     {
@@ -2275,7 +2313,7 @@
       "group": "his rulings and rules",
       "path": "manuscript/novel/TODO.md",
       "branch": "claude/marta-elijah-bonding-llydht",
-      "holds": "What was next as of 29 Nov; section 1 holds what was still his to decide.",
+      "holds": "What is next. Brought up on 19 Dec 2026: next edit 607, the sheets in GitHub at edit 606, the continuity list and its options. Section 1 holds what was still his to decide as of 29 Nov.",
       "read": "head"
     },
     {
@@ -2290,7 +2328,7 @@
       "path": "manuscript/novel/scene-sheet-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "One row per scene, made by hand: act, chapter, when, where, whose scene, who is on the page, what happens, what turns, threads, questions opened and closed, numbers on the page. \"#\" is a fixed id, not book order (# 47 is a cut row; 130 to 135 were added later).",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "by hand; scene_sheet.py check tests it against the built book",
       "driveTitle": "Surviving the Singularity: scene sheet (edits 1 to 578), tab Scenes",
       "rows": 135,
@@ -2337,7 +2375,7 @@
       "path": "manuscript/novel/calendar-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "A date for every scene, how we know it, and the time words on the page.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py calendar (WHEN list typed by hand)",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Calendar",
       "rows": 134,
@@ -2360,7 +2398,7 @@
       "path": "manuscript/novel/calendar-checks-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "40 checks a calendar can settle (weekdays, intervals, ages) with verdict and the lines they rest on.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py calendar",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Calendar checks",
       "rows": 40,
@@ -2432,7 +2470,7 @@
       "path": "manuscript/novel/knowledge-evidence-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "The line on the page behind each knows/suspects/wrong, 141 events.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "knowledge.py",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Knowledge evidence",
       "rows": 141,
@@ -2454,7 +2492,7 @@
       "path": "manuscript/novel/conversations-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "Per scene: words, share in quotes, lines of talk, who speaks and how many lines, sense-word counts. COUNTS ONLY, no words spoken.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py conversations",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Conversations by scene",
       "rows": 134,
@@ -2481,7 +2519,7 @@
       "path": "manuscript/novel/conversation-pairs-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "Every pair who talk: lines traded, scenes, first and last chapter, where.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py conversations",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Pairs",
       "rows": 119,
@@ -2501,7 +2539,7 @@
       "path": "manuscript/novel/conversation-lines-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "Lines spoken per person per chapter. Counts only.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py conversations",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Lines by chapter",
       "rows": 36,
@@ -2563,7 +2601,7 @@
       "path": "manuscript/novel/conversations-layer-two-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "The 26 conversations that matter: a line from each, what each wants from the other, what changes, what it sets up or pays off.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py conversations2",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Conversations: layer two",
       "rows": 26,
@@ -2586,7 +2624,7 @@
       "path": "manuscript/novel/desires-characters-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "One row per person (33): what they want when we meet them, by the end, where it changes, whether they get it, each with its line.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py desires",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Desires: characters",
       "rows": 33,
@@ -2616,7 +2654,7 @@
       "path": "manuscript/novel/desires-scenes-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "Per scene: who is on the page, what each is after (with quotes), what turns.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py desires, from desires-scenes-data-2026-11-27.json",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Desires: scenes",
       "rows": 134,
@@ -2634,7 +2672,7 @@
       "path": "manuscript/novel/money-figures-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "Every money figure on the page with its line.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py money",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Money: figures",
       "rows": 103,
@@ -2652,7 +2690,7 @@
       "path": "manuscript/novel/money-checks-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "13 checks on whether the money adds up.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py money",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Money: checks",
       "rows": 13,
@@ -2669,7 +2707,7 @@
       "path": "manuscript/novel/objects-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "Where each of 12 objects is at each of 100 sightings (the amp, the pot, the notebooks, the Telecaster, the tape, the arms and more).",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py objects",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Objects",
       "rows": 100,
@@ -2688,7 +2726,7 @@
       "path": "manuscript/novel/plants-payoffs-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "Every question the scene sheet opens (149) with a verdict: where it is paid, or \"never\" and what was searched.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py plants (pairings read by hand)",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Plants and payoffs",
       "rows": 149,
@@ -2708,7 +2746,7 @@
       "path": "manuscript/novel/senses-2026-11-27.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "Per scene: every sound, touch, smell and taste line, the strongest sight, food with no taste given.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "story_checks.py senses, from senses-data-2026-11-27.json",
       "driveTitle": "Surviving the Singularity: story checks (edits 1 to 578), tab Senses",
       "rows": 134,
@@ -2732,8 +2770,8 @@
       "group": "the bones: story sheets",
       "path": "manuscript/novel/rising-falling-2026-11-29.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
-      "holds": "Per scene: tension 1 to 10 at the worst moment and at the end, who clashes over what, what raises and lowers it, what was lost, storylines that move. Scores are Claude's reading. The workbook's Storylines, People, Gaps and The rule tabs are by hand and live only in the xlsx and in Drive.",
-      "atEdit": 578,
+      "holds": "Per scene: tension 1 to 10 at the worst moment and at the end, who clashes over what, what raises and lowers it, what was lost, storylines that move. Scores are Claude's reading. The workbook's Storylines, People, Gaps and The rule tabs are by hand and live only in the xlsx and in Drive. Brought to edit 606 on 19 Dec: six new or rewritten scenes scored by one reader and not reviewed; the Gaps tab was not recounted.",
+      "atEdit": 606,
       "driveTitle": "Surviving the Singularity: rising and falling action (edits 1 to 578)",
       "rows": 134,
       "columns": [
@@ -2773,8 +2811,8 @@
       "group": "the bones: story sheets",
       "path": "manuscript/novel/rising-falling-2026-11-29.xlsx",
       "branch": "claude/marta-elijah-bonding-llydht",
-      "holds": "The whole rising and falling workbook (Curve, Scenes, Storylines, People, Gaps, The rule).",
-      "atEdit": 578,
+      "holds": "The whole rising and falling workbook (Curve, Scenes, Storylines, People, Gaps, The rule). Brought to edit 606 on 19 Dec: six new or rewritten scenes scored by one reader and not reviewed; the Gaps tab was not recounted.",
+      "atEdit": 606,
       "read": "head"
     },
     {
@@ -2790,7 +2828,7 @@
       "path": "manuscript/novel/problem-scenes-2026-11-29.csv",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "32 scenes where people hit a problem and work it out on the page: the problem, how, who changes, kind, size, a line.",
-      "atEdit": 578,
+      "atEdit": 606,
       "madeBy": "problem_scenes.py (rows typed by hand in the script)",
       "driveTitle": "Surviving the Singularity: problems worked out on the page (edits 1 to 578)",
       "rows": 32,
@@ -2908,7 +2946,7 @@
       "path": "manuscript/novel/sheets-bridge.json",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "The registry of the five Google workbooks: every tab, the file that makes it, the edit it holds. The ONLY place Drive ids are kept. Never copy them out.",
-      "atEdit": 578,
+      "atEdit": 606,
       "read": "full"
     },
     {
@@ -2916,7 +2954,7 @@
       "path": "manuscript/novel/SHEETS-BRIDGE.md",
       "branch": "claude/marta-elijah-bonding-llydht",
       "holds": "The registry as a page.",
-      "atEdit": 578,
+      "atEdit": 606,
       "read": "full"
     },
     {
@@ -3141,6 +3179,22 @@
       "branch": "claude/relaxed-gates-01dn7z",
       "holds": "What the session of 16 and 17 Dec found and did.",
       "read": "full"
+    },
+    {
+      "group": "plans and reports",
+      "path": "manuscript/novel/continuity-579-606-2026-12-19.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "Eleven places where the scenes added or rewritten in edits 579 to 606 pull against lines elsewhere, each quoted with its line, and what was checked and found consistent. A list only; none ruled.",
+      "atEdit": 606,
+      "read": "whole"
+    },
+    {
+      "group": "could-cut and polish lists (options for him, not the book)",
+      "path": "manuscript/novel/continuity-options-579-606-2026-12-19.md",
+      "branch": "claude/marta-elijah-bonding-llydht",
+      "holds": "For each row of the continuity list, one or two wordings as exact find and replace text, and leave as is. Claude's proposals; nothing applied.",
+      "atEdit": 606,
+      "read": "whole"
     },
     {
       "group": "could-cut and polish lists (options for him, not the book)",

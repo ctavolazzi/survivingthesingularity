@@ -2144,6 +2144,43 @@
   "food_or_drink_not_tasted": []
  },
  {
+  "scene": 136,
+  "sound": [],
+  "touch": [
+   "holding the cup tightly with both hands",
+   "picking at the wood grain of the table with his fingernail"
+  ],
+  "smell": [],
+  "taste": [],
+  "sight": [
+   "the children playing out in the pasture"
+  ],
+  "physics": [
+   "She raised the mug to him, a cheers in the air."
+  ],
+  "food_or_drink_not_tasted": [
+   "Marta took a sip of her tea"
+  ]
+ },
+ {
+  "scene": 137,
+  "sound": [
+   "out of the horn came an old voice, thin and a little scratchy"
+  ],
+  "touch": [
+   "He wrapped his arms around her."
+  ],
+  "smell": [],
+  "taste": [],
+  "sight": [
+   "garnets set around the little screen and a ruby at each corner of the keyboard"
+  ],
+  "physics": [
+   "The mouse began to turn its crank"
+  ],
+  "food_or_drink_not_tasted": []
+ },
+ {
   "scene": 89,
   "sound": [
    "Sentences didn't get left unfinished when they were hers. The forks stopped.",
@@ -2168,7 +2205,7 @@
    "Their coats had soaked up Rosa's cooking all afternoon"
   ],
   "food_or_drink_not_tasted": [
-   "People were eating, and it was a normal day",
+   "People were eating.",
    "She set a casserole dish on its trivet, and the feast began.",
    "he and Grace ate a chicken off one plate in her room"
   ]
@@ -3018,12 +3055,40 @@
   "scene": 125,
   "sound": [
    "He said it gently, for Curtis.",
-   "It was one sound, forty phones on plywood, like a truck going over a cattle guard",
-   "for a minute the only sound in the shouse was the stove",
-   "so the room heard it like an echo in a canyon",
-   "Denny backed his up and played a line again, and Reuben played a different line over the top of him",
-   "a kid at the far end kept saying what, what is it",
-   "It was calm, and it took its time.",
+   "all of the phones on the table buzzed at the same exact time"
+  ],
+  "touch": [
+   "She kissed Grace on both cheeks and called Curtis mijo"
+  ],
+  "smell": [],
+  "taste": [],
+  "sight": [],
+  "physics": [
+   "which she set down on the table like a dare"
+  ],
+  "food_or_drink_not_tasted": [
+   "a pan of tamales she had been up since four making",
+   "He carried the lamb out himself and set it down"
+  ]
+ },
+ {
+  "scene": 138,
+  "sound": [
+   "Elijah's phone buzzed on the bench seat of his truck"
+  ],
+  "touch": [],
+  "smell": [],
+  "taste": [],
+  "sight": [],
+  "physics": [],
+  "food_or_drink_not_tasted": [
+   "Dinner with his mother had been at two, off two trays"
+  ]
+ },
+ {
+  "scene": 139,
+  "sound": [
+   "the voice on the phones was calm, and it took its time",
    "with the phone close to her ear",
    "She hadn't raised her voice.",
    "talking fast, already spending it",
@@ -3041,7 +3106,6 @@
    "said one thing into it, short, the way you leave a message on a machine"
   ],
   "touch": [
-   "She kissed Grace on both cheeks and called Curtis mijo",
    "Her hand was on her chest.",
    "rubbing his eyes",
    "He had the carving knife in his hand and had forgotten it.",
@@ -3068,15 +3132,11 @@
    "high on the ridge a small light was breathing, slow and steady"
   ],
   "physics": [
-   "which she set down on the table like a dare",
-   "with the sound all the way up, and the voice filled the room",
    "And then the table came apart. Nobody moved a chair.",
    "It came out of her all at once, like something she'd been holding in her mouth.",
    "They kept the food moving."
   ],
   "food_or_drink_not_tasted": [
-   "a pan of tamales she had been up since four making",
-   "He carried the lamb out himself and set it down",
    "She had a plate with a little of everything on it",
    "\"Pass the lamb,\" Rosa said.",
    "Frank passed the potatoes after it, and Irene started the rolls down the other side",
@@ -3092,25 +3152,20 @@
    "He read it over the radio",
    "He did not ask anybody to turn it down.",
    "The lamp did not say anything. He had thought it might.",
-   "A cart had gone by in the hall",
-   "The phone started going off on the seat before he was out of the lot",
-   "It went off again anyway."
+   "A cart had gone by in the hall"
   ],
   "touch": [
    "She patted the cover",
-   "At six he tucked a copy in his jacket",
-   "when he held the button down"
+   "At six he tucked a copy in his jacket"
   ],
   "smell": [],
   "taste": [],
   "sight": [
    "It was dust. It was dust at fifty.",
-   "The screen went black",
    "slowed where the madrones stood in the dark"
   ],
   "physics": [
    "square-sided, a spade-width at a time",
-   "It pushed right through.",
    "You don't need to stop for something you're carrying with you."
   ],
   "food_or_drink_not_tasted": [

@@ -249,6 +249,23 @@ and makes his final edits there. The next edit is 139. Log it the same way (numb
 to"), add a check row in `checks.py` and a find and replace row in `manuscript/tools/book/ops.py`, and check it
 against a fresh read of the v6 Doc. The v5 Doc stays as it is.
 
+## Where things stand (edit 606, 19 Dec)
+
+- **The book is V11 at edit 606**, 123,774 words (measured from the built text), all 607 check rows passing; next edit
+  607. Edit 581: Grace's cyberdeck (Ch 27). Edits 582 to 605: Claude's cuts from the farm re-read. Edit 606: Marta and
+  Elijah in the kitchen trailer (Ch 27). The book now has 138 scenes: two new ones in Chapter 27, and Chapter 38 is
+  three scenes since edit 580.
+- **Brought up to edit 606 in GitHub on 19 Dec:** the scene sheet (rows 136 to 139 are new), the story checks (calendar,
+  conversations, desires, money, objects, plants, senses, knowledge), the problems sheet and the character arcs sheet.
+  `scene_sheet.py check` passes on structure, words and openings.
+- **The map, later on 19 Dec** (`rising-falling-2026-11-29`, GitHub only): rows for scenes 136 to 139, scene 125
+  rewritten for the dinner up to the video (139 keeps the scores 125 had), scene 126 without the phone, the Curve and
+  its chart run to 138 scenes, links and `Line` pointers at edit 606. The six new or changed scores are one reader's,
+  by the rule on the map's last tab, with no second reader: CT has not seen them. The Gaps tab was not recounted.
+- **Not done:** the Chapter 17 Sunday sheet; all five workbooks in
+  Drive (each still holds edit 578); `verify.py` and `EDITS-status.md` for 579 to 606; the Drive mirror of the edit
+  list; the free sample. Edit 606 is not in the Doc or the PDFs.
+
 ## Where things stand (edit 580, 30 Nov, late)
 
 - **The book is V11 at edit 580**, 123,250 words (measured from the built text), all 581 check rows passing; next edit

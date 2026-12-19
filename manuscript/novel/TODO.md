@@ -55,6 +55,8 @@ What "done" means is in `GOALS.md`; how each step is done is in `REFERENCE.md`.
 
 **Continuity list for edits 579 to 606 (19 Dec):** `continuity-579-606-2026-12-19.md`, eleven rows where the new and rewritten scenes pull against lines elsewhere, none ruled yet, and what was checked and holds. A list only; nothing was changed.
 
+**Options for that list (19 Dec):** `continuity-options-579-606-2026-12-19.md`, one or two wordings and "leave as is" for each row, each find checked to appear once at edit 606. Nothing applied; every line is a proposal for him.
+
 **The one branch for the book: `claude/singularity-publication-build-kparqk`, in both repos.** Every other novel branch is merged into it (27 Nov). To check the scene sheet against the built book: `python3 manuscript/tools/book/scene_sheet.py check OUT/book.txt manuscript/novel/scene-sheet-2026-11-27.csv` (structure, words and opening lines must all pass; names, numbers, threads and questions are lists to read).
 
 chat: Grace doesn't know about the arms until the table finds out; Ch 17, 18, 34, 35, 36;
